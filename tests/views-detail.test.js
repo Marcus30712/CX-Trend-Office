@@ -105,3 +105,8 @@ test('renderIdeas shows the thinking pose; editor page shows the face', () => {
   assert.match(renderIdeas(allIdeas(data.reports)), /assets\/pm\/ideas\.jpg/);
   assert.match(renderBot('editor', data.items, data.reports, config), /assets\/pm\/face\.jpg/);
 });
+
+test('renderReport: pmNote uses callName', () => {
+  const html = renderReport(briefing, byId, config, '팀장님');
+  assert.match(html, /팀장님, 좋은 아침이에요!/);
+});

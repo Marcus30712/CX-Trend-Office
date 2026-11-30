@@ -23,6 +23,8 @@ def check(cond, msg):
 with sync_playwright() as p:
     browser = p.chromium.launch(executable_path='/usr/bin/google-chrome')
     ctx = browser.new_context(viewport={'width': 390, 'height': 844}, device_scale_factor=2, locale='ko-KR')
+    # 기존 화면 확인은 첫 방문 사용법 카드를 이미 본 것으로 둔다 (사용법 카드는 아래에서 따로 확인)
+    ctx.add_init_script("try { if (!sessionStorage.getItem('cxto.test.keepTour')) localStorage.setItem('cxto.tourDone', 'true'); } catch (e) {}")
     page = ctx.new_page()
     errors = []
     page.on('console', lambda m: m.type == 'error' and errors.append(m.text))
@@ -96,6 +98,80 @@ with sync_playwright() as p:
     page.wait_for_selector('#app > *')
     check('아직 첫 보고서가 없어요' in page.inner_text('#app'), 'empty: 빈 상태 안내가 없음')
     page.screenshot(path=os.path.join(OUT, 'empty.png'))
+
+    # ---- 설정: 부를 이름 ----
+    page.goto(f'{BASE}/index.html?data={DATA}#/settings')
+    page.wait_for_selector('#call-name')
+    page.fill('#call-name', '민수')
+    page.screenshot(path=os.path.join(OUT, 'settings.png'), full_page=True)
+    if has_reports:
+        page.goto(f'{BASE}/index.html?data={DATA}#/')
+        page.wait_for_selector('.pm-card')
+        page.reload(); page.wait_for_selector('.pm-card')
+        note = page.inner_text('.pm-card .pm-note')
+        check('민수님' in note and '사장님' not in note, f'name: PM 카드에 호칭이 안 바뀜 ({note[:30]})')
+
+    # ---- 테마: 어둡게 고르면 새로고침 첫 그리기부터 어두움 ----
+    page.goto(f'{BASE}/index.html?data={DATA}#/settings')
+    page.wait_for_selector('[data-theme-pick="dark"]')
+    page.click('[data-theme-pick="dark"]')
+    check(page.get_attribute('html', 'data-theme') == 'dark', 'theme: 어둡게가 바로 적용되지 않음')
+    page.reload(wait_until='commit')
+    check(page.evaluate("document.documentElement.getAttribute('data-theme')") == 'dark', 'theme: 새로고침 첫 그리기 전에 적용되지 않음')
+    page.wait_for_selector('#app > *')
+    page.screenshot(path=os.path.join(OUT, 'settings-dark.png'), full_page=True)
+    page.goto(f'{BASE}/index.html?data={DATA}#/'); page.wait_for_selector('#app > *')
+    page.screenshot(path=os.path.join(OUT, 'home-dark.png'))
+    page.evaluate("localStorage.removeItem('cxto.theme'); localStorage.removeItem('cxto.name')")
+
+    # ---- 첫 방문 사용법 카드 (새 브라우저) ----
+    c2 = browser.new_context(viewport={'width': 390, 'height': 844}, device_scale_factor=2, locale='ko-KR')
+    p2 = c2.new_page()
+    p2.goto(f'{BASE}/index.html?data={DATA}#/')
+    p2.wait_for_selector('.tour', timeout=5000)
+    p2.screenshot(path=os.path.join(OUT, 'tour.png'))
+    for _ in range(3):
+        p2.click('#tour-next')
+    check('시작하기' in p2.inner_text('#tour-next'), 'tour: 마지막 카드가 시작하기가 아님')
+    p2.click('#tour-next')
+    check(p2.locator('.tour').count() == 0, 'tour: 끝까지 봐도 닫히지 않음')
+    p2.reload(); p2.wait_for_selector('#app > *'); p2.wait_for_timeout(300)
+    check(p2.locator('.tour').count() == 0, 'tour: 다시 열었는데 또 뜸')
+    p2.goto(f'{BASE}/index.html?data={DATA}#/settings'); p2.wait_for_selector('#tour-replay')
+    p2.click('#tour-replay')
+    check(p2.locator('.tour').count() == 1, 'tour: 설정에서 다시 보기가 안 됨')
+    p2.keyboard.press('Escape')
+    check(p2.locator('.tour').count() == 0, 'tour: Esc로 닫히지 않음')
+
+    # ---- 오프라인 (새 브라우저, 저장 장치 사용) ----
+    import shutil, json as _json
+    live = os.path.join(ROOT, 'tests/screens/data')
+    shutil.rmtree(live, ignore_errors=True)
+    shutil.copytree(os.path.join(ROOT, DATA), live)
+    c3 = browser.new_context(viewport={'width': 390, 'height': 844}, service_workers='allow')
+    c3.add_init_script("try { localStorage.setItem('cxto.tourDone', 'true'); } catch (e) {}")
+    p3 = c3.new_page()
+    url = f'{BASE}/index.html?data=tests/screens/data#/'
+    p3.goto(url); p3.wait_for_selector('#app > *')
+    p3.wait_for_function("navigator.serviceWorker.ready.then(() => true)")
+    p3.wait_for_timeout(1500)  # 첫 방문 한 번만 하고 (다시 불러오지 않고) 바로 오프라인으로
+    c3.set_offline(True)
+    p3.reload(); p3.wait_for_selector('#app > *')
+    txt = p3.inner_text('#app')
+    check('CX 트렌드 오피스' in txt, 'offline: 오프라인에서 화면이 안 열림')
+    if has_reports:
+        check(p3.locator('.feed .row').count() > 0, 'offline: 오프라인에서 보고서 피드가 비어 있음')
+    p3.screenshot(path=os.path.join(OUT, 'offline.png'))
+    p3.goto(f'{BASE}/index.html?data=tests/screens/data#/settings'); p3.wait_for_selector('.offline')
+    check('볼 수 있어요' in p3.inner_text('.offline'), f"offline: 설정의 오프라인 상태가 준비됨이 아님 ({p3.inner_text('.offline')})")
+    c3.set_offline(False)
+    if has_reports:
+        idx_path = os.path.join(live, 'index.json')
+        idx = _json.load(open(idx_path, encoding='utf-8'))
+        idx['reports'][0]['headline'] = '새로 바뀐 헤드라인'
+        _json.dump(idx, open(idx_path, 'w', encoding='utf-8'), ensure_ascii=False)
+        p3.goto(url); p3.reload(); p3.wait_for_selector('.feed .row')
+        check('새로 바뀐 헤드라인' in p3.inner_text('.feed'), 'offline: 온라인인데 새 데이터가 안 보임 (저장본에 갇힘)')
 
     real_errors = [e for e in errors if '404' not in e and 'Failed to load resource' not in e]
     check(not real_errors, f'console errors: {real_errors}')

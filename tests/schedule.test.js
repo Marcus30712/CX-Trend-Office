@@ -1,0 +1,54 @@
+import { test } from 'node:test';
+import assert from 'node:assert/strict';
+import { readFileSync } from 'node:fs';
+import { fileURLToPath } from 'node:url';
+import { nextRun, officeStats, formatSeoul } from '../lib/schedule.js';
+import { buildIndex } from '../lib/windows.js';
+import { loadData } from '../tools/data-io.mjs';
+import { config } from './helpers.js';
+
+const kst = (s) => new Date(`${s}+09:00`);
+const iso = (d) => d.toISOString();
+
+test('config schedule matches the README times', () => {
+  const sc = config.schedule;
+  assert.deepEqual(sc.collect, { days: [0, 1, 2, 3, 4, 5, 6], time: '06:43' });
+  assert.deepEqual(sc.briefing, { days: [1, 3, 5], time: '08:47' });
+  assert.deepEqual(sc.weekly, { days: [6], time: '08:52' });
+  const readme = readFileSync(new URL('../README.md', import.meta.url), 'utf8');
+  for (const t of ['06:43', '08:47', '08:52']) assert.ok(readme.includes(t), t);
+});
+
+test('nextRun from Tuesday 01:00 KST', () => {
+  const now = kst('2026-12-01T01:00:00');
+  assert.equal(iso(nextRun(config.schedule.collect, now)), iso(kst('2026-12-01T06:43:00')));
+  assert.equal(iso(nextRun(config.schedule.briefing, now)), iso(kst('2026-12-02T08:47:00')));
+  assert.equal(iso(nextRun(config.schedule.weekly, now)), iso(kst('2026-12-05T08:52:00')));
+});
+
+test('nextRun at the exact run time moves to the next run', () => {
+  assert.equal(iso(nextRun(config.schedule.briefing, kst('2026-12-02T08:47:00'))), iso(kst('2026-12-04T08:47:00')));
+  assert.equal(iso(nextRun(config.schedule.weekly, kst('2026-12-05T23:59:00'))), iso(kst('2026-12-12T08:52:00')));
+});
+
+test('formatSeoul', () => {
+  assert.equal(formatSeoul(kst('2026-12-02T08:47:00')), '12월 2일 (수) 오전 8:47');
+  assert.equal(formatSeoul(kst('2026-12-05T13:05:00')), '12월 5일 (토) 오후 1:05');
+});
+
+test('officeStats from fixtures', () => {
+  const d = loadData(fileURLToPath(new URL('fixtures/data', import.meta.url)));
+  const index = buildIndex(d.itemFiles, d.reports, config, new Date());
+  const st = officeStats(index, d.items, config, kst('2026-12-02T09:00:00'));
+  assert.equal(st.itemCount, 7);
+  assert.equal(st.byIndustry.ecommerce, 3);
+  assert.equal(st.byIndustry.gaming, 0);
+  assert.equal(st.briefingCount, 1);
+  assert.equal(st.weeklyCount, 1);
+  assert.equal(st.lastCollectedAt, '2026-12-02T06:48:00+09:00');
+  assert.equal(st.stale, false);
+  assert.equal(iso(st.next.briefing), iso(kst('2026-12-04T08:47:00')));
+  const empty = officeStats(null, [], config, kst('2026-12-02T09:00:00'));
+  assert.equal(empty.itemCount, 0);
+  assert.equal(empty.lastCollectedAt, null);
+});

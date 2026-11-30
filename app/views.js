@@ -1,9 +1,11 @@
 import { isStale, botHasNew } from '../lib/status.js';
 import { filterReports, itemsForIndustry, itemsForBot } from '../lib/feed.js';
 import { seoulDate } from '../lib/dates.js';
-import { COPY, DETAIL, koDate, weekdayOf } from './copy.js';
+import { COPY, DETAIL, SETTINGS, TOUR, TOUR_UI, koDate, weekdayOf } from './copy.js';
+import { officeStats, formatSeoul } from '../lib/schedule.js';
 import { pmArt } from './pm-art.js';
 import { pmState } from '../lib/pm.js';
+import { applyName, DEFAULT_CALL } from '../lib/prefs.js';
 
 export function escapeHtml(s) {
   return String(s ?? '')
@@ -20,7 +22,7 @@ export function reportKind(r) {
 
 export function renderNav(active) {
   const tabs = [
-    ['home', '#/', '🏠'], ['reports', '#/reports', '📄'], ['drawers', '#/drawers', '🗂️'], ['ideas', '#/ideas', '💡'],
+    ['home', '#/', '🏠'], ['reports', '#/reports', '📄'], ['drawers', '#/drawers', '🗂️'], ['ideas', '#/ideas', '💡'], ['settings', '#/settings', '⚙️'],
   ];
   return `<nav class="tabbar">${tabs.map(([key, href, icon]) =>
     `<a href="${href}"${key === active ? ' aria-current="page"' : ''}><span aria-hidden="true">${icon}</span>${COPY.nav[key]}</a>`,
@@ -31,7 +33,7 @@ export function pmImg(pose, alt, cls = 'pm-art') {
   return `<img class="${cls}" src="${pmArt(pose)}" alt="${escapeHtml(alt)}" onerror="this.remove()">`;
 }
 
-export function renderPmCard(state, config, index) {
+export function renderPmCard(state, config, index, callName = DEFAULT_CALL) {
   const pm = config.bots.find((b) => b.id === 'editor');
   const latest = index?.reports?.[0];
   const kind = latest && state.pose !== 'alert' && state.reportId === latest.id ? ` · ${reportKind(latest)}` : '';
@@ -39,7 +41,7 @@ export function renderPmCard(state, config, index) {
     ? `<a class="pm-link" href="#/reports/${encodeURIComponent(state.reportId)}">${COPY.pmOpen}</a>` : '';
   return `<section class="pm-card">${pmImg(state.pose, COPY.pmAlt)}`
     + `<div class="pm-body"><p class="pm-who">${escapeHtml(pm?.name ?? '')}${kind}</p>`
-    + `<p class="pm-note">${escapeHtml(state.text)}</p>${link}</div></section>`;
+    + `<p class="pm-note">${escapeHtml(applyName(state.text, callName))}</p>${link}</div></section>`;
 }
 
 function renderBots(config, index, lastSeen) {
@@ -69,7 +71,7 @@ export function renderReportRow(r) {
     + '</a></li>';
 }
 
-export function renderHome({ config, index, lastSeen, industry, now, latestReport = null }) {
+export function renderHome({ config, index, lastSeen, industry, now, latestReport = null, callName = DEFAULT_CALL }) {
   const reports = index?.reports ?? [];
   const stale = index && isStale(index.lastCollectedAt, now)
     ? `<p class="stale" role="status">${COPY.stale(koDate(seoulDate(new Date(index.lastCollectedAt))))}</p>` : '';
@@ -84,7 +86,7 @@ export function renderHome({ config, index, lastSeen, industry, now, latestRepor
   }
   return `<header class="top"><h1>${COPY.title}</h1><p class="tagline">${COPY.tagline}</p></header>`
     + stale
-    + renderPmCard(pmState({ index, latestReport, now }), config, index)
+    + renderPmCard(pmState({ index, latestReport, now }), config, index, callName)
     + renderBots(config, index, lastSeen)
     + renderChips(config, industry)
     + feed;
@@ -120,7 +122,7 @@ function renderIdeaList(ideas, itemsById) {
 
 const back = `<a class="back" href="#/">← ${DETAIL.back}</a>`;
 
-export function renderReport(report, itemsById, config) {
+export function renderReport(report, itemsById, config, callName = DEFAULT_CALL) {
   if (!report) return `${back}<p class="empty">${DETAIL.notFound}</p>`;
   const items = report.itemIds.map((id) => itemsById.get(id)).filter(Boolean);
   let body = '';
@@ -139,7 +141,7 @@ export function renderReport(report, itemsById, config) {
       `<dt>${escapeHtml(industryName(config, id))}</dt><dd>${escapeHtml(text)}</dd>`).join('')}</dl>`;
   }
   const note = report.pmNote
-    ? `<section class="pm-note-box">${pmImg('face', COPY.pmAlt, 'pm-face')}<div><p class="pm-who">${escapeHtml(config.bots.find((b) => b.id === 'editor')?.name ?? '')}</p><p class="pm-note">${escapeHtml(report.pmNote)}</p></div></section>`
+    ? `<section class="pm-note-box">${pmImg('face', COPY.pmAlt, 'pm-face')}<div><p class="pm-who">${escapeHtml(config.bots.find((b) => b.id === 'editor')?.name ?? '')}</p><p class="pm-note">${escapeHtml(applyName(report.pmNote, callName))}</p></div></section>`
     : '';
   return `${back}<header class="top"><p class="meta">${reportKind(report)} · ${koDate(report.date)}</p>`
     + `<h1>${escapeHtml(report.headline)}</h1></header>${note}${body}`;
@@ -194,4 +196,49 @@ export function renderIdeas(ideas) {
     `<li><h3>${escapeHtml(idea.title)}</h3><p>${escapeHtml(idea.description)}</p>`
     + `<p class="src"><a href="#/reports/${encodeURIComponent(reportId)}">${koDate(date)} 보고서</a></p></li>`,
   ).join('')}</ul>`;
+}
+
+const row = (label, value) => `<li class="kv"><span>${label}</span><span>${value}</span></li>`;
+
+export function renderSettings({ config, index, items, prefs, offline, standalone, now }) {
+  const st = officeStats(index, items, config, now);
+  const last = st.lastCollectedAt
+    ? `${formatSeoul(new Date(st.lastCollectedAt))}${st.stale ? ` <b class="warn">${SETTINGS.staleMark}</b>` : ''}`
+    : SETTINGS.noCollect;
+  const theme = ['system', 'light', 'dark'].includes(prefs.theme) ? prefs.theme : 'system';
+  const themeBtns = SETTINGS.themes.map(([v, label]) =>
+    `<button type="button" role="radio" data-theme-pick="${v}" aria-checked="${v === theme}">${label}</button>`).join('');
+  const industries = config.industries.map((i) => row(escapeHtml(i.name), SETTINGS.count(st.byIndustry[i.id] ?? 0))).join('');
+  const off = SETTINGS.offline[offline] ?? SETTINGS.offline.wait;
+  const install = standalone
+    ? `<p class="muted">${SETTINGS.installed}</p>`
+    : `<p class="muted">${SETTINGS.installHelp}</p><ul class="steps"><li>${SETTINGS.iphone}</li><li>${SETTINGS.android}</li></ul>`;
+  return `<header class="top settings-head">${pmImg('waiting', COPY.pmAlt, 'settings-art')}<div><h1>${SETTINGS.title}</h1><p class="tagline">${SETTINGS.lead}</p></div></header>`
+    + `<section class="panel"><label class="label" for="call-name">${SETTINGS.nameLabel}</label><p class="muted">${SETTINGS.nameHelp}</p>`
+    + `<input id="call-name" type="text" maxlength="9" autocomplete="nickname" placeholder="${SETTINGS.namePlaceholder}" value="${escapeHtml(prefs.name ?? '')}"></section>`
+    + `<section class="panel"><h2 class="label" id="theme-label">${SETTINGS.themeLabel}</h2><div class="seg" role="radiogroup" aria-labelledby="theme-label">${themeBtns}</div></section>`
+    + `<section class="panel"><h2 class="label">${SETTINGS.statusLabel}</h2><ul class="kvs">`
+    + row(SETTINGS.lastCollect, last)
+    + row(SETTINGS.nextCollect, st.next.collect ? formatSeoul(st.next.collect) : '-')
+    + row(SETTINGS.nextBriefing, st.next.briefing ? formatSeoul(st.next.briefing) : '-')
+    + row(SETTINGS.nextWeekly, st.next.weekly ? formatSeoul(st.next.weekly) : '-')
+    + `</ul><p class="muted">${SETTINGS.items(st.itemCount)} · ${SETTINGS.reports(st.briefingCount, st.weeklyCount)}</p><ul class="kvs small">${industries}</ul></section>`
+    + `<section class="panel"><h2 class="label">${SETTINGS.tourLabel}</h2><p class="muted">${SETTINGS.tourHelp}</p><button type="button" class="btn" id="tour-replay">${SETTINGS.tourButton}</button></section>`
+    + `<section class="panel"><h2 class="label">${SETTINGS.offlineLabel}</h2><p class="offline ${offline}" role="status">${off}</p></section>`
+    + `<section class="panel"><h2 class="label">${SETTINGS.installLabel}</h2>${install}</section>`
+    + `<p class="credits">${escapeHtml(SETTINGS.credits)}</p>`;
+}
+
+export function renderTour(step, callName = DEFAULT_CALL) {
+  const i = Math.max(0, Math.min(TOUR.length - 1, step));
+  const card = TOUR[i];
+  const last = i === TOUR.length - 1;
+  return `<div class="tour-backdrop"><section class="tour" role="dialog" aria-modal="true" aria-labelledby="tour-title">`
+    + `<button type="button" class="tour-x" id="tour-close" aria-label="${TOUR_UI.close}">✕</button>`
+    + pmImg(card.pose, COPY.pmAlt, 'tour-art')
+    + `<p class="tour-step">${TOUR_UI.step(i + 1, TOUR.length)}</p>`
+    + `<h2 id="tour-title">${escapeHtml(applyName(card.title, callName))}</h2>`
+    + `<p>${escapeHtml(applyName(card.body, callName))}</p>`
+    + `<button type="button" class="btn primary" id="tour-next" data-step="${i}">${last ? TOUR_UI.start : TOUR_UI.next}</button>`
+    + `</section></div>`;
 }

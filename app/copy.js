@@ -6,9 +6,9 @@ export const COPY = {
   briefing: (weekday) => `${weekday} 브리핑`,
   counts: (items, ideas) => `새 소식 ${items} · 만들 것 ${ideas}`,
   stale: (date) => `최근 수집 없음 (마지막: ${date})`,
-  empty: '아직 첫 보고서가 없어요. 봇들이 매일 아침 7시쯤 조사를 시작해요.',
+  empty: '아직 첫 보고서가 없어요. 봇들이 매일 아침 6시 40분쯤 조사를 시작해요.',
   emptyIndustry: '이 산업의 보고서는 아직 없어요. 전체를 눌러 다른 보고서를 볼 수 있어요.',
-  nav: { home: '홈', reports: '보고서', drawers: '산업 서랍', ideas: '아이디어' },
+  nav: { home: '홈', reports: '보고서', drawers: '산업 서랍', ideas: '아이디어', settings: '설정' },
   botsLabel: '봇 팀',
   teamLabel: '조사팀',
   pmOpen: '보고서 보기 ›',
@@ -53,3 +53,48 @@ export const DETAIL = {
   fromReport: (kind, date) => `${kind} · ${date}`,
   published: (date) => `${date} 발행`,
 };
+
+export const VERSION = 'v1.0';
+
+export const SETTINGS = {
+  title: '설정',
+  lead: '이 휴대폰에만 저장돼요.',
+  nameLabel: '부를 이름',
+  nameHelp: '민소민 PM이 부를 호칭이에요. 비워 두면 "사장님"이고, 끝에 "님"이 없으면 붙여 드려요.',
+  namePlaceholder: '예: 팀장',
+  themeLabel: '화면',
+  themes: [['system', '시스템 따라가기'], ['light', '밝게'], ['dark', '어둡게']],
+  statusLabel: '오피스 현황',
+  lastCollect: '마지막 수집',
+  noCollect: '아직 수집 전',
+  staleMark: '멈춤',
+  nextCollect: '다음 수집',
+  nextBriefing: '다음 브리핑',
+  nextWeekly: '다음 주간 보고',
+  items: (n) => `소식 ${n}건`,
+  reports: (b, w) => `보고서: 브리핑 ${b}건 · 주간 ${w}건`,
+  count: (n) => `${n}건`,
+  tourLabel: '사용법 다시 보기',
+  tourHelp: '민소민 PM의 소개 카드 네 장을 다시 봐요.',
+  tourButton: '보기',
+  offlineLabel: '오프라인',
+  offline: {
+    ready: '오프라인에서도 볼 수 있어요. 최근 14일치 보고와 소식을 이 휴대폰에 저장해 둬요.',
+    wait: '오프라인 준비 중… 잠시 뒤 다시 확인해 주세요.',
+    none: '이 브라우저는 오프라인을 지원하지 않아요.',
+  },
+  installLabel: '홈 화면에 추가',
+  installHelp: '홈 화면에 추가하면 앱처럼 바로 열려요.',
+  installed: '이미 홈 화면에서 열고 계세요.',
+  iphone: '아이폰: 사파리 아래 가운데 공유 버튼 → "홈 화면에 추가"',
+  android: '안드로이드: 크롬 오른쪽 위 ⋮ 메뉴 → "홈 화면에 추가" 또는 "앱 설치"',
+  credits: `CX 트렌드 오피스 ${'v1.0'} · 그림: 사용자 제공 · 글꼴: Pretendard (SIL OFL)`,
+};
+
+export const TOUR = [
+  { pose: 'brief', title: '반가워요, 민소민 PM이에요', body: '사장님, 반가워요! 저는 조사팀의 보고를 모아 사장님께 통합 보고를 드리는 민소민 PM이에요.' },
+  { pose: 'ideas', title: '조사팀을 소개할게요', body: 'AI·자동화, 운영·WFM, 사람·코칭, 한국 시장, 네 명의 봇이 고객센터 업계 소식을 매일 찾아와요.' },
+  { pose: 'waiting', title: '보고 일정이에요', body: '매일 아침 6시 40분쯤 조사하고, 월·수·금 아침 9시 전에 브리핑, 토요일 아침에 한 주 트렌드를 드려요.' },
+  { pose: 'weekly', title: '이렇게 써 보세요', body: '산업 서랍에서 관심 산업 소식만 모아 보고, 아이디어 칸에서 새로 만들어 볼 거리를 확인해 보세요. 사장님, 그럼 시작해 볼까요?' },
+];
+export const TOUR_UI = { next: '다음', start: '시작하기', close: '닫기', step: (i, n) => `${i} / ${n}` };
