@@ -2,6 +2,8 @@ import { isStale, botHasNew } from '../lib/status.js';
 import { filterReports, itemsForIndustry, itemsForBot } from '../lib/feed.js';
 import { seoulDate } from '../lib/dates.js';
 import { COPY, DETAIL, koDate, weekdayOf } from './copy.js';
+import { pmArt } from './pm-art.js';
+import { pmState } from '../lib/pm.js';
 
 export function escapeHtml(s) {
   return String(s ?? '')
@@ -25,8 +27,24 @@ export function renderNav(active) {
   ).join('')}</nav>`;
 }
 
+export function pmImg(pose, alt, cls = 'pm-art') {
+  return `<img class="${cls}" src="${pmArt(pose)}" alt="${escapeHtml(alt)}" onerror="this.remove()">`;
+}
+
+export function renderPmCard(state, config, index) {
+  const pm = config.bots.find((b) => b.id === 'editor');
+  const latest = index?.reports?.[0];
+  const kind = latest && state.pose !== 'alert' && state.reportId === latest.id ? ` · ${reportKind(latest)}` : '';
+  const link = state.reportId
+    ? `<a class="pm-link" href="#/reports/${encodeURIComponent(state.reportId)}">${COPY.pmOpen}</a>` : '';
+  return `<section class="pm-card">${pmImg(state.pose, COPY.pmAlt)}`
+    + `<div class="pm-body"><p class="pm-who">${escapeHtml(pm?.name ?? '')}${kind}</p>`
+    + `<p class="pm-note">${escapeHtml(state.text)}</p>${link}</div></section>`;
+}
+
 function renderBots(config, index, lastSeen) {
-  return `<ul class="bots" aria-label="${COPY.botsLabel}">${config.bots.map((b) => {
+  const team = config.bots.filter((b) => b.id !== 'editor');
+  return `<h2 class="team">${COPY.teamLabel}</h2><ul class="bots" aria-label="${COPY.teamLabel}">${team.map((b) => {
     const isNew = botHasNew(index?.bots?.[b.id], lastSeen[b.id] ?? null);
     return `<li><a href="#/bots/${b.id}" data-bot="${b.id}" class="bot${isNew ? ' is-new' : ''}">`
       + `<span class="ring"><span class="face" aria-hidden="true">${escapeHtml(b.icon)}</span></span>`
@@ -51,7 +69,7 @@ export function renderReportRow(r) {
     + '</a></li>';
 }
 
-export function renderHome({ config, index, lastSeen, industry, now }) {
+export function renderHome({ config, index, lastSeen, industry, now, latestReport = null }) {
   const reports = index?.reports ?? [];
   const stale = index && isStale(index.lastCollectedAt, now)
     ? `<p class="stale" role="status">${COPY.stale(koDate(seoulDate(new Date(index.lastCollectedAt))))}</p>` : '';
@@ -66,6 +84,7 @@ export function renderHome({ config, index, lastSeen, industry, now }) {
   }
   return `<header class="top"><h1>${COPY.title}</h1><p class="tagline">${COPY.tagline}</p></header>`
     + stale
+    + renderPmCard(pmState({ index, latestReport, now }), config, index)
     + renderBots(config, index, lastSeen)
     + renderChips(config, industry)
     + feed;
@@ -119,8 +138,11 @@ export function renderReport(report, itemsById, config) {
     body += `<h2>${DETAIL.industrySummary}</h2><dl class="summary">${summary.map(([id, text]) =>
       `<dt>${escapeHtml(industryName(config, id))}</dt><dd>${escapeHtml(text)}</dd>`).join('')}</dl>`;
   }
+  const note = report.pmNote
+    ? `<section class="pm-note-box">${pmImg('face', COPY.pmAlt, 'pm-face')}<div><p class="pm-who">${escapeHtml(config.bots.find((b) => b.id === 'editor')?.name ?? '')}</p><p class="pm-note">${escapeHtml(report.pmNote)}</p></div></section>`
+    : '';
   return `${back}<header class="top"><p class="meta">${reportKind(report)} · ${koDate(report.date)}</p>`
-    + `<h1>${escapeHtml(report.headline)}</h1></header>${body}`;
+    + `<h1>${escapeHtml(report.headline)}</h1></header>${note}${body}`;
 }
 
 export function renderReports(index) {
@@ -148,7 +170,9 @@ export function renderDrawer(industryId, items, config) {
 export function renderBot(botId, items, reports, config) {
   const bot = config.bots.find((b) => b.id === botId);
   if (!bot) return `${back}<p class="empty">${DETAIL.botNotFound}</p>`;
-  const head = `${back}<header class="top bot-head"><span class="face big" aria-hidden="true">${escapeHtml(bot.icon)}</span>`
+  const avatar = botId === 'editor' ? pmImg('face', COPY.pmAlt, 'face big pm-avatar')
+    : `<span class="face big" aria-hidden="true">${escapeHtml(bot.icon)}</span>`;
+  const head = `${back}<header class="top bot-head">${avatar}`
     + `<h1>${escapeHtml(bot.name)}</h1><p class="tagline">${escapeHtml(bot.topics)}</p></header>`;
   if (botId === 'editor') {
     const rows = [...reports].sort((a, b) => b.date.localeCompare(a.date)).slice(0, 20).map((r) => renderReportRow({
@@ -164,7 +188,7 @@ export function renderBot(botId, items, reports, config) {
 }
 
 export function renderIdeas(ideas) {
-  const head = `<header class="top"><h1>${DETAIL.ideasTitle}</h1><p class="tagline">${DETAIL.ideasLead}</p></header>`;
+  const head = `<header class="top ideas-head">${pmImg('ideas', COPY.pmAlt, 'pm-think')}<div><h1>${DETAIL.ideasTitle}</h1><p class="tagline">${DETAIL.ideasLead}</p></div></header>`;
   if (!ideas.length) return `${head}<p class="empty">${DETAIL.ideasEmpty}</p>`;
   return `${head}<ul class="ideas">${ideas.map(({ idea, reportId, date }) =>
     `<li><h3>${escapeHtml(idea.title)}</h3><p>${escapeHtml(idea.description)}</p>`

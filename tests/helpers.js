@@ -24,6 +24,7 @@ export function briefing(overrides = {}) {
     date: '2026-12-02',
     createdAt: '2026-12-02T08:50:00+09:00',
     headline: '한 줄',
+    pmNote: '사장님, 좋은 아침이에요! 이번 소식을 정리해 드릴게요.',
     itemIds: [],
     trends: [],
     ideas: [{ title: '아이디어', description: '설명', itemIds: [] }],
