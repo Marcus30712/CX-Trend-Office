@@ -28,12 +28,14 @@
   "headline": "가장 중요한 흐름 한 줄",
   "pmNote": "민소민 PM이 사장님께 드리는 한마디 (2~3문장, 300자 이하)",
   "itemIds": ["..."],
-  "trends": [{ "title": "", "body": "", "itemIds": [] }],
+  "trends": [{ "tag": "AI-검수자", "title": "", "body": "", "itemIds": [] }],
   "ideas": [{ "title": "", "description": "", "itemIds": [] }],
   "industrySummary": { "산업id": "한 줄" }, "windowCount": 0 }
 ```
 `windowCount`에는 `node tools/context.mjs briefing|weekly` 결과의 `windowCount` 값을 그대로 적는다 (나중에 같은 날 수집이 더 돌아도 이 보고서가 검사에서 깨지지 않게 하는 값).
 브리핑은 `trends: []`, `industrySummary: {}`.
+
+월간·분기 보고(`TODAY-monthly.json`, `TODAY-quarterly.json`)는 모양이 다르다. `bots/monthly.md`, `bots/quarterly.md`를 따른다.
 
 ## 글쓰기 규칙 (어기면 실패로 본다)
 - 모든 글은 한국어. 원문은 영어여도 된다.
@@ -47,7 +49,7 @@
 ## 끝내기 (반드시 이 순서)
 1. `node tools/validate.mjs` → "검사 통과"가 나와야 한다. 오류가 나오면 그 내용을 고친 뒤 다시 돌린다.
 2. `node tools/build-index.mjs`
-3. `git add data && git commit -m "data: <collect|briefing|weekly> TODAY"`
+3. `git add data && git commit -m "data: <collect|briefing|weekly|monthly|quarterly> TODAY"`
 4. `git push origin main`. 거절되면 `git pull --rebase origin main` 후 1번부터 한 번 더. `data/index.json`이 충돌하면 원격 쪽을 받고(`git checkout --theirs data/index.json` 등) `node tools/build-index.mjs`로 다시 만든 뒤 이어 간다.
 5. `data/` 밖의 파일은 절대 바꾸지 않는다. 커밋 전에 `git status`로 `data/` 밖 변경이 없는지 확인한다. 이 저장소 밖의 어떤 저장소도 건드리지 않는다.
 
