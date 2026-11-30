@@ -1,0 +1,57 @@
+{
+ "collectedAt": "2026-12-01T06:50:00+09:00",
+ "items": [
+  {
+   "id": "2026-12-01-ai-01",
+   "title": "이커머스 AI 상담 보조 확산",
+   "summary": "예시 요약 문장입니다. 테스트용 데이터예요.",
+   "source": "Example",
+   "url": "https://example.com/2026-12-01/ai/1",
+   "published": "2026-11-29",
+   "bot": "ai",
+   "industries": [
+    "ecommerce"
+   ],
+   "collected": "2026-12-01"
+  },
+  {
+   "id": "2026-12-01-ops-01",
+   "title": "여행사 성수기 인력 산정",
+   "summary": "예시 요약 문장입니다. 테스트용 데이터예요.",
+   "source": "Example",
+   "url": "https://example.com/2026-12-01/ops/1",
+   "published": "2026-11-28",
+   "bot": "ops",
+   "industries": [
+    "travel"
+   ],
+   "collected": "2026-12-01"
+  },
+  {
+   "id": "2026-12-01-people-01",
+   "title": "상담사 번아웃 줄이는 코칭",
+   "summary": "예시 요약 문장입니다. 테스트용 데이터예요.",
+   "source": "Example",
+   "url": "https://example.com/2026-12-01/people/1",
+   "published": "2026-11-30",
+   "bot": "people",
+   "industries": [
+    "common"
+   ],
+   "collected": "2026-12-01"
+  },
+  {
+   "id": "2026-12-01-korea-01",
+   "title": "국내 은행 고객센터 개편",
+   "summary": "예시 요약 문장입니다. 테스트용 데이터예요.",
+   "source": "Example",
+   "url": "https://example.com/2026-12-01/korea/1",
+   "published": "2026-11-30",
+   "bot": "korea",
+   "industries": [
+    "finance"
+   ],
+   "collected": "2026-12-01"
+  }
+ ]
+}
