@@ -226,7 +226,9 @@ export function renderSettings({ config, index, items, prefs, offline, standalon
     + row(SETTINGS.nextCollect, st.next.collect ? formatSeoul(st.next.collect) : '-')
     + row(SETTINGS.nextBriefing, st.next.briefing ? formatSeoul(st.next.briefing) : '-')
     + row(SETTINGS.nextWeekly, st.next.weekly ? formatSeoul(st.next.weekly) : '-')
-    + `</ul><p class="muted">${SETTINGS.items(st.itemCount)} · ${SETTINGS.reports(st.briefingCount, st.weeklyCount)}</p><ul class="kvs small">${industries}</ul></section>`
+    + row(SETTINGS.nextMonthly, st.next.monthly ? formatSeoul(st.next.monthly) : '-')
+    + row(SETTINGS.nextQuarterly, st.next.quarterly ? formatSeoul(st.next.quarterly) : '-')
+    + `</ul><p class="muted">${SETTINGS.items(st.itemCount)} · ${SETTINGS.reports(st.briefingCount, st.weeklyCount, st.monthlyCount, st.quarterlyCount)}</p><ul class="kvs small">${industries}</ul></section>`
     + `<section class="panel"><h2 class="label">${SETTINGS.tourLabel}</h2><p class="muted">${SETTINGS.tourHelp}</p><button type="button" class="btn" id="tour-replay">${SETTINGS.tourButton}</button></section>`
     + `<section class="panel"><h2 class="label">${SETTINGS.offlineLabel}</h2><p class="offline ${offline}" role="status">${off}</p></section>`
     + `<section class="panel"><h2 class="label">${SETTINGS.installLabel}</h2>${install}</section>`

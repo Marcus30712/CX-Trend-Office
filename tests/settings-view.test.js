@@ -37,6 +37,11 @@ test('renderSettings: office status', () => {
   assert.match(html, /12월 3일 \(목\) 오전 6:43/); // next collect
   assert.match(html, /12월 4일 \(금\) 오전 8:47/); // next briefing
   assert.match(html, /12월 5일 \(토\) 오전 8:52/); // next weekly
+  assert.match(html, /다음 월간 보고/);
+  assert.match(html, /1월 1일 \(금\) 오전 8:56/); // next monthly
+  assert.match(html, /다음 분기 보고/);
+  assert.match(html, /1월 1일 \(금\) 오전 9:08/); // next quarterly
+  assert.match(html, /월간 1건 · 분기 0건/);
   assert.match(html, /소식 7건/);
   assert.match(html, /이커머스·패션[^<]*<\/span>\s*<span[^>]*>3건/);
 });

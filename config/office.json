@@ -91,6 +91,24 @@
         6
       ],
       "time": "08:52"
+    },
+    "monthly": {
+      "monthDays": [
+        1
+      ],
+      "time": "08:56"
+    },
+    "quarterly": {
+      "months": [
+        1,
+        4,
+        7,
+        10
+      ],
+      "monthDays": [
+        1
+      ],
+      "time": "09:08"
     }
   }
 }
