@@ -1,0 +1,30 @@
+{
+ "generatedAt": "2026-11-30T16:18:49.457Z",
+ "lastCollectedAt": "2026-12-01T01:25:00+09:00",
+ "itemFiles": [
+  "2026-12-01.json"
+ ],
+ "reports": [],
+ "bots": {
+  "ai": {
+   "lastRun": "2026-12-01T01:25:00+09:00",
+   "newCount": 2
+  },
+  "ops": {
+   "lastRun": "2026-12-01T01:25:00+09:00",
+   "newCount": 1
+  },
+  "people": {
+   "lastRun": "2026-12-01T01:25:00+09:00",
+   "newCount": 0
+  },
+  "korea": {
+   "lastRun": "2026-12-01T01:25:00+09:00",
+   "newCount": 1
+  },
+  "editor": {
+   "lastRun": null,
+   "newCount": 0
+  }
+ }
+}
