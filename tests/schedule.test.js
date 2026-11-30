@@ -15,8 +15,10 @@ test('config schedule matches the README times', () => {
   assert.deepEqual(sc.collect, { days: [0, 1, 2, 3, 4, 5, 6], time: '06:43' });
   assert.deepEqual(sc.briefing, { days: [1, 3, 5], time: '08:47' });
   assert.deepEqual(sc.weekly, { days: [6], time: '08:52' });
+  assert.deepEqual(sc.monthly, { monthDays: [1], time: '08:56' });
+  assert.deepEqual(sc.quarterly, { months: [1, 4, 7, 10], monthDays: [1], time: '09:38' });
   const readme = readFileSync(new URL('../README.md', import.meta.url), 'utf8');
-  for (const t of ['06:43', '08:47', '08:52']) assert.ok(readme.includes(t), t);
+  for (const t of ['06:43', '08:47', '08:52', '08:56', '09:38']) assert.ok(readme.includes(t), t);
 });
 
 test('nextRun from Tuesday 01:00 KST', () => {
@@ -45,10 +47,21 @@ test('officeStats from fixtures', () => {
   assert.equal(st.byIndustry.gaming, 0);
   assert.equal(st.briefingCount, 1);
   assert.equal(st.weeklyCount, 1);
+  assert.equal(st.monthlyCount, 1);
+  assert.equal(st.quarterlyCount, 0);
   assert.equal(st.lastCollectedAt, '2026-12-02T06:48:00+09:00');
   assert.equal(st.stale, false);
   assert.equal(iso(st.next.briefing), iso(kst('2026-12-04T08:47:00')));
   const empty = officeStats(null, [], config, kst('2026-12-02T09:00:00'));
   assert.equal(empty.itemCount, 0);
   assert.equal(empty.lastCollectedAt, null);
+});
+
+test('nextRun monthly and quarterly', () => {
+  const { monthly, quarterly } = config.schedule;
+  assert.equal(iso(nextRun(monthly, kst('2026-12-01T09:00:00'))), iso(kst('2027-01-01T08:56:00')));
+  assert.equal(iso(nextRun(monthly, kst('2026-12-01T08:00:00'))), iso(kst('2026-12-01T08:56:00')));
+  assert.equal(iso(nextRun(quarterly, kst('2026-12-01T09:00:00'))), iso(kst('2027-01-01T09:38:00')));
+  assert.equal(iso(nextRun(quarterly, kst('2027-01-01T09:00:00'))), iso(kst('2027-01-01T09:38:00')));
+  assert.equal(iso(nextRun(quarterly, kst('2027-01-01T09:38:00'))), iso(kst('2027-04-01T09:38:00')));
 });

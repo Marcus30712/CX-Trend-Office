@@ -43,3 +43,21 @@ test('first-visit warm-up and settings text use the same keep list', async () =>
   const copy = await readFile(new URL('../app/copy.js', import.meta.url), 'utf8');
   assert.match(copy, /최근 30일치/);
 });
+
+test('dataKeepList: monthly/quarterly reports and the item files they cite are always kept', () => {
+  const dates = Array.from({ length: 40 }, (_, i) => `2026-${i < 20 ? '10' : '11'}-${String((i % 20) + 1).padStart(2, '0')}`);
+  const index = {
+    itemFiles: dates.map((d) => `${d}.json`).reverse(),
+    reports: [
+      { id: '2026-11-01-monthly', type: 'monthly', date: '2026-11-01', itemDates: ['2026-10-02', '2026-10-15'] },
+      { id: '2026-10-04-briefing', type: 'briefing', date: '2026-10-04' },
+    ],
+  };
+  const keep = dataKeepList(index);
+  assert.ok(keep.includes('data/reports/2026-11-01-monthly.json'));
+  assert.ok(keep.includes('data/items/2026-10-02.json'));
+  assert.ok(keep.includes('data/items/2026-10-15.json'));
+  assert.ok(!keep.includes('data/items/2026-10-03.json'));
+  assert.ok(!keep.includes('data/reports/2026-10-04-briefing.json'));
+  assert.equal(new Set(keep).size, keep.length);
+});

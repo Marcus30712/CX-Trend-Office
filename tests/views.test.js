@@ -1,6 +1,6 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
-import { escapeHtml, renderHome, renderNav } from '../app/views.js';
+import { escapeHtml, renderHome, renderNav, reportKind } from '../app/views.js';
 import { buildIndex } from '../lib/windows.js';
 import { loadData } from '../tools/data-io.mjs';
 import { fileURLToPath } from 'node:url';
@@ -83,7 +83,11 @@ test('renderNav marks the active tab', () => {
   assert.match(html, /href="#\/ideas"[^>]*aria-current="page"/);
 });
 
+// 주간 보고가 가장 최근인 상황 (월간 픽스처는 빼고 본다)
+const weeklyIndex = () => ({ ...index, reports: index.reports.filter((r) => r.type !== 'monthly') });
+
 test('renderHome: PM card first, with pose art, note and report link', () => {
+  const index = weeklyIndex();
   const latestReport = { ...data.reports.find((r) => r.id === index.reports[0].id) };
   const html = renderHome({ config, index, lastSeen: {}, industry: 'all', now: fresh, latestReport });
   const card = html.indexOf('class="pm-card"');
@@ -115,9 +119,20 @@ test('renderHome: stale card shows no report-type label', () => {
 });
 
 test('renderHome: PM card uses callName, escaped', () => {
+  const index = weeklyIndex();
   const latestReport = { ...data.reports.find((r) => r.id === index.reports[0].id) };
   const html = renderHome({ config, index, lastSeen: {}, industry: 'all', now: fresh, latestReport, callName: '민수님' });
   assert.match(html, /민수님, 한 주 수고 많으셨어요!/);
   const evil = renderHome({ config, index, lastSeen: {}, industry: 'all', now: fresh, latestReport, callName: '<b>님' });
   assert.ok(evil.includes('&lt;b&gt;님, 한 주'));
+});
+
+test('renderHome: latest monthly report → trophy pose and "12월 월간 보고" label', () => {
+  const latestReport = data.reports.find((r) => r.type === 'monthly');
+  const html = renderHome({ config, index, lastSeen: {}, industry: 'all', now: fresh, latestReport });
+  assert.match(html, /src="assets\/pm\/weekly\.jpg"/);
+  assert.match(html, /민소민 PM · 12월 월간 보고/);
+  assert.match(html, /<span class="meta">12월 월간 보고 · 1월 1일<\/span>/);
+  assert.equal(reportKind({ type: 'quarterly', date: '2027-01-01', period: { from: '2026-10-01', to: '2026-12-31' } }), '2026년 4분기 보고');
+  assert.equal(reportKind({ type: 'monthly', date: '2027-01-01' }), '12월 월간 보고');
 });

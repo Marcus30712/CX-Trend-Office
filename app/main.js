@@ -8,7 +8,8 @@ import { store } from './store.js';
 import { normalizeName } from '../lib/prefs.js';
 import { resolveTheme } from '../lib/theme.js';
 import { precacheKey, dataKeepList } from '../lib/cache.js';
-
+import { reportMarkdown } from './markdown.js';
+import { DETAIL } from './copy.js';
 import { dataBase } from './params.js';
 
 const DATA = dataBase(location.search);
@@ -86,7 +87,11 @@ async function route() {
   let tab = 'home';
   if (section === 'reports' && key) {
     tab = 'reports';
-    html = renderReport(await report(key) ?? undefined, byId(await items()), state.config, callName());
+    const rep = await report(key) ?? undefined;
+    const map = byId(await items());
+    html = renderReport(rep, map, state.config, callName());
+    // 문서용 복사 버튼이 쓸 글을 미리 만들어 둔다 (클립보드 쓰기는 클릭 순간에 바로 해야 해서)
+    state.copyText = rep ? reportMarkdown(rep, map, state.config) : '';
   } else if (section === 'reports') {
     tab = 'reports';
     html = renderReports(state.index);
@@ -155,6 +160,26 @@ function closeTour() {
   document.getElementById('tour')?.remove();
 }
 
+function showCopyFallback() {
+  const out = document.getElementById('copy-out');
+  if (!out) return;
+  out.innerHTML = `<p class="muted">${DETAIL.copyFallback}</p><textarea class="copy-text" readonly rows="10"></textarea>`;
+  const ta = out.querySelector('textarea');
+  ta.value = state.copyText;
+  ta.focus();
+  ta.select();
+}
+
+function copyReport(btn) {
+  if (!state.copyText) return;
+  const done = () => {
+    btn.textContent = DETAIL.copied;
+    setTimeout(() => { btn.textContent = DETAIL.copyButton; }, 2000);
+  };
+  if (navigator.clipboard?.writeText) navigator.clipboard.writeText(state.copyText).then(done, showCopyFallback);
+  else showCopyFallback();
+}
+
 document.addEventListener('click', (e) => {
   if (e.target.closest('#tour-close')) { closeTour(); return; }
   const next = e.target.closest('#tour-next');
@@ -164,6 +189,8 @@ document.addEventListener('click', (e) => {
     return;
   }
   if (e.target.closest('#tour-replay')) { state.tourStep = 0; showTour(0); return; }
+  const copyBtn = e.target.closest('#copy-md');
+  if (copyBtn) { copyReport(copyBtn); return; }
   const pick = e.target.closest('[data-theme-pick]');
   if (pick) {
     store.set('cxto.theme', pick.dataset.themePick);

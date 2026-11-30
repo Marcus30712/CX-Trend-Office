@@ -61,9 +61,20 @@ with sync_playwright() as p:
 
     # 상세 화면들
     first_report = page.evaluate("fetch('%s/index.json').then(r=>r.json()).then(j=>j.reports.map(r=>r.id))" % DATA)
-    for rid in first_report[:2]:
+    for rid in first_report[:3]:
         shot(f'report-{rid}', f'#/reports/{rid}')
         check(page.locator('h1').count() == 1, f'report {rid}: 제목 없음')
+        if rid.endswith('-monthly') or rid.endswith('-quarterly'):
+            text = page.inner_text('#app')
+            check('주 중' in text, f'report {rid}: 흐름 주 수 없음')
+            check('강의에 쓸 사례' in text or '흐름을 세지 못했어요' in text, f'report {rid}: 사례 칸 없음')
+            # 문서용 복사: 클립보드 권한을 주고 눌러 본다
+            ctx.grant_permissions(['clipboard-read', 'clipboard-write'], origin=BASE)
+            page.click('#copy-md')
+            page.wait_for_timeout(300)
+            check(page.inner_text('#copy-md') == '복사했어요', f'report {rid}: 복사 완료 표시 없음')
+            clip = page.evaluate('navigator.clipboard.readText()')
+            check(clip.startswith('# ') and '## 출처' in clip, f'report {rid}: 복사된 글이 이상함')
     shot('reports', '#/reports')
     shot('drawers', '#/drawers')
     check(page.locator('.drawer').count() == 8, 'drawers: 서랍이 8개가 아님')

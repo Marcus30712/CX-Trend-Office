@@ -5,6 +5,7 @@ import { COPY, DETAIL, SETTINGS, TOUR, TOUR_UI, koDate, weekdayOf } from './copy
 import { officeStats, formatSeoul } from '../lib/schedule.js';
 import { pmArt } from './pm-art.js';
 import { pmState } from '../lib/pm.js';
+import { periodFor, periodLabel } from '../lib/periods.js';
 import { applyName, DEFAULT_CALL } from '../lib/prefs.js';
 
 export function escapeHtml(s) {
@@ -17,6 +18,9 @@ export function escapeHtml(s) {
 }
 
 export function reportKind(r) {
+  if (r.type === 'monthly' || r.type === 'quarterly') {
+    return COPY.periodic(r.type, periodLabel(r.type, r.period ?? periodFor(r.type, r.date)));
+  }
   return r.type === 'weekly' ? COPY.weekly : COPY.briefing(weekdayOf(r.date));
 }
 
@@ -67,7 +71,7 @@ export function renderReportRow(r) {
   return `<li><a class="row" href="#/reports/${encodeURIComponent(r.id)}">`
     + `<span class="meta">${reportKind(r)} · ${koDate(r.date)}</span>`
     + `<strong class="headline">${escapeHtml(r.headline)}</strong>`
-    + `<span class="counts">${COPY.counts(Number(r.itemCount) || 0, Number(r.ideaCount) || 0)}</span>`
+    + `<span class="counts">${r.type === 'monthly' || r.type === 'quarterly' ? COPY.periodicCounts(Number(r.itemCount) || 0) : COPY.counts(Number(r.itemCount) || 0, Number(r.ideaCount) || 0)}</span>`
     + '</a></li>';
 }
 
@@ -93,7 +97,7 @@ export function renderHome({ config, index, lastSeen, industry, now, latestRepor
 }
 
 const safeUrl = (u) => (/^https:\/\/[^\s"'<>]+$/.test(u ?? '') ? u : null);
-const industryName = (config, id) => config.industries.find((i) => i.id === id)?.name ?? id;
+export const industryName = (config, id) => config.industries.find((i) => i.id === id)?.name ?? id;
 
 function sourceLink(it) {
   const url = safeUrl(it.url);
@@ -122,13 +126,59 @@ function renderIdeaList(ideas, itemsById) {
 
 const back = `<a class="back" href="#/">← ${DETAIL.back}</a>`;
 
-export function renderReport(report, itemsById, config, callName = DEFAULT_CALL) {
-  if (!report) return `${back}<p class="empty">${DETAIL.notFound}</p>`;
+const tagChip = (tag) => (tag ? ` <span class="flow-tag">${escapeHtml(tag)}</span>` : '');
+
+function renderFlow(f, type, itemsById) {
+  const prev = f.status === null ? '' : ` · ${DETAIL.prevWeeksOf(type, f.prevWeeks, f.prevTotal)}`;
+  return `<li><h3>${escapeHtml(f.title)}${tagChip(f.tag)}</h3>`
+    + `<p class="weeks">${DETAIL.weeksOf(f.weeks, f.total)}${prev}</p>`
+    + `<p>${escapeHtml(f.body)}</p>${evidence(f.itemIds ?? [], itemsById)}</li>`;
+}
+
+// 월간·분기 보고: 흐름 변화(떠오름·이어짐·식음) → 산업별 변화 → 강의에 쓸 사례 → 핵심 소식 → 모은 주간 보고
+function renderPeriodicBody(report, itemsById, config) {
+  const flows = report.flows ?? [];
+  let body = '';
+  if (!flows.length) {
+    body += `<p class="empty">${DETAIL.noFlows}</p>`;
+  } else if (flows.every((f) => f.status === null)) {
+    body += `<h2>${DETAIL.flowsAll(report.type)}</h2><p class="muted">${DETAIL.noCompare(report.type)}</p>`
+      + `<ul class="trends">${flows.map((f) => renderFlow(f, report.type, itemsById)).join('')}</ul>`;
+  } else {
+    for (const status of ['rising', 'steady', 'cooling']) {
+      const group = flows.filter((f) => f.status === status);
+      if (group.length) {
+        body += `<h2 class="flow-${status}">${DETAIL.flowGroups[status]}</h2>`
+          + `<ul class="trends">${group.map((f) => renderFlow(f, report.type, itemsById)).join('')}</ul>`;
+      }
+    }
+  }
+  const changes = Object.entries(report.industryChanges ?? {});
+  if (changes.length) {
+    body += `<h2>${DETAIL.industryChanges}</h2><dl class="summary">${changes.map(([id, text]) =>
+      `<dt>${escapeHtml(industryName(config, id))}</dt><dd>${escapeHtml(text)}</dd>`).join('')}</dl>`;
+  }
+  const cases = report.cases ?? [];
+  if (cases.length) {
+    body += `<h2>${DETAIL.cases}</h2><ul class="ideas">${cases.map((c) =>
+      `<li><h3>${escapeHtml(c.title)}</h3><p>${escapeHtml(c.body)}</p>${evidence(c.itemIds ?? [], itemsById)}</li>`).join('')}</ul>`;
+  }
+  const items = report.itemIds.map((id) => itemsById.get(id)).filter(Boolean);
+  if (items.length) body += `<h2>${DETAIL.items}</h2><ul class="list">${items.map((it) => renderItem(it, config)).join('')}</ul>`;
+  const sources = report.sourceReports ?? [];
+  if (sources.length) {
+    body += `<h2>${DETAIL.sourceReports}</h2><ul class="links">${sources.map((id) =>
+      `<li><a href="#/reports/${encodeURIComponent(id)}">${escapeHtml(koDate(id.slice(0, 10)))} ${COPY.weekly}</a></li>`).join('')}</ul>`;
+  }
+  return body;
+}
+
+function renderDailyBody(report, itemsById, config) {
   const items = report.itemIds.map((id) => itemsById.get(id)).filter(Boolean);
   let body = '';
   if (report.type === 'weekly') {
     body += `<h2>${DETAIL.trends}</h2><ul class="trends">${report.trends.map((t) =>
-      `<li><h3>${escapeHtml(t.title)}${t.tag ? ` <span class="flow-tag">${escapeHtml(t.tag)}</span>` : ''}</h3><p>${escapeHtml(t.body)}</p>${evidence(t.itemIds ?? [], itemsById)}</li>`,
+      `<li><h3>${escapeHtml(t.title)}${tagChip(t.tag)}</h3><p>${escapeHtml(t.body)}</p>${evidence(t.itemIds ?? [], itemsById)}</li>`,
     ).join('')}</ul>`;
   }
   body += `<h2>${DETAIL.items}</h2>`;
@@ -140,11 +190,19 @@ export function renderReport(report, itemsById, config, callName = DEFAULT_CALL)
     body += `<h2>${DETAIL.industrySummary}</h2><dl class="summary">${summary.map(([id, text]) =>
       `<dt>${escapeHtml(industryName(config, id))}</dt><dd>${escapeHtml(text)}</dd>`).join('')}</dl>`;
   }
+  return body;
+}
+
+export function renderReport(report, itemsById, config, callName = DEFAULT_CALL) {
+  if (!report) return `${back}<p class="empty">${DETAIL.notFound}</p>`;
+  const periodic = report.type === 'monthly' || report.type === 'quarterly';
+  const body = periodic ? renderPeriodicBody(report, itemsById, config) : renderDailyBody(report, itemsById, config);
   const note = report.pmNote
     ? `<section class="pm-note-box">${pmImg('face', COPY.pmAlt, 'pm-face')}<div><p class="pm-who">${escapeHtml(config.bots.find((b) => b.id === 'editor')?.name ?? '')}</p><p class="pm-note">${escapeHtml(applyName(report.pmNote, callName))}</p></div></section>`
     : '';
+  const copy = `<div class="copy-row"><button type="button" class="btn" id="copy-md">${DETAIL.copyButton}</button></div><div id="copy-out"></div>`;
   return `${back}<header class="top"><p class="meta">${reportKind(report)} · ${koDate(report.date)}</p>`
-    + `<h1>${escapeHtml(report.headline)}</h1></header>${note}${body}`;
+    + `<h1>${escapeHtml(report.headline)}</h1></header>${copy}${note}${body}`;
 }
 
 export function renderReports(index) {
@@ -178,7 +236,7 @@ export function renderBot(botId, items, reports, config) {
     + `<h1>${escapeHtml(bot.name)}</h1><p class="tagline">${escapeHtml(bot.topics)}</p></header>`;
   if (botId === 'editor') {
     const rows = [...reports].sort((a, b) => b.date.localeCompare(a.date)).slice(0, 20).map((r) => renderReportRow({
-      id: r.id, type: r.type, date: r.date, headline: r.headline, itemCount: r.itemIds.length, ideaCount: r.ideas.length,
+      id: r.id, type: r.type, date: r.date, headline: r.headline, itemCount: r.itemIds.length, ideaCount: (r.ideas ?? []).length, period: r.period,
     }));
     return `${head}<h2>${DETAIL.botReports}</h2>`
       + (rows.length ? `<ul class="feed">${rows.join('')}</ul>` : `<p class="empty">${COPY.empty}</p>`);
@@ -222,7 +280,9 @@ export function renderSettings({ config, index, items, prefs, offline, standalon
     + row(SETTINGS.nextCollect, st.next.collect ? formatSeoul(st.next.collect) : '-')
     + row(SETTINGS.nextBriefing, st.next.briefing ? formatSeoul(st.next.briefing) : '-')
     + row(SETTINGS.nextWeekly, st.next.weekly ? formatSeoul(st.next.weekly) : '-')
-    + `</ul><p class="muted">${SETTINGS.items(st.itemCount)} · ${SETTINGS.reports(st.briefingCount, st.weeklyCount)}</p><ul class="kvs small">${industries}</ul></section>`
+    + row(SETTINGS.nextMonthly, st.next.monthly ? formatSeoul(st.next.monthly) : '-')
+    + row(SETTINGS.nextQuarterly, st.next.quarterly ? formatSeoul(st.next.quarterly) : '-')
+    + `</ul><p class="muted">${SETTINGS.items(st.itemCount)} · ${SETTINGS.reports(st.briefingCount, st.weeklyCount, st.monthlyCount, st.quarterlyCount)}</p><ul class="kvs small">${industries}</ul></section>`
     + `<section class="panel"><h2 class="label">${SETTINGS.tourLabel}</h2><p class="muted">${SETTINGS.tourHelp}</p><button type="button" class="btn" id="tour-replay">${SETTINGS.tourButton}</button></section>`
     + `<section class="panel"><h2 class="label">${SETTINGS.offlineLabel}</h2><p class="offline ${offline}" role="status">${off}</p></section>`
     + `<section class="panel"><h2 class="label">${SETTINGS.installLabel}</h2>${install}</section>`
