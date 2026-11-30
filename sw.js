@@ -1,0 +1,117 @@
+// CX 트렌드 오피스 오프라인 저장 장치. 이 파일은 tools/sw_list.py 가 만든다 (직접 고치지 말 것: sw.js.template 을 고친 뒤 다시 실행).
+const CACHE = 'cxto-ed075ecb';
+const DATA_CACHE = 'cxto-data';
+const PRECACHE = [
+ "./",
+ "app/copy.js",
+ "app/main.js",
+ "app/params.js",
+ "app/pm-art.js",
+ "app/store.js",
+ "app/style.css",
+ "app/views.js",
+ "assets/icons/icon-192.png",
+ "assets/icons/icon-512.png",
+ "assets/pm/alert.jpg",
+ "assets/pm/brief.jpg",
+ "assets/pm/face.jpg",
+ "assets/pm/ideas.jpg",
+ "assets/pm/waiting.jpg",
+ "assets/pm/weekly.jpg",
+ "config/office.json",
+ "index.html",
+ "lib/cache.js",
+ "lib/dates.js",
+ "lib/feed.js",
+ "lib/pm.js",
+ "lib/prefs.js",
+ "lib/schedule.js",
+ "lib/schema.js",
+ "lib/status.js",
+ "lib/theme.js",
+ "lib/windows.js",
+ "manifest.webmanifest"
+];
+
+// ---- lib/cache.js (자동으로 복사됨) ----
+// 오프라인 저장본 정리: 데이터가 있는 최근 14개 날짜만 남긴다 (오늘부터 센 14일이 아님).
+const KEEP_DATES = 14;
+
+function dataKeepList(index) {
+  const keep = ['data/index.json'];
+  if (!index) return keep;
+  const itemDates = (index.itemFiles ?? []).map((f) => f.replace(/\.json$/, ''));
+  const reportDates = (index.reports ?? []).map((r) => r.date);
+  const dates = [...new Set([...itemDates, ...reportDates])].sort().reverse().slice(0, KEEP_DATES);
+  const recent = new Set(dates);
+  for (const d of itemDates) if (recent.has(d)) keep.push(`data/items/${d}.json`);
+  for (const r of index.reports ?? []) if (recent.has(r.date)) keep.push(`data/reports/${r.id}.json`);
+  return keep;
+}
+
+// 저장본에서 지울 것인지: 사이트의 data/ 아래 파일이면서 남길 목록에 없을 때만 (화면 파일·확인용 데이터는 건드리지 않음)
+function shouldPrune(url, keep) {
+  const path = new URL(url, 'https://x/').pathname;
+  if (path.includes('/tests/')) return false;
+  const at = path.lastIndexOf('/data/');
+  if (at < 0) return false;
+  return !keep.has(path.slice(at + 1));
+}
+// ---- 끝 ----
+
+self.addEventListener('install', (event) => {
+  // cache: 'reload' — 브라우저의 짧은 저장본(최대 10분)을 건너뛰고 새 파일만 받는다 (옛 파일과 섞이지 않게)
+  event.waitUntil(caches.open(CACHE)
+    .then((c) => c.addAll(PRECACHE.map((u) => new Request(u, { cache: 'reload' }))))
+    .then(() => self.skipWaiting()));
+});
+
+self.addEventListener('activate', (event) => {
+  event.waitUntil((async () => {
+    const keys = await caches.keys();
+    await Promise.all(keys.filter((k) => k.startsWith('cxto-') && k !== CACHE && k !== DATA_CACHE).map((k) => caches.delete(k)));
+    await self.clients.claim();
+  })());
+});
+
+async function pruneData(indexResponse) {
+  try {
+    const index = await indexResponse.json();
+    const keep = new Set(dataKeepList(index));
+    const cache = await caches.open(DATA_CACHE);
+    for (const req of await cache.keys()) if (shouldPrune(req.url, keep)) await cache.delete(req);
+  } catch { /* 정리 실패는 무시 */ }
+}
+
+async function networkFirst(request) {
+  const cache = await caches.open(DATA_CACHE);
+  try {
+    const res = await fetch(request, { cache: 'no-store' });
+    if (res.ok) {
+      await cache.put(request, res.clone());
+      if (new URL(request.url).pathname.endsWith('/data/index.json')) pruneData(res.clone());
+    }
+    return res;
+  } catch (err) {
+    // 모든 저장본에서 찾는다 (미리 저장한 config 등 포함)
+    const hit = await caches.match(request, { ignoreSearch: true });
+    if (hit) return hit;
+    throw err;
+  }
+}
+
+async function cacheFirst(request) {
+  const hit = await caches.match(request, { ignoreSearch: true });
+  return hit || fetch(request);
+}
+
+self.addEventListener('fetch', (event) => {
+  const req = event.request;
+  if (req.method !== 'GET') return;
+  const url = new URL(req.url);
+  if (url.origin !== self.location.origin) return; // 글꼴 CDN 등은 건드리지 않음
+  // 데이터(JSON)는 항상 인터넷 먼저: 새 보고서가 저장본에 가려지지 않게
+  if (url.pathname.includes('/data/') || url.pathname.endsWith('.json')) { event.respondWith(networkFirst(req)); return; }
+  if (req.mode === 'navigate') { event.respondWith(cacheFirst(new Request('./index.html'))); return; }
+  event.respondWith(cacheFirst(req));
+});

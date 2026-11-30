@@ -66,7 +66,7 @@ test('renderHome: stale banner only after 26 hours', () => {
 test('renderHome: empty state when no index or no reports', () => {
   for (const idx of [null, buildIndex([], [], config, fresh)]) {
     const html = home({ index: idx });
-    assert.match(html, /아직 첫 보고서가 없어요\. 봇들이 매일 아침 7시쯤 조사를 시작해요\./);
+    assert.match(html, /아직 첫 보고서가 없어요\. 봇들이 매일 아침 6시 40분쯤 조사를 시작해요\./);
   }
 });
 
@@ -112,4 +112,12 @@ test('renderHome: stale card shows no report-type label', () => {
   const card = html.slice(html.indexOf('class="pm-card"'), html.indexOf('</section>'));
   assert.match(card, /assets\/pm\/alert\.jpg/);
   assert.doesNotMatch(card, /이번 주 트렌드|브리핑/);
+});
+
+test('renderHome: PM card uses callName, escaped', () => {
+  const latestReport = { ...data.reports.find((r) => r.id === index.reports[0].id) };
+  const html = renderHome({ config, index, lastSeen: {}, industry: 'all', now: fresh, latestReport, callName: '민수님' });
+  assert.match(html, /민수님, 한 주 수고 많으셨어요!/);
+  const evil = renderHome({ config, index, lastSeen: {}, industry: 'all', now: fresh, latestReport, callName: '<b>님' });
+  assert.ok(evil.includes('&lt;b&gt;님, 한 주'));
 });
