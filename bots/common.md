@@ -22,8 +22,9 @@
   "headline": "가장 중요한 흐름 한 줄", "itemIds": ["..."],
   "trends": [{ "title": "", "body": "", "itemIds": [] }],
   "ideas": [{ "title": "", "description": "", "itemIds": [] }],
-  "industrySummary": { "산업id": "한 줄" } }
+  "industrySummary": { "산업id": "한 줄" }, "windowCount": 0 }
 ```
+`windowCount`에는 `node tools/context.mjs briefing|weekly` 결과의 `windowCount` 값을 그대로 적는다 (나중에 같은 날 수집이 더 돌아도 이 보고서가 검사에서 깨지지 않게 하는 값).
 브리핑은 `trends: []`, `industrySummary: {}`.
 
 ## 글쓰기 규칙 (어기면 실패로 본다)
@@ -39,10 +40,10 @@
 1. `node tools/validate.mjs` → "검사 통과"가 나와야 한다. 오류가 나오면 그 내용을 고친 뒤 다시 돌린다.
 2. `node tools/build-index.mjs`
 3. `git add data && git commit -m "data: <collect|briefing|weekly> TODAY"`
-4. `git push origin main`. 거절되면 `git pull --rebase origin main` 후 1번부터 한 번 더.
+4. `git push origin main`. 거절되면 `git pull --rebase origin main` 후 1번부터 한 번 더. `data/index.json`이 충돌하면 원격 쪽을 받고(`git checkout --theirs data/index.json` 등) `node tools/build-index.mjs`로 다시 만든 뒤 이어 간다.
 5. `data/` 밖의 파일은 절대 바꾸지 않는다. 커밋 전에 `git status`로 `data/` 밖 변경이 없는지 확인한다. 이 저장소 밖의 어떤 저장소도 건드리지 않는다.
 
 ## 실패했을 때
 - 검사 오류를 세 번 고쳐도 안 되면, 문제가 되는 소식(또는 보고서)을 빼고 나머지만 올린다. 커밋 메시지 둘째 줄에 뺀 이유를 적는다.
-- 조사 결과가 하나도 없으면 아무것도 올리지 않고 끝낸다 (빈 파일을 만들지 않는다).
+- 수집에서 새 소식을 하나도 못 찾았어도 `data/items/TODAY.json`은 만든다 (이미 있으면 기존 소식을 그대로 두고 `collectedAt`만 NOW로). 파일이 없던 날이면 `{ "collectedAt": "NOW", "items": [] }`. 그래야 화면에 "최근 수집 없음" 경고가 잘못 뜨지 않는다.
 - 마지막 답변에 한 일을 세 줄 이내로 남긴다: 올린 커밋 해시, 소식·보고서 수, 뺀 것과 이유.

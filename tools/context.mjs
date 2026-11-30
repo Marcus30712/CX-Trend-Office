@@ -20,7 +20,8 @@ if (mode === 'collect') {
   out = { date, ...collectContext(items, date) };
 } else if (mode === 'briefing' || mode === 'weekly') {
   const window = mode === 'weekly' ? weeklyWindow(date, reports) : briefingWindow(date, reports);
-  out = { date, window, items: itemsInWindow(items, window), pastIdeaTitles: pastIdeaTitles(reports, date) };
+  const inWindow = itemsInWindow(items, window);
+  out = { date, window, windowCount: inWindow.length, items: inWindow, pastIdeaTitles: pastIdeaTitles(reports, date) };
 } else {
   console.error('사용법: node tools/context.mjs collect|briefing|weekly [--date YYYY-MM-DD] [--data 폴더]');
   process.exit(2);

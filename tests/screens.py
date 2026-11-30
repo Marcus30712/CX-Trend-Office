@@ -35,8 +35,12 @@ with sync_playwright() as p:
 
     # 홈
     shot('home', '#/')
+    has_reports = page.evaluate("fetch('%s/index.json').then(r=>r.ok?r.json():{reports:[]}).then(j=>j.reports.length)" % DATA) > 0
     rows_all = page.locator('.feed .row').count()
-    check(rows_all > 0, 'home: 보고서 피드가 비어 있음')
+    if has_reports:
+        check(rows_all > 0, 'home: 보고서 피드가 비어 있음')
+    else:
+        check('아직 첫 보고서가 없어요' in page.inner_text('#app'), 'home: 보고서가 없는데 빈 안내가 없음')
     check(page.locator('.bot').count() == 5, 'home: 봇이 5명이 아님')
     index = page.evaluate("fetch('%s/index.json').then(r=>r.json())" % DATA)
     for ind in ['telecom', 'gaming']:
@@ -45,7 +49,7 @@ with sync_playwright() as p:
         got = page.locator('.feed .row').count()
         check(got == expected, f'home: {ind} 칩 피드 {got}건, 기대 {expected}건')
         check(page.get_attribute(f'[data-industry="{ind}"]', 'aria-pressed') == 'true', f'home: {ind} 칩이 눌린 상태가 아님')
-        if expected == 0:
+        if expected == 0 and has_reports:
             check('이 산업의 보고서는 아직 없어요' in page.inner_text('#app'), f'home: {ind} 빈 안내 없음')
     page.click('[data-industry="telecom"]')
     page.screenshot(path=os.path.join(OUT, 'home-telecom.png'))
@@ -60,7 +64,11 @@ with sync_playwright() as p:
     check(page.locator('.drawer').count() == 8, 'drawers: 서랍이 8개가 아님')
     shot('drawer-ecommerce', '#/drawers/ecommerce')
     shot('ideas', '#/ideas')
-    check(page.locator('.ideas li').count() > 0, 'ideas: 아이디어가 없음')
+    has_ideas = any(r['ideaCount'] for r in index['reports'])
+    if has_ideas:
+        check(page.locator('.ideas li').count() > 0, 'ideas: 아이디어가 없음')
+    else:
+        check('아직 아이디어가 없어요' in page.inner_text('#app'), 'ideas: 빈 안내가 없음')
 
     # 봇 화면에 다녀오면 새 소식 표시가 사라짐
     page.evaluate("localStorage.clear()")
@@ -71,6 +79,14 @@ with sync_playwright() as p:
         shot(f'bot-{new_bot}', f'#/bots/{new_bot}')
         shot('home-after-bot', '#/')
         check(page.locator(f'.bot.is-new[data-bot="{new_bot}"]').count() == 0, 'home: 봇 화면을 봤는데도 새 소식 표시가 남음')
+
+    # 다른 사이트 주소를 ?data= 로 넣어도 무시하고 기본 data/ 를 쓴다
+    requested = []
+    page.on('request', lambda r: requested.append(r.url))
+    page.goto(f'{BASE}/index.html?data=https://evil.example#/')
+    page.wait_for_selector('#app > *')
+    check(not any(u.split('/')[2] == 'evil.example' for u in requested if '//' in u), 'security: 다른 사이트 데이터를 불러옴')
+    check(any(u.endswith('/data/index.json') for u in requested), 'security: 기본 data/index.json으로 돌아가지 않음')
 
     # 데이터가 없을 때
     page.goto(f'{BASE}/index.html?data=tests/fixtures/none#/')
