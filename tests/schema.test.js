@@ -22,9 +22,10 @@ test('validateItem: industries non-empty and known', () => {
   assert.ok(validateItem(item({ industries: ['space'] }), config).length > 0);
 });
 
-test('validateItem: published within 30 days before collected', () => {
-  assert.ok(validateItem(item({ published: '2026-11-01' }), config).length > 0); // 31 days
-  assert.deepEqual(validateItem(item({ published: '2026-11-02' }), config), []); // 30 days
+test('validateItem: published within 60 days before collected', () => {
+  assert.ok(validateItem(item({ published: '2026-10-02' }), config).length > 0); // 61 days
+  assert.deepEqual(validateItem(item({ published: '2026-10-03' }), config), []); // 60 days
+  assert.deepEqual(validateItem(item({ published: '2026-11-01' }), config), []); // 31 days
   assert.ok(validateItem(item({ published: '2026-12-03' }), config).length > 0); // after collected
 });
 
