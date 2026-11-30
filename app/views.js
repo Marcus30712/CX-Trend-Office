@@ -47,7 +47,7 @@ export function renderReportRow(r) {
   return `<li><a class="row" href="#/reports/${encodeURIComponent(r.id)}">`
     + `<span class="meta">${reportKind(r)} · ${koDate(r.date)}</span>`
     + `<strong class="headline">${escapeHtml(r.headline)}</strong>`
-    + `<span class="counts">${COPY.counts(r.itemCount, r.ideaCount)}</span>`
+    + `<span class="counts">${COPY.counts(Number(r.itemCount) || 0, Number(r.ideaCount) || 0)}</span>`
     + '</a></li>';
 }
 

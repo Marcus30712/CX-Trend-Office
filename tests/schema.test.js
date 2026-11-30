@@ -78,9 +78,9 @@ test('validateReport briefing: 1 or 2 ideas', () => {
   assert.ok(validateReport(briefing({ ideas: three }), map, opts, config).length > 0);
 });
 
-test('validateReport weekly: 2 or 3 ideas, at least one trend', () => {
+test('validateReport weekly: 2 or 3 ideas, at least one trend (week with items)', () => {
   const { map } = itemsMap(0);
-  const opts = { windowCount: 0, pastIdeaTitles: [] };
+  const opts = { windowCount: 5, pastIdeaTitles: [] };
   assert.deepEqual(validateReport(weekly(), map, opts, config), []);
   const one = [{ title: 'x', description: 'd', itemIds: [] }];
   const four = [1, 2, 3, 4].map((n) => ({ title: `t${n}`, description: 'd', itemIds: [] }));

@@ -10,5 +10,5 @@
    - `korea` 한국 시장: 국내 고객센터 뉴스, 감정노동 관련 법·제도, 국내 기업 사례 (한국어 출처 우선)
    검색어는 영어와 한국어를 섞고, 최근 기간으로 좁힌다 (예: "contact center AI agent assist", "BPO attrition 2026", "고객센터 상담사 감정노동", "콜센터 AI 도입").
 3. 소식마다 산업 꼬리표를 붙인다: `ecommerce`(이커머스·패션), `travel`(여행·OTA), `finance`(금융·핀테크), `telecom`(통신), `gaming`(게임), `saas`(IT·SaaS 기술 지원), `public`(공공·의료). 여러 산업에 해당하면 여러 개, 어느 산업에도 특정되지 않으면 `common`.
-4. `data/items/TODAY.json`에 쓴다. 파일이 이미 있으면 기존 소식은 그대로 두고 뒤에 이어 붙이며, id 번호는 그 봇의 마지막 번호 다음부터 매긴다. `collectedAt`은 NOW로 바꾼다.
+4. `data/items/TODAY.json`에 쓴다. 파일이 이미 있으면 기존 소식은 그대로 두고 뒤에 이어 붙이며, id 번호는 그 봇의 마지막 번호 다음부터 매긴다. `collectedAt`은 NOW로 바꾼다. 새 소식이 0건이어도 이 파일은 쓴다 (`bots/common.md`의 "실패했을 때" 참고).
 5. `bots/common.md`의 "끝내기"를 따른다 (커밋 메시지 `data: collect TODAY`).

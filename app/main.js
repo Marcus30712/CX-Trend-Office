@@ -4,8 +4,9 @@ import {
 import { allIdeas } from '../lib/feed.js';
 import { seenStamp } from '../lib/status.js';
 
-const params = new URLSearchParams(location.search);
-const DATA = (params.get('data') ?? 'data').replace(/\/+$/, '');
+import { dataBase } from './params.js';
+
+const DATA = dataBase(location.search);
 const SEEN_KEY = 'cxto.lastSeen';
 
 const state = { config: null, index: null, industry: 'all', items: null, reports: new Map() };
