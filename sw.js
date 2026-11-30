@@ -1,5 +1,5 @@
 // CX 트렌드 오피스 오프라인 저장 장치. 이 파일은 tools/sw_list.py 가 만든다 (직접 고치지 말 것: sw.js.template 을 고친 뒤 다시 실행).
-const CACHE = 'cxto-f496e176';
+const CACHE = 'cxto-1b50466a';
 const DATA_CACHE = 'cxto-data';
 const PRECACHE = [
  "./",
@@ -37,8 +37,8 @@ const PRECACHE = [
 const NETWORK_TIMEOUT_MS = 4000; // 인터넷이 아주 느리면 이 시간 뒤 저장본을 먼저 보여 줌
 
 // ---- lib/cache.js (자동으로 복사됨) ----
-// 오프라인 저장본 정리: 데이터가 있는 최근 14개 날짜만 남긴다 (오늘부터 센 14일이 아님).
-const KEEP_DATES = 14;
+// 오프라인 저장본 정리: 데이터가 있는 최근 30개 날짜만 남긴다 (오늘부터 센 30일이 아님).
+const KEEP_DATES = 30;
 
 function dataKeepList(index) {
   const keep = ['data/index.json'];

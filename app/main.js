@@ -7,7 +7,7 @@ import { seenStamp } from '../lib/status.js';
 import { store } from './store.js';
 import { normalizeName } from '../lib/prefs.js';
 import { resolveTheme } from '../lib/theme.js';
-import { precacheKey } from '../lib/cache.js';
+import { precacheKey, dataKeepList } from '../lib/cache.js';
 
 import { dataBase } from './params.js';
 
@@ -200,9 +200,9 @@ async function warmOfflineData() {
   try {
     const index = await getJson(`${DATA}/index.json`);
     if (!index) return;
-    const files = (index.itemFiles ?? []).slice(0, 14).map((f) => `${DATA}/items/${f}`);
-    const reports = (index.reports ?? []).slice(0, 14).map((r) => `${DATA}/reports/${encodeURIComponent(r.id)}.json`);
-    await Promise.all([...files, ...reports].map((u) => fetch(u, { cache: 'no-store' }).catch(() => null)));
+    // 저장 장치가 남기는 목록과 똑같이 받아 둔다 (data/index.json 은 이미 받음)
+    const files = dataKeepList(index).filter((p) => p !== 'data/index.json').map((p) => `${DATA}/${p.slice('data/'.length)}`);
+    await Promise.all(files.map((u) => fetch(u, { cache: 'no-store' }).catch(() => null)));
   } catch { /* 실패해도 다음 방문 때 채워짐 */ }
 }
 

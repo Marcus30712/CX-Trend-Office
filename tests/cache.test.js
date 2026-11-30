@@ -1,24 +1,28 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
-import { dataKeepList, shouldPrune } from '../lib/cache.js';
+import { dataKeepList, shouldPrune, KEEP_DATES } from '../lib/cache.js';
 
 const day = (n) => `2026-11-${String(n).padStart(2, '0')}`;
 
-test('dataKeepList: 14 most recent dates that exist, with gaps', () => {
-  const dates = [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29];
+test('dataKeepList: 30 most recent dates that exist, with gaps', () => {
+  // 10월 1~20일, 11월 1~20일 = 데이터 있는 날 40개 (중간에 빈 날 있음)
+  const oct = (n) => `2026-10-${String(n).padStart(2, '0')}`;
+  const dates = [...Array.from({ length: 20 }, (_, i) => oct(i + 1)), ...Array.from({ length: 20 }, (_, i) => day(i + 1))];
   const index = {
-    itemFiles: dates.map((d) => `${day(d)}.json`).reverse(),
-    reports: [{ id: `${day(29)}-briefing`, date: day(29) }, { id: `${day(2)}-weekly`, date: day(2) }],
+    itemFiles: dates.map((d) => `${d}.json`).reverse(),
+    reports: [{ id: `${day(20)}-briefing`, date: day(20) }, { id: `${oct(11)}-weekly`, date: oct(11) }, { id: `${oct(10)}-weekly`, date: oct(10) }],
   };
   const keep = dataKeepList(index);
+  assert.equal(KEEP_DATES, 30);
   assert.ok(keep.includes('data/index.json'));
   const items = keep.filter((p) => p.startsWith('data/items/'));
-  assert.equal(items.length, 14);
-  assert.ok(items.includes(`data/items/${day(29)}.json`));
-  assert.ok(items.includes(`data/items/${day(7)}.json`));
-  assert.ok(!items.includes(`data/items/${day(6)}.json`));
-  assert.ok(keep.includes(`data/reports/${day(29)}-briefing.json`));
-  assert.ok(!keep.includes(`data/reports/${day(2)}-weekly.json`));
+  assert.equal(items.length, 30);
+  assert.ok(items.includes(`data/items/${day(20)}.json`));
+  assert.ok(items.includes(`data/items/${oct(11)}.json`));
+  assert.ok(!items.includes(`data/items/${oct(10)}.json`));
+  assert.ok(keep.includes(`data/reports/${day(20)}-briefing.json`));
+  assert.ok(keep.includes(`data/reports/${oct(11)}-weekly.json`));
+  assert.ok(!keep.includes(`data/reports/${oct(10)}-weekly.json`));
   assert.deepEqual(dataKeepList(null), ['data/index.json']);
 });
 
@@ -29,4 +33,13 @@ test('shouldPrune: only old data files, never app files', () => {
   assert.equal(shouldPrune(`${base}data/items/2026-11-29.json`, keep), false);
   assert.equal(shouldPrune(`${base}data/items/2026-11-01.json`, keep), true);
   assert.equal(shouldPrune(`${base}tests/fixtures/data/items/2026-11-01.json`, keep), false);
+});
+
+test('first-visit warm-up and settings text use the same keep list', async () => {
+  const { readFile } = await import('node:fs/promises');
+  const main = await readFile(new URL('../app/main.js', import.meta.url), 'utf8');
+  assert.match(main, /dataKeepList\(index\)/);
+  assert.doesNotMatch(main, /slice\(0, 14\)/);
+  const copy = await readFile(new URL('../app/copy.js', import.meta.url), 'utf8');
+  assert.match(copy, /최근 30일치/);
 });
