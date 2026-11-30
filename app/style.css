@@ -156,3 +156,10 @@ h2 { font-size: 15px; font-weight: 700; margin: 28px 0 4px; color: var(--muted);
 
 /* 흐름 이름표 칩 */
 .flow-tag { display: inline-block; vertical-align: middle; margin-left: 6px; padding: 1px 8px; border-radius: 999px; font-size: 12px; font-weight: 500; color: var(--muted); border: 1px solid var(--line); }
+
+/* 월간·분기 보고 */
+.weeks { margin: 2px 0 6px; font-size: 13px; font-weight: 600; color: var(--muted); }
+.flow-rising { color: #1F8A5B; }
+.flow-cooling { color: #B4533A; }
+.links { list-style: none; padding: 0; margin: 0; }
+.links li { padding: 8px 0; border-bottom: 1px solid var(--line); }

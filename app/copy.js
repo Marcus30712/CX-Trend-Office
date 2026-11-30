@@ -3,6 +3,7 @@ export const COPY = {
   tagline: '고객센터 업계 소식을 봇들이 매일 모아 옵니다',
   all: '전체',
   weekly: '이번 주 트렌드',
+  periodicCounts: (n) => `흐름 변화 · 근거 소식 ${n}`,
   periodic: (type, label) => (type === 'quarterly' ? `${label} 보고` : `${label} 월간 보고`),
   briefing: (weekday) => `${weekday} 브리핑`,
   counts: (items, ideas) => `새 소식 ${items} · 만들 것 ${ideas}`,
@@ -53,6 +54,16 @@ export const DETAIL = {
   ideasEmpty: '아직 아이디어가 없어요. 첫 보고서가 나오면 여기에 모여요.',
   fromReport: (kind, date) => `${kind} · ${date}`,
   published: (date) => `${date} 발행`,
+  // 월간·분기 보고
+  flowGroups: { rising: '떠오른 흐름 ▲', steady: '이어진 흐름 ●', cooling: '식은 흐름 ▼' },
+  flowsAll: (type) => (type === 'quarterly' ? '이번 분기 흐름' : '이번 달 흐름'),
+  noCompare: (type) => (type === 'quarterly' ? '지난 분기 비교 없음 — 첫 분기 보고라 등장한 주 수만 보여 드려요.' : '지난달 비교 없음 — 첫 월간 보고라 등장한 주 수만 보여 드려요.'),
+  weeksOf: (w, t) => `${t}주 중 ${w}주`,
+  prevWeeksOf: (type, w, t) => `${type === 'quarterly' ? '지난 분기' : '지난달'} ${t}주 중 ${w}주`,
+  noFlows: '이 기간에는 주간 보고가 없어 흐름을 세지 못했어요.',
+  industryChanges: '산업별 변화',
+  cases: '강의에 쓸 사례',
+  sourceReports: '이 보고서가 모은 주간 보고',
 };
 
 export const VERSION = 'v1.0';
