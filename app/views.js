@@ -128,7 +128,7 @@ export function renderReport(report, itemsById, config, callName = DEFAULT_CALL)
   let body = '';
   if (report.type === 'weekly') {
     body += `<h2>${DETAIL.trends}</h2><ul class="trends">${report.trends.map((t) =>
-      `<li><h3>${escapeHtml(t.title)}</h3><p>${escapeHtml(t.body)}</p>${evidence(t.itemIds ?? [], itemsById)}</li>`,
+      `<li><h3>${escapeHtml(t.title)}${t.tag ? ` <span class="flow-tag">${escapeHtml(t.tag)}</span>` : ''}</h3><p>${escapeHtml(t.body)}</p>${evidence(t.itemIds ?? [], itemsById)}</li>`,
     ).join('')}</ul>`;
   }
   body += `<h2>${DETAIL.items}</h2>`;

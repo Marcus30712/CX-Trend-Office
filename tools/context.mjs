@@ -2,7 +2,7 @@
 // 사용법: node tools/context.mjs collect|briefing|weekly [--date YYYY-MM-DD] [--data data]
 import { seoulDate } from '../lib/dates.js';
 import {
-  briefingWindow, weeklyWindow, itemsInWindow, collectContext, pastIdeaTitles,
+  briefingWindow, weeklyWindow, itemsInWindow, collectContext, pastIdeaTitles, knownTags,
 } from '../lib/windows.js';
 import { loadData } from './data-io.mjs';
 
@@ -22,6 +22,7 @@ if (mode === 'collect') {
   const window = mode === 'weekly' ? weeklyWindow(date, reports) : briefingWindow(date, reports);
   const inWindow = itemsInWindow(items, window);
   out = { date, window, windowCount: inWindow.length, items: inWindow, pastIdeaTitles: pastIdeaTitles(reports, date) };
+  if (mode === 'weekly') out.knownTags = knownTags(reports, date);
 } else {
   console.error('사용법: node tools/context.mjs collect|briefing|weekly [--date YYYY-MM-DD] [--data 폴더]');
   process.exit(2);
