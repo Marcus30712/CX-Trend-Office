@@ -64,6 +64,9 @@ export const DETAIL = {
   industryChanges: '산업별 변화',
   cases: '강의에 쓸 사례',
   sourceReports: '이 보고서가 모은 주간 보고',
+  copyButton: '문서용 복사',
+  copied: '복사했어요',
+  copyFallback: '자동 복사가 안 되는 환경이에요. 아래 글을 길게 눌러 복사해 주세요.',
 };
 
 export const VERSION = 'v1.0';

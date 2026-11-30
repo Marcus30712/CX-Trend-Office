@@ -163,3 +163,7 @@ h2 { font-size: 15px; font-weight: 700; margin: 28px 0 4px; color: var(--muted);
 .flow-cooling { color: #B4533A; }
 .links { list-style: none; padding: 0; margin: 0; }
 .links li { padding: 8px 0; border-bottom: 1px solid var(--line); }
+
+/* 문서용 복사 */
+.copy-row { margin: 0 0 12px; }
+.copy-text { width: 100%; box-sizing: border-box; margin-top: 6px; font: 13px/1.5 inherit; padding: 8px; border: 1px solid var(--line); border-radius: 8px; background: transparent; color: inherit; }

@@ -97,7 +97,7 @@ export function renderHome({ config, index, lastSeen, industry, now, latestRepor
 }
 
 const safeUrl = (u) => (/^https:\/\/[^\s"'<>]+$/.test(u ?? '') ? u : null);
-const industryName = (config, id) => config.industries.find((i) => i.id === id)?.name ?? id;
+export const industryName = (config, id) => config.industries.find((i) => i.id === id)?.name ?? id;
 
 function sourceLink(it) {
   const url = safeUrl(it.url);
@@ -200,8 +200,9 @@ export function renderReport(report, itemsById, config, callName = DEFAULT_CALL)
   const note = report.pmNote
     ? `<section class="pm-note-box">${pmImg('face', COPY.pmAlt, 'pm-face')}<div><p class="pm-who">${escapeHtml(config.bots.find((b) => b.id === 'editor')?.name ?? '')}</p><p class="pm-note">${escapeHtml(applyName(report.pmNote, callName))}</p></div></section>`
     : '';
+  const copy = `<div class="copy-row"><button type="button" class="btn" id="copy-md">${DETAIL.copyButton}</button></div><div id="copy-out"></div>`;
   return `${back}<header class="top"><p class="meta">${reportKind(report)} · ${koDate(report.date)}</p>`
-    + `<h1>${escapeHtml(report.headline)}</h1></header>${note}${body}`;
+    + `<h1>${escapeHtml(report.headline)}</h1></header>${copy}${note}${body}`;
 }
 
 export function renderReports(index) {
