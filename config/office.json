@@ -1,0 +1,19 @@
+{
+  "bots": [
+    { "id": "ai", "name": "AI·자동화", "icon": "🤖", "topics": "AI 상담, 챗봇, 상담사 보조 AI, 자동 QA" },
+    { "id": "ops", "name": "운영·WFM", "icon": "📊", "topics": "인력 산정, 슈링키지, 퇴사율, 아웃소싱/BPO 시장" },
+    { "id": "people", "name": "사람·코칭", "icon": "🧑‍🏫", "topics": "교육, 코칭, 상담사 경험·번아웃, 커리어" },
+    { "id": "korea", "name": "한국 시장", "icon": "🇰🇷", "topics": "국내 고객센터 뉴스, 감정노동 관련 법·제도, 국내 기업 사례" },
+    { "id": "editor", "name": "편집장", "icon": "📝", "topics": "네 봇의 결과를 모아 중복을 빼고 보고서를 쓰며, 만들어 볼 것을 씀" }
+  ],
+  "industries": [
+    { "id": "ecommerce", "name": "이커머스·패션" },
+    { "id": "travel", "name": "여행·OTA" },
+    { "id": "finance", "name": "금융·핀테크" },
+    { "id": "telecom", "name": "통신" },
+    { "id": "gaming", "name": "게임" },
+    { "id": "saas", "name": "IT·SaaS(기술 지원)" },
+    { "id": "public", "name": "공공·의료" },
+    { "id": "common", "name": "공통" }
+  ]
+}
