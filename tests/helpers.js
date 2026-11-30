@@ -38,7 +38,7 @@ export function weekly(overrides = {}) {
     id: '2026-12-05-weekly',
     type: 'weekly',
     date: '2026-12-05',
-    trends: [{ title: '흐름', body: '설명', itemIds: [] }],
+    trends: [{ tag: 'AI-보조', title: '흐름', body: '설명', itemIds: [] }],
     ideas: [
       { title: '아이디어 A', description: '설명', itemIds: [] },
       { title: '아이디어 B', description: '설명', itemIds: [] },
