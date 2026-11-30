@@ -7,6 +7,7 @@ import { seenStamp } from '../lib/status.js';
 import { store } from './store.js';
 import { normalizeName } from '../lib/prefs.js';
 import { resolveTheme } from '../lib/theme.js';
+import { precacheKey } from '../lib/cache.js';
 
 import { dataBase } from './params.js';
 
@@ -130,8 +131,10 @@ export async function offlineState() {
   if (!('serviceWorker' in navigator) || !globalThis.caches) return 'none';
   try {
     const reg = await navigator.serviceWorker.getRegistration();
-    const keys = await caches.keys();
-    return reg?.active && keys.some((k) => k.startsWith('cxto-')) ? 'ready' : 'wait';
+    const key = precacheKey(await caches.keys());
+    if (!reg?.active || !key) return 'wait';
+    const page = await (await caches.open(key)).match('index.html', { ignoreSearch: true });
+    return page ? 'ready' : 'wait';
   } catch {
     return 'wait';
   }
