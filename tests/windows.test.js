@@ -35,12 +35,13 @@ test('itemsInWindow: excludes from-day, includes to-day', () => {
   assert.deepEqual(got, ['b', 'c']);
 });
 
-test('collectContext: only items collected in the last 30 days', () => {
-  const old = item({ id: 'old', url: 'https://x.com/old', title: '옛날', collected: '2026-11-01' });
+test('collectContext: only items collected in the last 60 days', () => {
+  const old = item({ id: 'old', url: 'https://x.com/old', title: '옛날', collected: '2026-10-02' }); // 61일 전
+  const mid = item({ id: 'mid', url: 'https://x.com/mid', title: '40일 전', collected: '2026-10-23' });
   const recent = item({ id: 'new', url: 'https://x.com/new', title: '최근', collected: '2026-11-15' });
-  const ctx = collectContext([old, recent], '2026-12-02');
-  assert.deepEqual(ctx.knownUrls, ['https://x.com/new']);
-  assert.deepEqual(ctx.knownTitles, ['최근']);
+  const ctx = collectContext([old, mid, recent], '2026-12-02');
+  assert.deepEqual(ctx.knownUrls, ['https://x.com/mid', 'https://x.com/new']);
+  assert.deepEqual(ctx.knownTitles, ['40일 전', '최근']);
 });
 
 test('pastIdeaTitles: earlier reports only', () => {
