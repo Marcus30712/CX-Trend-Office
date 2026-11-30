@@ -7,6 +7,7 @@
 3. `itemIds`: 이번 주를 대표하는 소식 3~7개 (기간 소식이 그보다 적으면 있는 만큼).
 4. `ideas` 2~3개: 흐름에서 나온, **고객센터에서 일하는 사람들에게 쓸모 있는** 작은 서비스·학습 콘텐츠·도구·게임 아이디어. `description`은 한두 줄(누가, 언제 쓰는지), `itemIds`에 근거 소식. `pastIdeaTitles`와 같거나 거의 같은 아이디어는 내지 않는다.
 5. `industrySummary`: 이번 주 소식이 있었던 산업마다 한 줄. 소식이 없던 산업은 넣지 않는다.
-6. `headline`: 한 주를 요약하는 한 줄 (예: "이번 주: …").
-7. `windowCount`에 context 결과의 `windowCount`를 적고, `data/reports/TODAY-weekly.json`에 쓴다 (같은 날 파일이 있으면 덮어쓴다).
-8. `bots/common.md`의 "끝내기"를 따른다 (커밋 메시지 `data: weekly TODAY`).
+6. `pmNote`: 민소민 PM이 사장님께 드리는 한마디 2~3문장(300자 이하). 순서는 ① 이번 주 가장 중요한 흐름 ② 그게 고객센터 현장에 왜 의미 있는지 ③ 보고서에서 먼저 볼 곳이나 한 줄 권유. `bots/common.md`의 인물·말투를 따르고, 고른 소식에 없는 내용은 쓰지 않는다. 소식이 0개면 그 사실을 상냥하게 알린다.
+7. `headline`: 한 주를 요약하는 한 줄 (예: "이번 주: …").
+8. `windowCount`에 context 결과의 `windowCount`를 적고, `data/reports/TODAY-weekly.json`에 쓴다 (같은 날 파일이 있으면 덮어쓴다).
+9. `bots/common.md`의 "끝내기"를 따른다 (커밋 메시지 `data: weekly TODAY`).

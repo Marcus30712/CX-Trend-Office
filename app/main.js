@@ -90,8 +90,11 @@ async function route() {
     tab = 'ideas';
     html = renderIdeas(allIdeas(await allReports()));
   } else {
+    const latestId = state.index?.reports?.[0]?.id;
+    const latestReport = latestId ? (await report(latestId)) ?? null : null;
     html = renderHome({
       config: state.config, index: state.index, lastSeen: readSeen(), industry: state.industry, now: new Date(),
+      latestReport,
     });
   }
   app.innerHTML = html;

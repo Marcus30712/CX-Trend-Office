@@ -93,3 +93,15 @@ test('renderIdeas: newest first with report link', () => {
   assert.match(html, /href="#\/reports\/2026-12-02-briefing"/);
   assert.match(renderIdeas([]), /아직 아이디어가 없어요/);
 });
+
+test('renderReport: PM face and pmNote at the top', () => {
+  const html = renderReport(briefing, byId, config);
+  const face = html.indexOf('assets/pm/face.jpg');
+  assert.ok(face >= 0 && face < html.indexOf('핵심 소식'));
+  assert.ok(html.indexOf(briefing.pmNote) < html.indexOf('핵심 소식'));
+});
+
+test('renderIdeas shows the thinking pose; editor page shows the face', () => {
+  assert.match(renderIdeas(allIdeas(data.reports)), /assets\/pm\/ideas\.jpg/);
+  assert.match(renderBot('editor', data.items, data.reports, config), /assets\/pm\/face\.jpg/);
+});

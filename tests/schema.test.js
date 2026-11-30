@@ -100,3 +100,14 @@ test('validateReport weekly: industrySummary keys must be known industries', () 
   const opts = { windowCount: 0, pastIdeaTitles: [] };
   assert.ok(validateReport(weekly({ industrySummary: { space: 'x' } }), map, opts, config).length > 0);
 });
+
+test('validateReport: pmNote required, non-empty, at most 300 chars', () => {
+  const { map } = itemsMap(0);
+  const opts = { windowCount: 0, pastIdeaTitles: [] };
+  const noNote = briefing();
+  delete noNote.pmNote;
+  assert.ok(validateReport(noNote, map, opts, config).some((e) => e.includes('민소민 PM 한마디')));
+  assert.ok(validateReport(briefing({ pmNote: '  ' }), map, opts, config).length > 0);
+  assert.ok(validateReport(briefing({ pmNote: 'ㄱ'.repeat(301) }), map, opts, config).length > 0);
+  assert.deepEqual(validateReport(briefing({ pmNote: 'ㄱ'.repeat(300) }), map, opts, config), []);
+});

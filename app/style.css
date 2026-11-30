@@ -78,3 +78,19 @@ h2 { font-size: 15px; font-weight: 700; margin: 28px 0 4px; color: var(--muted);
 .drawer .n { color: var(--muted); font-size: 14px; }
 .bot-head { display: grid; grid-template-columns: 64px 1fr; column-gap: 14px; align-items: center; }
 .bot-head .face.big { grid-row: span 2; width: 64px; height: 64px; font-size: 30px; border: 3px solid var(--line); }
+
+/* 민소민 PM */
+.pm-card { display: flex; gap: 12px; align-items: center; margin: 18px 0 0; padding: 12px; background: #fff; border: 1px solid var(--line); border-radius: 16px; }
+.pm-art { flex: none; width: 76px; height: 100px; object-fit: contain; mix-blend-mode: multiply; }
+.pm-body { min-width: 0; }
+.pm-who { margin: 0; font-size: 13px; color: var(--muted); }
+.pm-note { margin: 4px 0 6px; font-size: 15px; line-height: 1.6; word-break: keep-all; overflow-wrap: anywhere; }
+.pm-link { font-size: 14px; color: var(--link); text-decoration: none; font-weight: 600; }
+.team { margin: 20px 0 0; font-size: 13px; color: var(--muted); font-weight: 600; }
+.bots { margin-top: 8px; }
+.pm-note-box { display: flex; gap: 12px; align-items: flex-start; margin: 16px 0 0; padding: 12px; background: #fff; border: 1px solid var(--line); border-radius: 14px; }
+.pm-face { flex: none; width: 48px; height: 48px; border-radius: 50%; object-fit: cover; border: 2px solid var(--line); }
+.pm-note-box .pm-note { margin-bottom: 0; }
+.pm-avatar { object-fit: cover; padding: 0; }
+.ideas-head { display: flex; gap: 12px; align-items: center; }
+.pm-think { flex: none; width: 56px; height: 72px; object-fit: contain; mix-blend-mode: multiply; }

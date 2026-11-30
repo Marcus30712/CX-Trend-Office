@@ -18,9 +18,10 @@ test('escapeHtml removes markup', () => {
   assert.ok(!out.includes('"'));
 });
 
-test('renderHome: five bots in order', () => {
+test('renderHome: research bots in config order', () => {
   const html = home();
-  const positions = config.bots.map((b) => html.indexOf(b.name));
+  const team = html.slice(html.indexOf('class="bots"'));
+  const positions = config.bots.filter((b) => b.id !== 'editor').map((b) => team.indexOf(b.name));
   assert.ok(positions.every((p) => p >= 0));
   assert.deepEqual([...positions].sort((a, b) => a - b), positions);
 });
@@ -80,4 +81,35 @@ test('renderNav marks the active tab', () => {
   const html = renderNav('ideas');
   for (const label of ['홈', '보고서', '산업 서랍', '아이디어']) assert.ok(html.includes(label));
   assert.match(html, /href="#\/ideas"[^>]*aria-current="page"/);
+});
+
+test('renderHome: PM card first, with pose art, note and report link', () => {
+  const latestReport = { ...data.reports.find((r) => r.id === index.reports[0].id) };
+  const html = renderHome({ config, index, lastSeen: {}, industry: 'all', now: fresh, latestReport });
+  const card = html.indexOf('class="pm-card"');
+  assert.ok(card >= 0 && card < html.indexOf('class="bots"'));
+  assert.match(html, /<img[^>]*src="assets\/pm\/weekly\.jpg"[^>]*alt="[^"]+"[^>]*onerror="this\.remove\(\)"/);
+  assert.match(html, /민소민 PM/);
+  assert.ok(html.includes(latestReport.pmNote));
+  assert.match(html, /href="#\/reports\/2026-12-05-weekly"/);
+});
+
+test('renderHome: research team has 4 bots, no editor ring', () => {
+  const html = home();
+  assert.match(html, /조사팀/);
+  assert.equal((html.match(/data-bot=/g) || []).length, 4);
+  assert.doesNotMatch(html, /data-bot="editor"/);
+});
+
+test('renderHome: pmNote markup is escaped', () => {
+  const latestReport = { ...data.reports[0], id: index.reports[0].id, pmNote: '<script>x</script>' };
+  const html = renderHome({ config, index, lastSeen: {}, industry: 'all', now: fresh, latestReport });
+  assert.ok(!html.includes('<script>x'));
+});
+
+test('renderHome: stale card shows no report-type label', () => {
+  const html = renderHome({ config, index, lastSeen: {}, industry: 'all', now: new Date('2026-12-04T09:00:00+09:00'), latestReport: null });
+  const card = html.slice(html.indexOf('class="pm-card"'), html.indexOf('</section>'));
+  assert.match(card, /assets\/pm\/alert\.jpg/);
+  assert.doesNotMatch(card, /이번 주 트렌드|브리핑/);
 });

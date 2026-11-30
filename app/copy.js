@@ -10,6 +10,9 @@ export const COPY = {
   emptyIndustry: '이 산업의 보고서는 아직 없어요. 전체를 눌러 다른 보고서를 볼 수 있어요.',
   nav: { home: '홈', reports: '보고서', drawers: '산업 서랍', ideas: '아이디어' },
   botsLabel: '봇 팀',
+  teamLabel: '조사팀',
+  pmOpen: '보고서 보기 ›',
+  pmAlt: '민소민 PM',
   industriesLabel: '산업 고르기',
   newMark: '새 소식',
 };
