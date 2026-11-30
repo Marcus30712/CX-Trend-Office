@@ -45,6 +45,8 @@ test('officeStats from fixtures', () => {
   assert.equal(st.byIndustry.gaming, 0);
   assert.equal(st.briefingCount, 1);
   assert.equal(st.weeklyCount, 1);
+  assert.equal(st.monthlyCount, 1);
+  assert.equal(st.quarterlyCount, 0);
   assert.equal(st.lastCollectedAt, '2026-12-02T06:48:00+09:00');
   assert.equal(st.stale, false);
   assert.equal(iso(st.next.briefing), iso(kst('2026-12-04T08:47:00')));

@@ -3,6 +3,7 @@ export const COPY = {
   tagline: '고객센터 업계 소식을 봇들이 매일 모아 옵니다',
   all: '전체',
   weekly: '이번 주 트렌드',
+  periodic: (type, label) => (type === 'quarterly' ? `${label} 보고` : `${label} 월간 보고`),
   briefing: (weekday) => `${weekday} 브리핑`,
   counts: (items, ideas) => `새 소식 ${items} · 만들 것 ${ideas}`,
   stale: (date) => `최근 수집 없음 (마지막: ${date})`,

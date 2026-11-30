@@ -5,6 +5,7 @@ import { COPY, DETAIL, SETTINGS, TOUR, TOUR_UI, koDate, weekdayOf } from './copy
 import { officeStats, formatSeoul } from '../lib/schedule.js';
 import { pmArt } from './pm-art.js';
 import { pmState } from '../lib/pm.js';
+import { periodFor, periodLabel } from '../lib/periods.js';
 import { applyName, DEFAULT_CALL } from '../lib/prefs.js';
 
 export function escapeHtml(s) {
@@ -17,6 +18,9 @@ export function escapeHtml(s) {
 }
 
 export function reportKind(r) {
+  if (r.type === 'monthly' || r.type === 'quarterly') {
+    return COPY.periodic(r.type, periodLabel(r.type, r.period ?? periodFor(r.type, r.date)));
+  }
   return r.type === 'weekly' ? COPY.weekly : COPY.briefing(weekdayOf(r.date));
 }
 
@@ -178,7 +182,7 @@ export function renderBot(botId, items, reports, config) {
     + `<h1>${escapeHtml(bot.name)}</h1><p class="tagline">${escapeHtml(bot.topics)}</p></header>`;
   if (botId === 'editor') {
     const rows = [...reports].sort((a, b) => b.date.localeCompare(a.date)).slice(0, 20).map((r) => renderReportRow({
-      id: r.id, type: r.type, date: r.date, headline: r.headline, itemCount: r.itemIds.length, ideaCount: r.ideas.length,
+      id: r.id, type: r.type, date: r.date, headline: r.headline, itemCount: r.itemIds.length, ideaCount: (r.ideas ?? []).length, period: r.period,
     }));
     return `${head}<h2>${DETAIL.botReports}</h2>`
       + (rows.length ? `<ul class="feed">${rows.join('')}</ul>` : `<p class="empty">${COPY.empty}</p>`);
