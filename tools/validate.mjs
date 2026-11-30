@@ -32,14 +32,13 @@ for (const url of findDuplicateUrls(data.items)) errors.push(`같은 링크가 �
 const byId = new Map(data.items.map((it) => [it.id, it]));
 const ids = data.items.map((it) => it.id);
 if (new Set(ids).size !== ids.length) errors.push('같은 소식 id가 두 번 있습니다');
-const weeklyIds = data.reports.filter((r) => r.type === 'weekly').map((r) => r.id);
 for (const report of data.reports) {
   if (report.type === 'monthly' || report.type === 'quarterly') {
     const opts = {
       windowCount: weeklyIn(data.reports, periodFor(report.type, report.date)).length,
       pastIdeaTitles: [],
-      weeklyIds,
       flowTable: report.date === today ? flowTable(data.reports, report.type, report.date) : undefined,
+      periodWeeklyIds: weeklyIn(data.reports, periodFor(report.type, report.date)).map((r) => r.id),
     };
     errors.push(...validateReport(report, byId, opts, config));
     continue;

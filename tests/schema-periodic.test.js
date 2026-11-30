@@ -41,7 +41,7 @@ test('monthly shape errors', () => {
   has(m({ industryChanges: { mars: 'x' } }), 'mars');
   has(m({ itemIds: ['nope'] }), 'nope');
   has(m({ cases: [{ ...monthly.cases[0], itemIds: ['nope2'] }, monthly.cases[1]] }), 'nope2');
-  has(m({ sourceReports: ['2026-12-02-briefing'] }), '주간 보고');
+  has(m({ sourceReports: ['2026-12-02-briefing'] }), '주간 보고', { ...opts, flowTable: flowTable(data.reports, 'monthly', '2027-01-01'), periodWeeklyIds: ['2026-12-05-weekly'] });
   has(m({ pmNote: 'ㄱ'.repeat(301) }), 'pmNote');
   // 식음은 근거 소식이 없어도 된다
   assert.deepEqual(errs(m({ flows: [{ ...monthly.flows[0], status: 'cooling', itemIds: [] }] })), []);

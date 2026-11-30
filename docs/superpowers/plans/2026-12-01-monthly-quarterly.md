@@ -16,7 +16,7 @@
 - 상태 판정(정수로): `rising` ⇔ `prevWeeks = 0` 또는 `4·(weeks·prevTotal − prevWeeks·total) ≥ total·prevTotal`. `cooling` ⇔ `weeks = 0` 또는 `4·(prevWeeks·total − weeks·prevTotal) ≥ total·prevTotal`. 나머지는 `steady`. `prevTotal = 0`이면 `null`. 두 기간 모두 0인 이름표는 빼고, `total = 0`이면 흐름 표는 `[]`.
 - 이름표 모양: `^[가-힣A-Za-z0-9]+(-[가-힣A-Za-z0-9]+)*$`, 2~20자, 한 보고서 안에서 겹치지 않는다.
 - id: `YYYY-MM-DD-monthly` / `YYYY-MM-DD-quarterly`. 날짜는 발행일(1일)이다.
-- 예약 작업: 월간 `CRON_TZ=Asia/Seoul 56 8 1 * *`, 분기 `CRON_TZ=Asia/Seoul 8 9 1 1,4,7,10 *`.
+- 예약 작업: 월간 `CRON_TZ=Asia/Seoul 56 8 1 * *`, 분기 `CRON_TZ=Asia/Seoul 38 9 1 1,4,7,10 *`.
 - 모든 화면 문구는 한국어. 사용자 글은 `escapeHtml`을 거친다. 봇은 `data/`만 올린다.
 - 커밋·푸시는 팝업 승인 뒤에만 한다.
 
@@ -144,7 +144,7 @@
 
 ### Task 6: 일정·설정·PM 카드
 
-**Files:** 고칠 곳: `config/office.json`(schedule에 `monthly: {monthDays:[1], time:'08:56'}`, `quarterly: {months:[1,4,7,10], monthDays:[1], time:'09:08'}`), `lib/schedule.js`, `lib/pm.js`, `app/copy.js`(SETTINGS 다음 월간·분기, 보고서 수 문구), `app/views.js`(renderSettings 행) · 시험: `tests/schedule.test.js`, `tests/pm.test.js`, `tests/settings-view.test.js`
+**Files:** 고칠 곳: `config/office.json`(schedule에 `monthly: {monthDays:[1], time:'08:56'}`, `quarterly: {months:[1,4,7,10], monthDays:[1], time:'09:38'}`), `lib/schedule.js`, `lib/pm.js`, `app/copy.js`(SETTINGS 다음 월간·분기, 보고서 수 문구), `app/views.js`(renderSettings 행) · 시험: `tests/schedule.test.js`, `tests/pm.test.js`, `tests/settings-view.test.js`
 
 **Interfaces:**
 - Produces:
@@ -154,7 +154,7 @@
 
 - [ ] **Step 1: 실패하는 시험**
   - `nextRun(monthly, 2026-12-01T00:00Z)`는 2027-01-01 08:56 KST(`2026-12-31T23:56:00Z`)
-  - `nextRun(quarterly, 2027-01-01T00:10Z)`(08:56 KST 뒤, 09:08 전)는 같은 날 09:08 KST. 그 시각 바로 뒤의 다음 실행은 2027-04-01
+  - `nextRun(quarterly, 2027-01-01T00:10Z)`(08:56 KST 뒤, 09:38 전)는 같은 날 09:38 KST. 그 시각 바로 뒤의 다음 실행은 2027-04-01
   - 기존 요일 일정 시험은 그대로 통과한다
   - 최신 보고서가 월간이면 `pose==='weekly'`
   - 설정 화면에 "다음 월간 보고"·"다음 분기 보고"가 보인다

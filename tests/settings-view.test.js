@@ -40,7 +40,7 @@ test('renderSettings: office status', () => {
   assert.match(html, /다음 월간 보고/);
   assert.match(html, /1월 1일 \(금\) 오전 8:56/); // next monthly
   assert.match(html, /다음 분기 보고/);
-  assert.match(html, /1월 1일 \(금\) 오전 9:08/); // next quarterly
+  assert.match(html, /1월 1일 \(금\) 오전 9:38/); // next quarterly
   assert.match(html, /월간 1건 · 분기 0건/);
   assert.match(html, /소식 7건/);
   assert.match(html, /이커머스·패션[^<]*<\/span>\s*<span[^>]*>3건/);

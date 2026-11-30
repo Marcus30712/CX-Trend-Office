@@ -16,9 +16,9 @@ test('config schedule matches the README times', () => {
   assert.deepEqual(sc.briefing, { days: [1, 3, 5], time: '08:47' });
   assert.deepEqual(sc.weekly, { days: [6], time: '08:52' });
   assert.deepEqual(sc.monthly, { monthDays: [1], time: '08:56' });
-  assert.deepEqual(sc.quarterly, { months: [1, 4, 7, 10], monthDays: [1], time: '09:08' });
+  assert.deepEqual(sc.quarterly, { months: [1, 4, 7, 10], monthDays: [1], time: '09:38' });
   const readme = readFileSync(new URL('../README.md', import.meta.url), 'utf8');
-  for (const t of ['06:43', '08:47', '08:52', '08:56', '09:08']) assert.ok(readme.includes(t), t);
+  for (const t of ['06:43', '08:47', '08:52', '08:56', '09:38']) assert.ok(readme.includes(t), t);
 });
 
 test('nextRun from Tuesday 01:00 KST', () => {
@@ -61,7 +61,7 @@ test('nextRun monthly and quarterly', () => {
   const { monthly, quarterly } = config.schedule;
   assert.equal(iso(nextRun(monthly, kst('2026-12-01T09:00:00'))), iso(kst('2027-01-01T08:56:00')));
   assert.equal(iso(nextRun(monthly, kst('2026-12-01T08:00:00'))), iso(kst('2026-12-01T08:56:00')));
-  assert.equal(iso(nextRun(quarterly, kst('2026-12-01T09:00:00'))), iso(kst('2027-01-01T09:08:00')));
-  assert.equal(iso(nextRun(quarterly, kst('2027-01-01T09:00:00'))), iso(kst('2027-01-01T09:08:00')));
-  assert.equal(iso(nextRun(quarterly, kst('2027-01-01T09:08:00'))), iso(kst('2027-04-01T09:08:00')));
+  assert.equal(iso(nextRun(quarterly, kst('2026-12-01T09:00:00'))), iso(kst('2027-01-01T09:38:00')));
+  assert.equal(iso(nextRun(quarterly, kst('2027-01-01T09:00:00'))), iso(kst('2027-01-01T09:38:00')));
+  assert.equal(iso(nextRun(quarterly, kst('2027-01-01T09:38:00'))), iso(kst('2027-04-01T09:38:00')));
 });

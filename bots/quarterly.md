@@ -3,7 +3,7 @@
 `bots/common.md`를 먼저 읽고 그 규칙을 모두 따른다. 새로 웹 조사를 하지 않는다. 이미 쌓인 주간 보고와 소식만 쓴다.
 이 보고서는 사장님이 **강의나 문서 자료**로 쓴다. 소식을 늘어놓지 말고 **흐름이 어떻게 바뀌었는지**를 보여 준다.
 
-1. `node tools/context.mjs quarterly` 를 돌린다. 같은 날 아침 월간 보고가 먼저 올라가 있으니 `git pull origin main`부터 한다.
+1. `node tools/context.mjs quarterly` 를 돌린다. 같은 날 아침 월간 보고가 먼저 올라가 있어야 한다. `git pull origin main` 후 `data/reports/TODAY-monthly.json`이 있는지 확인하고, 없으면 5분 기다렸다가 다시 pull 한다 (최대 3번). 그래도 없으면 있는 월간 보고만으로 진행한다.
    - `period`: 이번 보고가 다루는 분기 (지난 분기 3개월), `label`: "2026년 4분기" 같은 이름
    - `weekly`: 그 분기의 주간 보고들, `prevWeekly`: 그 앞 분기의 주간 보고들
    - `monthly`: 그 분기의 월간 보고들 (흐름 설명에 참고. 숫자는 `flowTable`만 쓴다)

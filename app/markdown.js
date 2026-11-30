@@ -3,8 +3,9 @@ import { reportKind, industryName } from './views.js';
 import { DETAIL } from './copy.js';
 
 const oneLine = (s) => String(s ?? '').replace(/\s*\n\s*/g, ' ').trim();
-const linkText = (s) => oneLine(s).replace(/([[\]])/g, '\\$1');
-const linkUrl = (u) => String(u ?? '').replace(/\)/g, '%29').replace(/\s/g, '%20');
+const linkText = (s) => oneLine(s).replace(/([\\[\]])/g, '\\$1');
+const URL_ESC = { '(': '%28', ')': '%29', '<': '%3C', '>': '%3E', ' ': '%20' };
+const linkUrl = (u) => String(u ?? '').replace(/\s/g, ' ').replace(/[()<> ]/g, (c) => URL_ESC[c]);
 
 function flowLine(f, type) {
   const prev = f.status === null ? '' : ` (${DETAIL.prevWeeksOf(type, f.prevWeeks, f.prevTotal)})`;
