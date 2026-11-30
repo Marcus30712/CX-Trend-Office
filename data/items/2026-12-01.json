@@ -1,0 +1,58 @@
+{
+ "collectedAt": "2026-12-01T01:25:00+09:00",
+ "items": [
+  {
+   "id": "2026-12-01-ai-01",
+   "title": "고객이 AI로 '숙제'를 끝내고 상담원을 찾는다",
+   "summary": "Liveops가 10월 미국 성인 750명을 조사한 결과, 많은 고객이 요금이나 환불 문제를 자기 AI 도구로 먼저 알아본 뒤 상담원에게 연락하고 있었다. 고객이 상담원에게 바라는 것은 설명보다 확인과 실제 처리였고, 챗봇에 이미 말한 내용을 다시 말해야 했던 경험도 많았다.",
+   "source": "CX Today",
+   "url": "https://cxtoday.com/in-brief/customers-now-arrive-with-ai-homework-done-liveops-finds",
+   "published": "2026-11-19",
+   "bot": "ai",
+   "industries": [
+    "common"
+   ],
+   "collected": "2026-12-01"
+  },
+  {
+   "id": "2026-12-01-ai-02",
+   "title": "NiCE, AI 상담봇은 '만들기'보다 '운영'이 어렵다며 Cognigy 개편",
+   "summary": "NiCE가 새 Cognigy를 내놓으며 AI 에이전트를 만든 뒤 계속 운영하는 일을 핵심으로 내세웠다. 함께 나온 AI Assist는 작은 기업과 고객센터 관리자·팀장처럼 개발자가 아닌 사람이 직접 상담봇을 만들도록 겨냥했다.",
+   "source": "SiliconANGLE",
+   "url": "https://siliconangle.com/?p=854263",
+   "published": "2026-11-13",
+   "bot": "ai",
+   "industries": [
+    "saas",
+    "common"
+   ],
+   "collected": "2026-12-01"
+  },
+  {
+   "id": "2026-12-01-ops-01",
+   "title": "TP(텔레퍼포먼스), 3분기 매출 감소에 올해 매출 목표 하향",
+   "summary": "세계 최대 고객경험 아웃소싱 기업 TP의 3분기 매출이 같은 기준으로 1.2% 줄었다. 콘텐츠 검수(Trust & Safety)를 빼면 2.0% 늘었지만, 이 부문 감소와 업황 악화로 2026년 매출 목표를 낮췄다.",
+   "source": "Idéal Investisseur",
+   "url": "https://www.ideal-investisseur.fr/en/actions-b/teleperformance-sales-down-1-2-in-the-third-quarter-2026-revenue-target-lowered/28812.html",
+   "published": "2026-11-06",
+   "bot": "ops",
+   "industries": [
+    "common"
+   ],
+   "collected": "2026-12-01"
+  },
+  {
+   "id": "2026-12-01-korea-01",
+   "title": "KTis 고객센터, AI가 상담사의 '동료'로",
+   "summary": "KT 고객센터를 운영하는 KTis는 보이스봇과 나눈 대화를 상담사에게 실시간으로 넘겨 고객이 같은 말을 반복하지 않게 했다. 상담 이력 정리 시간은 1분 30초에서 최대 25초로 줄었고, 폭언 고객 대응에도 AI를 쓰고 있다.",
+   "source": "뉴스토마토",
+   "url": "https://www.newstomato.com/ReadNews.aspx?no=1319062",
+   "published": "2026-11-03",
+   "bot": "korea",
+   "industries": [
+    "telecom"
+   ],
+   "collected": "2026-12-01"
+  }
+ ]
+}

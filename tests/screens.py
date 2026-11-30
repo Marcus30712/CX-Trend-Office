@@ -38,9 +38,16 @@ with sync_playwright() as p:
     rows_all = page.locator('.feed .row').count()
     check(rows_all > 0, 'home: 보고서 피드가 비어 있음')
     check(page.locator('.bot').count() == 5, 'home: 봇이 5명이 아님')
+    index = page.evaluate("fetch('%s/index.json').then(r=>r.json())" % DATA)
+    for ind in ['telecom', 'gaming']:
+        page.click(f'[data-industry="{ind}"]')
+        expected = sum(1 for r in index['reports'] if ind in r['industries'])
+        got = page.locator('.feed .row').count()
+        check(got == expected, f'home: {ind} 칩 피드 {got}건, 기대 {expected}건')
+        check(page.get_attribute(f'[data-industry="{ind}"]', 'aria-pressed') == 'true', f'home: {ind} 칩이 눌린 상태가 아님')
+        if expected == 0:
+            check('이 산업의 보고서는 아직 없어요' in page.inner_text('#app'), f'home: {ind} 빈 안내 없음')
     page.click('[data-industry="telecom"]')
-    rows_telecom = page.locator('.feed .row').count()
-    check(rows_telecom != rows_all, 'home: 산업 칩을 눌러도 피드가 그대로임')
     page.screenshot(path=os.path.join(OUT, 'home-telecom.png'))
 
     # 상세 화면들
