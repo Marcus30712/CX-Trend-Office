@@ -1,5 +1,5 @@
 // CX 트렌드 오피스 오프라인 저장 장치. 이 파일은 tools/sw_list.py 가 만든다 (직접 고치지 말 것: sw.js.template 을 고친 뒤 다시 실행).
-const CACHE = 'cxto-ed075ecb';
+const CACHE = 'cxto-f496e176';
 const DATA_CACHE = 'cxto-data';
 const PRECACHE = [
  "./",
@@ -12,6 +12,8 @@ const PRECACHE = [
  "app/views.js",
  "assets/icons/icon-192.png",
  "assets/icons/icon-512.png",
+ "assets/icons/maskable-192.png",
+ "assets/icons/maskable-512.png",
  "assets/pm/alert.jpg",
  "assets/pm/brief.jpg",
  "assets/pm/face.jpg",
@@ -32,6 +34,7 @@ const PRECACHE = [
  "lib/windows.js",
  "manifest.webmanifest"
 ];
+const NETWORK_TIMEOUT_MS = 4000; // 인터넷이 아주 느리면 이 시간 뒤 저장본을 먼저 보여 줌
 
 // ---- lib/cache.js (자동으로 복사됨) ----
 // 오프라인 저장본 정리: 데이터가 있는 최근 14개 날짜만 남긴다 (오늘부터 센 14일이 아님).
@@ -56,6 +59,11 @@ function shouldPrune(url, keep) {
   const at = path.lastIndexOf('/data/');
   if (at < 0) return false;
   return !keep.has(path.slice(at + 1));
+}
+
+// 화면 파일 저장본 이름 (데이터 저장본 cxto-data 는 제외)
+function precacheKey(keys) {
+  return keys.find((k) => k.startsWith('cxto-') && k !== 'cxto-data') ?? null;
 }
 // ---- 끝 ----
 
@@ -85,16 +93,23 @@ async function pruneData(indexResponse) {
 
 async function networkFirst(request) {
   const cache = await caches.open(DATA_CACHE);
-  try {
-    const res = await fetch(request, { cache: 'no-store' });
+  const network = fetch(request, { cache: 'no-store' }).then(async (res) => {
     if (res.ok) {
       await cache.put(request, res.clone());
-      if (new URL(request.url).pathname.endsWith('/data/index.json')) pruneData(res.clone());
+      if (new URL(request.url).href === new URL('data/index.json', self.registration.scope).href) pruneData(res.clone());
     }
     return res;
+  });
+  // 모든 저장본에서 찾는다 (미리 저장한 config 등 포함)
+  const stored = () => caches.match(request, { ignoreSearch: true });
+  const timeout = new Promise((resolve) => setTimeout(resolve, NETWORK_TIMEOUT_MS, 'timeout'));
+  try {
+    const first = await Promise.race([network, timeout]);
+    if (first !== 'timeout') return first;
+    const hit = await stored();
+    return hit || await network; // 저장본이 없으면 인터넷을 계속 기다림
   } catch (err) {
-    // 모든 저장본에서 찾는다 (미리 저장한 config 등 포함)
-    const hit = await caches.match(request, { ignoreSearch: true });
+    const hit = await stored();
     if (hit) return hit;
     throw err;
   }
@@ -105,6 +120,12 @@ async function cacheFirst(request) {
   return hit || fetch(request);
 }
 
+// 앱 화면은 사이트 첫 주소와 index.html 뿐 (다른 파일 주소를 직접 열면 그 파일을 보여 줌)
+function isAppPage(url) {
+  const scope = new URL(self.registration.scope);
+  return url.pathname === scope.pathname || url.pathname === `${scope.pathname}index.html`;
+}
+
 self.addEventListener('fetch', (event) => {
   const req = event.request;
   if (req.method !== 'GET') return;
@@ -112,6 +133,6 @@ self.addEventListener('fetch', (event) => {
   if (url.origin !== self.location.origin) return; // 글꼴 CDN 등은 건드리지 않음
   // 데이터(JSON)는 항상 인터넷 먼저: 새 보고서가 저장본에 가려지지 않게
   if (url.pathname.includes('/data/') || url.pathname.endsWith('.json')) { event.respondWith(networkFirst(req)); return; }
-  if (req.mode === 'navigate') { event.respondWith(cacheFirst(new Request('./index.html'))); return; }
+  if (req.mode === 'navigate' && isAppPage(url)) { event.respondWith(cacheFirst(new Request('./index.html'))); return; }
   event.respondWith(cacheFirst(req));
 });
