@@ -1,26 +1,27 @@
 {
- "generatedAt": "2026-12-01T00:08:28.545Z",
- "lastCollectedAt": "2026-12-01T06:45:08+09:00",
+ "generatedAt": "2026-12-01T21:46:07.626Z",
+ "lastCollectedAt": "2026-12-02T06:43:54+09:00",
  "itemFiles": [
+  "2026-12-02.json",
   "2026-12-01.json"
  ],
  "reports": [],
  "bots": {
   "ai": {
-   "lastRun": "2026-12-01T06:45:08+09:00",
-   "newCount": 4
+   "lastRun": "2026-12-02T06:43:54+09:00",
+   "newCount": 1
   },
   "ops": {
-   "lastRun": "2026-12-01T06:45:08+09:00",
+   "lastRun": "2026-12-02T06:43:54+09:00",
    "newCount": 1
   },
   "people": {
-   "lastRun": "2026-12-01T06:45:08+09:00",
-   "newCount": 1
+   "lastRun": "2026-12-02T06:43:54+09:00",
+   "newCount": 0
   },
   "korea": {
-   "lastRun": "2026-12-01T06:45:08+09:00",
-   "newCount": 3
+   "lastRun": "2026-12-02T06:43:54+09:00",
+   "newCount": 2
   },
   "editor": {
    "lastRun": null,

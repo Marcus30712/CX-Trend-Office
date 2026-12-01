@@ -1,0 +1,49 @@
+{
+  "collectedAt": "2026-12-02T06:43:54+09:00",
+  "items": [
+    {
+      "id": "2026-12-02-ai-01",
+      "title": "컨택센터 업체 실적으로 본 AI의 실제 비중은 매출의 12~15%",
+      "summary": "10월 28일까지 나온 실적을 보면 컨택센터 업체 매출에서 AI가 차지하는 몫은 계산 방식에 따라 12~15% 정도였다. Five9의 AI 매출은 구독 매출의 15%로 1년 전 9%에서 늘었고, NiCE의 AI 연간 반복 매출은 52% 증가했다. 고객사들은 부재중 전화, 비밀번호 재설정, 통화 분석처럼 좁은 일부터 AI를 맡긴 뒤 넓혀 가는 경우가 많았다.",
+      "source": "CMSWire",
+      "url": "https://www.cmswire.com/contact-center/what-are-contact-centers-actually-doing-with-ai/",
+      "published": "2026-10-29",
+      "bot": "ai",
+      "industries": ["saas", "common"],
+      "collected": "2026-12-02"
+    },
+    {
+      "id": "2026-12-02-ops-01",
+      "title": "전 세계 콜센터 인력, 정점보다 5.3% 줄고 8분기 연속 감소",
+      "summary": "Revelio Labs 자료에 따르면 전 세계 콜센터 인력은 2023년 12월 정점보다 5.3% 적고, 8분기 연속 전년 대비 줄었다. 감소는 주로 채용이 느려진 데서 왔으며, 중소득 12개국의 채용률은 100명당 25.1명에서 17.2명으로 떨어졌다. 기사는 이 자료만으로 AI가 원인이라고 단정할 수는 없다고 짚었다.",
+      "source": "receivablesinfo.com",
+      "url": "https://receivablesinfo.com/2026/10/09/call-center-employment-decline-ai-receivables-industry/",
+      "published": "2026-10-09",
+      "bot": "ops",
+      "industries": ["finance", "common"],
+      "collected": "2026-12-02"
+    },
+    {
+      "id": "2026-12-02-korea-01",
+      "title": "KT, AI 보이스봇을 장애 조치·출동 접수까지 넓혀",
+      "summary": "KT가 생성형 AI 고객센터의 역할을 단순 문의에서 장애 조치와 수리 출동 접수까지 넓혀 주말·야간에도 처리하게 했다. AI 보이스봇은 한 달 평균 약 120만 건을 상담하며, 한 번에 끝나는 비율이 77%에서 81%로 올랐고 평균 상담 시간은 11% 줄었다. KT는 이로써 연간 약 20만 명이 A/S 재문의를 하지 않아도 될 것으로 내다봤다.",
+      "source": "파이낸셜뉴스",
+      "url": "https://www.fnnews.com/news/202610290930371613",
+      "published": "2026-10-29",
+      "bot": "korea",
+      "industries": ["telecom"],
+      "collected": "2026-12-02"
+    },
+    {
+      "id": "2026-12-02-korea-02",
+      "title": "AI 도입 기업 중 상담 인력을 줄인 곳은 18%뿐",
+      "summary": "리멤버앤컴퍼니의 AI 고객경험 리포트에 따르면 AI를 쓰지 않는 기업은 36%가 인력 감축을 예상했지만, 실제 AI를 운영 중인 기업 중 인력을 줄인 곳은 18%였다. 오히려 29%는 인력을 늘렸고 45%는 감축 없이 재배치했다. 성과가 좋은 기업일수록 상담사에게 넘기는 기준을 정해 둔 비율이 높았으나, 이를 공식화한 기업은 8%에 그쳤다.",
+      "source": "ZDNet Korea",
+      "url": "https://zdnet.co.kr/view/?no=20261030113643",
+      "published": "2026-10-30",
+      "bot": "korea",
+      "industries": ["common"],
+      "collected": "2026-12-02"
+    }
+  ]
+}
