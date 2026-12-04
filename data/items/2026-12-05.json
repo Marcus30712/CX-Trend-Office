@@ -1,5 +1,5 @@
 {
-  "collectedAt": "2026-12-05T00:20:00+09:00",
+  "collectedAt": "2026-12-05T06:45:44+09:00",
   "items": [
     {
       "id": "2026-12-05-ai-01",
@@ -142,6 +142,71 @@
       "bot": "korea",
       "industries": [
         "finance"
+      ],
+      "collected": "2026-12-05"
+    },
+    {
+      "id": "2026-12-05-ai-03",
+      "title": "소비자 55%, 전화를 AI가 받으면 구매 의향 떨어진다",
+      "summary": "응대 대행 업체 앤서커넥트가 원폴에 맡겨 5월 미국·영국·캐나다 성인 6,000명을 조사한 결과, 55%가 사람 대신 AI가 전화를 받는 회사의 고객이 될 가능성이 낮아진다고 답했습니다. AI 상담원이 답답하다는 응답은 작년 54%에서 59%로 늘었고, 31%는 연결되면 전화를 끊겠다고 했습니다. 사람 응대 서비스를 파는 회사의 조사라는 점은 감안해야 합니다.",
+      "source": "CX Today",
+      "url": "https://cxtoday.com/in-brief/55-of-consumers-say-a-bot-answering-the-phone-makes-them-less-likely-to-buy",
+      "published": "2026-11-20",
+      "bot": "ai",
+      "industries": [
+        "common"
+      ],
+      "collected": "2026-12-05"
+    },
+    {
+      "id": "2026-12-05-ai-04",
+      "title": "다이얼패드·에이다, AI 에이전트와 상담사가 한 건을 함께 푸는 시연",
+      "summary": "다이얼패드가 AI 상담 업체 에이다와 손잡고 업무용 통화(UC)와 컨택센터(CC)를 하나로 묶는 방향을 보여 줬습니다. 11월 분석가 설명회에서는 스포츠 구단 고객의 좌석·주차 요청을 AI 에이전트와 담당 직원이 이어받아 함께 해결하는 장면을 시연했습니다. 두 회사의 고객사는 합쳐 5만 곳이 넘는다고 합니다.",
+      "source": "CX Today",
+      "url": "https://cxtoday.com/dialpad-and-ada-put-uc-and-cc-convergence-to-the-test",
+      "published": "2026-12-03",
+      "bot": "ai",
+      "industries": [
+        "saas"
+      ],
+      "collected": "2026-12-05"
+    },
+    {
+      "id": "2026-12-05-ops-03",
+      "title": "UBS, AI가 아웃소싱 물량을 줄일 것이라며 TP 투자의견 '매도'로 하향",
+      "summary": "UBS가 12월 1일 TP(옛 텔레퍼포먼스)의 투자의견을 중립에서 매도로 낮추고 목표주가를 55유로에서 40유로로 내렸습니다. AI 때문에 고객사가 외부에 맡기는 업무량이 줄 것으로 보고, 2026~2030년 매출이 해마다 약 1%씩 줄 것으로 예상했습니다. TP는 AI 도구와 성과 기반 과금 모델을 개발 중입니다.",
+      "source": "ad-hoc-news",
+      "url": "https://ad-hoc-news.de/boerse/news/nebenwerte/teleperformance-stock-ubs-cuts-rating-to-sell-target-to-eur40/70592198",
+      "published": "2026-12-03",
+      "bot": "ops",
+      "industries": [
+        "common"
+      ],
+      "collected": "2026-12-05"
+    },
+    {
+      "id": "2026-12-05-korea-06",
+      "title": "네이트 고객센터 외주 상담 시스템 침해…이메일 주소 추출 정황",
+      "summary": "네이트 고객센터가 쓰는 외부 상담 시스템에서 12월 1~2일 권한 없는 사람이 고객 이메일 주소를 조회·추출한 정황이 발견됐습니다. 운영사 스펙트라는 2일 일부 서버 무단 접근을 감지해 KISA에 신고했고, 피해 규모와 외부 유출 여부는 아직 확인 중입니다. 외주 상담 시스템이 개인정보 보안의 약한 고리가 될 수 있음을 보여 줍니다.",
+      "source": "디지털데일리",
+      "url": "https://www.ddaily.co.kr/page/view/2026120418515012306",
+      "published": "2026-12-04",
+      "bot": "korea",
+      "industries": [
+        "saas"
+      ],
+      "collected": "2026-12-05"
+    },
+    {
+      "id": "2026-12-05-korea-07",
+      "title": "120다산콜재단, 자치구에 상담 노하우와 악성민원 대응법 전수",
+      "summary": "서울 120다산콜재단이 올해 '120이음' 사업으로 구로·광진·성동구를 찾아 상담 노하우를 나눴습니다. 재단의 표준 상담 DB 9,803건 가운데 4,917건이 자치구 업무로 약 절반을 차지합니다. 10월에는 인천사회서비스원 상담원을 대상으로 악성민원 대응 교육도 진행했습니다.",
+      "source": "서울경제",
+      "url": "https://m.sedaily.com/article/20122035",
+      "published": "2026-12-03",
+      "bot": "korea",
+      "industries": [
+        "public"
       ],
       "collected": "2026-12-05"
     }
