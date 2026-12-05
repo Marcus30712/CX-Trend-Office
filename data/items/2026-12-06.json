@@ -1,0 +1,49 @@
+{
+  "collectedAt": "2026-12-06T06:43:31+09:00",
+  "items": [
+    {
+      "id": "2026-12-06-ai-01",
+      "title": "퍼스트소스 조사, AI 에이전트가 기업이 가진 업무 맥락보다 앞서 나가",
+      "summary": "인도 BPO 기업 퍼스트소스가 고객 운영 책임자 101명을 조사한 결과, 49%는 문제 해결에 문서화된 절차 밖의 지식이 자주 필요하다고 답했지만 예외 처리에서 얻은 지식을 그때그때 기록하는 곳은 17%에 그쳤다. 필요한 맥락에 접근할 수 있다는 자신감은 직원 기준 46%에서 AI 에이전트가 직접 처리할 때 16%로 떨어졌다.",
+      "source": "Kalkine India",
+      "url": "https://www.kalkine.co.in/article/technology/firstsource-solutions-limited-nsefsl-releases-study-saying-ai-agents-are-outpacing-enterprise-knowledge-in-customer-operations",
+      "published": "2026-12-04",
+      "bot": "ai",
+      "industries": ["common"],
+      "collected": "2026-12-06"
+    },
+    {
+      "id": "2026-12-06-ai-02",
+      "title": "기업 88%가 연내 AI 상담 도입 예상…74%는 AI 에이전트를 한 번 이상 되돌려",
+      "summary": "신치가 10개국 의사결정자 2,527명을 조사한 결과, 88%가 올해 말까지 AI 에이전트가 고객 대화 일부를 맡을 것으로 내다봤다. AI 에이전트를 운영 중인 조직의 74%는 적어도 한 번 에이전트를 되돌린 경험이 있고, 22%는 환각이나 브랜드 위험 때문에 철회했다. AI 응대 실패의 가장 큰 영향으로는 34%가 평판 손상과 고객 신뢰 하락을 꼽았다.",
+      "source": "The Sumter Item (Sinch 제공)",
+      "url": "https://www.theitem.com/stories/nearly-9-in-10-companies-will-have-ai-talking-to-customers-by-years-end-can-it-tell-when-youve,449189",
+      "published": "2026-12-05",
+      "bot": "ai",
+      "industries": ["common"],
+      "collected": "2026-12-06"
+    },
+    {
+      "id": "2026-12-06-korea-01",
+      "title": "건강보험 고객센터 상담사 88.8%, AI 비서 전화를 하루 1통 이상 받아",
+      "summary": "공공운수노조 국민건강보험고객센터지부가 상담사 439명을 조사한 결과, 88.8%가 AI 비서의 상담 전화를 하루 평균 1통 이상 받고 92%는 같은 질문 반복과 의사소통 어려움을 겪는다고 답했다. 공단은 AI 비서 전화에는 상담하지 않는다고 안내한 뒤 통화를 끝내라는 지침을 낸 것으로 전해졌다. 구직자 대신 AI 비서가 채용담당자에게 전화한 사례도 논쟁이 됐다.",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/202612049016H",
+      "published": "2026-12-04",
+      "bot": "korea",
+      "industries": ["public"],
+      "collected": "2026-12-06"
+    },
+    {
+      "id": "2026-12-06-korea-02",
+      "title": "AI 비서가 걸고 AI 콜센터가 받는다…AI 통화 사전 고지·책임 기준 필요",
+      "summary": "기자가 AI 비서로 병원과 식당에 직접 문의해 보니, 받는 쪽 직원은 상대가 사람인지 헷갈려했고 대기 인원을 대기 시간으로 잘못 알아들은 AI 때문에 통화가 끊기기도 했다. 기사는 AI 콜센터 확산으로 AI끼리 통화하는 상황이 현실이 됐다며 AI 통화임을 미리 알리는 의무와 오류 책임 기준이 필요하다고 짚었다.",
+      "source": "파이낸셜뉴스",
+      "url": "https://www.fnnews.com/news/202612050900514764",
+      "published": "2026-12-05",
+      "bot": "korea",
+      "industries": ["common"],
+      "collected": "2026-12-06"
+    }
+  ]
+}
