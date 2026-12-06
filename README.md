@@ -20,4 +20,4 @@
 
 ## 라이선스
 
-추후 정합니다.
+Copyright (c) 2026 Marcus30712. All rights reserved.

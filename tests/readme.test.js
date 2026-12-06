@@ -25,3 +25,8 @@ test('README: 짧게 유지하고, 운영 안내는 따로 둔다', () => {
   const ops = readFileSync(new URL('../docs/operations.md', import.meta.url), 'utf8');
   for (const must of ['06:43', 'tools/sw_list.py', 'npm test', 'config/office.json', '최근 수집 없음']) assert.ok(ops.includes(must), must);
 });
+
+test('README: 맨 아래에 저작권 문구가 있다', () => {
+  assert.equal(readme.trimEnd().split('\n').at(-1), 'Copyright (c) 2026 Marcus30712. All rights reserved.');
+  assert.ok(!readme.includes('추후 정합니다'));
+});
