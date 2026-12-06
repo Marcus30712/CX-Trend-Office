@@ -1,6 +1,6 @@
 // 모든 데이터 파일을 검사한다. 사용법: node tools/validate.mjs [dataDir=data] [--date YYYY-MM-DD(기본: 서울 오늘)]
 // 월간·분기 보고의 흐름 숫자는 발행하는 날(보고서 날짜 = --date)에만 다시 계산해 맞춰 본다.
-import { validateItem, validateReport, findDuplicateUrls } from '../lib/schema.js';
+import { validateItem, validateArchiveItem, validateReport, findDuplicateUrls } from '../lib/schema.js';
 import { briefingWindow, weeklyWindow, itemsInWindow, pastIdeaTitles } from '../lib/windows.js';
 import { loadConfig, loadData } from './data-io.mjs';
 import { flowTable, periodFor, weeklyIn } from '../lib/periods.js';
@@ -27,12 +27,26 @@ for (const file of data.itemFiles) {
     if (it.collected && `${it.collected}.json` !== file.name) errors.push(`${it.id}: 수집일과 파일 이름이 다릅니다`);
   }
 }
-for (const url of findDuplicateUrls(data.items)) errors.push(`같은 링크가 두 번 있습니다: ${url}`);
+for (const file of data.archiveFiles) {
+  const month = file.name.replace(/\.json$/, '');
+  if (!/^\d{4}-\d{2}$/.test(month)) errors.push(`archive/items/${file.name}: 파일 이름은 YYYY-MM.json이어야 합니다`);
+  if (!file.collectedAt) errors.push(`archive/items/${file.name}: collectedAt이 없습니다`);
+  for (const it of file.items) errors.push(...validateArchiveItem(it, month, config));
+}
+const allItems = [...data.items, ...data.archiveItems];
+for (const url of findDuplicateUrls(allItems)) errors.push(`같은 링크가 두 번 있습니다: ${url}`);
 
+// 매일 보고서는 매일 소식만, 돌아보기는 지난 소식만 근거로 쓴다
 const byId = new Map(data.items.map((it) => [it.id, it]));
-const ids = data.items.map((it) => it.id);
+const archiveById = new Map(data.archiveItems.map((it) => [it.id, it]));
+const ids = allItems.map((it) => it.id);
+const monthReviewIds = data.reports.filter((r) => r.type === 'review' && r.scope === 'month').map((r) => r.id);
 if (new Set(ids).size !== ids.length) errors.push('같은 소식 id가 두 번 있습니다');
 for (const report of data.reports) {
+  if (report.type === 'review') {
+    errors.push(...validateReport(report, archiveById, { pastIdeaTitles: [], monthReviewIds }, config));
+    continue;
+  }
   if (report.type === 'monthly' || report.type === 'quarterly') {
     const opts = {
       windowCount: weeklyIn(data.reports, periodFor(report.type, report.date)).length,
@@ -57,4 +71,4 @@ if (errors.length) {
   for (const e of errors) console.log(e);
   process.exit(1);
 }
-console.log(`검사 통과: 소식 ${data.items.length}건, 보고서 ${data.reports.length}건`);
+console.log(`검사 통과: 소식 ${data.items.length}건, 지난 소식 ${data.archiveItems.length}건, 보고서 ${data.reports.length}건`);

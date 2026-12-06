@@ -176,3 +176,7 @@ h2 { font-size: 15px; font-weight: 700; margin: 28px 0 4px; color: var(--muted);
 /* 문서용 복사 */
 .copy-row { margin: 0 0 12px; }
 .copy-text { width: 100%; box-sizing: border-box; margin-top: 6px; font: 13px/1.5 inherit; padding: 8px; border: 1px solid var(--line); border-radius: 8px; background: transparent; color: inherit; }
+
+/* 지난 기록(돌아보기) */
+.badge-archive { display: inline-block; margin-left: 4px; padding: 1px 7px; border-radius: 999px; font-size: 11px; font-weight: 600; background: var(--region-bg); color: var(--region-ink); vertical-align: 1px; }
+.archive-note { font-size: 13px; margin: 12px 0 4px; }

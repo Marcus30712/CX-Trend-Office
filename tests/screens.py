@@ -75,6 +75,36 @@ with sync_playwright() as p:
             check(page.inner_text('#copy-md') == '복사했어요', f'report {rid}: 복사 완료 표시 없음')
             clip = page.evaluate('navigator.clipboard.readText()')
             check(clip.startswith('# ') and '## 출처' in clip, f'report {rid}: 복사된 글이 이상함')
+    # ---- 지난 기록(돌아보기): 확인용 데이터를 따로 만들어 연다 ----
+    import shutil as _sh, json as _js, subprocess as _sp
+    arc_dir = os.path.join(ROOT, 'tests/screens/archive-data')
+    _sh.rmtree(arc_dir, ignore_errors=True)
+    _sh.copytree(os.path.join(ROOT, DATA), arc_dir)
+    os.makedirs(os.path.join(arc_dir, 'archive/items'), exist_ok=True)
+    arc_items = [dict(id=f'2026-01-arc-{b}-01', archive=True, bot=b, title=f'1월 {n} 소식', summary='확인용 요약 문장입니다.', source='Example',
+                      url=f'https://example.com/arc-{b}', published='2026-01-15', collected='2026-12-08', industries=['common'], **({'regions': ['apac']} if b == 'global' else {}))
+                 for b, n in [('ai', 'AI'), ('ops', '운영'), ('people', '사람'), ('korea', '한국'), ('global', '글로벌')]]
+    _js.dump({'collectedAt': '2026-12-08T14:30:00+09:00', 'items': arc_items}, open(os.path.join(arc_dir, 'archive/items/2026-01.json'), 'w'), ensure_ascii=False)
+    ids = [x['id'] for x in arc_items]
+    _js.dump({'id': '2026-01-review', 'type': 'review', 'scope': 'month', 'archive': True, 'period': {'from': '2026-01-01', 'to': '2026-01-31'},
+              'date': '2026-01-31', 'createdAt': '2026-12-08T14:30:00+09:00', 'headline': '1월: 확인용 돌아보기', 'pmNote': '사장님, 1월을 돌아보면 이런 흐름이 있었어요.',
+              'themes': [{'title': f'흐름 {i}', 'body': '확인용 설명입니다.', 'itemIds': [ids[i]]} for i in range(3)],
+              'itemIds': ids, 'industrySummary': {'common': '업계 전반'}, 'regionSummary': {'apac': '필리핀 중심'}, 'sourceReports': []},
+             open(os.path.join(arc_dir, 'reports/2026-01-review.json'), 'w'), ensure_ascii=False)
+    _sp.run(['node', 'tools/build-index.mjs', 'tests/screens/archive-data'], cwd=ROOT, check=True, capture_output=True)
+    v = _sp.run(['node', 'tools/validate.mjs', 'tests/screens/archive-data'], cwd=ROOT, capture_output=True, text=True)
+    check(v.returncode == 0, 'archive: 확인용 데이터가 검사를 통과하지 못함 ' + v.stdout)
+    page.goto(f'{BASE}/index.html?data=tests/screens/archive-data#/reports'); page.wait_for_selector('.feed')
+    check('지난 기록' in page.inner_text('#app'), 'archive: 보고서 목록에 지난 기록 표시 없음')
+    page.goto(f'{BASE}/index.html?data=tests/screens/archive-data#/reports/2026-01-review'); page.wait_for_selector('h1')
+    page.wait_for_timeout(400)
+    t = page.inner_text('#app')
+    check('1월 돌아보기' in t and '이 달의 흐름' in t and '1월 글로벌 소식' in t and '아시아·태평양' in t, 'archive: 돌아보기 화면 내용이 빠짐')
+    page.screenshot(path=os.path.join(OUT, 'report-2026-01-review.png'), full_page=True)
+    page.goto(f'{BASE}/index.html?data=tests/screens/archive-data#/'); page.wait_for_selector('.pm-card')
+    check('확인용 돌아보기' not in page.inner_text('.pm-card'), 'archive: PM 카드에 돌아보기가 나옴')
+    page.goto(f'{BASE}/index.html?data={DATA}#/')
+
     shot('reports', '#/reports')
     shot('drawers', '#/drawers')
     check(page.locator('.drawer').count() == 8, 'drawers: 서랍이 8개가 아님')

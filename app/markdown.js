@@ -17,13 +17,21 @@ function list(title, entries) {
 }
 
 export function reportMarkdown(report, itemsById, config) {
-  const periodic = report.type === 'monthly' || report.type === 'quarterly';
+  const review = report.type === 'review';
+  const periodic = report.type === 'monthly' || report.type === 'quarterly' || review;
   const out = [`# ${reportKind(report)} — ${oneLine(report.headline)}`, ''];
   out.push(periodic ? `기간: ${report.period.from} ~ ${report.period.to}` : `날짜: ${report.date}`, '');
   const item = (id) => itemsById.get(id);
   const itemLine = (it) => `- **${oneLine(it.title)}** — ${oneLine(it.summary)}`;
 
-  if (periodic) {
+  if (review) {
+    out.push(`## ${DETAIL.reviewThemes(report.scope)}`, '', ...(report.themes ?? []).map((t) => `### ${oneLine(t.title)}\n\n${oneLine(t.body)}\n`));
+    out.push(...list(DETAIL.reviewItems, (report.itemIds ?? []).map(item).filter(Boolean).map(itemLine)));
+    out.push(...list(DETAIL.industrySummary, Object.entries(report.industrySummary ?? {})
+      .map(([id, text]) => `- ${industryName(config, id)}: ${oneLine(text)}`)));
+    out.push(...list(DETAIL.regionSummary, Object.entries(report.regionSummary ?? {})
+      .map(([id, text]) => `- ${config.regions?.find((r) => r.id === id)?.name ?? id}: ${oneLine(text)}`)));
+  } else if (periodic) {
     const flows = report.flows ?? [];
     if (flows.length && flows.every((f) => f.status === null)) {
       out.push(`## ${DETAIL.flowsAll(report.type)}`, '', ...flows.map((f) => flowLine(f, report.type)));
@@ -52,6 +60,7 @@ export function reportMarkdown(report, itemsById, config) {
     ...(report.flows ?? []).flatMap((f) => f.itemIds ?? []),
     ...(report.cases ?? []).flatMap((c) => c.itemIds ?? []),
     ...(report.ideas ?? []).flatMap((i) => i.itemIds ?? []),
+    ...(report.themes ?? []).flatMap((t) => t.itemIds ?? []),
   ];
   const sources = [...new Set(ids)].map(item).filter(Boolean)
     .map((it) => `- [${linkText(it.title)}](${linkUrl(it.url)}) — ${oneLine(it.source)}, ${it.published}`);
