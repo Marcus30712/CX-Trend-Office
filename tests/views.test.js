@@ -98,10 +98,10 @@ test('renderHome: PM card first, with pose art, note and report link', () => {
   assert.match(html, /href="#\/reports\/2026-12-05-weekly"/);
 });
 
-test('renderHome: research team has 4 bots, no editor ring', () => {
+test('renderHome: research team has 5 bots, no editor ring', () => {
   const html = home();
   assert.match(html, /조사팀/);
-  assert.equal((html.match(/data-bot=/g) || []).length, 4);
+  assert.equal((html.match(/data-bot=/g) || []).length, 5);
   assert.doesNotMatch(html, /data-bot="editor"/);
 });
 

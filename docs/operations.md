@@ -4,17 +4,18 @@ CX 트렌드 오피스를 운영하고 고칠 때 보는 문서입니다. 서비
 
 ## 오피스 구성
 
-- 조사팀 봇 4명(AI·자동화 이소라, 운영·WFM 김지윤, 사람·코칭 박민지, 한국 시장 최은진)의 보고를 **민소민 PM**이 모아 사장님께 통합 보고합니다.
+- 조사팀 봇 5명(AI·자동화 이소라, 운영·WFM 김지윤, 사람·코칭 박민지, 한국 시장 최은진, 글로벌 BPO 사라 젠슨)의 보고를 **민소민 PM**이 모아 사장님께 통합 보고합니다.
 - 민소민 PM과 조사팀 그림은 사용자가 제공한 그림에서 잘라 쓴 것입니다(`assets/pm/`, `assets/team/`).
 - 봇 데이터는 `data/` 폴더에만 자동으로 올라갑니다 (예약 작업이 묻지 않고 main에 올림). 화면 코드 등 그 밖의 변경은 사용자 승인 후 PR로 합칩니다.
-- 봇이 따르는 규칙은 `bots/` 폴더에 있습니다. 공통 규칙은 `bots/common.md`입니다.
+- 봇이 따르는 규칙은 `bots/` 폴더에 있습니다. 공통 규칙은 `bots/common.md`, 매일 먼저 둘러볼 출처 목록은 `bots/sources.md`입니다.
+- 글로벌 BPO 소식에는 대륙 꼬리표(`regions`: 아시아·태평양, 미주, 유럽, 중동·아프리카)가 붙습니다. 대륙 목록은 `config/office.json`의 `regions`입니다.
 
 ## 예약 작업과 고장 확인
 
 - 페이지 주소: https://marcus30712.github.io/CX-Trend-Office/
 - 예약 작업 (Claude 예약 작업, 서울 시간, 자동 승인):
   - 매일 06:43 — 매일 수집 (`bots/collect.md`)
-  - 월·수·금 08:47 — 브리핑 (`bots/briefing.md`)
+  - 월~금 08:47 — 브리핑 (`bots/briefing.md`)
   - 토 08:52 — 주간 트렌드 (`bots/weekly.md`)
   - 매월 1일 08:56 — 월간 보고 (`bots/monthly.md`)
   - 1·4·7·10월 1일 09:38 — 분기 보고 (`bots/quarterly.md`)
@@ -29,7 +30,7 @@ CX 트렌드 오피스를 운영하고 고칠 때 보는 문서입니다. 서비
 - **화면 파일(app/, lib/, assets/, config/, index.html, manifest)을 바꾸면 `git add` 한 뒤 `python3 tools/sw_list.py`를 꼭 다시 실행**해 `sw.js`를 새로 만듭니다(직접 고칠 곳은 `sw.js.template`). `npm test`가 최신인지 검사합니다.
 - 앱 아이콘: `python3 tools/make_icons.py` (민소민 얼굴에서 생성).
 - 민소민 PM 장면 그림: `python3 tools/crop_pm.py <스티커판.jpg> <대표 그림.jpg>`.
-- 조사팀 얼굴: `python3 tools/crop_team.py <캐릭터 카드.jpg>` (사용자가 준 카드 그림에서 얼굴만 잘라 `assets/team/`에 저장, 원본은 올리지 않음).
+- 조사팀 얼굴: `python3 tools/crop_team.py <캐릭터 카드 4명.jpg> [글로벌 담당 카드.jpg]` (사용자가 준 카드 그림에서 얼굴만 잘라 `assets/team/`에 저장, 원본은 올리지 않음).
 
 ## 개발
 

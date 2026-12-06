@@ -114,7 +114,9 @@ function sourceLink(it) {
 }
 
 export function renderItem(it, config) {
-  const tags = it.industries.map((id) => `<span class="tag">${escapeHtml(industryName(config, id))}</span>`).join('');
+  const regionName = (id) => config.regions?.find((r) => r.id === id)?.name ?? id;
+  const regions = (Array.isArray(it.regions) ? it.regions : []).map((id) => `<span class="tag region">${escapeHtml(regionName(id))}</span>`).join('');
+  const tags = regions + it.industries.map((id) => `<span class="tag">${escapeHtml(industryName(config, id))}</span>`).join('');
   return `<li class="item"><h3>${escapeHtml(it.title)}</h3>`
     + `<p>${escapeHtml(it.summary)}</p>`
     + `<p class="src">${sourceLink(it)} · ${DETAIL.published(koDate(it.published))}</p>`

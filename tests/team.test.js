@@ -11,8 +11,8 @@ const data = loadData(fileURLToPath(new URL('fixtures/data', import.meta.url)));
 const index = buildIndex(data.itemFiles, data.reports, config, new Date('2026-12-05T09:00:00+09:00'));
 const team = config.bots.filter((b) => b.id !== 'editor');
 
-test('조사팀 네 명에게 담당자 이름과 얼굴 그림이 있다', () => {
-  assert.deepEqual(team.map((b) => [b.id, b.person]), [['ai', '이소라'], ['ops', '김지윤'], ['people', '박민지'], ['korea', '최은진']]);
+test('조사팀 다섯 명에게 담당자 이름과 얼굴 그림이 있다', () => {
+  assert.deepEqual(team.map((b) => [b.id, b.person]), [['ai', '이소라'], ['ops', '김지윤'], ['people', '박민지'], ['korea', '최은진'], ['global', '사라 젠슨']]);
   for (const b of team) {
     assert.equal(b.face, `assets/team/${b.id}.jpg`);
     assert.ok(b.icon, '그림을 못 불러올 때 쓸 이모지는 남긴다');

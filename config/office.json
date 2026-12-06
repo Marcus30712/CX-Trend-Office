@@ -6,7 +6,7 @@
       "person": "이소라",
       "face": "assets/team/ai.jpg",
       "icon": "🤖",
-      "topics": "AI 상담, 챗봇, 상담사 보조 AI, 자동 QA"
+      "topics": "AI 상담, 챗봇, 보이스봇, 상담사 보조 AI, 자동 QA, 고객의 AI 비서, AI 규제"
     },
     {
       "id": "ops",
@@ -14,7 +14,7 @@
       "person": "김지윤",
       "face": "assets/team/ops.jpg",
       "icon": "📊",
-      "topics": "인력 산정, 슈링키지, 퇴사율, 아웃소싱/BPO 시장"
+      "topics": "인력 산정, 슈링키지, 퇴사율, 품질관리(QA), 고객 경험 지표(CSAT, NPS, FCR), 채널 운영, 아웃소싱/BPO 시장"
     },
     {
       "id": "people",
@@ -22,7 +22,7 @@
       "person": "박민지",
       "face": "assets/team/people.jpg",
       "icon": "🧑‍🏫",
-      "topics": "교육, 코칭, 상담사 경험·번아웃, 커리어"
+      "topics": "교육, 코칭, 채용과 온보딩, 근무 형태(재택, 유연근무), 리더십, 상담사 경험·번아웃, 커리어"
     },
     {
       "id": "korea",
@@ -30,7 +30,15 @@
       "person": "최은진",
       "face": "assets/team/korea.jpg",
       "icon": "🇰🇷",
-      "topics": "국내 고객센터 뉴스, 감정노동 관련 법·제도, 국내 기업 사례"
+      "topics": "국내 고객센터 뉴스, 감정노동 관련 법·제도, 공공 고객센터와 정책, 국내 BPO 기업, 국내 기업 사례"
+    },
+    {
+      "id": "global",
+      "name": "글로벌 BPO",
+      "person": "사라 젠슨",
+      "face": "assets/team/global.jpg",
+      "icon": "🌏",
+      "topics": "대륙별 BPO 시장(아시아·태평양, 미주, 유럽, 중동·아프리카): 거점 확장과 철수, 인력과 임금, 규제, 대형 BPO 기업"
     },
     {
       "id": "editor",
@@ -73,6 +81,24 @@
       "name": "공통"
     }
   ],
+  "regions": [
+    {
+      "id": "apac",
+      "name": "아시아·태평양"
+    },
+    {
+      "id": "americas",
+      "name": "미주"
+    },
+    {
+      "id": "europe",
+      "name": "유럽"
+    },
+    {
+      "id": "mea",
+      "name": "중동·아프리카"
+    }
+  ],
   "schedule": {
     "collect": {
       "days": [
@@ -89,7 +115,9 @@
     "briefing": {
       "days": [
         1,
+        2,
         3,
+        4,
         5
       ],
       "time": "08:47"
