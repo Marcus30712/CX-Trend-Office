@@ -10,14 +10,14 @@ import { config } from './helpers.js';
 const kst = (s) => new Date(`${s}+09:00`);
 const iso = (d) => d.toISOString();
 
-test('config schedule matches the README times', () => {
+test('config schedule matches the times in the operations guide', () => {
   const sc = config.schedule;
   assert.deepEqual(sc.collect, { days: [0, 1, 2, 3, 4, 5, 6], time: '06:43' });
   assert.deepEqual(sc.briefing, { days: [1, 3, 5], time: '08:47' });
   assert.deepEqual(sc.weekly, { days: [6], time: '08:52' });
   assert.deepEqual(sc.monthly, { monthDays: [1], time: '08:56' });
   assert.deepEqual(sc.quarterly, { months: [1, 4, 7, 10], monthDays: [1], time: '09:38' });
-  const readme = readFileSync(new URL('../README.md', import.meta.url), 'utf8');
+  const readme = readFileSync(new URL('../docs/operations.md', import.meta.url), 'utf8');
   for (const t of ['06:43', '08:47', '08:52', '08:56', '09:38']) assert.ok(readme.includes(t), t);
 });
 
