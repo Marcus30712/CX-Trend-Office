@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-06T21:47:03.936Z",
+ "generatedAt": "2026-12-06T22:40:06.916Z",
  "lastCollectedAt": "2026-12-07T06:43:37+09:00",
  "itemFiles": [
   "2026-12-07.json",
@@ -7,6 +7,9 @@
   "2026-12-05.json",
   "2026-12-02.json",
   "2026-12-01.json"
+ ],
+ "archiveFiles": [
+  "2026-01.json"
  ],
  "reports": [
   {
@@ -32,6 +35,29 @@
    "industries": [
     "common",
     "telecom"
+   ]
+  },
+  {
+   "id": "2026-01-review",
+   "type": "review",
+   "date": "2026-01-31",
+   "headline": "1월: AI 상담의 비용과 품질을 다시 따지기 시작하고, 필리핀 BPO는 사상 최대 매출 속에 처우 논쟁",
+   "itemCount": 9,
+   "ideaCount": 0,
+   "industries": [
+    "common",
+    "ecommerce",
+    "saas",
+    "public"
+   ],
+   "archive": true,
+   "scope": "month",
+   "period": {
+    "from": "2026-01-01",
+    "to": "2026-01-31"
+   },
+   "months": [
+    "2026-01"
    ]
   }
  ],

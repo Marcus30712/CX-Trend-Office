@@ -1,0 +1,217 @@
+{
+ "collectedAt": "2026-12-07T07:39:41+09:00",
+ "items": [
+  {
+   "id": "2026-01-arc-ai-01",
+   "bot": "ai",
+   "title": "가트너, 2030년 생성형 AI 상담 건당 비용이 해외 상담원 비용 넘어설 것으로 전망",
+   "summary": "가트너는 2030년까지 고객서비스에서 생성형 AI의 해결 건당 비용이 3달러를 넘어 상당수 B2C 해외 상담원 비용보다 높아질 것으로 예측했습니다. 데이터센터 비용 상승과 AI 벤더의 수익성 전환 등이 원인으로 꼽혔습니다. 또한 2028년까지 사람 상담원 연결을 보장하는 규제로 유인 상담 물량이 30% 늘어날 것으로 내다봤습니다.",
+   "source": "Gartner Newsroom",
+   "url": "https://www.gartner.com/en/newsroom/press-releases/2026-01-26-gartner-predicts-genai-cost-per-resolution-for-customer-service-will-exceed-offshore-human-agent-costs-by-2030",
+   "published": "2026-01-26",
+   "industries": [
+    "common"
+   ],
+   "collected": "2026-12-07",
+   "archive": true
+  },
+  {
+   "id": "2026-01-arc-ai-02",
+   "bot": "ai",
+   "title": "구글, 쇼핑과 고객상담을 하나로 묶은 Gemini Enterprise for CX 공개",
+   "summary": "구글이 NRF 2026에서 쇼핑 에이전트와 고객지원 에이전트를 통합한 Gemini Enterprise for Customer Experience를 공개했습니다. 고객 동의하에 장바구니 담기와 결제까지 처리하며, 상담 에이전트 구축 도구 CX Agent Studio도 포함됐습니다. 크로거, 로우스, 울워스 그룹 등이 도입 또는 도입 계획을 밝혔습니다.",
+   "source": "CMSWire",
+   "url": "https://www.cmswire.com/customer-experience/google-unveils-gemini-enterprise-for-customer-experience",
+   "published": "2026-01-14",
+   "industries": [
+    "ecommerce"
+   ],
+   "collected": "2026-12-07",
+   "archive": true
+  },
+  {
+   "id": "2026-01-arc-ai-03",
+   "bot": "ai",
+   "title": "서비스나우·오픈AI 협력 확대, 음성 에이전트와 화면조작 자동화로 상담 해결 겨냥",
+   "summary": "서비스나우와 오픈AI가 다년간 파트너십을 확대해 GPT-5.2 등 오픈AI 모델을 서비스나우 플랫폼의 우선 지능 옵션으로 제공하기로 했습니다. 텍스트 변환 없이 음성을 직접 처리하는 실시간 음성 에이전트와, API가 없는 레거시 시스템을 화면 조작으로 다루는 자동화 기능이 핵심입니다. AI 행동을 감사하는 거버넌스 계층도 함께 제공됩니다.",
+   "source": "CX Today",
+   "url": "https://www.cxtoday.com/contact-center/servicenow-openai-partnership-ai-cx-resolution/",
+   "published": "2026-01-20",
+   "industries": [
+    "saas",
+    "common"
+   ],
+   "collected": "2026-12-07",
+   "archive": true
+  },
+  {
+   "id": "2026-01-arc-ops-01",
+   "bot": "ops",
+   "title": "영국 고객만족지수 78.2점, 3회 연속 상승…좋은 서비스에 더 낼 의향도 최고치",
+   "summary": "영국 고객서비스협회의 1월 UKCSI 점수가 78.2점으로 전년 대비 2.1점 올라 3회 연속 상승했습니다. 조사 대상 13개 업종 모두 만족도가 높아졌고, 불만 처리를 제외한 나머지 차원은 모두 2점 넘게 개선됐습니다. 우수한 서비스에 돈을 더 쓰겠다는 응답은 36%로 2014년 집계 이후 가장 높았습니다.",
+   "source": "Retail Times",
+   "url": "https://retailtimes.co.uk/uk-customer-satisfaction-recovers-as-brands-refocus-on-customer-service/",
+   "published": "2026-01-19",
+   "industries": [
+    "common"
+   ],
+   "regions": [
+    "europe"
+   ],
+   "collected": "2026-12-07",
+   "archive": true
+  },
+  {
+   "id": "2026-01-arc-ops-02",
+   "bot": "ops",
+   "title": "유럽 컨택센터 94%, 시스템 통합이 성과·비용 개선의 핵심이라고 응답",
+   "summary": "상담 솔루션 업체 퍼즐이 영국과 북유럽 등 5개국 CX 리더와 컨택센터 실무자 1,505명을 조사한 벤더 보고서를 발표했습니다. 응답자의 94%가 여러 시스템 통합이 중요하다고 답했으며, 평균 약 4개의 시스템을 쓰고 있었습니다. AI 도입 준비가 됐다는 응답은 85%였지만 완전히 준비됐다는 응답은 약 3분의 1에 그쳤습니다.",
+   "source": "Puzzel",
+   "url": "https://www.puzzel.com/press/new-survey-reveals-the-key-customer-experience-cx-trends-for-2026",
+   "published": "2026-01-08",
+   "industries": [
+    "common"
+   ],
+   "regions": [
+    "europe"
+   ],
+   "collected": "2026-12-07",
+   "archive": true
+  },
+  {
+   "id": "2026-01-arc-people-01",
+   "bot": "people",
+   "title": "상담원 75%가 직업 추천 의향…AI 교육 받지 못한 비율은 40%",
+   "summary": "WEM 업체 칼라브리오가 유럽과 북미 컨택센터 종사자 500여 명을 조사한 벤더 보고서를 냈습니다. 75%가 상담 직무를 지인에게 추천하겠다고 했지만, 40%는 AI 관련 교육을 받지 못했고 55%는 자동화가 일자리에 미칠 영향을 우려하거나 잘 모르겠다고 답했습니다. 임금 인상을 받은 비율은 52%로 전년 79%에서 줄었습니다.",
+   "source": "IT Brief UK",
+   "url": "https://itbrief.co.uk/story/contact-centres-report-rising-morale-but-ai-doubts-grow",
+   "published": "2026-01-30",
+   "industries": [
+    "common"
+   ],
+   "regions": [
+    "europe",
+    "americas"
+   ],
+   "collected": "2026-12-07",
+   "archive": true
+  },
+  {
+   "id": "2026-01-arc-people-02",
+   "bot": "people",
+   "title": "현장직 근로자 4분의 3 이상 번아웃 경험…유연근무와 재정 안정이 최우선 과제",
+   "summary": "HR 기술 업체 UKG가 10개국 현장직 근로자 8천여 명을 조사한 결과, 4분의 3 이상이 2025년에 번아웃을 겪었다고 답했습니다. 급여 다음으로 근무 일정 유연성이 이직 여부를 가르는 가장 큰 요인이었습니다. 47%는 회사에 현장직과 그 외 직원의 문화가 따로 존재한다고 답했습니다.",
+   "source": "HR Dive",
+   "url": "https://www.hrdive.com/news/front-line-workers-pay-and-flexibility-top-2026-priorities/809467/",
+   "published": "2026-01-13",
+   "industries": [
+    "common"
+   ],
+   "collected": "2026-12-07",
+   "archive": true
+  },
+  {
+   "id": "2026-01-arc-korea-01",
+   "bot": "korea",
+   "title": "AI 콜센터 도입 후 상담사 노동조건 악화, 한국노총 조사 결과 발표",
+   "summary": "한국노총 중앙연구원 토론회에서 AI 컨택센터(AICC) 도입이 상담 품질과 노동조건에 미친 영향을 다룬 조사 결과가 발표됐습니다. AICC를 이용해 본 시민 706명 중 54.2%가 불만족했고 87.5%는 사람 상담사를 선호했습니다. 상담사 168명 조사에서는 도입 이후 일평균 민원이 8.55건에서 10.08건으로 늘었고, 도입 사업장의 60.8%가 노동조건이 나빠졌다고 답했습니다.",
+   "source": "뉴시스",
+   "url": "https://www.newsis.com/view/NISX20260122_0003486565",
+   "published": "2026-01-22",
+   "industries": [
+    "common"
+   ],
+   "regions": [
+    "apac"
+   ],
+   "collected": "2026-12-07",
+   "archive": true
+  },
+  {
+   "id": "2026-01-arc-korea-02",
+   "bot": "korea",
+   "title": "고용노동부 AI 노동법 상담 누적 11.7만 건 돌파, 올해 28억 원 투입해 기능 확대",
+   "summary": "고용노동부의 AI 노동법 상담 서비스가 출시 약 1년 만에 누적 이용 11만 7천 건을 넘었습니다. 2025년 9월 당근알바 연계 이후 일평균 이용이 251건에서 466건으로 늘었고, 2026년 1월에는 하루 1천 건을 넘었으며 이용의 37.7%가 야간·주말에 이뤄졌습니다. 고용노동부는 올해 28억 원을 들여 근로계약서·임금명세서 이미지 분석 등 기능을 추가할 계획입니다.",
+   "source": "이투데이",
+   "url": "https://www.etoday.co.kr/news/view/2547796",
+   "published": "2026-01-21",
+   "industries": [
+    "public"
+   ],
+   "regions": [
+    "apac"
+   ],
+   "collected": "2026-12-07",
+   "archive": true
+  },
+  {
+   "id": "2026-01-arc-korea-03",
+   "bot": "korea",
+   "title": "유베이스, 서울대 자연어처리 연구실과 한국어 AI 상담 고도화 산학협력",
+   "summary": "컨택센터 아웃소싱 기업 유베이스 그룹이 서울대학교 언어학과 자연어처리 연구실과 산학협력을 맺었습니다. 양측은 6개월간 생략과 경어가 많은 한국어 특성을 반영해 고객의 의도와 감정을 파악하는 음성 상담 기술을 개발하고 관련 평가 지표를 구축할 계획입니다. 유베이스는 AI가 상담사의 감정노동을 1차로 완화하는 효과도 기대한다고 밝혔습니다.",
+   "source": "바이라인네트워크",
+   "url": "https://byline.network/2026/01/29-452/",
+   "published": "2026-01-29",
+   "industries": [
+    "common"
+   ],
+   "regions": [
+    "apac"
+   ],
+   "collected": "2026-12-07",
+   "archive": true
+  },
+  {
+   "id": "2026-01-arc-global-01",
+   "bot": "global",
+   "title": "필리핀 IT-BPM 산업, 2025년 매출 400억 달러 돌파하며 사상 최대",
+   "summary": "필리핀 IT·비즈니스프로세스관리협회(IBPAP)는 2025년 산업 매출이 400억 달러를 넘어 전년보다 약 20억 달러 늘었다고 밝혔습니다. 수출 매출은 5% 증가했고 디지털 인력은 연말 190만 명에 이를 것으로 예상됩니다. 협회는 약 160개 글로벌역량센터(GCC)를 보유해 인도에 이어 2위이며, 2026년에는 GCC가 전통 BPO보다 빠르게 성장할 것으로 내다봤습니다.",
+   "source": "ABS-CBN News",
+   "url": "https://www.abs-cbn.com/news/business/2026/1/28/it-bpm-sector-hits-historic-high-of-over-40b-in-revenues-in-2025-1838",
+   "published": "2026-01-28",
+   "industries": [
+    "common"
+   ],
+   "regions": [
+    "apac"
+   ],
+   "collected": "2026-12-07",
+   "archive": true
+  },
+  {
+   "id": "2026-01-arc-global-02",
+   "bot": "global",
+   "title": "필리핀 상원, BPO 노동자 보호법 추진하며 처우 문제 청문",
+   "summary": "필리핀 상원 노동위원회 위원장 라피 툴포 의원이 1월 21일 청문회에서 BPO 노동자 보호 강화를 촉구했습니다. 그는 BPO 종사자가 182만 명에 이른다고 언급했고, 노동자들은 건강보험 혜택 부족과 노조 결성 제한, 형식적인 노동부 점검을 문제로 제기했습니다. 툴포 의원은 고용 안정, 초과근무·휴가 수당, 의무 휴게, 단결권을 담은 상원법안 1493호를 지지하고 있습니다.",
+   "source": "Manila Bulletin",
+   "url": "https://mb.com.ph/2026/01/22/raffy-tulfo-stresses-need-of-stronger-protection-for-bpo-workers-rights",
+   "published": "2026-01-22",
+   "industries": [
+    "common"
+   ],
+   "regions": [
+    "apac"
+   ],
+   "collected": "2026-12-07",
+   "archive": true
+  },
+  {
+   "id": "2026-01-arc-global-03",
+   "bot": "global",
+   "title": "콘센트릭스, 15억 달러 영업권 손상으로 4분기 적자…텔레퍼포먼스 주가도 하락",
+   "summary": "미국 CX 아웃소싱 기업 콘센트릭스가 약 15억 달러 규모의 영업권 손상 처리로 2025회계연도 4분기 순손실을 냈습니다. 이 소식에 프랑스 경쟁사 텔레퍼포먼스(TP) 주가가 파리 증시에서 약 3% 떨어졌고, 모건스탠리는 TP 목표주가를 128유로에서 115유로로 낮췄습니다. TP 주가는 최근 6개월간 약 32% 하락한 상태입니다.",
+   "source": "MarketScreener",
+   "url": "https://www.marketscreener.com/news/teleperformance-stock-hit-after-concentrix-announces-losses-ce7e58dbde80f02d",
+   "published": "2026-01-13",
+   "industries": [
+    "common"
+   ],
+   "regions": [
+    "americas",
+    "europe"
+   ],
+   "collected": "2026-12-07",
+   "archive": true
+  }
+ ]
+}
