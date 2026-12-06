@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-06T23:26:29.565Z",
+ "generatedAt": "2026-12-06T23:27:03.112Z",
  "lastCollectedAt": "2026-12-07T06:43:37+09:00",
  "itemFiles": [
   "2026-12-07.json",
@@ -60,6 +60,32 @@
    },
    "months": [
     "2026-04"
+   ]
+  },
+  {
+   "id": "2026-q1-review",
+   "type": "review",
+   "date": "2026-03-31",
+   "headline": "1분기: AI 도입 압박은 커졌지만 비용과 고객 선호를 다시 따지며, 감원보다 역할 재설계 쪽으로 무게가 옮겨 가다",
+   "itemCount": 11,
+   "ideaCount": 0,
+   "industries": [
+    "common",
+    "saas",
+    "finance",
+    "public",
+    "ecommerce"
+   ],
+   "archive": true,
+   "scope": "quarter",
+   "period": {
+    "from": "2026-01-01",
+    "to": "2026-03-31"
+   },
+   "months": [
+    "2026-01",
+    "2026-02",
+    "2026-03"
    ]
   },
   {
