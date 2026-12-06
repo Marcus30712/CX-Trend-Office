@@ -37,6 +37,8 @@ a { color: inherit; }
 .bot { display: flex; flex-direction: column; align-items: center; gap: 6px; width: 64px; flex: none; text-decoration: none; }
 .ring { width: 60px; height: 60px; border-radius: 50%; padding: 3px; background: var(--idle); display: grid; place-items: center; position: relative; }
 .face { width: 100%; height: 100%; border-radius: 50%; background: var(--card); border: 2px solid var(--bg); display: grid; place-items: center; font-size: 26px; }
+.team-face { width: 100%; height: 100%; border-radius: 50%; object-fit: cover; display: block; }
+.face:has(.team-face) { overflow: hidden; }
 .bot.is-new .ring { background: var(--live); }
 .bot.is-new .ring::after { content: ''; position: absolute; right: 1px; bottom: 3px; width: 13px; height: 13px; border-radius: 50%; background: var(--live); border: 2.5px solid var(--bg); }
 .name { font-size: 12px; color: var(--muted); text-align: center; line-height: 1.25; word-break: keep-all; }
@@ -81,6 +83,8 @@ h2 { font-size: 15px; font-weight: 700; margin: 28px 0 4px; color: var(--muted);
 .drawer { display: flex; justify-content: space-between; padding: 16px 2px; border-bottom: 1px solid var(--line); text-decoration: none; font-size: 16px; }
 .drawer .n { color: var(--muted); font-size: 14px; }
 .bot-head { display: grid; grid-template-columns: 64px 1fr; column-gap: 14px; align-items: center; }
+.bot-head.has-role .face.big { grid-row: span 3; }
+.bot-head .role { margin: 2px 0 0; font-size: 14px; font-weight: 600; color: var(--ink); }
 .bot-head .face.big { grid-row: span 2; width: 64px; height: 64px; font-size: 30px; border: 3px solid var(--line); }
 
 /* 민소민 PM */

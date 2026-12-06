@@ -48,12 +48,20 @@ export function renderPmCard(state, config, index, callName = DEFAULT_CALL) {
     + `<p class="pm-note">${escapeHtml(applyName(state.text, callName))}</p>${link}</div></section>`;
 }
 
+// 조사팀 얼굴: 그림이 있으면 그림, 없거나 못 불러오면 이모지
+function botFace(bot, cls = 'face') {
+  const inner = bot.face
+    ? `<img class="team-face" src="${escapeHtml(bot.face)}" alt="" data-icon="${escapeHtml(bot.icon)}" onerror="this.replaceWith(this.dataset.icon)">`
+    : escapeHtml(bot.icon);
+  return `<span class="${cls}" aria-hidden="true">${inner}</span>`;
+}
+
 function renderBots(config, index, lastSeen) {
   const team = config.bots.filter((b) => b.id !== 'editor');
   return `<h2 class="team">${COPY.teamLabel}</h2><ul class="bots" aria-label="${COPY.teamLabel}">${team.map((b) => {
     const isNew = botHasNew(index?.bots?.[b.id], lastSeen[b.id] ?? null);
     return `<li><a href="#/bots/${b.id}" data-bot="${b.id}" class="bot${isNew ? ' is-new' : ''}">`
-      + `<span class="ring"><span class="face" aria-hidden="true">${escapeHtml(b.icon)}</span></span>`
+      + `<span class="ring">${botFace(b)}</span>`
       + `<span class="name">${escapeHtml(b.name)}</span>`
       + (isNew ? `<span class="sr-only">${COPY.newMark}</span>` : '')
       + '</a></li>';
@@ -231,9 +239,13 @@ export function renderBot(botId, items, reports, config) {
   const bot = config.bots.find((b) => b.id === botId);
   if (!bot) return `${back}<p class="empty">${DETAIL.botNotFound}</p>`;
   const avatar = botId === 'editor' ? pmImg('face', COPY.pmAlt, 'face big pm-avatar')
-    : `<span class="face big" aria-hidden="true">${escapeHtml(bot.icon)}</span>`;
-  const head = `${back}<header class="top bot-head">${avatar}`
-    + `<h1>${escapeHtml(bot.name)}</h1><p class="tagline">${escapeHtml(bot.topics)}</p></header>`;
+    : botFace(bot, 'face big');
+  // 담당자가 있으면 이름을 크게, 맡은 분야를 그 아래에
+  const title = bot.person
+    ? `<h1>${escapeHtml(bot.person)}</h1><p class="role">${escapeHtml(bot.name)} ${COPY.roleSuffix}</p>`
+    : `<h1>${escapeHtml(bot.name)}</h1>`;
+  const head = `${back}<header class="top bot-head${bot.person ? ' has-role' : ''}">${avatar}`
+    + `${title}<p class="tagline">${escapeHtml(bot.topics)}</p></header>`;
   if (botId === 'editor') {
     const rows = [...reports].sort((a, b) => b.date.localeCompare(a.date)).slice(0, 20).map((r) => renderReportRow({
       id: r.id, type: r.type, date: r.date, headline: r.headline, itemCount: r.itemIds.length, ideaCount: (r.ideas ?? []).length, period: r.period,

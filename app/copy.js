@@ -13,6 +13,7 @@ export const COPY = {
   nav: { home: '홈', reports: '보고서', drawers: '산업 서랍', ideas: '아이디어', settings: '설정' },
   botsLabel: '봇 팀',
   teamLabel: '조사팀',
+  roleSuffix: '담당',
   pmOpen: '보고서 보기 ›',
   pmAlt: '민소민 PM',
   industriesLabel: '산업 고르기',

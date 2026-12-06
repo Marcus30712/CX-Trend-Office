@@ -1,5 +1,5 @@
 // CX 트렌드 오피스 오프라인 저장 장치. 이 파일은 tools/sw_list.py 가 만든다 (직접 고치지 말 것: sw.js.template 을 고친 뒤 다시 실행).
-const CACHE = 'cxto-40b84bdd';
+const CACHE = 'cxto-0da6f702';
 const DATA_CACHE = 'cxto-data';
 const PRECACHE = [
  "./",
@@ -21,6 +21,10 @@ const PRECACHE = [
  "assets/pm/ideas.jpg",
  "assets/pm/waiting.jpg",
  "assets/pm/weekly.jpg",
+ "assets/team/ai.jpg",
+ "assets/team/korea.jpg",
+ "assets/team/ops.jpg",
+ "assets/team/people.jpg",
  "config/office.json",
  "index.html",
  "lib/cache.js",
