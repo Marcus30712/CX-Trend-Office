@@ -35,7 +35,7 @@ test('renderSettings: office status', () => {
   const html = renderSettings(base);
   assert.match(html, /12월 2일 \(수\) 오전 6:48/); // last collect
   assert.match(html, /12월 3일 \(목\) 오전 6:43/); // next collect
-  assert.match(html, /12월 4일 \(금\) 오전 8:47/); // next briefing
+  assert.match(html, /12월 3일 \(목\) 오전 8:47/); // next briefing
   assert.match(html, /12월 5일 \(토\) 오전 8:52/); // next weekly
   assert.match(html, /다음 월간 보고/);
   assert.match(html, /1월 1일 \(금\) 오전 8:56/); // next monthly

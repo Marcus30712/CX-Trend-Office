@@ -43,7 +43,7 @@ with sync_playwright() as p:
         check(rows_all > 0, 'home: 보고서 피드가 비어 있음')
     else:
         check('아직 첫 보고서가 없어요' in page.inner_text('#app'), 'home: 보고서가 없는데 빈 안내가 없음')
-    check(page.locator('.bot').count() == 4, 'home: 조사팀 봇이 4명이 아님')
+    check(page.locator('.bot').count() == 5, 'home: 조사팀 봇이 5명이 아님')
     check(page.locator('.pm-card').count() == 1, 'home: 민소민 PM 카드가 없음')
     page.wait_for_function("document.querySelector('.pm-card img') && document.querySelector('.pm-card img').complete")
     check(page.evaluate("document.querySelector('.pm-card img').naturalWidth") > 0, 'home: PM 그림을 못 불러옴')

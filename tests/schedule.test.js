@@ -13,7 +13,7 @@ const iso = (d) => d.toISOString();
 test('config schedule matches the times in the operations guide', () => {
   const sc = config.schedule;
   assert.deepEqual(sc.collect, { days: [0, 1, 2, 3, 4, 5, 6], time: '06:43' });
-  assert.deepEqual(sc.briefing, { days: [1, 3, 5], time: '08:47' });
+  assert.deepEqual(sc.briefing, { days: [1, 2, 3, 4, 5], time: '08:47' });
   assert.deepEqual(sc.weekly, { days: [6], time: '08:52' });
   assert.deepEqual(sc.monthly, { monthDays: [1], time: '08:56' });
   assert.deepEqual(sc.quarterly, { months: [1, 4, 7, 10], monthDays: [1], time: '09:38' });
@@ -24,12 +24,13 @@ test('config schedule matches the times in the operations guide', () => {
 test('nextRun from Tuesday 01:00 KST', () => {
   const now = kst('2026-12-01T01:00:00');
   assert.equal(iso(nextRun(config.schedule.collect, now)), iso(kst('2026-12-01T06:43:00')));
-  assert.equal(iso(nextRun(config.schedule.briefing, now)), iso(kst('2026-12-02T08:47:00')));
+  assert.equal(iso(nextRun(config.schedule.briefing, now)), iso(kst('2026-12-01T08:47:00')));
   assert.equal(iso(nextRun(config.schedule.weekly, now)), iso(kst('2026-12-05T08:52:00')));
 });
 
 test('nextRun at the exact run time moves to the next run', () => {
-  assert.equal(iso(nextRun(config.schedule.briefing, kst('2026-12-02T08:47:00'))), iso(kst('2026-12-04T08:47:00')));
+  assert.equal(iso(nextRun(config.schedule.briefing, kst('2026-12-02T08:47:00'))), iso(kst('2026-12-03T08:47:00')));
+  assert.equal(iso(nextRun(config.schedule.briefing, kst('2026-12-04T09:00:00'))), iso(kst('2026-12-07T08:47:00')), '금요일 다음은 월요일');
   assert.equal(iso(nextRun(config.schedule.weekly, kst('2026-12-05T23:59:00'))), iso(kst('2026-12-12T08:52:00')));
 });
 
@@ -51,7 +52,7 @@ test('officeStats from fixtures', () => {
   assert.equal(st.quarterlyCount, 0);
   assert.equal(st.lastCollectedAt, '2026-12-02T06:48:00+09:00');
   assert.equal(st.stale, false);
-  assert.equal(iso(st.next.briefing), iso(kst('2026-12-04T08:47:00')));
+  assert.equal(iso(st.next.briefing), iso(kst('2026-12-03T08:47:00')));
   const empty = officeStats(null, [], config, kst('2026-12-02T09:00:00'));
   assert.equal(empty.itemCount, 0);
   assert.equal(empty.lastCollectedAt, null);

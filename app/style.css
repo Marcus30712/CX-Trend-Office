@@ -12,6 +12,8 @@
   --card: #FFFFFF;
   --tab: rgba(255,255,255,.96);
   --tag-ink: #0E5E3C;
+  --region-bg: #E4EBFB;
+  --region-ink: #1E3E99;
   --art-chip: #FFFFFF;
   font-family: 'Pretendard Variable', Pretendard, -apple-system, 'Apple SD Gothic Neo', 'Noto Sans KR', sans-serif;
   color: var(--ink);
@@ -76,6 +78,7 @@ h2 { font-size: 15px; font-weight: 700; margin: 28px 0 4px; color: var(--muted);
 .src a { color: var(--link); text-decoration: none; }
 .tags { margin: 0; }
 .tag { display: inline-block; font-size: 12px; padding: 2px 8px; margin: 0 4px 0 0; border-radius: 999px; background: var(--live-soft); color: var(--tag-ink); }
+.tag.region { background: var(--region-bg); color: var(--region-ink); }
 .summary { margin: 0; }
 .summary dt { font-size: 13px; color: var(--muted); margin-top: 12px; }
 .summary dd { margin: 2px 0 0; font-size: 15px; line-height: 1.6; }
@@ -118,6 +121,8 @@ h2 { font-size: 15px; font-weight: 700; margin: 28px 0 4px; color: var(--muted);
   --card: #1B2028;
   --tab: rgba(18,22,28,.96);
   --tag-ink: #9BE3C1;
+  --region-bg: #1C2A4A;
+  --region-ink: #AFC4FF;
   color-scheme: dark;
 }
 /* 민소민 그림: 어두운 화면에서는 그림이 든 칸만 밝은 둥근 칸으로 */
