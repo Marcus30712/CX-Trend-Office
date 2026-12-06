@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-06T22:40:06.916Z",
+ "generatedAt": "2026-12-06T22:40:27.987Z",
  "lastCollectedAt": "2026-12-07T06:43:37+09:00",
  "itemFiles": [
   "2026-12-07.json",
@@ -9,7 +9,8 @@
   "2026-12-01.json"
  ],
  "archiveFiles": [
-  "2026-01.json"
+  "2026-01.json",
+  "2026-02.json"
  ],
  "reports": [
   {
@@ -35,6 +36,29 @@
    "industries": [
     "common",
     "telecom"
+   ]
+  },
+  {
+   "id": "2026-02-review",
+   "type": "review",
+   "date": "2026-02-28",
+   "headline": "2월: 경영진의 AI 압박과 사람 상담을 원하는 고객 사이, 일자리와 BPO 시장이 숨을 고르다",
+   "itemCount": 10,
+   "ideaCount": 0,
+   "industries": [
+    "common",
+    "finance",
+    "public",
+    "saas"
+   ],
+   "archive": true,
+   "scope": "month",
+   "period": {
+    "from": "2026-02-01",
+    "to": "2026-02-28"
+   },
+   "months": [
+    "2026-02"
    ]
   },
   {

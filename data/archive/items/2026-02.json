@@ -1,0 +1,257 @@
+{
+ "collectedAt": "2026-12-07T07:40:27+09:00",
+ "items": [
+  {
+   "id": "2026-02-arc-ai-01",
+   "bot": "ai",
+   "title": "가트너, 고객서비스 리더 91%가 경영진으로부터 AI 도입 압박을 받는다고 밝혀",
+   "summary": "가트너가 2025년 10월 고객서비스·지원 리더 321명을 조사한 결과 91%가 경영진으로부터 AI 도입 압박을 받고 있다고 답했습니다. 올해 최우선 과제로는 고객만족, 운영 효율, 셀프서비스 성공이 꼽혔습니다. 응답 조직의 84%는 상담사 역할에 새 역량을 추가하고 채용 프로필을 바꿀 계획이며, 58%는 상담사를 지식관리 전문가로 육성할 계획이라고 답했습니다.",
+   "source": "Gartner Newsroom",
+   "url": "https://www.gartner.com/en/newsroom/press-releases/2026-02-18-gartner-survey-finds-ninety-one-percent-of-customer-service-leaders-under-pressure-to-implement-ai-in-2026",
+   "published": "2026-02-18",
+   "industries": [
+    "common"
+   ],
+   "collected": "2026-12-07",
+   "archive": true
+  },
+  {
+   "id": "2026-02-arc-ai-02",
+   "bot": "ai",
+   "title": "소비자 84.7%가 AI 상담보다 사람 상담 선호, 다만 AI 텍스트 상담 긍정 경험은 늘어",
+   "summary": "메트리지(Metrigy)가 소비자 503명을 조사한 결과 84.7%가 AI 에이전트보다 사람 상담원과의 대화를 선호했고, 문제 해결이 보장되더라도 80.1%가 사람을 택했습니다. AI 텍스트 상담에 대한 긍정적 경험은 2024년 말 35.9%에서 2025년 말 48.9%로 높아졌습니다. AI가 가장 유용한 업무로는 적절한 담당자 연결, 배송·주문 확인, 예약 변경이 꼽혔습니다.",
+   "source": "No Jitter",
+   "url": "https://www.nojitter.com/customer-experience/consumers-overwhelmingly-prefer-human-agents-in-the-era-of-ai",
+   "published": "2026-02-05",
+   "industries": [
+    "common"
+   ],
+   "collected": "2026-12-07",
+   "archive": true
+  },
+  {
+   "id": "2026-02-arc-ai-03",
+   "bot": "ai",
+   "title": "오픈AI, 오픈클로 개발자 영입…고객 대신 기업에 연락하는 개인 AI 에이전트 시대 성큼",
+   "summary": "오픈AI가 메신저와 일상 앱을 연결해 항공권 예약, 구독 해지 등을 대신 처리하는 오픈소스 AI 에이전트 오픈클로(OpenClaw)의 개발자를 영입했습니다. 기사는 소비자를 대신하는 AI가 기업 고객센터에 연락하는 상황이 가까워지고 있으며, 이에 따라 문의량이 3~5배 늘 수 있다는 분석을 소개했습니다. AI발 요청의 본인 인증과 사기 책임 문제는 아직 풀리지 않은 과제로 지적됐습니다.",
+   "source": "CX Today",
+   "url": "https://cxtoday.com/openai-openclaw-personal-ai-agents-customer-service",
+   "published": "2026-02-18",
+   "industries": [
+    "common"
+   ],
+   "collected": "2026-12-07",
+   "archive": true
+  },
+  {
+   "id": "2026-02-arc-ops-01",
+   "bot": "ops",
+   "title": "ISG, 2025년 BPO 계약 규모 14% 감소해 2020년 이후 최저…올해 반등 전망",
+   "summary": "ISG에 따르면 2025년 BPO 연간계약가치(ACV)는 14% 줄어든 73억 달러로 2020년 이후 가장 낮았으며 세 지역 모두 감소했습니다. 금융서비스 분야는 25% 줄어 2017년 이후 최저였지만 헬스케어는 7%, 에너지는 18% 늘었습니다. 4분기 ACV가 22억 달러로 회복세를 보여 ISG는 2026년 산업 특화 BPO를 중심으로 반등을 예상했습니다.",
+   "source": "ISG",
+   "url": "https://isg-one.com/articles/index-insider--will-ai-help-bpo-bounce-back-in-2026",
+   "published": "2026-02-20",
+   "industries": [
+    "common",
+    "finance"
+   ],
+   "collected": "2026-12-07",
+   "archive": true
+  },
+  {
+   "id": "2026-02-arc-ops-02",
+   "bot": "ops",
+   "title": "WFM 실태 조사, 스케줄링 최대 고민은 결근·지각…AI 활용은 아직 소수",
+   "summary": "피플웨어와 콜센터헬퍼가 함께 만든 2026년 WFM 실태 보고서에 따르면 응답자의 40%가 결근과 지각을 최대 스케줄링 문제로 꼽아 2024년 47%보다 줄었습니다. WFM 시스템 사용률은 66%로 역대 최고였지만 60% 이상이 여전히 스프레드시트로 예측과 스케줄을 짜고 있었고, 약 60%는 WFM에 AI를 쓰지 않고 있었습니다. 벤더 보고서입니다.",
+   "source": "Call Centre Helper",
+   "url": "https://www.callcentrehelper.com/lessons-learned-wfm-in-latest-survey-271961.htm",
+   "published": "2026-02-26",
+   "industries": [
+    "common"
+   ],
+   "collected": "2026-12-07",
+   "archive": true
+  },
+  {
+   "id": "2026-02-arc-ops-03",
+   "bot": "ops",
+   "title": "미국 고객만족지수(ACSI) 76.9점으로 제자리…2017년 이후 의미 있는 개선 없어",
+   "summary": "미국 고객만족지수(ACSI)는 약 20만 명의 고객 응답을 바탕으로 2025년 4분기 전국 점수를 100점 만점에 76.9점으로 발표했습니다. 6개월 전과 소수점 첫째 자리까지 같았고 1년 전보다는 0.5% 낮아졌습니다. ACSI는 2017년 이후 전국 고객만족도에 실질적인 상승이 없었다고 밝혔습니다.",
+   "source": "American Customer Satisfaction Index",
+   "url": "https://theacsi.org/news-and-resources/press-releases/2026/02/10/press-release-national-acsi-q4-2025/",
+   "published": "2026-02-10",
+   "industries": [
+    "common"
+   ],
+   "regions": [
+    "americas"
+   ],
+   "collected": "2026-12-07",
+   "archive": true
+  },
+  {
+   "id": "2026-02-arc-people-01",
+   "bot": "people",
+   "title": "가트너, AI 이유로 상담 인력 줄인 기업 절반이 2027년까지 재고용할 것으로 전망",
+   "summary": "가트너는 AI를 이유로 인력을 줄인 기업의 50%가 2027년까지 직함만 바꿔 비슷한 업무에 다시 사람을 채용할 것으로 내다봤습니다. 고객서비스 리더 321명 조사에서 AI 때문에 상담 인력을 줄였다는 응답은 20%에 그쳤고, 대부분은 더 많은 고객을 지원하면서도 인원을 유지하고 있었습니다. 가트너는 최근 감원이 자동화보다 경기 여건의 영향을 더 받았다고 분석했습니다.",
+   "source": "Gartner Newsroom",
+   "url": "https://www.gartner.com/en/newsroom/press-releases/2026-02-03-gartner-predicts-half-of-companies-that-cut-customer-service-staff-due-to-ai-will-rehire-by-2027",
+   "published": "2026-02-02",
+   "industries": [
+    "common"
+   ],
+   "collected": "2026-12-07",
+   "archive": true
+  },
+  {
+   "id": "2026-02-arc-people-02",
+   "bot": "people",
+   "title": "필리핀 상원, AI 확산에 따른 190만 IT-BPM 일자리 위기 점검 착수",
+   "summary": "필리핀 상원 과학기술위원회는 2월 18일 청문회에서 AI와 사이버보안 위협이 필리핀의 IT-BPM 허브 지위를 흔들 수 있다고 우려했고, 산업의 AI 대응 준비도를 점검하는 결의안이 제출됐습니다. 이 산업은 약 190만 명을 고용하고 있습니다. 한 현지 업체는 자동화로 고객을 잃으며 직원이 300명 이상에서 100명 미만으로 줄었고, 감원은 주로 신입급 직무에 집중됐습니다.",
+   "source": "SunStar Cebu",
+   "url": "https://www.sunstar.com.ph/cebu/ai-puts-19m-it-bpm-jobs-at-risk",
+   "published": "2026-02-19",
+   "industries": [
+    "common"
+   ],
+   "regions": [
+    "apac"
+   ],
+   "collected": "2026-12-07",
+   "archive": true
+  },
+  {
+   "id": "2026-02-arc-people-03",
+   "bot": "people",
+   "title": "워크데이, 고객운영 조직 중심으로 약 400명 감원…지원 인력 축소 흐름 이어져",
+   "summary": "워크데이가 규제 당국 제출 서류를 통해 전체 인력의 약 2%인 400명가량을 감원한다고 밝혔으며, 감원은 주로 글로벌 고객운영팀의 비매출 직무에 집중됐습니다. 기사는 세일즈포스와 아틀라시안의 지원 인력 감축 사례를 함께 짚었습니다. 반면 서비스나우는 AI로 고객 문의 수요가 크게 줄었는데도 감원 없이 지원 모델을 바꾸고 있다고 전했습니다.",
+   "source": "CX Foundation",
+   "url": "https://cxfoundation.com/news/workday-customer-service-layoffs",
+   "published": "2026-02-05",
+   "industries": [
+    "saas"
+   ],
+   "collected": "2026-12-07",
+   "archive": true
+  },
+  {
+   "id": "2026-02-arc-korea-01",
+   "bot": "korea",
+   "title": "케이뱅크, 고객센터 전용 AI 비서 구축으로 상담 시간 1분 이상 단축",
+   "summary": "케이뱅크가 상담사와 고객의 대화를 실시간으로 분석해 질문을 파악하고, 사내 지식관리시스템(KMS)을 검색해 답변을 추천하는 고객센터 전용 AI 비서를 구축했습니다. 시스템은 지난해 2월 도입한 금융 특화 프라이빗 LLM을 기반으로 하며, 상품·이벤트 정보 변경도 실시간으로 반영됩니다. 도입 후 고객 문의 1건당 평균 처리 시간이 1분 이상 줄었다고 밝혔습니다.",
+   "source": "아시아경제",
+   "url": "https://view.asiae.co.kr/article/2026021109254952021",
+   "published": "2026-02-11",
+   "industries": [
+    "finance"
+   ],
+   "regions": [
+    "apac"
+   ],
+   "collected": "2026-12-07",
+   "archive": true
+  },
+  {
+   "id": "2026-02-arc-korea-02",
+   "bot": "korea",
+   "title": "건강보험공단 고객센터 지부장, 정규직 전환 중재안 마련 뒤 17일 만에 단식 중단",
+   "summary": "국민건강보험공단 고객센터 상담사들의 수습 없는 정규직 전환을 요구하며 단식하던 공공운수노조 지부장이 17일 만에 단식을 중단했습니다. 국회의원 중재로 전환 대상자의 수습 3개월 중 고용 보장, 연차 15일, 외국인 상담사 전환 보장 등이 논의됐습니다. 다만 소속기관 설립 시기와 전환 시점은 결론이 나지 않아 3월 4일 추가 중재가 예정됐습니다.",
+   "source": "매일노동뉴스",
+   "url": "https://www.labortoday.co.kr/news/articleView.html?idxno=232941",
+   "published": "2026-02-27",
+   "industries": [
+    "public"
+   ],
+   "regions": [
+    "apac"
+   ],
+   "collected": "2026-12-07",
+   "archive": true
+  },
+  {
+   "id": "2026-02-arc-korea-03",
+   "bot": "korea",
+   "title": "오픈AI 음성 모델 공개에 콜센터 운영의 기술 중심 전환 전망",
+   "summary": "아웃소싱타임스는 오픈AI가 2월 23일 공개한 음성 모델 gpt-realtime-1.5가 콜센터 운영을 인력 중심에서 기술 중심으로 바꿀 수 있다고 분석했습니다. 음성을 텍스트로 바꾸는 다단계 방식 대신 음성을 직접 처리하는 구조이며, 알파 테스트에 참여한 젠스파크는 문제 발생률이 4.2%에서 2.1%로 낮아졌다고 밝혔습니다. 기사는 단순 문의 자동화와 아웃소싱 운영 재설계 압박이 커질 것으로 내다봤습니다.",
+   "source": "아웃소싱타임스",
+   "url": "https://www.outsourcing.co.kr/news/articleView.html?idxno=202059",
+   "published": "2026-02-26",
+   "industries": [
+    "common"
+   ],
+   "regions": [
+    "apac"
+   ],
+   "collected": "2026-12-07",
+   "archive": true
+  },
+  {
+   "id": "2026-02-arc-global-01",
+   "bot": "global",
+   "title": "텔레퍼포먼스, 2025년 매출 102억 유로…맥킨지 출신 새 CEO 선임",
+   "summary": "세계 최대 CX 아웃소싱 기업 텔레퍼포먼스(TP)는 2025년 매출 102억 900만 유로로 같은 기준 1.3% 성장했다고 발표했습니다. 2026년 매출 성장률 전망은 0~2%로 제시했으며, 맥킨지 시니어 파트너 출신 호르헤 아마르가 3월 16일 CEO에 취임합니다. 2028년까지 연 4~6% 성장을 목표로 하는 중기 계획과 함께 2026년 7천만~9천만 유로 규모의 구조조정 비용도 예고했습니다.",
+   "source": "ABC Bourse",
+   "url": "https://www.abcbourse.com/marches/teleperformance-depasse-10-milliards-d-euros-en-2025-et-confie-les-renes-a-jorge_690365",
+   "published": "2026-02-26",
+   "industries": [
+    "common"
+   ],
+   "regions": [
+    "europe"
+   ],
+   "collected": "2026-12-07",
+   "archive": true
+  },
+  {
+   "id": "2026-02-arc-global-02",
+   "bot": "global",
+   "title": "태스크어스, 4분기 매출 14% 성장하며 시장 예상 웃돌아",
+   "summary": "미국계 BPO 기업 태스크어스(TaskUs)의 2025년 4분기 매출이 3억 1,300만 달러로 전년보다 14.1% 늘어 시장 예상치를 약 3% 웃돌았습니다. 2025년 연간 매출은 11억 8,400만 달러였으며, 2026년 1분기 매출 가이던스는 약 2억 9,700만 달러로 제시됐습니다. 이 회사는 고객 경험 관리, 콘텐츠 모더레이션과 함께 AI 데이터 서비스를 제공합니다.",
+   "source": "StockStory (Finviz)",
+   "url": "https://finviz.com/news/322532/taskus-nasdaq-task-beats-q4-cy2025-sales-expectations-stock-soars",
+   "published": "2026-02-25",
+   "industries": [
+    "common"
+   ],
+   "regions": [
+    "americas"
+   ],
+   "collected": "2026-12-07",
+   "archive": true
+  },
+  {
+   "id": "2026-02-arc-global-03",
+   "bot": "global",
+   "title": "케냐 4대 BPO 기업, 일자리 10만 개 목표로 아웃소싱 연합 결성",
+   "summary": "CCI 케냐, 클라우드팩토리, 텔레퍼포먼스 케냐, 사마 등 케냐 4대 BPO·디지털 서비스 기업이 케냐 아웃소싱 연합(OAK)을 결성했습니다. 연합은 장기적으로 일자리 10만 개 추가 창출을 목표로 하며, 300명 이상 고용하는 BPO 기업에 경제특구 세제 혜택 확대 등을 요구하고 있습니다. 현재 케냐 BPO·IT 서비스 산업의 직접 고용 인원은 6만 명 이상입니다.",
+   "source": "The Star (Kenya)",
+   "url": "https://www.the-star.co.ke/business/2026-02-06-outsourcing-giants-form-alliance-to-push-for-100000-new-jobs-in-kenya",
+   "published": "2026-02-06",
+   "industries": [
+    "common"
+   ],
+   "regions": [
+    "mea"
+   ],
+   "collected": "2026-12-07",
+   "archive": true
+  },
+  {
+   "id": "2026-02-arc-global-04",
+   "bot": "global",
+   "title": "인도 IT·BPM 산업, 2026 회계연도 매출 3,150억 달러 전망",
+   "summary": "인도 IT 산업협회 나스콤은 2026 회계연도 인도 기술 산업 매출이 3,150억 달러로 6.1% 성장할 것으로 전망했습니다. 수출은 2,460억 달러, 순증 고용은 13만 5천 명으로 추산됐으며, AI 관련 매출은 100억~120억 달러로 처음 공개됐습니다. 이 수치는 BPM을 포함한 기술 산업 전체를 대상으로 합니다.",
+   "source": "Business Standard",
+   "url": "https://www.business-standard.com/industry/news/it-services-to-cross-300-bn-milestone-in-revenue-for-fy26-126022400801_1.html",
+   "published": "2026-02-24",
+   "industries": [
+    "common"
+   ],
+   "regions": [
+    "apac"
+   ],
+   "collected": "2026-12-07",
+   "archive": true
+  }
+ ]
+}
