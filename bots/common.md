@@ -45,6 +45,7 @@
 브리핑은 `trends: []`, `industrySummary: {}`.
 
 월간·분기 보고(`TODAY-monthly.json`, `TODAY-quarterly.json`)는 모양이 다르다. `bots/monthly.md`, `bots/quarterly.md`를 따른다.
+지난 기록(올해 지나간 달의 소식과 돌아보기)은 `data/archive/items/`와 `type: "review"` 보고서로 따로 둔다. `bots/archive.md`를 따른다.
 
 ## 글쓰기 규칙 (어기면 실패로 본다)
 - 모든 글은 한국어. 원문은 영어여도 된다.

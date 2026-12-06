@@ -1,5 +1,5 @@
 // CX 트렌드 오피스 오프라인 저장 장치. 이 파일은 tools/sw_list.py 가 만든다 (직접 고치지 말 것: sw.js.template 을 고친 뒤 다시 실행).
-const CACHE = 'cxto-b3fed5d5';
+const CACHE = 'cxto-f971e2e2';
 const DATA_CACHE = 'cxto-data';
 const PRECACHE = [
  "./",
@@ -57,12 +57,13 @@ function dataKeepList(index) {
   for (const d of itemDates) if (recent.has(d)) keep.push(`data/items/${d}.json`);
   const keepItems = new Set(itemDates.filter((d) => recent.has(d)));
   for (const r of index.reports ?? []) {
-    // 월간·분기 보고와 그 근거 소식 파일은 날짜와 상관없이 항상 남긴다
-    const periodic = r.type === 'monthly' || r.type === 'quarterly';
+    // 월간·분기 보고(와 그 근거 소식 파일), 지난 기록(돌아보기)은 날짜와 상관없이 항상 남긴다
+    const periodic = r.type === 'monthly' || r.type === 'quarterly' || r.type === 'review';
     if (periodic || recent.has(r.date)) keep.push(`data/reports/${r.id}.json`);
     if (periodic) for (const d of r.itemDates ?? []) if (itemDates.includes(d)) keepItems.add(d);
   }
-  return [keep[0], ...[...keepItems].map((d) => `data/items/${d}.json`), ...keep.slice(1).filter((p) => !p.startsWith('data/items/'))];
+  const archive = (index.archiveFiles ?? []).map((f) => `data/archive/items/${f}`);
+  return [keep[0], ...[...keepItems].map((d) => `data/items/${d}.json`), ...keep.slice(1).filter((p) => !p.startsWith('data/items/')), ...archive];
 }
 
 // 저장본에서 지울 것인지: 사이트의 data/ 아래 파일이면서 남길 목록에 없을 때만 (화면 파일·확인용 데이터는 건드리지 않음)

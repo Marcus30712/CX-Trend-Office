@@ -15,11 +15,15 @@ function readJsonDir(dir) {
     .map((name) => ({ name, data: JSON.parse(readFileSync(join(dir, name), 'utf8')) }));
 }
 
-// Returns { itemFiles: [{name, collectedAt, items}], items, reports }
+// Returns { itemFiles: [{name, collectedAt, items}], items, reports, archiveFiles, archiveItems }
+// 지난 기록(data/archive/items/YYYY-MM.json)은 매일 소식(items)과 섞지 않고 따로 돌려준다.
 export function loadData(dataDir) {
   const itemFiles = readJsonDir(join(dataDir, 'items')).map(({ name, data }) => ({
     name, collectedAt: data.collectedAt ?? null, items: data.items ?? [],
   }));
   const reports = readJsonDir(join(dataDir, 'reports')).map(({ data }) => data);
-  return { itemFiles, items: itemFiles.flatMap((f) => f.items), reports };
+  const archiveFiles = readJsonDir(join(dataDir, 'archive', 'items')).map(({ name, data }) => ({
+    name, collectedAt: data.collectedAt ?? null, items: data.items ?? [],
+  }));
+  return { itemFiles, items: itemFiles.flatMap((f) => f.items), reports, archiveFiles, archiveItems: archiveFiles.flatMap((f) => f.items) };
 }

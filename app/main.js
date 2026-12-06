@@ -8,6 +8,7 @@ import { store } from './store.js';
 import { normalizeName } from '../lib/prefs.js';
 import { resolveTheme } from '../lib/theme.js';
 import { precacheKey, dataKeepList } from '../lib/cache.js';
+import { latestCurrent } from '../lib/pm.js';
 import { reportMarkdown } from './markdown.js';
 import { DETAIL } from './copy.js';
 import { dataBase } from './params.js';
@@ -67,6 +68,12 @@ async function items() {
   return state.items;
 }
 
+// 지난 기록(돌아보기)이 쓰는 달의 지난 소식. 파일이 없거나 못 받으면 빈 목록.
+async function archiveItems(months) {
+  const files = await Promise.all((months ?? []).map((m) => getJson(`${DATA}/archive/items/${encodeURIComponent(m)}.json`)));
+  return files.flatMap((f) => f?.items ?? []);
+}
+
 async function report(id) {
   if (!state.reports.has(id)) state.reports.set(id, await getJson(`${DATA}/reports/${encodeURIComponent(id)}.json`));
   return state.reports.get(id);
@@ -88,7 +95,8 @@ async function route() {
   if (section === 'reports' && key) {
     tab = 'reports';
     const rep = await report(key) ?? undefined;
-    const map = byId(await items());
+    const entry = state.index?.reports?.find((r) => r.id === key);
+    const map = byId(rep?.type === 'review' ? await archiveItems(entry?.months) : await items());
     html = renderReport(rep, map, state.config, callName());
     // 문서용 복사 버튼이 쓸 글을 미리 만들어 둔다 (클립보드 쓰기는 클릭 순간에 바로 해야 해서)
     state.copyText = rep ? reportMarkdown(rep, map, state.config) : '';
@@ -115,7 +123,7 @@ async function route() {
     tab = 'ideas';
     html = renderIdeas(allIdeas(await allReports()));
   } else {
-    const latestId = state.index?.reports?.[0]?.id;
+    const latestId = latestCurrent(state.index)?.id;
     const latestReport = latestId ? (await report(latestId)) ?? null : null;
     html = renderHome({
       config: state.config, index: state.index, lastSeen: readSeen(), industry: state.industry, now: new Date(),

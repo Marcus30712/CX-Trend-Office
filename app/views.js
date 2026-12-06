@@ -4,7 +4,7 @@ import { seoulDate } from '../lib/dates.js';
 import { COPY, DETAIL, SETTINGS, TOUR, TOUR_UI, koDate, weekdayOf } from './copy.js';
 import { officeStats, formatSeoul } from '../lib/schedule.js';
 import { pmArt } from './pm-art.js';
-import { pmState } from '../lib/pm.js';
+import { pmState, latestCurrent } from '../lib/pm.js';
 import { periodFor, periodLabel } from '../lib/periods.js';
 import { applyName, DEFAULT_CALL } from '../lib/prefs.js';
 
@@ -18,6 +18,7 @@ export function escapeHtml(s) {
 }
 
 export function reportKind(r) {
+  if (r.type === 'review') return COPY.review(r.scope, r.period?.from ?? r.date);
   if (r.type === 'monthly' || r.type === 'quarterly') {
     return COPY.periodic(r.type, periodLabel(r.type, r.period ?? periodFor(r.type, r.date)));
   }
@@ -39,7 +40,7 @@ export function pmImg(pose, alt, cls = 'pm-art') {
 
 export function renderPmCard(state, config, index, callName = DEFAULT_CALL) {
   const pm = config.bots.find((b) => b.id === 'editor');
-  const latest = index?.reports?.[0];
+  const latest = latestCurrent(index);
   const kind = latest && state.pose !== 'alert' && state.reportId === latest.id ? ` · ${reportKind(latest)}` : '';
   const link = state.reportId
     ? `<a class="pm-link" href="#/reports/${encodeURIComponent(state.reportId)}">${COPY.pmOpen}</a>` : '';
@@ -77,9 +78,9 @@ function renderChips(config, industry) {
 
 export function renderReportRow(r) {
   return `<li><a class="row" href="#/reports/${encodeURIComponent(r.id)}">`
-    + `<span class="meta">${reportKind(r)} · ${koDate(r.date)}</span>`
+    + `<span class="meta">${reportKind(r)} · ${koDate(r.date)}${r.archive ? ` <span class="badge-archive">${COPY.archiveBadge}</span>` : ''}</span>`
     + `<strong class="headline">${escapeHtml(r.headline)}</strong>`
-    + `<span class="counts">${r.type === 'monthly' || r.type === 'quarterly' ? COPY.periodicCounts(Number(r.itemCount) || 0) : COPY.counts(Number(r.itemCount) || 0, Number(r.ideaCount) || 0)}</span>`
+    + `<span class="counts">${r.type === 'review' ? COPY.reviewCounts(Number(r.itemCount) || 0) : r.type === 'monthly' || r.type === 'quarterly' ? COPY.periodicCounts(Number(r.itemCount) || 0) : COPY.counts(Number(r.itemCount) || 0, Number(r.ideaCount) || 0)}</span>`
     + '</a></li>';
 }
 
@@ -183,6 +184,30 @@ function renderPeriodicBody(report, itemsById, config) {
   return body;
 }
 
+function renderReviewBody(report, itemsById, config) {
+  let body = `<p class="muted archive-note">${DETAIL.archiveNote}</p>`;
+  const themes = report.themes ?? [];
+  if (themes.length) {
+    body += `<h2>${DETAIL.reviewThemes(report.scope)}</h2><ul class="trends">${themes.map((t) =>
+      `<li><h3>${escapeHtml(t.title)}</h3><p>${escapeHtml(t.body)}</p>${evidence(t.itemIds ?? [], itemsById)}</li>`).join('')}</ul>`;
+  }
+  const items = (report.itemIds ?? []).map((id) => itemsById.get(id)).filter(Boolean);
+  if (items.length) body += `<h2>${DETAIL.reviewItems}</h2><ul class="list">${items.map((it) => renderItem(it, config)).join('')}</ul>`;
+  const regionName = (id) => config.regions?.find((r) => r.id === id)?.name ?? id;
+  for (const [title, entries, name] of [
+    [DETAIL.industrySummary, Object.entries(report.industrySummary ?? {}), (id) => industryName(config, id)],
+    [DETAIL.regionSummary, Object.entries(report.regionSummary ?? {}), regionName],
+  ]) {
+    if (entries.length) body += `<h2>${title}</h2><dl class="summary">${entries.map(([id, text]) => `<dt>${escapeHtml(name(id))}</dt><dd>${escapeHtml(text)}</dd>`).join('')}</dl>`;
+  }
+  const sources = report.sourceReports ?? [];
+  if (sources.length) {
+    body += `<h2>${DETAIL.reviewSources}</h2><ul class="links">${sources.map((id) =>
+      `<li><a href="#/reports/${encodeURIComponent(id)}">${escapeHtml(COPY.review('month', `${id.slice(0, 7)}-01`))}</a></li>`).join('')}</ul>`;
+  }
+  return body;
+}
+
 function renderDailyBody(report, itemsById, config) {
   const items = report.itemIds.map((id) => itemsById.get(id)).filter(Boolean);
   let body = '';
@@ -206,12 +231,14 @@ function renderDailyBody(report, itemsById, config) {
 export function renderReport(report, itemsById, config, callName = DEFAULT_CALL) {
   if (!report) return `${back}<p class="empty">${DETAIL.notFound}</p>`;
   const periodic = report.type === 'monthly' || report.type === 'quarterly';
-  const body = periodic ? renderPeriodicBody(report, itemsById, config) : renderDailyBody(report, itemsById, config);
+  const body = report.type === 'review' ? renderReviewBody(report, itemsById, config)
+    : periodic ? renderPeriodicBody(report, itemsById, config) : renderDailyBody(report, itemsById, config);
   const note = report.pmNote
     ? `<section class="pm-note-box">${pmImg('face', COPY.pmAlt, 'pm-face')}<div><p class="pm-who">${escapeHtml(config.bots.find((b) => b.id === 'editor')?.name ?? '')}</p><p class="pm-note">${escapeHtml(applyName(report.pmNote, callName))}</p></div></section>`
     : '';
   const copy = `<div class="copy-row"><button type="button" class="btn" id="copy-md">${DETAIL.copyButton}</button></div><div id="copy-out"></div>`;
-  return `${back}<header class="top"><p class="meta">${reportKind(report)} · ${koDate(report.date)}</p>`
+  const badge = report.archive ? ` <span class="badge-archive">${COPY.archiveBadge}</span>` : '';
+  return `${back}<header class="top"><p class="meta">${reportKind(report)} · ${koDate(report.date)}${badge}</p>`
     + `<h1>${escapeHtml(report.headline)}</h1></header>${copy}${note}${body}`;
 }
 
@@ -251,6 +278,7 @@ export function renderBot(botId, items, reports, config) {
   if (botId === 'editor') {
     const rows = [...reports].sort((a, b) => b.date.localeCompare(a.date)).slice(0, 20).map((r) => renderReportRow({
       id: r.id, type: r.type, date: r.date, headline: r.headline, itemCount: r.itemIds.length, ideaCount: (r.ideas ?? []).length, period: r.period,
+      scope: r.scope, archive: r.archive,
     }));
     return `${head}<h2>${DETAIL.botReports}</h2>`
       + (rows.length ? `<ul class="feed">${rows.join('')}</ul>` : `<p class="empty">${COPY.empty}</p>`);

@@ -22,7 +22,7 @@ export function copyFixtures() {
 test('validate: fixture data passes', () => {
   const r = runValidate(fixtures);
   assert.equal(r.status, 0, r.stdout + r.stderr);
-  assert.match(r.stdout, /검사 통과: 소식 7건, 보고서 3건/);
+  assert.match(r.stdout, /검사 통과: 소식 7건, 지난 소식 0건, 보고서 3건/);
 });
 
 test('validate: briefing with too few items for its window fails', () => {
