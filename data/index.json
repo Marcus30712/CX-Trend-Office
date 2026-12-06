@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-06T23:25:53.120Z",
+ "generatedAt": "2026-12-06T23:26:29.565Z",
  "lastCollectedAt": "2026-12-07T06:43:37+09:00",
  "itemFiles": [
   "2026-12-07.json",
@@ -11,7 +11,8 @@
  "archiveFiles": [
   "2026-01.json",
   "2026-02.json",
-  "2026-03.json"
+  "2026-03.json",
+  "2026-04.json"
  ],
  "reports": [
   {
@@ -37,6 +38,28 @@
    "industries": [
     "common",
     "telecom"
+   ]
+  },
+  {
+   "id": "2026-04-review",
+   "type": "review",
+   "date": "2026-04-30",
+   "headline": "4월: AI가 들어온 콜센터에서 남은 상담사의 짐은 커지고, 노란봉투법 첫 판단과 BPO 재편이 이어지다",
+   "itemCount": 10,
+   "ideaCount": 0,
+   "industries": [
+    "common",
+    "public",
+    "finance"
+   ],
+   "archive": true,
+   "scope": "month",
+   "period": {
+    "from": "2026-04-01",
+    "to": "2026-04-30"
+   },
+   "months": [
+    "2026-04"
    ]
   },
   {

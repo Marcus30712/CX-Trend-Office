@@ -1,0 +1,245 @@
+{
+ "collectedAt": "2026-12-07T08:30:00+09:00",
+ "items": [
+  {
+   "id": "2026-04-arc-ai-01",
+   "bot": "ai",
+   "title": "마이크로소프트, 다이내믹스 365에 실시간 음성 에이전트 정식 출시",
+   "summary": "마이크로소프트가 코파일럿 스튜디오의 실시간 음성 에이전트를 정식 출시해 기존 ARS를 생성형 AI로 확장하고 셀프서비스에서 상담사로 넘어갈 때 대화 맥락을 이어 가도록 했습니다. 다이내믹스 365 컨택센터의 상담 보조 에이전트와 품질관리(QA) 에이전트도 정식 출시됐고, 서비스 운영 에이전트는 공개 미리보기로 나왔습니다. 기사는 메트리지 자료를 들어 고객 응대의 82%가 처음부터 또는 이관 과정에서 음성을 쓴다고 전했습니다.",
+   "source": "CMSWire",
+   "url": "https://www.cmswire.com/customer-experience/microsoft-adds-voice-agents-across-dynamics-365/",
+   "published": "2026-04-27",
+   "industries": [
+    "common"
+   ],
+   "collected": "2026-12-07",
+   "archive": true
+  },
+  {
+   "id": "2026-04-arc-ai-02",
+   "bot": "ai",
+   "title": "스프링클러 봄 업데이트, AI 상담 에이전트의 판단 근거를 보여 주고 검증하는 기능 추가",
+   "summary": "스프링클러가 컨택센터, 고객의 소리(VoC), 마케팅, 플랫폼 거버넌스 전반에 걸친 봄 업데이트(26.4)를 내놓으며 AI 에이전트의 응답 근거를 설명하고 성능을 검증하는 기능을 앞세웠습니다. 상담사용 코파일럿은 먼저 제안하는 방식으로 바뀌었습니다. 이 회사의 생성형 AI 서비스 연간 반복 매출은 1년 새 50% 늘었고, 2026 회계연도 매출은 8% 증가한 8억 5,720만 달러였습니다.",
+   "source": "CMSWire",
+   "url": "https://www.cmswire.com/customer-experience/sprinklr-ships-spring-26-update-with-ai-agents-copilots-and-governance-tools-across-cx-suite/",
+   "published": "2026-04-07",
+   "industries": [
+    "common"
+   ],
+   "collected": "2026-12-07",
+   "archive": true
+  },
+  {
+   "id": "2026-04-arc-ai-03",
+   "bot": "ai",
+   "title": "ASAPP, 컨택센터 AI 도입 전 과정을 맡는 에이전트 5종 추가…모의 상담 검증 포함",
+   "summary": "ASAPP가 고객경험 플랫폼에 발굴, 개발, 시뮬레이션, 인사이트, 최적화 등 다섯 가지 AI 에이전트를 더했습니다. 업무 발굴부터 모의 상담 테스트, 운영 후 개선까지 AI 상담 도입의 전체 주기를 자동화하려는 구성입니다. 회사는 배포 속도와 첫 통화 해결률 개선을 내세웠지만 구체적인 수치는 공개하지 않았습니다.",
+   "source": "CMSWire",
+   "url": "https://www.cmswire.com/contact-center/asapp-adds-5-ai-agents-to-cxp-platform/",
+   "published": "2026-04-27",
+   "industries": [
+    "common"
+   ],
+   "collected": "2026-12-07",
+   "archive": true
+  },
+  {
+   "id": "2026-04-arc-ops-01",
+   "bot": "ops",
+   "title": "가트너, 고객서비스 리더 85%는 AI 시대에 상담사 역할을 오히려 넓히는 중",
+   "summary": "가트너가 고객서비스 리더 321명을 조사한 결과 85%가 AI로 문의량이 줄어드는 가운데 상담사의 업무 범위를 넓히고 있다고 답했습니다. AI를 이유로 한 현장 인력 감원을 이미 했거나 2027년 1분기까지 계획한 곳은 31%였고, 63%는 자연 감소로 인력을 서서히 줄이며 남는 역량을 더 가치 있는 일에 돌리고 있었습니다. 75%는 상담사를 조직 안의 새 역할로 옮기고 있다고 답했습니다.",
+   "source": "Gartner Newsroom",
+   "url": "https://www.gartner.com/en/newsroom/press-releases/2026-04-28-gartner-survey-finds-eighty-five-percent-of-service-and-support-leaders-are-expanding-human-agent-responsibilities-despite-expectations-of-mass-ai-layoffs",
+   "published": "2026-04-28",
+   "industries": [
+    "common"
+   ],
+   "collected": "2026-12-07",
+   "archive": true
+  },
+  {
+   "id": "2026-04-arc-ops-02",
+   "bot": "ops",
+   "title": "ISG 1분기 지수, BPO 계약 62% 급증했지만 컨택센터 서비스는 30% 가까이 줄어",
+   "summary": "ISG가 집계한 2026년 1분기 BPO 연간 계약가치는 25억 달러로 약한 전년 동기 대비 62% 늘어 4년 만에 가장 큰 증가 폭을 보였습니다. 성장은 산업 특화, 시설관리, 인사 서비스가 이끌었고 컨택센터 서비스 계약은 30% 가까이 줄었습니다. 관리형 서비스 전체는 112억 달러로 3% 늘었습니다.",
+   "source": "ISG (Business Wire)",
+   "url": "https://www.businesswire.com/news/home/20260416567991/en/Global-Technology-Services-Market-Surges-to-New-AI-Fueled-High-in-Q1-ISG-Index%E2%84%A2/",
+   "published": "2026-04-16",
+   "industries": [
+    "common"
+   ],
+   "collected": "2026-12-07",
+   "archive": true
+  },
+  {
+   "id": "2026-04-arc-people-01",
+   "bot": "people",
+   "title": "상담사 31%가 6개월 안에 퇴사 의향…AI 부족한 업무 환경이 원인",
+   "summary": "버린트의 상담사 경험 보고서에 따르면 상담사의 31%가 6개월 안에 그만둘 가능성이 높다고 답했고, AI에 일자리를 빼앗길까 걱정하는 비율은 8%에 그쳤습니다. 통화의 45%에서 답을 찾는 데 3분 가까이 걸리고, 67%의 응대가 환불이나 기록 수정 같은 반복 업무였습니다. 상담사 한 명을 대체하는 데 평균 약 2만 달러가 들며, 열에 아홉은 일자리를 고를 때 근무 일정 유연성이 중요하다고 답했습니다.",
+   "source": "CX Today",
+   "url": "https://www.cxtoday.com/contact-center/verint-contact-center-agent-retention-crisis-2026/",
+   "published": "2026-04-16",
+   "industries": [
+    "common"
+   ],
+   "collected": "2026-12-07",
+   "archive": true
+  },
+  {
+   "id": "2026-04-arc-people-02",
+   "bot": "people",
+   "title": "상담사 모두 매일 AI를 쓰지만 업무에 꼭 필요하다는 응답은 0%",
+   "summary": "유젯(UJET) 조사에서 상담사 전원이 매일 AI를 접하지만 93%는 AI 없이도 일할 수 있다고 답했고, AI가 업무 성공에 결정적이라는 응답은 한 명도 없었습니다. 93%는 AI가 준 정보를 고객에게 쓰기 전에 다시 확인했고, 81%는 네 개 넘는 도구를 동시에 다뤘습니다. AI 관련 고용 불안으로 12개월 안에 이직을 알아보겠다는 상담사도 71%였습니다.",
+   "source": "UJET",
+   "url": "https://ujet.cx/press-releases/new-ujet-research-shows-that-despite-100-of-customer-service-agents-interacting-with-ai-daily-0-consider-it-critical-to-their-daily-success",
+   "published": "2026-04-22",
+   "industries": [
+    "common"
+   ],
+   "collected": "2026-12-07",
+   "archive": true
+  },
+  {
+   "id": "2026-04-arc-people-03",
+   "bot": "people",
+   "title": "AI 도입 뒤 직무 전환된 콜센터 상담사 대거 이탈…남은 인력은 실적 경쟁",
+   "summary": "현대해상 자회사 콜센터에서 AI 도입 이후 아웃바운드 상담사를 인바운드로 전환 배치했는데, 2024년 전환된 7명은 모두 퇴사했고 2025년에는 14명 중 절반이 떠났습니다. 전환 대상이 실적 순위로 정해지면서 남은 24명 사이에 고객에게 반복해서 전화하는 실적 경쟁이 심해졌습니다. 노조 설문에서는 건강보험공단 88.7%, 현대해상 88.2%, KB국민은행 70.9%의 상담사가 AI 피해가 커지면 집단행동이 필요할 수 있다고 답했습니다.",
+   "source": "헤럴드경제",
+   "url": "https://v.daum.net/v/20260404063205023",
+   "published": "2026-04-04",
+   "industries": [
+    "finance"
+   ],
+   "collected": "2026-12-07",
+   "archive": true,
+   "regions": [
+    "apac"
+   ]
+  },
+  {
+   "id": "2026-04-arc-korea-01",
+   "bot": "korea",
+   "title": "노란봉투법 첫 판단, 국세청을 홈택스 상담사 감정노동 보호 교섭의 사용자로 인정",
+   "summary": "고용노동부 판단지원위원회가 개정 노조법 시행 뒤 첫 원청 사용자성 판단에서 국세청을 홈택스 콜센터 상담사의 감정노동 보호·작업환경 개선 안건에 대한 사용자로 인정했습니다. 국세청이 시설과 장비를 제공하고 상담·전화망 등 핵심 시스템을 직접 관리한다는 점이 근거였습니다. 상담사들이 낸 5개 안건 가운데 직접고용, AI 도입 시 고용안정 등 4개는 자료 부족으로 판단이 미뤄졌습니다.",
+   "source": "경향신문",
+   "url": "https://www.khan.co.kr/article/202604081447001",
+   "published": "2026-04-08",
+   "industries": [
+    "public"
+   ],
+   "collected": "2026-12-07",
+   "archive": true
+  },
+  {
+   "id": "2026-04-arc-korea-02",
+   "bot": "korea",
+   "title": "AI 도입 콜센터, 인력 줄고 남은 상담사 업무는 늘고 임금은 낮아",
+   "summary": "경향신문은 KB국민은행이 AI 도입에 따른 문의 감소를 이유로 6개 하청 중 2곳과 계약을 끝내는 등 AI가 하청 상담사 해고의 명분이 되고 있다고 보도했습니다. 국민은행 상담 인력은 1,133명에서 869명으로 줄었고 남은 상담사의 하루 응대는 약 70콜에서 100~120콜로 늘었습니다. 한 연구에서는 AI를 많이 도입한 콜센터의 월평균 임금이 222만 원으로 그렇지 않은 곳(236만 원)보다 낮게 추정됐습니다.",
+   "source": "경향신문",
+   "url": "https://www.khan.co.kr/article/202604150600111",
+   "published": "2026-04-15",
+   "industries": [
+    "finance"
+   ],
+   "collected": "2026-12-07",
+   "archive": true
+  },
+  {
+   "id": "2026-04-arc-korea-03",
+   "bot": "korea",
+   "title": "고용노동부 민원 AI 챗봇 이용 2년 새 31% 감소…전화 문의는 그대로",
+   "summary": "고용노동부 상담센터의 AI 챗봇 누적 상담은 2023년 81만 9,902건에서 2025년 56만 3,143건으로 31.3% 줄었지만 하루 평균 전화 유입은 1만 2천 건대를 유지했습니다. 실업급여 문의 등에서 직원 연결을 요청하는 경우가 많아 노동부도 챗봇의 한계를 인정했습니다. 기사는 AI 상담 이용자 706명 조사에서 54.2%가 불만족, 87.5%가 여전히 사람 상담을 선호했다는 한국노총 조사도 함께 전했습니다.",
+   "source": "세계일보",
+   "url": "https://v.daum.net/v/20260426210237574",
+   "published": "2026-04-26",
+   "industries": [
+    "public"
+   ],
+   "collected": "2026-12-07",
+   "archive": true
+  },
+  {
+   "id": "2026-04-arc-korea-04",
+   "bot": "korea",
+   "title": "120다산콜재단, 공공 콜센터 감정노동 보호 세미나 열고 대응 매뉴얼 배포",
+   "summary": "서울 120다산콜재단이 4월 17일 전국 공공기관 콜센터 관계자 약 60명이 참석한 감정노동 보호 실천 전략 세미나를 열었습니다. 악성 민원 사례와 대응 절차, 감정노동으로 인한 정신질환의 산재 인정 같은 법·행정 쟁점을 다뤘고, 피해 유형과 대응 절차를 정리한 보호 매뉴얼을 나눠 줬습니다. 참석 전문가들은 감정노동 보호를 권고 수준이 아닌 사회적 책임으로 강화해야 한다는 데 뜻을 모았습니다.",
+   "source": "경향신문",
+   "url": "https://www.khan.co.kr/article/202604282214035",
+   "published": "2026-04-28",
+   "industries": [
+    "public"
+   ],
+   "collected": "2026-12-07",
+   "archive": true
+  },
+  {
+   "id": "2026-04-arc-global-01",
+   "bot": "global",
+   "title": "텔레퍼포먼스(TP), 1분기 매출 6.9% 감소…2028년까지 성장 회복 목표 제시",
+   "summary": "텔레퍼포먼스의 2026년 1분기 매출은 24억 3천만 유로로 1년 전보다 6.9% 줄었고, 환율 등을 뺀 동일 기준으로도 2.2% 감소했습니다. 회사는 올해 동일 기준 매출 성장률 0~2%와 경상 EBITA 이익률 약 14.6%를 전망으로 제시했습니다. 2028년까지는 연 4~6% 성장과 이익률 약 15.5%를 회복한다는 목표를 내놓고 AI 전문가 영입도 알렸습니다.",
+   "source": "RTTNews",
+   "url": "https://www.rttnews.com/3643910/teleperformance-q1-revenues-down-7.aspx",
+   "published": "2026-04-28",
+   "industries": [
+    "common"
+   ],
+   "collected": "2026-12-07",
+   "archive": true,
+   "regions": [
+    "europe"
+   ]
+  },
+  {
+   "id": "2026-04-arc-global-02",
+   "bot": "global",
+   "title": "남아공 해외 고객센터 일자리, 석 달 새 8,180개 늘어",
+   "summary": "남아공 BPO 협회 BPESA 보고서에 따르면 2025년 4~6월 해외 고객사를 위한 콜센터 일자리가 8,180개 새로 생겼습니다. 웨스턴케이프가 4,119개로 가장 많았고 콰줄루나탈 2,434개, 이스턴케이프는 역대 최대인 900개가 늘었습니다. 일감은 주로 미국과 영국 기업에서 오며, 채용은 18~34세 청년층에 몰려 있습니다.",
+   "source": "TimesLIVE",
+   "url": "https://www.timeslive.co.za/news/south-africa/2026-04-09-sas-call-centre-economy-surges-creating-8000-jobs-in-three-months/",
+   "published": "2026-04-09",
+   "industries": [
+    "common"
+   ],
+   "collected": "2026-12-07",
+   "archive": true,
+   "regions": [
+    "mea"
+   ]
+  },
+  {
+   "id": "2026-04-arc-global-03",
+   "bot": "global",
+   "title": "필리핀, 경제특구 IT-BPM 기업에 인력 최대 90% 재택근무 허용",
+   "summary": "필리핀 재정인센티브심의위원회가 4월 10일 결의로 경제특구 등록 기업이 전체 인력의 최대 90%까지 한시적으로 재택근무를 운영할 수 있게 했습니다. 투자진흥기관은 사업 성격에 따라 이 한도를 50% 이상 범위에서 낮게 정할 수 있습니다. 교통비 상승에 따른 출근 부담을 덜기 위해 필리핀 IT-BPM 협회(IBPAP)가 건의한 조치로, 협회는 결정을 환영했습니다.",
+   "source": "SunStar (PNA)",
+   "url": "https://www.sunstar.com.ph/cebu/it-bpm-group-welcomes-expanded-wfh-flexibility-for-rbes",
+   "published": "2026-04-12",
+   "industries": [
+    "common"
+   ],
+   "collected": "2026-12-07",
+   "archive": true,
+   "regions": [
+    "apac"
+   ]
+  },
+  {
+   "id": "2026-04-arc-global-04",
+   "bot": "global",
+   "title": "스타텍·CCI 글로벌 합병 완료, 22개국 5만 명 규모 BPO 탄생",
+   "summary": "미국 BPO 스타텍과 영국·미국·호주 등 영어권 고객을 지원해 온 CCI 글로벌이 합병을 마무리했습니다. 합병 회사는 22개국 55개 거점에서 5만 명 넘는 인력을 운영하며 미주, 유럽, 아프리카, 아시아·태평양에 걸쳐 있습니다. 두 회사는 에이전틱 AI와 사람 상담 인력을 결합한 서비스를 내세웠으며 금융, 유통, 의료, 이커머스, 통신 업종을 겨냥합니다.",
+   "source": "Intelligent CIO Africa",
+   "url": "https://www.intelligentcio.com/africa/2026/04/17/startek-and-cci-global-complete-merger-creating-a-global-leader-in-human-augmented-ai/",
+   "published": "2026-04-17",
+   "industries": [
+    "common"
+   ],
+   "collected": "2026-12-07",
+   "archive": true,
+   "regions": [
+    "americas",
+    "mea"
+   ]
+  }
+ ]
+}
