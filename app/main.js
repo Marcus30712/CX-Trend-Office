@@ -1,6 +1,6 @@
 import {
-  renderHome, renderNav, renderReport, renderReports, renderDrawers, renderDrawer, renderBot, renderIdeas,
-  renderSettings, renderTour,
+  renderHome, renderNav, renderReport, renderReports, renderDrawers, renderDrawer, renderBot, renderIdeas, renderXPosts,
+  renderSettings, renderTour, reportKind,
 } from './views.js';
 import { allIdeas } from '../lib/feed.js';
 import { seenStamp } from '../lib/status.js';
@@ -9,6 +9,7 @@ import { normalizeName } from '../lib/prefs.js';
 import { resolveTheme } from '../lib/theme.js';
 import { precacheKey, dataKeepList } from '../lib/cache.js';
 import { latestCurrent } from '../lib/pm.js';
+import { openPostFiles } from '../lib/posts.js';
 import { reportMarkdown } from './markdown.js';
 import { DETAIL } from './copy.js';
 import { dataBase } from './params.js';
@@ -116,9 +117,12 @@ async function route() {
     tab = 'settings';
     html = renderSettings({
       config: state.config, index: state.index, items: await items(),
-      prefs: { name: store.get('cxto.name', ''), theme: store.get('cxto.theme', 'system') },
+      prefs: { name: store.get('cxto.name', ''), theme: store.get('cxto.theme', 'system'), postsKey: store.get('cxto.postsKey', '') },
       offline: await offlineState(), standalone: isStandalone(), now: new Date(),
     });
+  } else if (section === 'ideas' && key === 'x') {
+    tab = 'ideas';
+    html = await xPostsView();
   } else if (section === 'ideas') {
     tab = 'ideas';
     html = renderIdeas(allIdeas(await allReports()));
@@ -178,6 +182,30 @@ function showCopyFallback() {
   ta.select();
 }
 
+// X 글 탭: 이 휴대폰에 저장된 열쇠로 잠긴 초안을 연다 (열쇠가 없으면 내려받지도 않는다)
+async function xPostsView() {
+  const privateKey = store.get('cxto.postsKey', '');
+  if (!privateKey) return renderXPosts({ hasKey: false });
+  const entries = new Map((state.index?.reports ?? []).map((r) => [r.id, r]));
+  const files = [...(state.index?.postFiles ?? [])].sort().reverse();
+  const raw = await Promise.all(files.map((f) => getJson(`${DATA}/posts/${encodeURIComponent(f)}`)));
+  const { opened, wrongKey } = await openPostFiles(raw, privateKey);
+  const groups = opened.map((o) => {
+    const entry = entries.get(o.reportId);
+    return { ...o, label: entry ? reportKind(entry) : o.reportId };
+  });
+  const error = wrongKey;
+  return renderXPosts({ hasKey: true, groups, error, itemsById: byId(await items()) });
+}
+
+function copyText(btn, text) {
+  const label = btn.textContent;
+  const done = () => { btn.textContent = DETAIL.xCopied; setTimeout(() => { btn.textContent = label; }, 2000); };
+  const fallback = () => { state.copyText = text; showCopyFallback(); document.getElementById('copy-out')?.scrollIntoView({ block: 'center' }); };
+  if (navigator.clipboard?.writeText) navigator.clipboard.writeText(text).then(done, fallback);
+  else fallback();
+}
+
 function copyReport(btn) {
   if (!state.copyText) return;
   const done = () => {
@@ -197,6 +225,14 @@ document.addEventListener('click', (e) => {
     return;
   }
   if (e.target.closest('#tour-replay')) { state.tourStep = 0; showTour(0); return; }
+  const xCopy = e.target.closest('[data-copy]');
+  if (xCopy) { copyText(xCopy, xCopy.dataset.copy); return; }
+  if (e.target.closest('#posts-key-save')) {
+    const v = document.getElementById('posts-key')?.value.trim();
+    if (v) { store.set('cxto.postsKey', v); route(); }
+    return;
+  }
+  if (e.target.closest('#posts-key-clear')) { store.set('cxto.postsKey', ''); route(); return; }
   const copyBtn = e.target.closest('#copy-md');
   if (copyBtn) { copyReport(copyBtn); return; }
   const pick = e.target.closest('[data-theme-pick]');

@@ -5,6 +5,7 @@ import { COPY, DETAIL, SETTINGS, TOUR, TOUR_UI, koDate, weekdayOf } from './copy
 import { officeStats, formatSeoul } from '../lib/schedule.js';
 import { pmArt } from './pm-art.js';
 import { pmState, latestCurrent } from '../lib/pm.js';
+import { PLACEHOLDER, X_LIMIT, xLength, intentUrl } from '../lib/posts.js';
 import { periodFor, periodLabel } from '../lib/periods.js';
 import { applyName, DEFAULT_CALL } from '../lib/prefs.js';
 
@@ -289,8 +290,34 @@ export function renderBot(botId, items, reports, config) {
       : `<p class="empty">${DETAIL.botEmpty}</p>`);
 }
 
+function ideasHead(tab) {
+  const link = (id, href) => `<a href="${href}"${tab === id ? ' aria-current="page"' : ''}>${DETAIL.ideasTabs[id]}</a>`;
+  return `<header class="top ideas-head">${pmImg('ideas', COPY.pmAlt, 'pm-think')}<div><h1>${DETAIL.ideasTitle}</h1>`
+    + `<p class="tagline">${tab === 'x' ? DETAIL.xLead : DETAIL.ideasLead}</p></div></header>`
+    + `<nav class="subtabs" aria-label="${DETAIL.ideasTabsLabel}">${link('make', '#/ideas')}${link('x', '#/ideas/x')}</nav>`;
+}
+
+// X 글 탭: 열쇠로 연 초안(groups)을 보고서별로 보여 준다
+export function renderXPosts({ hasKey, groups = [], error = false, itemsById = new Map() }) {
+  const head = ideasHead('x');
+  if (!hasKey) return `${head}<p class="empty">${DETAIL.xLocked}</p>`;
+  if (error) return `${head}<p class="empty">${DETAIL.xBadKey}</p>`;
+  if (!groups.length) return `${head}<p class="empty">${DETAIL.xEmpty}</p>`;
+  const post = (p) => {
+    const it = itemsById.get(p.itemId);
+    const text = escapeHtml(p.text).replaceAll(escapeHtml(PLACEHOLDER), `<mark>${escapeHtml(PLACEHOLDER)}</mark>`);
+    const fill = p.text.includes(PLACEHOLDER) ? `<p class="muted">${DETAIL.xFill}</p>` : '';
+    const src = it ? `<p class="src">${DETAIL.xSource}: <a href="${escapeHtml(it.url)}" target="_blank" rel="noopener">${escapeHtml(it.title)}</a></p>` : '';
+    return `<li class="xpost"><p class="xtext">${text}${p.url ? `<br><span class="muted">${escapeHtml(p.url)}</span>` : ''}</p>${fill}`
+      + `<p class="xmeta"><span class="xlen">${xLength(p.text, p.url)}/${X_LIMIT}</span></p>${src}`
+      + `<div class="xbtns"><a class="btn primary" href="${escapeHtml(intentUrl(p.text, p.url))}" target="_blank" rel="noopener">${DETAIL.xWrite}</a>`
+      + `<button type="button" class="btn" data-copy="${escapeHtml(p.url ? `${p.text} ${p.url}` : p.text)}">${DETAIL.xCopy}</button></div></li>`;
+  };
+  return head + '<div id="copy-out"></div>' + groups.map((g) => `<h2 class="xgroup">${escapeHtml(g.label)} · ${koDate(g.date)}</h2><ul class="xposts">${g.posts.map(post).join('')}</ul>`).join('');
+}
+
 export function renderIdeas(ideas) {
-  const head = `<header class="top ideas-head">${pmImg('ideas', COPY.pmAlt, 'pm-think')}<div><h1>${DETAIL.ideasTitle}</h1><p class="tagline">${DETAIL.ideasLead}</p></div></header>`;
+  const head = ideasHead('make');
   if (!ideas.length) return `${head}<p class="empty">${DETAIL.ideasEmpty}</p>`;
   return `${head}<ul class="ideas">${ideas.map(({ idea, reportId, date }) =>
     `<li><h3>${escapeHtml(idea.title)}</h3><p>${escapeHtml(idea.description)}</p>`
@@ -327,6 +354,11 @@ export function renderSettings({ config, index, items, prefs, offline, standalon
     + `</ul><p class="muted">${SETTINGS.items(st.itemCount)} · ${SETTINGS.reports(st.briefingCount, st.weeklyCount, st.monthlyCount, st.quarterlyCount)}</p><ul class="kvs small">${industries}</ul></section>`
     + `<section class="panel"><h2 class="label">${SETTINGS.tourLabel}</h2><p class="muted">${SETTINGS.tourHelp}</p><button type="button" class="btn" id="tour-replay">${SETTINGS.tourButton}</button></section>`
     + `<section class="panel"><h2 class="label">${SETTINGS.offlineLabel}</h2><p class="offline ${offline}" role="status">${off}</p></section>`
+    + `<section class="panel"><label class="label" for="posts-key">${SETTINGS.postsKeyLabel}</label><p class="muted">${SETTINGS.postsKeyHelp}</p>`
+    + (prefs.postsKey
+      ? `<p class="muted" role="status">${SETTINGS.postsKeySaved}</p><button type="button" class="btn" id="posts-key-clear">${SETTINGS.postsKeyClear}</button>`
+      : `<textarea id="posts-key" rows="3" autocomplete="off" autocapitalize="off" spellcheck="false"></textarea><button type="button" class="btn" id="posts-key-save">${SETTINGS.postsKeySave}</button>`)
+    + `</section>`
     + `<section class="panel"><h2 class="label">${SETTINGS.installLabel}</h2>${install}</section>`
     + `<p class="credits">${escapeHtml(SETTINGS.credits)}</p>`;
 }

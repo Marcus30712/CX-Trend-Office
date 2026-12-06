@@ -103,6 +103,40 @@ with sync_playwright() as p:
     page.screenshot(path=os.path.join(OUT, 'report-2026-01-review.png'), full_page=True)
     page.goto(f'{BASE}/index.html?data=tests/screens/archive-data#/'); page.wait_for_selector('.pm-card')
     check('확인용 돌아보기' not in page.inner_text('.pm-card'), 'archive: PM 카드에 돌아보기가 나옴')
+    # ---- X 글 탭: 확인용 열쇠 한 쌍으로 잠근 초안을 만들어 연다 ----
+    x_dir = os.path.join(ROOT, 'tests/screens/x-data')
+    _sh.rmtree(x_dir, ignore_errors=True)
+    _sh.copytree(os.path.join(ROOT, DATA), x_dir)
+    rid = '2026-12-02-briefing'
+    rep = _js.load(open(os.path.join(x_dir, f'reports/{rid}.json')))
+    iid = rep['itemIds'][0]
+    keys = _js.loads(_sp.run(['node', '--input-type=module', '-e', "import('./lib/seal.js').then(async m=>console.log(JSON.stringify(await m.makeKeyPair())))"],
+                             cwd=ROOT, check=True, capture_output=True, text=True).stdout)
+    drafts = [{'text': '월요일 아침 첫 콜이 제일 길게 느껴지죠. 상담사님들, 오늘도 힘내세요! #고객센터 #고객경험', 'itemId': iid, 'kind': 'cheer'},
+              {'text': '제가 일할 때도 [내 경험 한 줄] 이런 날이 있었어요. 요약은 AI가 돕네요 🙂 #고객센터 #고객경험', 'url': 'https://example.com/x', 'itemId': iid, 'kind': 'news'}]
+    draft_path = os.path.join(ROOT, 'tests/screens/x-draft.json')
+    _js.dump(drafts, open(draft_path, 'w'), ensure_ascii=False)
+    sp = _sp.run(['node', 'tools/seal-posts.mjs', draft_path, '--report', rid, '--data', 'tests/screens/x-data', '--key', keys['publicKey']], cwd=ROOT, capture_output=True, text=True)
+    check(sp.returncode == 0, 'x: 확인용 초안을 잠그지 못함 ' + sp.stdout + sp.stderr)
+    _sp.run(['node', 'tools/build-index.mjs', 'tests/screens/x-data'], cwd=ROOT, check=True, capture_output=True)
+    v = _sp.run(['node', 'tools/validate.mjs', 'tests/screens/x-data'], cwd=ROOT, capture_output=True, text=True)
+    check(v.returncode == 0, 'x: 확인용 데이터가 검사를 통과하지 못함 ' + v.stdout)
+    xurl = f'{BASE}/index.html?data=tests/screens/x-data#/ideas/x'
+    page.goto(xurl); page.wait_for_selector('.subtabs')
+    check('오피스 주인만' in page.inner_text('#app'), 'x: 열쇠 없이 잠금 안내가 안 보임')
+    page.screenshot(path=os.path.join(OUT, 'ideas-x-locked.png'), full_page=True)
+    page.evaluate("k => localStorage.setItem('cxto.postsKey', JSON.stringify(k))", keys['privateKey'])
+    page.reload(); page.wait_for_selector('.xpost')
+    check(page.locator('.xpost').count() == 2, 'x: 초안 2개가 안 보임')
+    check(page.locator('.xtext mark').count() == 1, 'x: 빈칸 표시가 없음')
+    check('x.com/intent/post' in (page.get_attribute('.xpost a.btn.primary', 'href') or ''), 'x: X에서 쓰기 링크가 이상함')
+    page.screenshot(path=os.path.join(OUT, 'ideas-x.png'), full_page=True)
+    other = _js.loads(_sp.run(['node', '--input-type=module', '-e', "import('./lib/seal.js').then(async m=>console.log(JSON.stringify(await m.makeKeyPair())))"],
+                              cwd=ROOT, check=True, capture_output=True, text=True).stdout)
+    page.evaluate("k => localStorage.setItem('cxto.postsKey', JSON.stringify(k))", other['privateKey'])
+    page.reload(); page.wait_for_selector('.subtabs'); page.wait_for_timeout(400)
+    check('열쇠가 맞지 않아요' in page.inner_text('#app'), 'x: 다른 열쇠인데 안내가 없음')
+    page.evaluate("localStorage.removeItem('cxto.postsKey')")
     page.goto(f'{BASE}/index.html?data={DATA}#/')
 
     shot('reports', '#/reports')
