@@ -1,0 +1,86 @@
+{
+  "collectedAt": "2026-12-07T06:43:37+09:00",
+  "items": [
+    {
+      "id": "2026-12-07-ai-01",
+      "title": "일레븐랩스 보고서, AI 에이전트는 문의를 돌려막기보다 해결하고 사람에게 넘겨야",
+      "summary": "음성 AI 업체 일레븐랩스가 낸 에이전틱 컨택센터 보고서는 AI 에이전트의 목표를 문의 차단이 아니라 해결과 상담사 인계에 둬야 한다고 주장합니다. 액센추어 소비자 조사에서 기술 덕분에 서비스가 크게 나아졌다고 답한 사람은 18%였고, CCW 자료로는 채널을 옮길 때 맥락 대부분을 잃는 곳이 65%였습니다. 업체 보고서라는 점은 감안해야 합니다.",
+      "source": "ZMedia",
+      "url": "https://zmedia.co/news/elevenlabs-report-says-ai-agents-should-work-with-support-staff-not",
+      "published": "2026-12-04",
+      "bot": "ai",
+      "industries": ["common"],
+      "collected": "2026-12-07"
+    },
+    {
+      "id": "2026-12-07-ai-02",
+      "title": "서비스나우, AI로 9,500명 채용을 아꼈다…젠데스크는 AI 해결률 80~90% 주장",
+      "summary": "CX 업계 주간 소식에 따르면 서비스나우 CEO는 AI 덕분에 약 9,500명을 새로 뽑지 않아도 됐고 인원은 그대로라고 밝혔지만, 9개월간 퇴직 관련 비용으로 1억 6,700만 달러를 잡았습니다. 젠데스크 CEO는 가장 앞선 고객사에서 AI가 상호작용의 80~90%를 해결한다고 말했습니다. 감원보다 채용 억제로 AI 효과가 나타나는 흐름입니다.",
+      "source": "Customer Experience Magazine",
+      "url": "https://cxm.world/customer-experience/ai-in-customer-service-news-roundup-december-4-2026/",
+      "published": "2026-12-04",
+      "bot": "ai",
+      "industries": ["saas"],
+      "collected": "2026-12-07"
+    },
+    {
+      "id": "2026-12-07-ops-01",
+      "title": "미국 11월 감원 계획 71% 급증, 넷 중 하나 이상이 AI 이유",
+      "summary": "챌린저 그레이 앤 크리스마스 집계로 미국 11월 감원 계획은 전달보다 71% 늘어난 75,321명이었고, 이 중 20,992명(28%)이 AI를 이유로 들었습니다. 가트너 조사에서는 고객서비스 리더의 45%가 AI 때문에 채용을 멈췄고, 상담 인력을 실제로 줄인 곳은 21%였습니다. 인력 계획에서 감원보다 채용 동결이 먼저 나타나고 있습니다.",
+      "source": "Customer Experience Magazine",
+      "url": "https://cxm.world/employee-experience/ai-linked-job-cuts-november-2026-hiring-freezes/",
+      "published": "2026-12-04",
+      "bot": "ops",
+      "industries": ["common"],
+      "collected": "2026-12-07",
+      "regions": ["americas"]
+    },
+    {
+      "id": "2026-12-07-korea-01",
+      "title": "2027년이 AICC의 분기점…AI 에이전트가 반복 업무를 맡는 해가 될 것",
+      "summary": "아웃소싱타임스 컨택센터 칼럼에서 업계 협회 임원인 필자는 2027년을 에이전틱 AI가 정형 업무를 넘겨받는 전환점으로 봤습니다. 세일즈포스 조사를 인용해 AI 에이전트를 쓰는 서비스 조직이 2025년 39%에서 2026년 66%로 늘었다고 소개했고, 투자 효과의 불확실성과 기존 시스템 연동이 확산을 늦추는 요인이라고 짚었습니다.",
+      "source": "아웃소싱타임스",
+      "url": "https://www.outsourcing.co.kr/news/articleView.html?idxno=204331",
+      "published": "2026-11-13",
+      "bot": "korea",
+      "industries": ["common"],
+      "collected": "2026-12-07"
+    },
+    {
+      "id": "2026-12-07-global-01",
+      "title": "케냐, 가장 싼 영어권 아웃소싱 거점으로…상담사 시간당 약 9달러",
+      "summary": "18개국을 비교한 2026 BPO 비용 지수에서 케냐의 상담사 평균 단가는 시간당 약 9달러로 필리핀(약 12달러)보다 25%가량 낮았습니다. 이집트는 12달러, 인도와 남아공은 13달러, 미국은 35달러였습니다. 영어 능력 점수도 케냐가 필리핀보다 높게 나와 동아프리카가 새 경쟁 거점으로 떠오르고 있습니다.",
+      "source": "The Star (Kenya)",
+      "url": "https://www.the-star.co.ke/business/2026-11-06-kenya-emerges-as-worlds-cheapest-english-speaking-jobs-outsourcing-hub",
+      "published": "2026-11-06",
+      "bot": "global",
+      "industries": ["common"],
+      "collected": "2026-12-07",
+      "regions": ["mea"]
+    },
+    {
+      "id": "2026-12-07-global-02",
+      "title": "필리핀 IBPAP, 2028년 목표 낮추고 AI 역량 인력 200만 명 목표로",
+      "summary": "필리핀 IT·BPO 협회(IBPAP)는 2028년 목표를 인력 250만 명·매출 590억 달러에서 인력 185만~214만 명·매출 433억~505억 달러 범위로 낮췄고, 대신 AI를 다룰 줄 아는 디지털 인력 200만 명을 새 목표로 세웠습니다. 2025년 업계는 약 8만 개 일자리를 더했고 고용은 4%, 매출은 5% 늘었습니다. 매출보다 고용이 더디게 느는 구조가 굳어지고 있습니다.",
+      "source": "BLVD",
+      "url": "https://blvd.ph/article/ibpap-2028-forecast-bpo-workers",
+      "published": "2026-11-16",
+      "bot": "global",
+      "industries": ["common"],
+      "collected": "2026-12-07",
+      "regions": ["apac"]
+    },
+    {
+      "id": "2026-12-07-global-03",
+      "title": "일부 BPO, AI 위협을 기술 서비스 매출로 바꾸는 중",
+      "summary": "니어쇼어 아메리카스 분석에 따르면 전통적 BPO 매출은 줄고 있지만 기술·AI 서비스 매출은 빠르게 늘고 있습니다. 젠팩트, EXL, 태스크어스의 실적에서 AI 관련 서비스가 일반 아웃소싱보다 빠르게 성장하는 모습이 확인된다고 짚었습니다. 대형 BPO가 인력 공급에서 AI 운영 서비스로 무게를 옮기는 흐름입니다.",
+      "source": "Nearshore Americas",
+      "url": "https://nearshoreamericas.com/some-bpos-turn-the-ai-threat-into-an-ai-opportunity",
+      "published": "2026-12-01",
+      "bot": "global",
+      "industries": ["common"],
+      "collected": "2026-12-07",
+      "regions": ["americas", "apac"]
+    }
+  ]
+}
