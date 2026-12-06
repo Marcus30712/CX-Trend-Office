@@ -1,5 +1,5 @@
 // CX 트렌드 오피스 오프라인 저장 장치. 이 파일은 tools/sw_list.py 가 만든다 (직접 고치지 말 것: sw.js.template 을 고친 뒤 다시 실행).
-const CACHE = 'cxto-f971e2e2';
+const CACHE = 'cxto-f8590f29';
 const DATA_CACHE = 'cxto-data';
 const PRECACHE = [
  "./",
@@ -33,9 +33,11 @@ const PRECACHE = [
  "lib/feed.js",
  "lib/periods.js",
  "lib/pm.js",
+ "lib/posts.js",
  "lib/prefs.js",
  "lib/schedule.js",
  "lib/schema.js",
+ "lib/seal.js",
  "lib/status.js",
  "lib/theme.js",
  "lib/windows.js",
@@ -62,7 +64,7 @@ function dataKeepList(index) {
     if (periodic || recent.has(r.date)) keep.push(`data/reports/${r.id}.json`);
     if (periodic) for (const d of r.itemDates ?? []) if (itemDates.includes(d)) keepItems.add(d);
   }
-  const archive = (index.archiveFiles ?? []).map((f) => `data/archive/items/${f}`);
+  const archive = [...(index.archiveFiles ?? []).map((f) => `data/archive/items/${f}`), ...(index.postFiles ?? []).map((f) => `data/posts/${f}`)];
   return [keep[0], ...[...keepItems].map((d) => `data/items/${d}.json`), ...keep.slice(1).filter((p) => !p.startsWith('data/items/')), ...archive];
 }
 

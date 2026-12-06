@@ -25,5 +25,7 @@ export function loadData(dataDir) {
   const archiveFiles = readJsonDir(join(dataDir, 'archive', 'items')).map(({ name, data }) => ({
     name, collectedAt: data.collectedAt ?? null, items: data.items ?? [],
   }));
-  return { itemFiles, items: itemFiles.flatMap((f) => f.items), reports, archiveFiles, archiveItems: archiveFiles.flatMap((f) => f.items) };
+  // 잠긴 X 글 초안(data/posts/<보고서 id>.json): 내용은 열 수 없고 모양만 본다
+  const posts = readJsonDir(join(dataDir, 'posts')).map(({ name, data }) => ({ name, ...data }));
+  return { itemFiles, items: itemFiles.flatMap((f) => f.items), reports, archiveFiles, archiveItems: archiveFiles.flatMap((f) => f.items), posts };
 }

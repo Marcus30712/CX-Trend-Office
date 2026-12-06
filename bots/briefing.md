@@ -12,4 +12,5 @@
 4. `pmNote`: 민소민 PM이 사장님께 드리는 한마디 2~3문장(300자 이하). 순서는 ① 가장 중요한 흐름 ② 그게 고객센터 현장에 왜 의미 있는지 ③ 보고서에서 먼저 볼 곳이나 한 줄 권유. `bots/common.md`의 인물·말투를 따르고, 고른 소식에 없는 내용은 쓰지 않는다. 소식이 0개면 그 사실을 상냥하게 알린다.
 5. `ideas` 1~2개: 이 소식들에서 나온, **고객센터에서 일하는 사람들에게 쓸모 있는** 작은 서비스·학습 콘텐츠·도구·게임 아이디어. `description`은 한 줄, `itemIds`에 근거 소식. `pastIdeaTitles`와 같은 제목은 쓰지 않는다. 소식이 0개면 지난 흐름을 이어 받은 아이디어 1개.
 6. `windowCount`에 context 결과의 `windowCount`를 적고, `data/reports/TODAY-briefing.json`에 쓴다 (같은 날 파일이 있으면 덮어쓴다).
-7. `bots/common.md`의 "끝내기"를 따른다 (커밋 메시지 `data: briefing TODAY`).
+7. `bots/x-posts.md`대로 X 글 초안 2개를 잠가 둔다 (보고서 id `TODAY-briefing`).
+8. `bots/common.md`의 "끝내기"를 따른다 (커밋 메시지 `data: briefing TODAY`).

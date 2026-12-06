@@ -61,7 +61,8 @@
 2. `node tools/build-index.mjs`
 3. `git add data && git commit -m "data: <collect|briefing|weekly|monthly|quarterly> TODAY"`
 4. `git push origin main`. 거절되면 `git pull --rebase origin main` 후 1번부터 한 번 더. `data/index.json`이 충돌하면 원격 쪽을 받고(`git checkout --theirs data/index.json` 등) `node tools/build-index.mjs`로 다시 만든 뒤 이어 간다.
-5. `data/` 밖의 파일은 절대 바꾸지 않는다. 커밋 전에 `git status`로 `data/` 밖 변경이 없는지 확인한다. 이 저장소 밖의 어떤 저장소도 건드리지 않는다.
+5. X 글 초안은 `bots/x-posts.md`대로 잠근 `data/posts/` 파일만 올린다. 잠그기 전 글은 저장소에 두지 않는다.
+6. `data/` 밖의 파일은 절대 바꾸지 않는다. 커밋 전에 `git status`로 `data/` 밖 변경이 없는지 확인한다. 이 저장소 밖의 어떤 저장소도 건드리지 않는다.
 
 ## 실패했을 때
 - 예전 보고서가 `pmNote`가 없다는 이유 하나로만 검사에 걸리면, 그 보고서를 지우지 말고 그 보고서의 `headline`과 소식만 근거로 민소민 PM 말투의 짧은 `pmNote`(2문장)를 채워 넣는다.

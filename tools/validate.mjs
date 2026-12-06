@@ -67,6 +67,14 @@ for (const report of data.reports) {
   errors.push(...validateReport(report, byId, opts, config));
 }
 
+const reportIds = new Set(data.reports.map((r) => r.id));
+for (const p of data.posts) {
+  const ok = typeof p.sealed?.key === 'string' && typeof p.sealed?.iv === 'string' && typeof p.sealed?.data === 'string';
+  if (!ok) errors.push(`posts/${p.name}: 잠긴 X 글 모양이 아닙니다 (node tools/seal-posts.mjs 로 만드세요)`);
+  if (p.name !== `${p.reportId}.json` || p.id !== p.reportId) errors.push(`posts/${p.name}: 파일 이름과 reportId가 다릅니다`);
+  if (!reportIds.has(p.reportId)) errors.push(`posts/${p.name}: 짝이 되는 보고서가 없습니다`);
+}
+
 if (errors.length) {
   for (const e of errors) console.log(e);
   process.exit(1);

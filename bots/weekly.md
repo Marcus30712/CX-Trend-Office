@@ -11,4 +11,5 @@
 6. `pmNote`: 민소민 PM이 사장님께 드리는 한마디 2~3문장(300자 이하). 순서는 ① 이번 주 가장 중요한 흐름 ② 그게 고객센터 현장에 왜 의미 있는지 ③ 보고서에서 먼저 볼 곳이나 한 줄 권유. `bots/common.md`의 인물·말투를 따르고, 고른 소식에 없는 내용은 쓰지 않는다. 소식이 0개면 그 사실을 상냥하게 알린다.
 7. `headline`: 한 주를 요약하는 한 줄 (예: "이번 주: …").
 8. `windowCount`에 context 결과의 `windowCount`를 적고, `data/reports/TODAY-weekly.json`에 쓴다 (같은 날 파일이 있으면 덮어쓴다).
-9. `bots/common.md`의 "끝내기"를 따른다 (커밋 메시지 `data: weekly TODAY`).
+9. `bots/x-posts.md`대로 X 글 초안 3개를 잠가 둔다 (보고서 id `TODAY-weekly`).
+10. `bots/common.md`의 "끝내기"를 따른다 (커밋 메시지 `data: weekly TODAY`).
