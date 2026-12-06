@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-06T22:40:27.987Z",
+ "generatedAt": "2026-12-06T23:25:53.120Z",
  "lastCollectedAt": "2026-12-07T06:43:37+09:00",
  "itemFiles": [
   "2026-12-07.json",
@@ -10,7 +10,8 @@
  ],
  "archiveFiles": [
   "2026-01.json",
-  "2026-02.json"
+  "2026-02.json",
+  "2026-03.json"
  ],
  "reports": [
   {
@@ -36,6 +37,29 @@
    "industries": [
     "common",
     "telecom"
+   ]
+  },
+  {
+   "id": "2026-03-review",
+   "type": "review",
+   "date": "2026-03-31",
+   "headline": "3월: 대형 업체의 AI 상담 플랫폼 경쟁 속에 감원보다 역할 재설계, 국내에선 노란봉투법 시행으로 하청 상담사 교섭이 시작되다",
+   "itemCount": 10,
+   "ideaCount": 0,
+   "industries": [
+    "common",
+    "saas",
+    "public",
+    "telecom"
+   ],
+   "archive": true,
+   "scope": "month",
+   "period": {
+    "from": "2026-03-01",
+    "to": "2026-03-31"
+   },
+   "months": [
+    "2026-03"
    ]
   },
   {

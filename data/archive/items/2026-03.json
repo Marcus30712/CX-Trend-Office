@@ -1,0 +1,268 @@
+{
+ "collectedAt": "2026-12-07T08:30:00+09:00",
+ "items": [
+  {
+   "id": "2026-03-arc-ai-01",
+   "bot": "ai",
+   "title": "세일즈포스, 음성·디지털 채널과 AI 에이전트를 한데 묶은 Agentforce Contact Center 출시",
+   "summary": "세일즈포스가 엔터프라이즈 커넥트 2026에서 음성, 디지털 채널, CRM 데이터, AI 에이전트를 하나의 시스템으로 합친 Agentforce Contact Center를 발표했습니다. 첫 100개 고객사를 집중 지원하는 얼리어답터 프로그램을 운영하고 액센츄어, 딜로이트, IBM 컨설팅, PwC가 구축을 돕습니다. 세일즈포스는 지난 15개월 동안 음성·전화 인프라를 직접 개발해 왔으며, 기존 컨택센터 파트너 17곳과의 협력도 이어 가겠다고 밝혔습니다.",
+   "source": "No Jitter",
+   "url": "https://www.nojitter.com/ai-automation/salesforce-launches-agentforce-contact-center",
+   "published": "2026-03-10",
+   "industries": [
+    "common"
+   ],
+   "collected": "2026-12-07",
+   "archive": true
+  },
+  {
+   "id": "2026-03-arc-ai-02",
+   "bot": "ai",
+   "title": "젠데스크, 에이전틱 AI 상담 스타트업 포어소트 인수",
+   "summary": "젠데스크가 AI 고객상담 스타트업 포어소트(Forethought)를 인수한다고 발표했으며, 거래는 3월 말까지 마무리될 예정이었습니다. 포어소트는 2025년 기준 월 10억 건이 넘는 고객 상호작용을 지원했고 업워크, 그래머리 등을 고객사로 두고 있으며 지금까지 1억 1,500만 달러를 투자받았습니다. 인수 금액은 공개되지 않았습니다.",
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/03/11/zendesk-acquires-agentic-customer-service-startup-forethought",
+   "published": "2026-03-11",
+   "industries": [
+    "saas"
+   ],
+   "collected": "2026-12-07",
+   "archive": true
+  },
+  {
+   "id": "2026-03-arc-ai-03",
+   "bot": "ai",
+   "title": "AWS, 의료기관용 AI 에이전트 묶음 Amazon Connect Health 정식 출시",
+   "summary": "AWS가 환자 응대와 진료 현장 업무를 돕는 Amazon Connect Health를 정식 출시했습니다. 환자 본인 확인과 진료 기록 자동 작성은 정식 서비스로, 예약 관리·환자 인사이트·의료 코딩은 미리보기로 제공됩니다. 기존 컨택센터와 전자의무기록, 원격진료 도구에 며칠 만에 붙일 수 있다고 밝혔으며 우선 미국 두 개 리전에서만 쓸 수 있습니다.",
+   "source": "AWS What's New",
+   "url": "https://aws.amazon.com/about-aws/whats-new/2026/03/amazon-connect-health-agentic-ai-healthcare",
+   "published": "2026-03-05",
+   "industries": [
+    "public"
+   ],
+   "collected": "2026-12-07",
+   "archive": true,
+   "regions": [
+    "americas"
+   ]
+  },
+  {
+   "id": "2026-03-arc-ai-04",
+   "bot": "ai",
+   "title": "가트너, 2028년까지 고객서비스 조직 절반 이상이 인력 감축 없이 기술 지출을 두 배로 늘릴 것",
+   "summary": "가트너는 2028년까지 고객서비스 조직의 50% 이상이 그에 상응하는 인력 감축 없이 기술 지출을 두 배로 늘릴 것으로 내다봤습니다. 2025년 10월 고객서비스 리더 321명 조사에서 AI 때문에 상담 인력을 줄인 조직은 20%였고, 약 80%는 일부 상담사를 새 역할로 옮길 계획, 84%는 현장 직무에 새 역량을 더할 계획이라고 답했습니다.",
+   "source": "Gartner Newsroom",
+   "url": "https://www.gartner.com/en/newsroom/press-releases/2026-03-31-gartner-predicts-over-50-percent-of-customer-service-organizations-will-double-their-technology-spend-by-2028",
+   "published": "2026-03-31",
+   "industries": [
+    "common"
+   ],
+   "collected": "2026-12-07",
+   "archive": true
+  },
+  {
+   "id": "2026-03-arc-ops-01",
+   "bot": "ops",
+   "title": "AI 때문에 해고했다는 기업 17.4%로 감소…관리자 1인당 상담사는 10명에서 15명으로",
+   "summary": "메트리지가 656개 기업을 조사한 결과 컨택센터 AI 때문에 직원을 해고했다는 응답은 17.4%로 2024년 27%보다 줄었고, 23.1%는 자연 퇴사 자리를 채우지 않았다고 답했습니다. 자동 품질관리로 관리자가 주당 11.9시간을 아끼는 등 효율이 오르면서 관리자 대 상담사 비율은 3년 전 1:10에서 평균 1:15로 넓어졌습니다. 2026년 상담 인력을 늘리겠다는 곳은 51.1%, 줄이겠다는 곳은 16.1%였습니다.",
+   "source": "No Jitter",
+   "url": "https://www.nojitter.com/ai-automation/ai-drives-cx-job-changes-layoffs-attrition-and-creation",
+   "published": "2026-03-09",
+   "industries": [
+    "common"
+   ],
+   "collected": "2026-12-07",
+   "archive": true
+  },
+  {
+   "id": "2026-03-arc-ops-02",
+   "bot": "ops",
+   "title": "영국 컨택센터 KPI 조사, 첫 통화 해결률 40.9%로 제자리…60%는 AI 투자 확대 계획",
+   "summary": "맥스컨택트가 영국 컨택센터 리더 300명을 조사한 벤치마크에서 인바운드 포기율은 4.1%로 전년 4.4%보다 낮아졌고 평균 처리시간은 7.8분으로 변화가 없었습니다. 평균 응답 속도는 17.4초로 조금 늘었고 첫 통화 해결률은 40.9%로 전년과 비슷했습니다. 응답 센터의 60%는 내년 AI와 자동화 투자를 늘릴 계획이라고 답했습니다.",
+   "source": "IT Brief UK",
+   "url": "https://itbrief.co.uk/story/stable-call-centre-kpis-mask-growing-customer-anger",
+   "published": "2026-03-11",
+   "industries": [
+    "common"
+   ],
+   "collected": "2026-12-07",
+   "archive": true,
+   "regions": [
+    "europe"
+   ]
+  },
+  {
+   "id": "2026-03-arc-ops-03",
+   "bot": "ops",
+   "title": "토크데스크, 사람과 AI 상담원을 한 팀으로 관리하는 운영 센터 공개",
+   "summary": "토크데스크가 엔터프라이즈 커넥트에서 사람 상담사와 AI 에이전트를 하나의 팀처럼 운영하도록 돕는 CXA Operations Center를 공개했습니다. AI 에이전트의 실시간 활동 추적과 실패 진단, 버전별 성능 비교 기능을 담았습니다. 기사는 AI가 쉬운 문의를 가져가면 사람의 평균 처리시간이 늘 수 있어, 기존 인력관리(WFM) 도구가 이를 잘못 해석할 수 있다는 문제의식을 소개했습니다.",
+   "source": "No Jitter",
+   "url": "https://www.nojitter.com/contact-centers/talkdesk-cxa-operations-center-manages-ai-human-workforce",
+   "published": "2026-03-11",
+   "industries": [
+    "common"
+   ],
+   "collected": "2026-12-07",
+   "archive": true
+  },
+  {
+   "id": "2026-03-arc-people-01",
+   "bot": "people",
+   "title": "영국 첫 '전국 컨택센터의 날', 상담을 평생 직업으로 알리기에 나서",
+   "summary": "영국 고객센터 협회(CCMA)가 3월 4일 첫 전국 컨택센터의 날을 열었습니다. 올해 주제는 직업으로서의 컨택센터로, 약 100만 명이 일하는 업계를 알리고 새 인재를 끌어들이는 것이 목적입니다. 참여 기관들은 학교, 대학, 국회의원, 지역 공무원을 초청해 오늘날 컨택센터 업무를 보여 주는 행사를 마련했습니다.",
+   "source": "CXM World",
+   "url": "https://cxm.world/?p=141218",
+   "published": "2026-03-04",
+   "industries": [
+    "common"
+   ],
+   "collected": "2026-12-07",
+   "archive": true,
+   "regions": [
+    "europe"
+   ]
+  },
+  {
+   "id": "2026-03-arc-people-02",
+   "bot": "people",
+   "title": "AI 상담 도입 뒤 콜 수는 줄고 통화는 길어져…상담사에게 어려운 일만 남았다",
+   "summary": "한국일보 기획 연재가 콜센터 노동자와 학자 등 15명을 취재해 AI 상담이 현장 협의 없이 도입되면서 복잡하고 감정적인 문의가 상담사에게 몰리고 있다고 전했습니다. 한 상담사는 하루 200콜 안팎이던 업무가 120~130콜로 줄었지만 통화 길이는 2~3배 늘었다고 말했습니다. 기사는 AI 학습용 녹취 제공과 실시간 감시 부담, AI 오류의 책임 기준 부재도 짚었습니다.",
+   "source": "한국일보",
+   "url": "https://www.hankookilbo.com/news/article/A2026030813440001163",
+   "published": "2026-03-12",
+   "industries": [
+    "common"
+   ],
+   "collected": "2026-12-07",
+   "archive": true
+  },
+  {
+   "id": "2026-03-arc-people-03",
+   "bot": "people",
+   "title": "AI 이유로 감원한 기업들, 고객 응대 직무 조용히 재고용",
+   "summary": "워싱턴타임스는 AI를 이유로 인력을 줄였던 기업들이 고객 응대 등 줄였던 역할을 다시 채우고 있다고 보도했습니다. 커리어마인즈 조사에서 AI 관련 감원 기업의 약 3분의 1이 감원 직무의 25~50%를 재고용했고, 35.6%는 절반 넘게 다시 뽑았습니다. 챌린저 집계로 2025년 미국에서 AI를 이유로 한 감원은 약 5만 5천 건이었습니다.",
+   "source": "The Washington Times",
+   "url": "https://www.washingtontimes.com/news/2026/mar/10/ai-layoff-reversal-companies-rehire-customer-roles-eliminated/",
+   "published": "2026-03-10",
+   "industries": [
+    "common"
+   ],
+   "collected": "2026-12-07",
+   "archive": true,
+   "regions": [
+    "americas"
+   ]
+  },
+  {
+   "id": "2026-03-arc-korea-01",
+   "bot": "korea",
+   "title": "건보공단 AI 상담 사업, 노조의 상담 데이터 제공 거부로 차질",
+   "summary": "국민건강보험공단이 2025년 3월 44억 원 규모로 시작한 지능형 고객상담 플랫폼 사업이 노조의 데이터 수집 협조 거부로 늦어지고 있습니다. 약 1,600명이 일하는 고객센터의 절반이 조합원이며, 노조는 고용 승계 100% 보장과 AI와 상담사 실적 비교 금지 등을 요구했습니다. 공단은 비조합원 동의를 받아 올해 초부터 AI 상담사 시범 운영을 하고 있습니다.",
+   "source": "헤럴드경제",
+   "url": "https://biz.heraldcorp.com/article/10696289",
+   "published": "2026-03-17",
+   "industries": [
+    "public"
+   ],
+   "collected": "2026-12-07",
+   "archive": true
+  },
+  {
+   "id": "2026-03-arc-korea-02",
+   "bot": "korea",
+   "title": "노란봉투법 시행에 콜센터 하청 노조, 국세청·캠코 등 원청에 교섭 요구",
+   "summary": "개정 노조법이 3월 10일 시행되자 국세청 콜센터지회와 캠코CS지회 등 공공부문 콜센터 노조가 원청에 교섭요구안을 보냈습니다. 대상에는 국세청, 한국자산관리공사, 한국장학재단, SH공사 등이 포함됐습니다. 콜센터 노동자는 약 40만 명으로 추산되고 78.2%가 간접고용이며, 국세청은 사용자성 여부에 대해 노동부에 판단을 요청한 것으로 전해졌습니다.",
+   "source": "헤럴드경제",
+   "url": "https://www.heraldk.com/article/2026032320383537933",
+   "published": "2026-03-23",
+   "industries": [
+    "public"
+   ],
+   "collected": "2026-12-07",
+   "archive": true
+  },
+  {
+   "id": "2026-03-arc-korea-03",
+   "bot": "korea",
+   "title": "AICC & CX 인사이트 2026, 비용 절감 넘어 에이전틱 AI 상담으로",
+   "summary": "3월 24일 서울에서 열린 제13회 AICC & CX 인사이트 2026에 업계 관계자 약 440명이 참석했습니다. KT는 LLM과 AI 에이전트를 결합한 AICC 전략을, 페르소나AI와 센드버드 등은 자율 상담과 문제 예측형 서비스를 소개했습니다. 행사에서는 AICC가 비용 절감용 자동화를 넘어 고객 가치를 만드는 플랫폼으로 바뀌고 있다는 진단이 나왔습니다.",
+   "source": "전자신문",
+   "url": "https://www.etnews.com/20260329000072",
+   "published": "2026-03-30",
+   "industries": [
+    "common",
+    "telecom"
+   ],
+   "collected": "2026-12-07",
+   "archive": true
+  },
+  {
+   "id": "2026-03-arc-global-01",
+   "bot": "global",
+   "title": "필리핀 IBPAP, 유가 급등에 BPO 재택근무 50% 상한 한시 완화 요청",
+   "summary": "필리핀 IT-BPM 협회(IBPAP)가 중동 긴장으로 유가가 올라 직원 출퇴근 부담이 커지자 경제특구청(PEZA)에 재택근무 상한을 한시적으로 풀어 달라고 요청했습니다. 현재 PEZA 등록 IT-BPM 사업장은 재택 비율이 50%로 묶여 있습니다. 협회는 이를 사업 연속성 계획 상황으로 다뤄 달라고 제안했습니다.",
+   "source": "SunStar",
+   "url": "https://www.sunstar.com.ph/cebu/ibpap-seeks-temporary-work-from-home-flexibility-from-peza-amid-rising-fuel-costs",
+   "published": "2026-03-11",
+   "industries": [
+    "common"
+   ],
+   "collected": "2026-12-07",
+   "archive": true,
+   "regions": [
+    "apac"
+   ]
+  },
+  {
+   "id": "2026-03-arc-global-02",
+   "bot": "global",
+   "title": "영국 캐피타, 컨택센터 부문 매출 17.5% 감소…올해 적자 전망에 주가 15% 하락",
+   "summary": "영국 아웃소싱 기업 캐피타의 컨택센터 부문 조정 매출이 2025년 17.5% 줄었고, 회사는 이 부문이 2026년 적자를 낼 것으로 내다봤습니다. 이 영향으로 올해 조정 영업이익률이 낮아질 전망이며 발표 당일 주가는 15% 떨어졌습니다. 캐피타는 매출의 3분의 2가 AI 기반이며 AI 상담원 구축 기간을 6주에서 10일로 줄였다고 밝혔습니다.",
+   "source": "Global Banking & Finance Review",
+   "url": "https://www.globalbankingandfinance.com/uks-capita-sees-2026-margin-dip-contact-centre-weakness/",
+   "published": "2026-03-10",
+   "industries": [
+    "common"
+   ],
+   "collected": "2026-12-07",
+   "archive": true,
+   "regions": [
+    "europe"
+   ]
+  },
+  {
+   "id": "2026-03-arc-global-03",
+   "bot": "global",
+   "title": "콘센트릭스, 1분기 매출 25억 달러로 5.4% 늘었지만 순이익 69% 감소",
+   "summary": "콘센트릭스의 2026 회계연도 1분기(2월 말 마감) 매출은 25억 달러로 5.4%, 고정환율 기준 1.9% 늘었습니다. 순이익은 2,160만 달러로 1년 전보다 69% 줄었고 영업이익도 30% 감소했습니다. 연간 매출 전망은 100억 3,500만~101억 8,000만 달러로 제시했으며, AI 솔루션 iX Suite의 대형 수주 흐름을 강조했습니다.",
+   "source": "Nasdaq (GlobeNewswire)",
+   "url": "https://www.nasdaq.com/press-release/concentrix-reports-first-quarter-2026-results-2026-03-24",
+   "published": "2026-03-24",
+   "industries": [
+    "common"
+   ],
+   "collected": "2026-12-07",
+   "archive": true,
+   "regions": [
+    "americas"
+   ]
+  },
+  {
+   "id": "2026-03-arc-global-04",
+   "bot": "global",
+   "title": "TTEC, 이집트 카이로 거점에 4월까지 330명 이상 추가 채용",
+   "summary": "TTEC이 이집트 카이로 거점에 4월 말까지 330명 넘게 새로 채용한다고 밝혔습니다. 현재 이 거점은 500명 이상이 11개 언어로 서비스를 제공하며, 영어와 프랑스어·독일어·터키어 등을 함께 쓰는 상담·영업 인력을 뽑습니다. TTEC은 2025년 11월 이집트 정보기술산업개발청(ITIDA)과 2029년까지 카이로 인력을 4,000명 이상으로 늘리는 양해각서를 맺었습니다.",
+   "source": "TTEC Newsroom",
+   "url": "https://www.ttec.com/newsroom/press-release/ttec-expands-cairo-operations-major-hiring-initiative-support-global-growth",
+   "published": "2026-03-31",
+   "industries": [
+    "common"
+   ],
+   "collected": "2026-12-07",
+   "archive": true,
+   "regions": [
+    "mea"
+   ]
+  }
+ ]
+}
