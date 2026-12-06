@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-06T23:27:03.112Z",
+ "generatedAt": "2026-12-06T23:48:23.644Z",
  "lastCollectedAt": "2026-12-07T06:43:37+09:00",
  "itemFiles": [
   "2026-12-07.json",
@@ -8,6 +8,9 @@
   "2026-12-02.json",
   "2026-12-01.json"
  ],
+ "postFiles": [
+  "2026-12-07-briefing.json"
+ ],
  "archiveFiles": [
   "2026-01.json",
   "2026-02.json",
@@ -15,6 +18,20 @@
   "2026-04.json"
  ],
  "reports": [
+  {
+   "id": "2026-12-07-briefing",
+   "type": "briefing",
+   "date": "2026-12-07",
+   "headline": "AI 비서 전화가 몰려오고, 인력은 감원보다 채용 동결로",
+   "itemCount": 7,
+   "ideaCount": 2,
+   "industries": [
+    "public",
+    "telecom",
+    "saas",
+    "common"
+   ]
+  },
   {
    "id": "2026-12-05-weekly",
    "type": "weekly",
@@ -180,7 +197,7 @@
    "newCount": 3
   },
   "editor": {
-   "lastRun": "2026-12-05T08:52:28+09:00",
+   "lastRun": "2026-12-07T08:47:55+09:00",
    "newCount": 1
   }
  }
