@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-06T23:48:23.644Z",
+ "generatedAt": "2026-12-07T00:13:14.453Z",
  "lastCollectedAt": "2026-12-07T06:43:37+09:00",
  "itemFiles": [
   "2026-12-07.json",
@@ -15,7 +15,8 @@
   "2026-01.json",
   "2026-02.json",
   "2026-03.json",
-  "2026-04.json"
+  "2026-04.json",
+  "2026-05.json"
  ],
  "reports": [
   {
@@ -55,6 +56,29 @@
    "industries": [
     "common",
     "telecom"
+   ]
+  },
+  {
+   "id": "2026-05-review",
+   "type": "review",
+   "date": "2026-05-31",
+   "headline": "5월: 고객은 여전히 사람 상담을 찾고, 상담석엔 어려운 전화만 남았으며, 고객 대신 전화하는 AI가 등장하다",
+   "itemCount": 10,
+   "ideaCount": 0,
+   "industries": [
+    "common",
+    "finance",
+    "telecom",
+    "ecommerce"
+   ],
+   "archive": true,
+   "scope": "month",
+   "period": {
+    "from": "2026-05-01",
+    "to": "2026-05-31"
+   },
+   "months": [
+    "2026-05"
    ]
   },
   {

@@ -1,0 +1,242 @@
+{
+ "collectedAt": "2026-12-07T09:11:40+09:00",
+ "items": [
+  {
+   "id": "2026-05-arc-ai-01",
+   "bot": "ai",
+   "title": "EU, AI법 고위험 규정 시행을 2027년 12월로 늦추기로 잠정 합의",
+   "summary": "유럽의회와 EU 이사회가 5월 7일 AI법 간소화 패키지에 잠정 합의했습니다. 고용·교육·생체인식 등 고위험 AI 의무는 2027년 12월 2일부터 적용되고, AI 생성 콘텐츠 워터마크 의무는 2026년 12월 2일로 미뤄졌습니다. 중소기업 예외는 소규모 중견기업까지 넓어지며, 두 기관은 2026년 8월 2일 전에 정식 채택할 계획입니다.",
+   "source": "European Parliament",
+   "url": "https://www.europarl.europa.eu/news/en/press-room/20260427IPR42011/ai-act-deal-on-simplification-measures-ban-on-nudifier-apps",
+   "published": "2026-05-07",
+   "industries": [
+    "common"
+   ],
+   "regions": [
+    "europe"
+   ],
+   "collected": "2026-12-07",
+   "archive": true
+  },
+  {
+   "id": "2026-05-arc-ai-02",
+   "bot": "ai",
+   "title": "구글 검색, 고객 대신 업체에 전화하는 AI 에이전트 확대",
+   "summary": "구글이 I/O 2026에서 검색이 이용자를 대신해 업체에 전화하는 에이전트 기능을 넓힌다고 발표했습니다. 대상은 주택 수리, 미용, 반려동물 돌봄 같은 일부 업종이며, 이 기능은 올여름 미국의 모든 이용자에게 제공됩니다. 업체 고객센터가 사람이 아닌 고객의 AI 비서 전화를 받는 일이 늘어날 것으로 보입니다.",
+   "source": "Google Blog",
+   "url": "https://blog.google/products-and-platforms/products/search/search-io-2026/",
+   "published": "2026-05-19",
+   "industries": [
+    "common"
+   ],
+   "regions": [
+    "americas"
+   ],
+   "collected": "2026-12-07",
+   "archive": true
+  },
+  {
+   "id": "2026-05-arc-ai-03",
+   "bot": "ai",
+   "title": "토크데스크, 고객보다 먼저 연락하는 선제 발신형 AI 에이전트 출시",
+   "summary": "토크데스크가 걸려 오는 문의만 받지 않고 먼저 전화나 디지털 메시지로 고객에게 연락하는 소매·금융용 AI 에이전트를 내놓았습니다. 소매에서는 장바구니 이탈 회복, 리콜 안내, 반품·교환을, 금융에서는 대출 사전심사, 계좌 개설, 초기 연체 관리를 맡습니다. 기사는 이 에이전트의 규제 준수를 어떻게 검증하는지는 공개되지 않았다고 짚었습니다.",
+   "source": "The Next Web",
+   "url": "https://thenextweb.com/news/talkdesk-proactive-ai-agents-retail-financial-services",
+   "published": "2026-05-27",
+   "industries": [
+    "ecommerce",
+    "finance"
+   ],
+   "collected": "2026-12-07",
+   "archive": true
+  },
+  {
+   "id": "2026-05-arc-ops-01",
+   "bot": "ops",
+   "title": "미국 고객만족지수 76.7점, 2013년 수준…직접 불만 제기 고객은 17.5%로 최고",
+   "summary": "ACSI가 발표한 2026년 1분기 미국 고객만족지수는 76.7점으로 2013년과 같은 수준에 머물렀습니다. 미국 기업이 2013년 이후 해마다 1,000억 달러 넘게 CX에 썼지만, 기업에 직접 불만을 제기한 고객 비율은 1년 전 15.1%에서 17.5%로 올라 역대 최고였습니다. ACSI는 부실한 데이터 분석과 잘못된 지표 관리를 주된 원인으로 꼽았습니다.",
+   "source": "CX Dive",
+   "url": "https://www.customerexperiencedive.com/news/customer-satisfaction-us-businesses-acsi/820175/",
+   "published": "2026-05-14",
+   "industries": [
+    "common"
+   ],
+   "regions": [
+    "americas"
+   ],
+   "collected": "2026-12-07",
+   "archive": true
+  },
+  {
+   "id": "2026-05-arc-ops-02",
+   "bot": "ops",
+   "title": "버린트 조사, 소비자 61%가 AI보다 사람 상담 선호…좋은 경험 한 번이 고객 80%를 붙잡아",
+   "summary": "버린트가 미국 소비자 5,000명을 조사한 결과 좋은 경험 한 번으로 그 회사에 남겠다는 응답이 80%, 나쁜 경험 한 번으로 떠나겠다는 응답이 79%였습니다. AI보다 사람 상담사를 선호한다는 응답은 61%로 1년 전보다 5%포인트 올랐지만, 그중 약 70%는 문제만 해결되면 AI도 쓰겠다고 답했습니다. 응답자의 95%는 두 개 이상의 채널을 이용했습니다.",
+   "source": "No Jitter",
+   "url": "https://www.nojitter.com/customer-experience/one-call-makes-the-difference-in-customer-retention-verint-finds",
+   "published": "2026-05-12",
+   "industries": [
+    "common"
+   ],
+   "regions": [
+    "americas"
+   ],
+   "collected": "2026-12-07",
+   "archive": true
+  },
+  {
+   "id": "2026-05-arc-ops-03",
+   "bot": "ops",
+   "title": "CMP 리서치 벤치마킹, 고객접점 최우선 과제는 고객 분석·셀프서비스·에이전틱 AI",
+   "summary": "CMP 리서치의 2026~2027 고객접점 임원 벤치마킹에서 앞으로 2년간 가장 중요한 과제는 고객 분석 고도화였고, 셀프서비스 확대와 에이전틱 AI 역량이 뒤를 이었습니다. 충성도 지표로는 여전히 CSAT가 가장 중요했고 FCR과 셀프서비스 해결률이 근소하게 뒤따랐습니다. AI와 함께 일하는 인력으로 바꾸는 변화 관리가 가장 어려운 과제로 꼽혔습니다.",
+   "source": "CX Today",
+   "url": "https://www.cxtoday.com/contact-center/cx-priorities-2026/",
+   "published": "2026-05-29",
+   "industries": [
+    "common"
+   ],
+   "collected": "2026-12-07",
+   "archive": true
+  },
+  {
+   "id": "2026-05-arc-people-01",
+   "bot": "people",
+   "title": "AI가 쉬운 문의를 가져가자 상담사는 과부하…번아웃·이직 위험 커져",
+   "summary": "자동화로 단순 문의가 빠지면서 상담사가 복잡하고 감정 소모가 큰 건을 연달아 맡게 됐다고 CX Dive가 전했습니다. 가트너 조사에서 직원의 60%는 더 복잡한 업무를 원하지 않았고, 정보는 많지만 맥락이 부족한 환경일수록 이직 의향이 높았습니다. 전문가들은 휴식, 업무 배분 조정, 어려운 콜 뒤 쉬운 콜을 배정하는 라우팅을 대책으로 내놓았습니다.",
+   "source": "CX Dive",
+   "url": "https://www.customerexperiencedive.com/news/agents-are-overloaded-ai-often-makes-it-worse-experts-say/819123/",
+   "published": "2026-05-04",
+   "industries": [
+    "common"
+   ],
+   "collected": "2026-12-07",
+   "archive": true
+  },
+  {
+   "id": "2026-05-arc-people-02",
+   "bot": "people",
+   "title": "현장직 71%, 교대 근무 문제로 퇴사 고민…경영진이 이해한다는 응답은 42%로 하락",
+   "summary": "데이포스가 관리자·경영진·현장직 5,600여 명을 조사한 결과 경영진이 자신의 문제를 이해한다고 답한 현장직은 42%로 2024년 62%에서 크게 떨어졌습니다. 응답자의 89%는 교대 근무 단위의 문제가 웰빙을 해친다고 했고, 71%는 이 때문에 퇴사를 고민했다고 답했습니다. 교대제로 일하는 상담 인력 관리에도 참고할 만한 결과입니다.",
+   "source": "HR Dive",
+   "url": "https://www.hrdive.com/news/the-disconnect-between-front-line-workers-and-leadership-is-growing/821336/",
+   "published": "2026-05-28",
+   "industries": [
+    "common"
+   ],
+   "collected": "2026-12-07",
+   "archive": true
+  },
+  {
+   "id": "2026-05-arc-korea-01",
+   "bot": "korea",
+   "title": "토스뱅크 챗봇 만족도 36%로 콜센터의 절반…금융권 AI 상담, LLM 기반으로 재편",
+   "summary": "토스뱅크는 2024년 9월 AI 챗봇을 도입한 뒤 상담의 70%를 AI가 처리했지만, 2026년 2월 챗봇 만족도는 36%로 기존 콜센터(72%)의 절반이었습니다. KB국민은행 민원은 2020년 261건에서 2025년 890건으로 늘었습니다. 업계는 채널을 옮길 때 맥락이 끊기는 문제를 원인으로 보고 상담 매뉴얼을 학습한 LLM 기반 AICC로 바꾸고 있습니다.",
+   "source": "머니투데이",
+   "url": "https://www.mt.co.kr/future/2026/05/05/2026042117032871034",
+   "published": "2026-05-05",
+   "industries": [
+    "finance"
+   ],
+   "collected": "2026-12-07",
+   "archive": true
+  },
+  {
+   "id": "2026-05-arc-korea-02",
+   "bot": "korea",
+   "title": "은행 콜센터 상담 인력 88%가 간접고용…남은 전화는 더 복잡해져",
+   "summary": "금융감독원 자료를 보면 2025년 상반기 국내 19개 은행 콜센터 상담 인력의 88%가 간접고용입니다. 은행 점포는 2015년 7,281개에서 2025년 5,514개로 줄었고, 단순 문의를 앱과 AI 콜봇이 맡으면서 콜센터에는 앱 사용법, 인증, 해지 절차 같은 복합 문의가 몰리고 있습니다. 상담원들은 비대면이 늘수록 상담이 더 어려워진다고 전했습니다.",
+   "source": "뉴스타파",
+   "url": "https://newstapa.org/article/UZMto",
+   "published": "2026-05-15",
+   "industries": [
+    "finance"
+   ],
+   "collected": "2026-12-07",
+   "archive": true
+  },
+  {
+   "id": "2026-05-arc-korea-03",
+   "bot": "korea",
+   "title": "2026 KSQI 콜센터 조사, 공감지수 2년 연속 반등…우수콜센터 122곳",
+   "summary": "한국능률협회컨설팅이 50개 업종 346개 기업·기관 콜센터를 조사한 결과 서비스품질지수는 88.4점, 공감지수는 63.6점으로 2.2점 올랐습니다. 공감지수는 AI 자동화가 퍼진 2023~2024년 62.3점에서 59.6점으로 떨어졌다가 2025년부터 반등했습니다. 우수콜센터는 122곳이며, KMAC는 AI 성과를 비용 절감보다 문제 해결률로 평가하라고 권했습니다.",
+   "source": "한국경제",
+   "url": "https://www.hankyung.com/article/2026052698191",
+   "published": "2026-05-27",
+   "industries": [
+    "common",
+    "finance",
+    "telecom"
+   ],
+   "collected": "2026-12-07",
+   "archive": true
+  },
+  {
+   "id": "2026-05-arc-global-01",
+   "bot": "global",
+   "title": "필리핀 구인 공고 1위는 여전히 콜센터·고객서비스…비중 13.9%",
+   "summary": "잡스트리트의 2026년 1분기 자료에서 콜센터·고객서비스(BPO) 직무가 필리핀 전체 구인 공고의 13.9%로 1위를 지켰고, 회계(12.5%)와 정보통신(12.4%)이 뒤를 이었습니다. 시간제 일자리는 1년 전보다 35% 늘었고, 원격·하이브리드 근무와 AI 엔지니어 같은 전문 직무 수요도 커지고 있습니다.",
+   "source": "Daily Tribune",
+   "url": "https://tribune.net.ph/2026/05/01/bpo-remains-phls-most-applied-job-jobstreet",
+   "published": "2026-05-02",
+   "industries": [
+    "common"
+   ],
+   "regions": [
+    "apac"
+   ],
+   "collected": "2026-12-07",
+   "archive": true
+  },
+  {
+   "id": "2026-05-arc-global-02",
+   "bot": "global",
+   "title": "마조렐, 스페인 전역에서 769명 정리해고 추진…바르셀로나만 347명",
+   "summary": "고객서비스 기업 마조렐이 스페인 전역에서 769명을 내보내는 집단해고 절차를 직원들에게 알렸습니다. 이 가운데 347명이 바르셀로나 인력이고, USOC 노조에 따르면 나머지 422명은 사라고사 거점에 몰려 있습니다.",
+   "source": "Ara",
+   "url": "https://en.ara.cat/economy/majorel-proposes-collective-dismissal-procedure-with-347-planned-redundancies-in-barcelona_25_5729795.html",
+   "published": "2026-05-07",
+   "industries": [
+    "common"
+   ],
+   "regions": [
+    "europe"
+   ],
+   "collected": "2026-12-07",
+   "archive": true
+  },
+  {
+   "id": "2026-05-arc-global-03",
+   "bot": "global",
+   "title": "TTEC 1분기 매출 7.1% 감소…해외 거점 매출 비중은 38%로 올라",
+   "summary": "TTEC의 2026년 1분기 매출은 1년 전보다 7.1% 줄어든 4억 9,600만 달러였습니다. 아웃소싱 CX 부문 Engage의 매출 유지율은 88%에서 94%로 올랐고, 해외 거점 매출 비중은 34%에서 38%로 늘어 연말 40%를 넘기는 것이 목표입니다. 경영진은 AI로 인한 물량 감소는 아직 체감하지 못한다고 밝혔습니다.",
+   "source": "Outsource Accelerator",
+   "url": "https://news.outsourceaccelerator.com/offshore-mix-climbs-ttec-ceo/",
+   "published": "2026-05-23",
+   "industries": [
+    "common"
+   ],
+   "regions": [
+    "americas"
+   ],
+   "collected": "2026-12-07",
+   "archive": true
+  },
+  {
+   "id": "2026-05-arc-global-04",
+   "bot": "global",
+   "title": "남아공·나이지리아·케냐, 아프리카 최상위 아웃소싱 거점으로 꼽혀",
+   "summary": "미국 컨설팅사 아타락시스의 세계 순위에서 남아공은 5위로 아프리카 1위, 나이지리아는 6위, 케냐는 193개국 중 11위였고 1위는 필리핀이었습니다. 미국 FCC가 해외 상담원에게 미국식 영어 능력을 요구하는 규정을 검토하고 있어 영어권 아프리카 국가에 유리할 수 있다는 분석도 함께 실렸습니다.",
+   "source": "TechCabal",
+   "url": "https://techcabal.com/2026/05/29/south-africa-nigeria-kenya-global-outsourcing/",
+   "published": "2026-05-29",
+   "industries": [
+    "common"
+   ],
+   "regions": [
+    "mea"
+   ],
+   "collected": "2026-12-07",
+   "archive": true
+  }
+ ]
+}
