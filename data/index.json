@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-07T01:00:44.761Z",
+ "generatedAt": "2026-12-07T01:01:23.940Z",
  "lastCollectedAt": "2026-12-07T06:43:37+09:00",
  "itemFiles": [
   "2026-12-07.json",
@@ -18,7 +18,8 @@
   "2026-04.json",
   "2026-05.json",
   "2026-06.json",
-  "2026-07.json"
+  "2026-07.json",
+  "2026-08.json"
  ],
  "reports": [
   {
@@ -58,6 +59,29 @@
    "industries": [
     "common",
     "telecom"
+   ]
+  },
+  {
+   "id": "2026-08-review",
+   "type": "review",
+   "date": "2026-08-31",
+   "headline": "8월: EU AI법 투명성 의무가 시작되고 고객은 사람 연결을 요구하는데, AI 투자와 국내 금융 AICC는 빠르게 커지다",
+   "itemCount": 10,
+   "ideaCount": 0,
+   "industries": [
+    "common",
+    "telecom",
+    "finance",
+    "public"
+   ],
+   "archive": true,
+   "scope": "month",
+   "period": {
+    "from": "2026-08-01",
+    "to": "2026-08-31"
+   },
+   "months": [
+    "2026-08"
    ]
   },
   {

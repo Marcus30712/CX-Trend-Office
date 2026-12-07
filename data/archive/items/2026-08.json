@@ -1,0 +1,300 @@
+{
+ "collectedAt": "2026-12-07T10:00:59+09:00",
+ "items": [
+  {
+   "id": "2026-08-arc-ai-01",
+   "bot": "ai",
+   "title": "EU AI법 챗봇 투명성 의무 8월 2일 시행…AI 상담은 시작 전에 AI임을 알려야",
+   "summary": "EU AI법 제50조가 2026년 8월 2일부터 적용돼 고객 상담 챗봇은 대화를 시작하기 전에 이용자에게 AI와 대화 중임을 알려야 합니다. 5월 디지털 옴니버스 개정으로 채용·신용평가 등 고위험 AI 규정은 2027~2028년으로 늦춰졌지만 투명성 의무는 연기되지 않았습니다. 기존 생성형 AI의 기계 판독 표시만 12월 2일까지 유예되며, 유럽 고객을 상대하는 기업은 소재지와 관계없이 적용 대상입니다.",
+   "source": "TechRadar",
+   "url": "https://www.techradar.com/pro/celebrating-the-ai-act-delay-the-eu-ai-acts-chatbot-and-content-rules-apply-this-week",
+   "published": "2026-08-02",
+   "industries": [
+    "common"
+   ],
+   "collected": "2026-12-07",
+   "archive": true,
+   "regions": [
+    "europe"
+   ]
+  },
+  {
+   "id": "2026-08-arc-ai-02",
+   "bot": "ai",
+   "title": "가트너, 고객 87%는 생성형 AI 상담에도 사람 상담사 연결을 보장해야 한다고 응답",
+   "summary": "가트너가 B2B·B2C 고객 3,566명을 조사한 결과 87%가 생성형 AI로 상담하는 기업은 사람에게 연결되는 길을 반드시 열어 둬야 한다고 답했습니다. 생성형 AI가 상호작용을 쉽게 만든다는 응답은 50%였고, 고객은 최근 상담에서 기업 챗봇보다 외부 AI 도구를 약 3배 더 많이 썼습니다. 가트너는 모든 문의에 AI를 필수 첫 단계로 두지 말고 확신이 높을 때만 AI가 해결하도록 하라고 권고했습니다.",
+   "source": "Gartner",
+   "url": "https://www.gartner.com/en/newsroom/press-releases/2026-08-04-gartner-survey-finds-87-percent-of-customers-say-companies-using-genai-for-customer-service-must-provide-access-to-a-human-agent0",
+   "published": "2026-08-04",
+   "industries": [
+    "common"
+   ],
+   "collected": "2026-12-07",
+   "archive": true
+  },
+  {
+   "id": "2026-08-arc-ai-03",
+   "bot": "ai",
+   "title": "트윌리오 조사, 소비자 78%가 AI 상담을 건너뛰고 사람을 찾으려 해",
+   "summary": "트윌리오는 소비자 78%가 사람 상담사에게 닿으려고 AI 상담을 우회해 본 적이 있으며, 언제든 쉽게 넘어갈 수 있기를 바라는 63%와 달리 이를 제공하는 기업은 47%뿐이라고 밝혔습니다. AI가 처음에 정체를 밝혀야 한다는 응답은 76%였지만 실제로 그렇다고 느낀 소비자는 22%에 그쳐 기업 인식(81%)과 차이가 컸습니다. 실패한 AI 응대는 사람에게 넘어가기 전 평균 81초를 낭비하는 것으로 나타났습니다.",
+   "source": "Twilio",
+   "url": "https://www.twilio.com/en-us/blog/insights/why-customers-bypass-ai-agents",
+   "published": "2026-08-28",
+   "industries": [
+    "common"
+   ],
+   "collected": "2026-12-07",
+   "archive": true
+  },
+  {
+   "id": "2026-08-arc-ai-04",
+   "bot": "ai",
+   "title": "버라이즌, 구글 클라우드와 AI 제휴 확대…일부 채널 인입 상담 대부분을 제미나이가 처리",
+   "summary": "버라이즌이 구글 클라우드와 전사 AI 확대를 위한 전략적 제휴를 맺었습니다. 일부 채널에서는 이미 제미나이 기반 시스템이 소비자 인입 전화와 채팅의 대부분을 처리하고 있으며, AI가 문제를 진단하고 해결을 안내하다 복잡한 건은 사람 상담사에게 넘깁니다. 앞으로는 AI 에이전트가 상담 중 관련 정보와 다음 조치를 제시하는 상담사 보조 역할도 맡을 계획이며 계약 조건은 공개되지 않았습니다.",
+   "source": "RCR Wireless News",
+   "url": "https://rcrwireless.com/20260826/ai/verizon-google-cloud-ai-partnership",
+   "published": "2026-08-26",
+   "industries": [
+    "telecom"
+   ],
+   "collected": "2026-12-07",
+   "archive": true,
+   "regions": [
+    "americas"
+   ]
+  },
+  {
+   "id": "2026-08-arc-ops-01",
+   "bot": "ops",
+   "title": "가트너, 고객서비스 AI 지출 38% 급증…전체 서비스 예산은 2% 증가에 그쳐",
+   "summary": "가트너가 고객서비스·지원 리더 199명을 조사한 결과 고객서비스 리더들의 AI 관련 지출은 38% 늘었지만, 서비스·지원 조직 전체 예산 증가율은 2%에 머물렀습니다. 조사는 2026년 4~5월에 진행됐습니다. 전체 예산이 거의 제자리인 가운데 AI 투자만 크게 늘어난 셈입니다.",
+   "source": "Gartner",
+   "url": "https://www.gartner.com/en/newsroom/press-releases/2026-08-26-gartner-survey-finds-ai-spending-by-customer-service-leaders-has-surged-by-38-percent-despite-overall-service-and-support-function-budgets-rising-by-just-2-percent",
+   "published": "2026-08-26",
+   "industries": [
+    "common"
+   ],
+   "collected": "2026-12-07",
+   "archive": true
+  },
+  {
+   "id": "2026-08-arc-ops-02",
+   "bot": "ops",
+   "title": "미국 고객만족지수 76.1점으로 코로나 이후 최대 하락…고객 불만은 사상 최고",
+   "summary": "미국 고객만족지수(ACSI)가 2026년 2분기 76.1점으로 1분기 76.7점에서 떨어지며 코로나19 이후 가장 큰 폭으로 하락했습니다. 고객 불만은 지난 10년 동안 거의 두 배로 늘어 사상 최고 수준이지만, 아직 이탈 의향으로 크게 이어지지는 않았습니다. ACSI 측은 기업 이익은 최대인데 가격은 오르고 서비스는 약해진 것을 원인으로 꼽으며, 대안이 생기면 대규모 이탈이 일어날 수 있다고 경고했습니다.",
+   "source": "CX Dive",
+   "url": "https://www.customerexperiencedive.com/news/customer-complaints-record-high-acsi-finds/827948/",
+   "published": "2026-08-14",
+   "industries": [
+    "common"
+   ],
+   "collected": "2026-12-07",
+   "archive": true,
+   "regions": [
+    "americas"
+   ]
+  },
+  {
+   "id": "2026-08-arc-ops-03",
+   "bot": "ops",
+   "title": "AI 봉쇄율만 보지 말고 사람과 AI를 합친 해결률로 상담 성과를 재야",
+   "summary": "AI가 고객상담 일자리를 없애기보다 업무를 재배분하면서 사람 상담사는 예외 처리, 판단, 에스컬레이션을 맡게 됐다는 분석입니다. 고객 74%는 여러 상담사에게 같은 이야기를 반복하는 데 불만을 느끼고, 고객의 50%는 공감 부족을 가장 큰 불만으로 꼽았지만 경영진은 23%만 이를 주요 과제로 봤습니다. 기사는 AI 봉쇄율 대신 첫 접촉 해결률, 재문의율, 에스컬레이션 품질, 오류 복구를 사람과 AI 팀 전체 기준으로 측정하라고 제안했습니다.",
+   "source": "CMSWire",
+   "url": "https://www.cmswire.com/customer-experience/how-cx-leaders-should-split-work-between-humans-and-ai/",
+   "published": "2026-08-11",
+   "industries": [
+    "common"
+   ],
+   "collected": "2026-12-07",
+   "archive": true
+  },
+  {
+   "id": "2026-08-arc-people-01",
+   "bot": "people",
+   "title": "상담사 교육 시간 확보, 남는 시간에 하는 일이 아니라 필수 운영 항목으로",
+   "summary": "Contact Center Pipeline 8월호 특집은 코칭과 교육이 상담사를 대기열에서 빼내 비용과 서비스 수준에 바로 영향을 주는 반면, 효과는 간접적이라 늘 뒤로 밀린다고 짚었습니다. 셀프서비스가 쉬운 문의를 가져가면서 상담사에게 남은 대화는 더 복잡해졌고, 재택·하이브리드 근무와 촘촘한 스케줄은 교육 여유를 더 줄이고 있습니다. WFM 컨설턴트 댄 스미틀리는 교육을 필수 항목으로 두고 개발 목표를 정의해 성과와 연결하며 효과는 몇 주에서 몇 달에 걸쳐 나타난다는 점을 받아들이라고 조언했습니다.",
+   "source": "Contact Center Pipeline",
+   "url": "https://www.contactcenterpipeline.com/Article/making-time-for-training",
+   "published": "2026-08-01",
+   "industries": [
+    "common"
+   ],
+   "collected": "2026-12-07",
+   "archive": true
+  },
+  {
+   "id": "2026-08-arc-people-02",
+   "bot": "people",
+   "title": "AI가 신입 상담직을 없앨까…채용 단계부터 역할을 다시 설계해야",
+   "summary": "Contact Center Pipeline 8월호는 고객서비스가 AI 대체 노출도가 높은 직무로 꼽히고 자동화가 신입 업무를 대체하고 있다는 연구를 소개했습니다. 캐나다에서는 지난해 경력 초기 일자리 공고가 40% 가까이 줄었습니다. 필자는 AI가 반복 업무를 맡고 사람은 복잡하거나 감정이 얽힌 상담을 맡는 혼합 모델을 제시하며, 신입 채용에서 공감 같은 소프트 스킬과 AI 활용 능력을 함께 보라고 권했습니다.",
+   "source": "Contact Center Pipeline",
+   "url": "https://www.contactcenterpipeline.com/Article/could-ai-eliminate-entry-level-jobs",
+   "published": "2026-08-01",
+   "industries": [
+    "common"
+   ],
+   "collected": "2026-12-07",
+   "archive": true
+  },
+  {
+   "id": "2026-08-arc-people-03",
+   "bot": "people",
+   "title": "현장직 69%가 자신이 대체 가능하다고 느껴…최대 스트레스는 갑작스러운 일정 변경",
+   "summary": "채용 플랫폼 파운틴이 미국 현장직 1,014명을 조사한 결과 77%가 자기 일에 자부심을 느끼고 63%는 응대하는 고객에게 존중받는다고 답했습니다. 그러나 69%는 자신이 어느 정도 대체 가능하다고 느꼈고, 일상의 가장 큰 불만은 막판 일정 변경(41%), 불명확한 승진 경로(31%), 근무 방식에 대한 낮은 결정권(30%)이었습니다. 기술이 이미 일을 쉽게 만들었다는 응답은 45%였고, AI에 맡기고 싶은 업무로는 스케줄링이 꼽혔습니다.",
+   "source": "HRD Australia",
+   "url": "https://www.hcamag.com/au/news/general/frontline-workers-feel-replaceable-despite-strong-job-pride/587928",
+   "published": "2026-08-31",
+   "industries": [
+    "common"
+   ],
+   "collected": "2026-12-07",
+   "archive": true,
+   "regions": [
+    "americas"
+   ]
+  },
+  {
+   "id": "2026-08-arc-korea-01",
+   "bot": "korea",
+   "title": "KT·NH농협은행, 400억 원 규모 차세대 AICC 구축…AI 단독 처리 업무 4배로",
+   "summary": "KT가 NH농협은행과 농협상호금융의 상담 시스템을 AI 기반으로 바꾸는 400억 원 규모 차세대 AI 컨택센터 구축을 마쳤습니다. AI 콜봇이 핵심 업무 시스템과 연동돼 계좌이체·송금까지 직접 처리하면서 상담사 연결 없이 끝나는 업무가 45개에서 180개로 늘었습니다. 음성인식 정확도는 90%에서 97%로 높아졌고 고객 대기와 상담 처리 시간은 약 20% 줄었으며, 생성형 AI가 상담 요약과 답변 추천으로 상담직원을 돕습니다.",
+   "source": "바이라인네트워크",
+   "url": "https://byline.network/2026/08/0812-7/",
+   "published": "2026-08-12",
+   "industries": [
+    "finance"
+   ],
+   "collected": "2026-12-07",
+   "archive": true
+  },
+  {
+   "id": "2026-08-arc-korea-02",
+   "bot": "korea",
+   "title": "KT, 우리은행 AI 챗봇·상담봇 재구축 착수…업무 커버리지 30%에서 60%로",
+   "summary": "KT가 우리은행의 AI 챗봇·상담봇 재구축 사업자로 선정돼 에이전틱 AI 컨택센터 구축에 들어갔습니다. 시나리오대로 순차 처리하던 기존 방식과 달리 여러 업무를 사람 상담사처럼 처리하는 것이 목표로, 전체 업무 커버리지를 현재 30%에서 60%로 늘릴 계획입니다. 은행 내부 서버에 LLM을 설치하는 온프레미스 방식과 난이도별 모델 라우팅으로 토큰 비용을 낮췄으며, KT는 금융권에서 약 24곳의 AICC 사업을 구축했거나 진행 중입니다.",
+   "source": "비즈니스워치",
+   "url": "https://news.bizwatch.co.kr/article/mobile/2026/08/31/0013",
+   "published": "2026-08-31",
+   "industries": [
+    "finance"
+   ],
+   "collected": "2026-12-07",
+   "archive": true
+  },
+  {
+   "id": "2026-08-arc-korea-03",
+   "bot": "korea",
+   "title": "유베이스, AI 에이전트 상용화…인입 문의 30% 직접 처리하고 후처리 시간 80% 줄여",
+   "summary": "컨택센터 아웃소싱 기업 유베이스가 상담과 업무 처리를 직접 맡는 AI 에이전트를 상용화했다고 밝혔습니다. 회사는 하루 평균 인입 문의의 약 30%를 AI가 직접 처리하고 통화 시간은 약 20%, 상담 후처리 시간은 약 80% 줄였으며 운영 비용도 약 20% 낮췄다고 설명했습니다. AI는 문의 유형 분류와 민감 통화 감지, 상담사 이관 판단과 이전 대화 요약까지 맡고, 비용을 줄이려 오픈소스 소형 언어모델을 씁니다.",
+   "source": "바이라인네트워크",
+   "url": "https://byline.network/2026/08/0826-5/",
+   "published": "2026-08-26",
+   "industries": [
+    "common"
+   ],
+   "collected": "2026-12-07",
+   "archive": true
+  },
+  {
+   "id": "2026-08-arc-korea-04",
+   "bot": "korea",
+   "title": "정부 대표번호 110 통합 9월 본격화…상담사들은 검증 없는 AI 통합 우려",
+   "summary": "정부는 600여 개 공공기관 대표번호를 국민콜 110으로 묶고 AI를 결합하는 비긴급 상담번호 통합을 추진하며, 15개 기관 시범운영이 8월 말 끝나면 9월부터 본통합에 들어갑니다. 경향신문 칼럼은 상담사를 돕는 AI 시스템은 2028년에야 도입될 예정이라 그전까지 상담사가 AI 학습 데이터를 채우는 역할에 머문다고 지적했습니다. 현장에서는 원치 않는 기관 연결로 민원 불만과 타 부처 민원 응대 부담이 커졌다는 목소리가 나오며, 노조는 공공부문 AI 검증 기구를 요구했습니다.",
+   "source": "경향신문",
+   "url": "https://khan.co.kr/article/202608172015005",
+   "published": "2026-08-17",
+   "industries": [
+    "public"
+   ],
+   "collected": "2026-12-07",
+   "archive": true
+  },
+  {
+   "id": "2026-08-arc-global-01",
+   "bot": "global",
+   "title": "태스크어스 2분기 매출 5% 증가…AI 서비스는 26% 성장",
+   "summary": "태스크어스의 2026년 2분기 서비스 매출은 3억 890만 달러로 전년보다 5.0% 늘었습니다. AI 서비스 부문이 25.8% 성장해 6분기 연속 가장 빠르게 큰 사업이 됐고, 디지털 고객경험 부문 성장률도 6.4%로 높아졌습니다. 회사는 연간 매출 전망 하단을 1,000만 달러 올려 12억 2,000만~12억 4,000만 달러로 제시했으며 분기 말 인력은 약 6만 3,200명입니다.",
+   "source": "TaskUs",
+   "url": "https://ir.taskus.com/news-releases/news-release-details/taskus-announces-fiscal-second-quarter-2026-results",
+   "published": "2026-08-05",
+   "industries": [
+    "common"
+   ],
+   "collected": "2026-12-07",
+   "archive": true,
+   "regions": [
+    "americas",
+    "apac"
+   ]
+  },
+  {
+   "id": "2026-08-arc-global-02",
+   "bot": "global",
+   "title": "TTEC 2분기 매출 11% 감소…연간 전망 낮추고 디지털 사업부 매각 검토",
+   "summary": "TTEC의 2026년 2분기 매출은 4억 5,550만 달러로 전년보다 11.3% 줄었습니다. 상담 아웃소싱 부문인 엔게이지 매출이 12.1% 감소했고, 회사는 일부 고객사 부진과 신규 계약 지연을 이유로 엔게이지 연간 매출 전망을 15억 2,000만~15억 5,000만 달러로 조정했습니다. 이사회는 TTEC 디지털 사업부에 대한 전략적 대안을 검토하고 있으며 시한은 정하지 않았습니다.",
+   "source": "TTEC",
+   "url": "https://investors.ttec.com/news-releases/news-release-details/ttec-announces-second-quarter-2026-financial-results",
+   "published": "2026-08-10",
+   "industries": [
+    "common"
+   ],
+   "collected": "2026-12-07",
+   "archive": true,
+   "regions": [
+    "americas"
+   ]
+  },
+  {
+   "id": "2026-08-arc-global-03",
+   "bot": "global",
+   "title": "프랑스 텔레마케팅 금지법 8월 11일 시행…모로코 콜센터 최대 5만 개 일자리 위기",
+   "summary": "프랑스가 사전 동의나 기존 계약이 없는 소비자에게 거는 텔레마케팅 전화를 전면 금지하는 법을 8월 11일부터 시행했습니다. 콜센터 업무의 약 80%를 프랑스 시장에 의존하는 모로코에서는 경제포용부 장관이 4만~5만 개 일자리가 위험하다고 추산했고, 대부분은 업계의 60% 이상을 차지하는 중소업체입니다. 반면 모로코 아웃소싱연맹은 영업 전화 비중이 매출의 15% 미만이라며 영향이 그보다 작을 것으로 봤고, AI 자동화도 저숙련 일자리를 줄이고 있습니다.",
+   "source": "Le360",
+   "url": "https://en.le360.ma/economy/50000-jobs-at-risk-as-frances-telemarketing-ban-hits-moroccan-call-centers_SOVLIMMTGFBEZARM74W323MAS4/",
+   "published": "2026-08-11",
+   "industries": [
+    "common"
+   ],
+   "collected": "2026-12-07",
+   "archive": true,
+   "regions": [
+    "mea",
+    "europe"
+   ]
+  },
+  {
+   "id": "2026-08-arc-global-04",
+   "bot": "global",
+   "title": "이집트 오프쇼어링 수출 52억 달러…TP·콘센트릭스가 대규모 증원 계획",
+   "summary": "이집트의 오프쇼어링 서비스 수출이 2025년 52억 달러에 이르렀고, 252개 기업이 282개 글로벌 딜리버리 센터를 운영하며 다국적 기업 177곳이 19만 5,000명 이상을 고용하고 있습니다. 텔레퍼포먼스는 이집트 인력이 약 2만 6,800명으로 3년간 1만 8,000명을 더 뽑을 계획이고, 콘센트릭스는 13개 센터 2만 4,500명에서 2028년까지 3만 5,000명으로 늘릴 계획입니다. 업계는 백오피스 중심에서 전문 디지털 서비스와 생성형 AI 쪽으로 옮겨가고 있습니다.",
+   "source": "TechAfrica News",
+   "url": "https://techafricanews.com/2026/08/26/egypts-offshoring-sector-generates-5-2bn-as-ai-and-digital-services-drive-growth/",
+   "published": "2026-08-26",
+   "industries": [
+    "common"
+   ],
+   "collected": "2026-12-07",
+   "archive": true,
+   "regions": [
+    "mea"
+   ]
+  },
+  {
+   "id": "2026-08-arc-global-05",
+   "bot": "global",
+   "title": "필리핀 BPO, 회원사 3분의 2 이상이 AI 시범 도입…정부는 30만 명 재교육 추진",
+   "summary": "필리핀 아웃소싱 산업은 약 190만 명을 고용하고 연 400억 달러가량을 벌어들이지만 생성형 AI의 압박을 받고 있습니다. 국제노동기구는 필리핀 노동자 약 1,270만 명이 생성형 AI 영향에 취약한 일자리에 있다고 추산했는데, 이는 취업자의 4분의 1이 넘는 동남아 최고 비율입니다. 업계 단체 IBPAP는 회원사의 3분의 2 이상이 AI 시범 사업을 진행 중이라고 밝혔고, 정부는 아웃소싱 인력 30만 명 이상의 역량 향상을 지원할 계획입니다.",
+   "source": "TechNews 科技新報",
+   "url": "https://technews.tw/2026/08/10/ai-impact-philippine-outsourcing-industry/",
+   "published": "2026-08-10",
+   "industries": [
+    "common"
+   ],
+   "collected": "2026-12-07",
+   "archive": true,
+   "regions": [
+    "apac"
+   ]
+  }
+ ]
+}
