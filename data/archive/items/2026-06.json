@@ -1,0 +1,213 @@
+{
+ "collectedAt": "2026-12-07T09:11:40+09:00",
+ "items": [
+  {
+   "id": "2026-06-arc-ai-01",
+   "bot": "ai",
+   "title": "세일즈포스, AI 상담 기업 핀(옛 인터콤)을 36억 달러에 인수",
+   "summary": "세일즈포스가 인터콤에서 이름을 바꾼 AI 고객서비스 기업 핀을 약 36억 달러에 인수하기로 계약했습니다. 회사는 핀의 AI 에이전트가 평균 76%의 상담을 처음부터 끝까지 해결하며, 고객사가 3만 곳이 넘고 채팅·이메일·왓츠앱·전화를 지원한다고 설명했습니다. 거래는 세일즈포스 2027 회계연도 4분기에 마무리될 예정입니다.",
+   "source": "Salesforce",
+   "url": "https://www.salesforce.com/news/press-releases/2026/06/15/salesforce-signs-definitive-agreement-to-acquire-fin",
+   "published": "2026-06-15",
+   "industries": [
+    "saas",
+    "common"
+   ],
+   "collected": "2026-12-07",
+   "archive": true
+  },
+  {
+   "id": "2026-06-arc-ai-02",
+   "bot": "ai",
+   "title": "CCW 2026, AI 에이전트를 빨리 만들고 운영·감시하는 기술이 쏟아져",
+   "summary": "라스베이거스 CCW 2026에서 토크데스크는 자연어로 AI 에이전트를 만드는 도구를, AWS는 Amazon Connect의 대화 설계·화면 연동 기능을 미리 공개했습니다. 삭스 피프스 애비뉴는 6주 만에 실제 운영을 시작한 사례로 소개됐습니다. 함께 소개된 콜마이너 조사에서는 리더의 49%가 AI의 보안·규제 위험을 걱정했습니다.",
+   "source": "CMSWire",
+   "url": "https://www.cmswire.com/contact-center/customer-contact-week-2026-capturing-the-ai-announcements-in-contact-center-technology/",
+   "published": "2026-06-23",
+   "industries": [
+    "common"
+   ],
+   "regions": [
+    "americas"
+   ],
+   "collected": "2026-12-07",
+   "archive": true
+  },
+  {
+   "id": "2026-06-arc-ai-03",
+   "bot": "ai",
+   "title": "CX 리더 65%가 AI 성공이라 하지만 프로젝트 43%는 지연·중단",
+   "summary": "라이블리의 2026 AI 도입 지수에서 CX 리더 65%가 최근 AI 프로젝트를 성공으로 평가했지만, 프로젝트의 43%는 지연되거나 멈췄고 53%는 예산을 넘겼습니다. 28%는 복잡한 문의를 처리하지 못하는 AI 때문에 매출을 잃었다고 답했습니다. 78%는 상담 인력 감축으로 비용을 아낄 것으로 기대했고 44%는 12개월 안에 감원할 계획입니다.",
+   "source": "CMSWire",
+   "url": "https://www.cmswire.com/the-wire/65-of-contact-center-leaders-call-their-ai-successful-yet-43-of-projects-are-delayed-or-stalled/",
+   "published": "2026-06-29",
+   "industries": [
+    "common"
+   ],
+   "collected": "2026-12-07",
+   "archive": true
+  },
+  {
+   "id": "2026-06-arc-ops-01",
+   "bot": "ops",
+   "title": "딜로이트 글로벌 컨택센터 조사, AI 성숙 조직의 수익성 85% 높아…에이전틱 AI 활용 35%",
+   "summary": "딜로이트 디지털의 2026 글로벌 컨택센터 조사에서 AI 역량이 성숙한 컨택센터는 그렇지 않은 곳보다 수익성이 85% 높았고 이직률과 건당 비용도 낮았습니다. 이미 에이전틱 AI를 운영에 쓰는 곳은 35%였습니다. 소비자는 서비스가 좋은 기업에 36% 더 쓴다고 답했지만, 지금 전략이 충분히 효과적이라고 보는 리더는 5명 중 1명도 안 됐습니다.",
+   "source": "Deloitte Digital",
+   "url": "https://www.deloittedigital.com/us/en/news/press-releases/2026/deloitte-digital-2026-global-contact-center-survey.html",
+   "published": "2026-06-09",
+   "industries": [
+    "common"
+   ],
+   "collected": "2026-12-07",
+   "archive": true
+  },
+  {
+   "id": "2026-06-arc-ops-02",
+   "bot": "ops",
+   "title": "밸로이어 조사, 컨택센터 59%는 AI 도입에도 감원 계획 없어…성과지표 바꾼 곳은 30%",
+   "summary": "밸로이어가 북미 컨택센터 리더 150여 명을 조사한 결과 59%는 인력 감축 계획이 없었고, 19%는 이미 줄였으며 22%는 12개월 안에 줄일 계획이었습니다. 95%가 AI·자동화 기능을 하나 이상 도입했지만 새 역할에 맞춰 보상을 바꾼 곳은 약 5곳 중 1곳, 성과지표를 바꾼 곳은 30%였습니다. AI 에이전트 효과를 막는 가장 큰 걸림돌은 데이터 통합이었습니다.",
+   "source": "CX Foundation",
+   "url": "https://cxfoundation.com/news/contact-center-no-plans-reduce-headcount",
+   "published": "2026-06-17",
+   "industries": [
+    "common"
+   ],
+   "regions": [
+    "americas"
+   ],
+   "collected": "2026-12-07",
+   "archive": true
+  },
+  {
+   "id": "2026-06-arc-people-01",
+   "bot": "people",
+   "title": "포레스터, 2030년까지 고객서비스 일자리 49%가 AI로 사라질 것으로 전망",
+   "summary": "포레스터는 2030년까지 지금 고객서비스 일자리의 49%가 AI로 사라질 것으로 내다봤고, 대량 문의형 컨택센터에서는 1,191명이 5년 뒤 504명으로 58% 줄 것으로 추정했습니다. 연평균 약 60%인 자연 이직을 활용해 대량 해고를 피하고 재교육에 나서라고 권하며, 상담원 8,500여 명을 인테리어 상담 인력으로 돌린 이케아 사례를 들었습니다.",
+   "source": "CMSWire",
+   "url": "https://www.cmswire.com/customer-experience/ai-will-eliminate-nearly-half-of-all-customer-service-jobs-by-2030/",
+   "published": "2026-06-05",
+   "industries": [
+    "common"
+   ],
+   "collected": "2026-12-07",
+   "archive": true
+  },
+  {
+   "id": "2026-06-arc-people-02",
+   "bot": "people",
+   "title": "버라이즌 CEO, AI 에이전트가 고객서비스 일자리 상당 부분을 대체할 것",
+   "summary": "버라이즌 댄 슐먼 CEO는 AI가 고객서비스 직무의 상당 부분을 대체할 수 있다고 밝혔습니다. 최근 석 달 동안 일부 상담원 업무를 AI 에이전트로 대체하는 시험에서 고객만족도가 1,280bp 개선됐다고 설명했습니다. 영향받는 인력의 재교육에 2,000만 달러를 배정했고, 복잡한 문의는 사람과 AI가 함께 처리해야 한다고 덧붙였습니다.",
+   "source": "CX Today",
+   "url": "https://www.cxtoday.com/ai-automation-in-cx/verizon-ceo-ai-agents-could-displace-a-large-percentage-of-customer-service-jobs/",
+   "published": "2026-06-08",
+   "industries": [
+    "telecom"
+   ],
+   "regions": [
+    "americas"
+   ],
+   "collected": "2026-12-07",
+   "archive": true
+  },
+  {
+   "id": "2026-06-arc-korea-01",
+   "bot": "korea",
+   "title": "구독 서비스 10개 중 4개는 전화 고객센터 없어…서울시, 연락처 안내 개선 요청",
+   "summary": "서울시 전자상거래센터가 쇼핑, 배달, 택시 등 6개 분야 구독 서비스 19개를 점검했더니 8개(42.1%)가 전화 고객센터를 운영하지 않았고, 상담원 연결까지 평균 4.8단계를 거쳐야 했습니다. 소비자 선호는 전화 46.5%, 1:1 채팅 35.8%였고 AI 챗봇은 4.1%였습니다. 서울시는 사업자들에게 연락처를 찾기 쉽게 해 달라고 요청했습니다.",
+   "source": "머니투데이",
+   "url": "https://www.mt.co.kr/article/2026061123122597992",
+   "published": "2026-06-12",
+   "industries": [
+    "ecommerce",
+    "public"
+   ],
+   "collected": "2026-12-07",
+   "archive": true
+  },
+  {
+   "id": "2026-06-arc-korea-02",
+   "bot": "korea",
+   "title": "노란봉투법 시행 3개월, 콜센터 원청 실질 교섭은 0건…민주노총 7월 총파업 예고",
+   "summary": "민주노총은 6월 16일 기자회견에서 개정 노조법이 3월 10일 시행된 뒤 500여 곳에 원청 교섭을 요구했지만 실질적으로 교섭에 나선 곳은 없다고 밝혔습니다. 한국장학재단은 6월 10일 지방노동위원회에서 사용자성을 인정받았고, 국세청은 교섭단위를 나누고 의제를 모두 거부했다고 주장했습니다. 민주노총은 7월 15일 총파업을 예고했습니다.",
+   "source": "민주노총",
+   "url": "https://nodong.org/statement/7934370",
+   "published": "2026-06-16",
+   "industries": [
+    "public",
+    "finance"
+   ],
+   "collected": "2026-12-07",
+   "archive": true
+  },
+  {
+   "id": "2026-06-arc-korea-03",
+   "bot": "korea",
+   "title": "AICC 도입 사업장 상담사 60.8%가 노동조건 악화…사람 상담 선호 87.5%",
+   "summary": "한국노총 연구원 조사에서 AICC를 도입한 사업장 상담사의 60.8%가 노동조건이 나빠졌다고 답했고 하루 민원은 약 17% 늘었습니다. 금융 분야 AI 상담 만족은 20%, 불만은 54.2%였고 87.5%가 사람 상담을 선호했습니다. KT는 평일 상담의 약 40%를 AI로 처리하고 있으며, 기사는 AI 상담 품질이나 상담원 연결을 보장하는 규정이 아직 없다고 짚었습니다.",
+   "source": "쿠키뉴스",
+   "url": "https://v.daum.net/v/20260619060303805",
+   "published": "2026-06-19",
+   "industries": [
+    "finance",
+    "telecom",
+    "common"
+   ],
+   "collected": "2026-12-07",
+   "archive": true
+  },
+  {
+   "id": "2026-06-arc-global-01",
+   "bot": "global",
+   "title": "콘센트릭스, 이집트에 센터 5곳 추가하고 일자리 1만 1,000개 만든다",
+   "summary": "콘센트릭스가 2년 안에 델타와 상이집트 등지에 서비스 센터 5곳을 새로 열고 약 1만 1,000명을 고용합니다. 지금 이집트에서 센터 13곳과 직원 약 2만 4,000명을 운영하며 2026년 말까지 2만 8,000명으로 늘릴 계획입니다. 이집트는 인도와 필리핀에 이어 이 회사의 세계 3위 운영 거점입니다.",
+   "source": "TechAfrica News",
+   "url": "https://techafricanews.com/2026/06/02/concentrix-expands-egypt-operations-with-five-new-centers-and-11000-jobs/",
+   "published": "2026-06-02",
+   "industries": [
+    "ecommerce",
+    "telecom",
+    "finance"
+   ],
+   "regions": [
+    "mea"
+   ],
+   "collected": "2026-12-07",
+   "archive": true
+  },
+  {
+   "id": "2026-06-arc-global-02",
+   "bot": "global",
+   "title": "필리핀 컨택센터·BPM 인력 4% 늘어 168만 명…AI 우려에도 고용 증가",
+   "summary": "필리핀 고객경험협회(CXAP)에 따르면 컨택센터·BPM 인력은 2025년 4% 늘어 168만 명이 됐고 매출은 6.9% 증가한 339억 달러였습니다. 2026년 전망치는 인력 173만 명, 매출 357억 달러입니다. 업계는 AI 도입 확대를 가로막는 가장 큰 과제로 인재 준비도를 꼽았습니다.",
+   "source": "The Philippine Star",
+   "url": "https://www.philstar.com/nation/2026/06/13/2534925/philippines-bpo-sector-grows-4-168m-despite-ai-fears",
+   "published": "2026-06-13",
+   "industries": [
+    "common"
+   ],
+   "regions": [
+    "apac"
+   ],
+   "collected": "2026-12-07",
+   "archive": true
+  },
+  {
+   "id": "2026-06-arc-global-03",
+   "bot": "global",
+   "title": "콘센트릭스 연간 매출 전망 하향에 주가 21% 급락, 텔레퍼포먼스도 13% 동반 하락",
+   "summary": "콘센트릭스가 2026년 연간 매출 전망을 99억 3,000만~100억 3,000만 달러로 낮추자 주가가 개장 전 거래에서 21% 넘게 떨어졌고, 영업이익은 1년 전 1억 4,830만 달러에서 9,540만 달러로 줄었습니다. 별도 소식이 없던 텔레퍼포먼스도 약 13% 함께 떨어지며 AI가 대형 BPO의 사업 기반을 잠식할 것이라는 투자자 우려가 다시 커졌습니다.",
+   "source": "The Next Web",
+   "url": "https://thenextweb.com/news/call-centre-stocks-fall-ai-fears",
+   "published": "2026-06-30",
+   "industries": [
+    "common"
+   ],
+   "regions": [
+    "americas",
+    "europe"
+   ],
+   "collected": "2026-12-07",
+   "archive": true
+  }
+ ]
+}

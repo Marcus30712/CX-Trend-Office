@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-07T00:13:14.453Z",
+ "generatedAt": "2026-12-07T00:13:42.393Z",
  "lastCollectedAt": "2026-12-07T06:43:37+09:00",
  "itemFiles": [
   "2026-12-07.json",
@@ -16,7 +16,8 @@
   "2026-02.json",
   "2026-03.json",
   "2026-04.json",
-  "2026-05.json"
+  "2026-05.json",
+  "2026-06.json"
  ],
  "reports": [
   {
@@ -56,6 +57,31 @@
    "industries": [
     "common",
     "telecom"
+   ]
+  },
+  {
+   "id": "2026-06-review",
+   "type": "review",
+   "date": "2026-06-30",
+   "headline": "6월: 상담 일자리 절반 감소 전망과 대형 AI 인수 속에, BPO 주가는 흔들리고 현장은 사람 상담을 지키려 하다",
+   "itemCount": 10,
+   "ideaCount": 0,
+   "industries": [
+    "saas",
+    "common",
+    "telecom",
+    "ecommerce",
+    "public",
+    "finance"
+   ],
+   "archive": true,
+   "scope": "month",
+   "period": {
+    "from": "2026-06-01",
+    "to": "2026-06-30"
+   },
+   "months": [
+    "2026-06"
    ]
   },
   {
