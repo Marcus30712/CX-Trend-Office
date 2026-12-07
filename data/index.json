@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-07T21:45:52.085Z",
+ "generatedAt": "2026-12-07T23:48:12.258Z",
  "lastCollectedAt": "2026-12-08T06:43:40+09:00",
  "itemFiles": [
   "2026-12-08.json",
@@ -10,7 +10,8 @@
   "2026-12-01.json"
  ],
  "postFiles": [
-  "2026-12-07-briefing.json"
+  "2026-12-07-briefing.json",
+  "2026-12-08-briefing.json"
  ],
  "archiveFiles": [
   "2026-01.json",
@@ -26,6 +27,18 @@
   "2026-11.json"
  ],
  "reports": [
+  {
+   "id": "2026-12-08-briefing",
+   "type": "briefing",
+   "date": "2026-12-08",
+   "headline": "AI 비서 전화는 가려 받고, 사람 상담원 연결은 지키는 쪽으로",
+   "itemCount": 5,
+   "ideaCount": 2,
+   "industries": [
+    "public",
+    "common"
+   ]
+  },
   {
    "id": "2026-12-07-briefing",
    "type": "briefing",
@@ -430,7 +443,7 @@
    "newCount": 1
   },
   "editor": {
-   "lastRun": "2026-12-07T08:47:55+09:00",
+   "lastRun": "2026-12-08T08:47:52+09:00",
    "newCount": 1
   }
  }
