@@ -239,7 +239,13 @@ with sync_playwright() as p:
     p3.screenshot(path=os.path.join(OUT, 'offline.png'))
     p3.goto(f'{BASE}/index.html?data=tests/screens/data#/settings'); p3.wait_for_selector('.offline')
     check('볼 수 있어요' in p3.inner_text('.offline'), f"offline: 설정의 오프라인 상태가 준비됨이 아님 ({p3.inner_text('.offline')})")
+    p3.click('#check-update'); p3.wait_for_function("document.getElementById('update-status').textContent.includes('다시 눌러')")
+    import re as _re
+    check(_re.fullmatch(r'[0-9a-f]{8}', p3.inner_text('#app-version') or '') is not None, f"update: 화면 버전이 이상함 ({p3.inner_text('#app-version')})")
     c3.set_offline(False)
+    p3.goto(f'{BASE}/index.html?data=tests/screens/data#/settings'); p3.wait_for_selector('#check-update')
+    p3.click('#check-update'); p3.wait_for_function("document.getElementById('update-status').textContent.includes('최신')", timeout=10000)
+    p3.screenshot(path=os.path.join(OUT, 'settings-update.png'), full_page=True)
     if has_reports:
         idx_path = os.path.join(live, 'index.json')
         idx = _json.load(open(idx_path, encoding='utf-8'))

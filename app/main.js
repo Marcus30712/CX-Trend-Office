@@ -10,8 +10,9 @@ import { resolveTheme } from '../lib/theme.js';
 import { precacheKey, dataKeepList } from '../lib/cache.js';
 import { latestCurrent } from '../lib/pm.js';
 import { openPostFiles } from '../lib/posts.js';
+import { checkForUpdate, shortVersion, shouldAutoCheck } from '../lib/update.js';
 import { reportMarkdown } from './markdown.js';
-import { DETAIL } from './copy.js';
+import { DETAIL, SETTINGS } from './copy.js';
 import { dataBase } from './params.js';
 
 const DATA = dataBase(location.search);
@@ -118,7 +119,7 @@ async function route() {
     html = renderSettings({
       config: state.config, index: state.index, items: await items(),
       prefs: { name: store.get('cxto.name', ''), theme: store.get('cxto.theme', 'system'), postsKey: store.get('cxto.postsKey', '') },
-      offline: await offlineState(), standalone: isStandalone(), now: new Date(),
+      offline: await offlineState(), standalone: isStandalone(), now: new Date(), appVersion: await appVersion(),
     });
   } else if (section === 'ideas' && key === 'x') {
     tab = 'ideas';
@@ -143,6 +144,40 @@ async function route() {
 function isStandalone() {
   return !!(globalThis.matchMedia?.('(display-mode: standalone)').matches || navigator.standalone);
 }
+
+async function appVersion() {
+  try {
+    return globalThis.caches ? shortVersion(precacheKey(await caches.keys())) : '';
+  } catch {
+    return '';
+  }
+}
+
+async function swRegistration() {
+  try {
+    return 'serviceWorker' in navigator ? (await navigator.serviceWorker.getRegistration()) ?? null : null;
+  } catch {
+    return null;
+  }
+}
+
+// 설정의 "업데이트 확인" 버튼
+async function onCheckUpdate(btn) {
+  const out = document.getElementById('update-status');
+  btn.disabled = true;
+  if (out) out.textContent = SETTINGS.update.checking;
+  const result = await checkForUpdate(await swRegistration(), navigator.onLine !== false);
+  if (out) out.textContent = SETTINGS.update[result];
+  if (result !== 'updating') btn.disabled = false;
+}
+
+// 앱을 다시 띄울 때 조용히 새 화면 파일을 확인한다 (30분에 한 번)
+let lastAutoCheck = Date.now();
+document.addEventListener('visibilitychange', async () => {
+  if (document.visibilityState !== 'visible' || !shouldAutoCheck(lastAutoCheck, Date.now())) return;
+  lastAutoCheck = Date.now();
+  await checkForUpdate(await swRegistration(), navigator.onLine !== false);
+});
 
 export async function offlineState() {
   if (!('serviceWorker' in navigator) || !globalThis.caches) return 'none';
@@ -225,6 +260,8 @@ document.addEventListener('click', (e) => {
     return;
   }
   if (e.target.closest('#tour-replay')) { state.tourStep = 0; showTour(0); return; }
+  const upd = e.target.closest('#check-update');
+  if (upd) { onCheckUpdate(upd); return; }
   const xCopy = e.target.closest('[data-copy]');
   if (xCopy) { copyText(xCopy, xCopy.dataset.copy); return; }
   if (e.target.closest('#posts-key-save')) {
