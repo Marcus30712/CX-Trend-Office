@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-07T01:45:57.627Z",
+ "generatedAt": "2026-12-07T01:46:36.728Z",
  "lastCollectedAt": "2026-12-07T06:43:37+09:00",
  "itemFiles": [
   "2026-12-07.json",
@@ -84,6 +84,33 @@
    },
    "months": [
     "2026-10"
+   ]
+  },
+  {
+   "id": "2026-q3-review",
+   "type": "review",
+   "date": "2026-09-30",
+   "headline": "3분기: AI가 상담 인력을 실제로 줄이기 시작하자 고객은 사람 연결을 더 강하게 요구했고, 상담사 보호는 교섭과 법의 문제가 되다",
+   "itemCount": 12,
+   "ideaCount": 0,
+   "industries": [
+    "common",
+    "saas",
+    "finance",
+    "travel",
+    "public",
+    "telecom"
+   ],
+   "archive": true,
+   "scope": "quarter",
+   "period": {
+    "from": "2026-07-01",
+    "to": "2026-09-30"
+   },
+   "months": [
+    "2026-07",
+    "2026-08",
+    "2026-09"
    ]
   },
   {
