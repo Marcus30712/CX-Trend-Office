@@ -1,0 +1,307 @@
+{
+ "collectedAt": "2026-12-07T10:45:04+09:00",
+ "items": [
+  {
+   "id": "2026-09-arc-ai-01",
+   "bot": "ai",
+   "title": "가트너, 챗봇에서 나쁜 경험을 한 고객 중 다시 써 보겠다는 비율은 27%뿐",
+   "summary": "가트너가 2026년 2~3월 고객 3,566명을 조사한 결과, 챗봇에서 부정적 경험을 한 뒤 다시 이용하겠다는 응답은 27%에 그쳤습니다. 회사가 챗봇을 제공했다면 쓰려 했다는 응답은 49%였지만 최근 상담에서 실제로 챗봇을 쓴 비율은 7%였습니다. 첫 경험의 실패가 셀프서비스 전환을 크게 가로막는다는 의미입니다.",
+   "source": "Gartner",
+   "url": "https://www.gartner.com/en/newsroom/press-releases/2026-09-02-gartner-finds-only-27-percent-of-customers-would-try-a-chatbot-again-after-a-negative-experience",
+   "published": "2026-09-02",
+   "industries": [
+    "common"
+   ],
+   "collected": "2026-12-07",
+   "archive": true
+  },
+  {
+   "id": "2026-09-arc-ai-02",
+   "bot": "ai",
+   "title": "제네시스, 클라우드 연간반복매출 약 29억 달러…AI 에이전트 조율 도구 대거 공개",
+   "summary": "제네시스가 Xperience 2026에서 클라우드 연간반복매출이 약 29억 달러로 전년보다 30% 넘게 늘었고 AI 관련 매출은 4억 달러를 넘었다고 밝혔습니다. AI 제어 기능과 맥락 인식 기능을 바로 내놓고 대형 행동 모델을 얹은 가상 상담원도 공개했습니다. 브라질 의류업체 사례에서는 고객 유지율이 30%에서 84%로 올랐다고 소개했습니다.",
+   "source": "CMSWire",
+   "url": "https://www.cmswire.com/contact-center/genesys-touts-nearly-2-9b-in-cloud-arr-unveils-new-agentic-orchestration-tools-at-xperience-2026/",
+   "published": "2026-09-02",
+   "industries": [
+    "common"
+   ],
+   "collected": "2026-12-07",
+   "archive": true
+  },
+  {
+   "id": "2026-09-arc-ai-03",
+   "bot": "ai",
+   "title": "호주 텔스트라, 세일즈포스 AI 에이전트로 장애 보상 환불 자동 처리",
+   "summary": "호주 통신사 텔스트라가 세일즈포스 Agentforce 기반 AI 에이전트를 실제 업무에 투입했습니다. 유선 수리를 기다리는 고객의 환불 자격 확인과 금액 계산, 기록 갱신을 자동으로 처리해 1,000명이 넘는 상담 인력의 행정 부담을 덜겠다는 계획입니다. 앞으로 요금·결제 상담과 기업 영업 이메일 분류 에이전트도 추가할 예정입니다.",
+   "source": "iTnews",
+   "url": "https://www.itnews.com.au/news/telstra-deploys-ai-agent-to-help-it-meet-customer-service-guarantee-629105",
+   "published": "2026-09-23",
+   "industries": [
+    "telecom"
+   ],
+   "collected": "2026-12-07",
+   "archive": true,
+   "regions": [
+    "apac"
+   ]
+  },
+  {
+   "id": "2026-09-arc-ai-04",
+   "bot": "ai",
+   "title": "소비자 43%, 사람 상담 보장되면 돈 더 낸다…44%는 AI 때문에 사람 연결이 어려워져",
+   "summary": "알체머가 미국 소비자 2,009명을 조사한 결과, AI 때문에 필요할 때 사람과 연결되기 더 어려워졌다는 응답이 44%였습니다. 사람 상담을 보장하는 상품이라면 더 비싸도 사겠다는 응답은 43%였고, AI가 질문을 잘못 이해했다는 경험은 37%, 틀린 정보를 받았다는 경험은 26%였습니다.",
+   "source": "Business Wire (Alchemer)",
+   "url": "https://www.businesswire.com/news/home/20260929121915/en/43-of-Consumers-Would-Pay-More-for-a-Product-that-Guarantees-Access-to-Human-Support-According-to-Alchemer-AI-Customer-Experience-Report",
+   "published": "2026-09-29",
+   "industries": [
+    "common"
+   ],
+   "collected": "2026-12-07",
+   "archive": true,
+   "regions": [
+    "americas"
+   ]
+  },
+  {
+   "id": "2026-09-arc-ops-01",
+   "bot": "ops",
+   "title": "필리핀 IBPAP, 미국 의존 줄이려 호주·일본·중동·영국 투자 유치 연합 결성",
+   "summary": "필리핀 IT-BPM 협회가 자문사, 부동산 개발사, 은행, 투자 유치 기관과 연합을 꾸려 해외 기업 유치에 나섰습니다. 호주, 일본, 중동, 영국을 겨냥해 미국 시장 의존도를 낮추고 금융·보험·의료 분야 중견 기업을 주로 공략한다는 계획입니다. 업계는 최선의 경우 2028년 매출 505억 달러, 일자리 214만 개를 내다봤습니다.",
+   "source": "NewsBytes.PH",
+   "url": "https://newsbytes.ph/2026/09/08/ibpap-forms-coalition-to-seek-new-investors-beyond-us-market/",
+   "published": "2026-09-08",
+   "industries": [
+    "common"
+   ],
+   "collected": "2026-12-07",
+   "archive": true,
+   "regions": [
+    "apac"
+   ]
+  },
+  {
+   "id": "2026-09-arc-ops-02",
+   "bot": "ops",
+   "title": "BPO 인수합병 올해 32건…컨택센터 거래는 6건으로 감소",
+   "summary": "캐피스톤 파트너스의 9월 BPO 시장 보고서에 따르면 올해 들어 업계 인수합병은 32건으로 전년보다 2건 늘었고, 사모펀드 비중은 62.5%로 최고치였습니다. 반면 컨택센터 거래는 6건으로 지난해 같은 기간 7건보다 줄었습니다. 2024년 이후 평균 거래 가치는 매출의 2.5배로, 2022~2023년 1.6배보다 높아졌습니다.",
+   "source": "Capstone Partners",
+   "url": "https://www.capstonepartners.com/insights/article-business-process-outsourcing-contact-centers-market-update/",
+   "published": "2026-09-10",
+   "industries": [
+    "common"
+   ],
+   "collected": "2026-12-07",
+   "archive": true
+  },
+  {
+   "id": "2026-09-arc-ops-03",
+   "bot": "ops",
+   "title": "미국 애리조나 콜센터 인력 9만 명, 해외 이전과 AI 사이에서 고용 불안",
+   "summary": "애리조나에서는 9만 명 가까이 콜센터에서 일하는데, 노조는 해외 경쟁과 AI가 함께 일자리를 위협한다고 우려했습니다. 갈레고 상원의원과 저스티스 상원의원은 FCC에 해외 콜센터 연결 시 고지, 미국 내 상담원 연결 선택권, AI 응대 시 사람 연결 보장을 요구하고 있습니다.",
+   "source": "AZFamily",
+   "url": "https://azfamily.com/2026/09/25/arizona-call-center-workers-face-uncertain-future-amid-ai-rise",
+   "published": "2026-09-25",
+   "industries": [
+    "common"
+   ],
+   "collected": "2026-12-07",
+   "archive": true,
+   "regions": [
+    "americas"
+   ]
+  },
+  {
+   "id": "2026-09-arc-people-01",
+   "bot": "people",
+   "title": "웨스트젯 캘거리 콜센터 직원 750명, 89% 찬성으로 노조 결성",
+   "summary": "웨스트젯 캘거리 컨택센터 직원 750명이 투표에서 89% 찬성으로 캐나다 노조 유니포 가입을 결정했습니다. 노조는 2024년 10월 이후 약 400개 일자리가 엘살바도르의 TELUS Digital로 넘어갔고 현지 채용은 동결됐다고 밝혔습니다. 외주화와 근무 일정, 징계, 임금 문제가 노조 결성의 주된 이유로 꼽혔습니다.",
+   "source": "Open Jaw",
+   "url": "https://openjaw.com/newsroom/airline/2026/09/22/westjet-calgary-call-centre-workers-vote-to-unionize/",
+   "published": "2026-09-22",
+   "industries": [
+    "travel"
+   ],
+   "collected": "2026-12-07",
+   "archive": true,
+   "regions": [
+    "americas"
+   ]
+  },
+  {
+   "id": "2026-09-arc-people-02",
+   "bot": "people",
+   "title": "미시간 의원·CWA, 콜센터 해외 이전 사전 신고 법안 표결 촉구",
+   "summary": "미국 미시간주 의원들과 통신노조 CWA가 콜센터 일자리를 해외로 옮기기 전에 주 정부에 알리도록 하는 법안(HB 6069·6070)의 표결을 요구했습니다. 법안이 통과되면 주 정부는 해당 기업이 받은 대출·보조금·세제 혜택을 회수할 수 있습니다. 이전 법안은 주지사 거부권으로 무산됐으며, 노조는 기존 WARN법으로는 CWA 콜센터 십여 곳의 폐쇄를 막지 못했다고 지적했습니다.",
+   "source": "Michigan Advance",
+   "url": "https://michiganadvance.com/2026/09/24/lawmakers-call-on-michigan-house-to-move-on-offshoring-protections-for-call-center-workers/",
+   "published": "2026-09-24",
+   "industries": [
+    "common"
+   ],
+   "collected": "2026-12-07",
+   "archive": true,
+   "regions": [
+    "americas"
+   ]
+  },
+  {
+   "id": "2026-09-arc-people-03",
+   "bot": "people",
+   "title": "영국, 10월 30일부터 고객의 직원 괴롭힘에도 고용주 책임…컨택센터 대비 필요",
+   "summary": "영국에서 10월 30일부터 고객 등 제3자가 직원을 괴롭힌 경우에도 고용주가 책임을 지게 되며, 모든 합리적 조치를 취했음을 입증해야 면책됩니다. 영국고객서비스협회 조사에서 현장 직원 42%가 최근 6개월 사이 적대적 행동을 겪었습니다. 기사는 컨택센터가 처리 시간 목표를 재검토하고 상담사가 폭언 통화를 끊을 수 있는 기준과 보고 절차를 마련해야 한다고 조언했습니다.",
+   "source": "CX Magazine (cxm.world)",
+   "url": "https://cxm.world/employee-experience/third-party-harassment-risk-assessment-30-october/",
+   "published": "2026-09-29",
+   "industries": [
+    "common"
+   ],
+   "collected": "2026-12-07",
+   "archive": true,
+   "regions": [
+    "europe"
+   ]
+  },
+  {
+   "id": "2026-09-arc-people-04",
+   "bot": "people",
+   "title": "CCMA 보고서, AI가 현장 상담사의 권한을 넓혔지만 감정 부담 큰 문의는 늘어",
+   "summary": "영국 컨택센터관리협회(CCMA)가 Cresta와 함께 낸 2026년 컨택센터 진화 보고서는 AI가 현장 팀의 역량을 키우는 동시에 운영을 더 복잡하게 만든다고 분석했습니다. 단순 문의는 자동화되고 상담사에게는 길고 감정적으로 힘든 문의가 남는 경향이 확인됐습니다. 보고서는 끊임없는 변화의 소통, 심리적 안전감, 현장 역량 강화 등을 리더의 핵심 과제로 꼽았습니다.",
+   "source": "contact-centres.com",
+   "url": "https://contact-centres.com/ai-brings-frontline-empowerment-but-also-new-operational-challenges/",
+   "published": "2026-09-30",
+   "industries": [
+    "common"
+   ],
+   "collected": "2026-12-07",
+   "archive": true,
+   "regions": [
+    "europe"
+   ]
+  },
+  {
+   "id": "2026-09-arc-korea-01",
+   "bot": "korea",
+   "title": "일레븐랩스, 국내 CCaaS 기업 매트릭스클라우드의 AI 컨택센터 구축 지원",
+   "summary": "일레븐랩스가 클라우드 컨택센터 기업 매트릭스클라우드에 음성 AI 에이전트 플랫폼을 공급했습니다. 매트릭스클라우드는 음성인식·언어모델·음성합성을 따로 연결하던 기존 방식에서 3초 넘는 응답 지연과 유지보수 비용 문제를 겪어 왔습니다. 하나의 대화 흐름으로 관리하는 방식으로 바꿔 AI 에이전트 구축 기간과 인프라 비용을 줄였다고 밝혔습니다.",
+   "source": "바이라인네트워크",
+   "url": "https://byline.network/2026/09/1-1455/",
+   "published": "2026-09-01",
+   "industries": [
+    "saas"
+   ],
+   "collected": "2026-12-07",
+   "archive": true
+  },
+  {
+   "id": "2026-09-arc-korea-02",
+   "bot": "korea",
+   "title": "고객 불만 커진 은행 AI 상담, 멀티모달로 확대…금감원은 콜센터 운영 점검 검토",
+   "summary": "주요 은행들이 생성형 AI 음성 에이전트와 통화·화면 연동 상담 등으로 AI 상담을 넓히고 있습니다. 그러나 질문을 잘못 알아듣거나 상담사 연결이 늦어지는 이른바 AI 뺑뺑이 불만이 이어지고 있습니다. 금융감독원은 상담사 연결 지연을 포함해 은행 콜센터 운영과 민원 처리 체계를 점검하는 방안을 검토하는 것으로 전해졌습니다.",
+   "source": "뉴스토마토",
+   "url": "https://newstomato.com/ReadNews.aspx?no=1312419",
+   "published": "2026-09-03",
+   "industries": [
+    "finance"
+   ],
+   "collected": "2026-12-07",
+   "archive": true
+  },
+  {
+   "id": "2026-09-arc-korea-03",
+   "bot": "korea",
+   "title": "LG유플러스, 2030년 고객 대기시간 제로 목표로 AI 네이티브 컨택센터 추진",
+   "summary": "LG유플러스가 2030년까지 고객 대기시간을 없애는 AI 네이티브 컨택센터를 만들겠다고 밝혔습니다. 상담사 연결까지 걸리는 평균 시간은 2024년 47초에서 올해 5초로 약 90% 줄었고 전체 상담 시간도 16% 감소했습니다. AICC 매출은 연평균 50% 이상 성장을 목표로 하며, 65세 이상 고객은 상담사에게 우선 연결합니다.",
+   "source": "헤럴드경제",
+   "url": "https://mbiz.heraldcorp.com/article/10888325",
+   "published": "2026-09-30",
+   "industries": [
+    "telecom"
+   ],
+   "collected": "2026-12-07",
+   "archive": true
+  },
+  {
+   "id": "2026-09-arc-korea-04",
+   "bot": "korea",
+   "title": "하나·KB국민은행, 하청 콜센터 노조와 감정노동 보호 협의체 구성 합의",
+   "summary": "하나은행과 KB국민은행이 하청 콜센터 노조와 원청·하청·노조가 참여하는 협의체를 10월부터 꾸려 감정노동 보호 방안을 논의하기로 했습니다. 노조는 9월 9일 중앙노동위원회에 낸 조정 신청을 취하했습니다. 개정 노동조합법 시행 뒤 원하청 조정 사건에서 노사가 스스로 교섭 의제를 정한 첫 사례로 평가됐습니다.",
+   "source": "머니투데이방송(MTN)",
+   "url": "https://news.mtn.co.kr/news-detail/2026093021201989754",
+   "published": "2026-09-30",
+   "industries": [
+    "finance"
+   ],
+   "collected": "2026-12-07",
+   "archive": true
+  },
+  {
+   "id": "2026-09-arc-global-01",
+   "bot": "global",
+   "title": "프랑스 텔레마케팅 규제 한 달, 모로코 소형 콜센터는 문 닫고 대형사는 채용",
+   "summary": "프랑스의 사전 동의 의무화 이후 카사블랑카 등에서 직원 50~100명 규모의 소형 콜센터가 잇따라 폐업했습니다. 반면 대형 업체들은 아웃바운드 인력을 고객서비스로 재배치하며 채용을 이어가고 있습니다. 모로코 콜센터 인력은 약 15만 명이며 텔레마케팅 비중은 15% 정도입니다.",
+   "source": "TelQuel",
+   "url": "https://telquel.ma/2026/09/18/call-centers-small-ones-are-closing-large-ones-are-hiring_2006989",
+   "published": "2026-09-18",
+   "industries": [
+    "telecom"
+   ],
+   "collected": "2026-12-07",
+   "archive": true,
+   "regions": [
+    "mea"
+   ]
+  },
+  {
+   "id": "2026-09-arc-global-02",
+   "bot": "global",
+   "title": "케냐, BPO·GBS 일자리를 나이로비 밖 지방 도시로 확대 추진",
+   "summary": "케냐 정부는 BPO와 글로벌 비즈니스 서비스 거점을 나이로비·몸바사 외에 나쿠루, 니에리, 케리초, 엘도레트로 넓히겠다고 밝혔습니다. 케냐 디지털 경제 일자리 35만 개 가운데 4만 개 이상이 BPO·GBS 분야입니다. 텔레퍼포먼스는 현지에서 2,500석 이상을 운영하며 확장을 이어가고 있습니다.",
+   "source": "TechAfrica News",
+   "url": "https://techafricanews.com/2026/09/18/kenya-plans-expand-bpo-gbs-opportunities-beyond-nairobi/",
+   "published": "2026-09-18",
+   "industries": [
+    "common"
+   ],
+   "collected": "2026-12-07",
+   "archive": true,
+   "regions": [
+    "mea"
+   ]
+  },
+  {
+   "id": "2026-09-arc-global-03",
+   "bot": "global",
+   "title": "콘센트릭스 3분기 매출 1.2% 감소, 10억 5천만 달러 영업권 손상으로 대규모 적자",
+   "summary": "콘센트릭스의 8월 말 마감 3분기 매출은 24억 5,370만 달러로 1년 전보다 1.2% 줄었습니다. 10억 5,000만 달러 규모의 비현금성 영업권 손상 탓에 순손실이 9억 8,810만 달러에 달했습니다. 4분기 매출은 고정환율 기준 3~5% 감소할 것으로 내다봤습니다.",
+   "source": "GlobeNewswire (FinancialContent)",
+   "url": "https://www.financialcontent.com/article/gnwcq-2026-9-29-concentrix-reports-third-quarter-2026-results",
+   "published": "2026-09-29",
+   "industries": [
+    "common"
+   ],
+   "collected": "2026-12-07",
+   "archive": true,
+   "regions": [
+    "americas"
+   ]
+  },
+  {
+   "id": "2026-09-arc-global-04",
+   "bot": "global",
+   "title": "인도 GCC, AI 여파로 올해 최대 3만 개 일자리 감축 가능성",
+   "summary": "인도의 글로벌역량센터(GCC) 2,100여 곳에는 약 240만~250만 명이 일하고 있습니다. 업계 분석가는 AI 확산으로 올해 2만 5천~3만 개 일자리가 줄어들 수 있다고 추정했으며, 페이팔·비자 등에서 실제 감원이 있었습니다. 업무 포트폴리오의 55%가 AI 대체에 어느 정도 노출된 것으로 분석됐습니다.",
+   "source": "Business Today",
+   "url": "https://www.businesstoday.in/technology/news/story/ai-changes-the-gcc-playbook-in-india-up-to-30000-roles-could-be-eliminated-558826-2026-09-30",
+   "published": "2026-09-30",
+   "industries": [
+    "common"
+   ],
+   "collected": "2026-12-07",
+   "archive": true,
+   "regions": [
+    "apac"
+   ]
+  }
+ ]
+}
