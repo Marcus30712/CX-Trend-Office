@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-07T01:46:36.728Z",
+ "generatedAt": "2026-12-07T02:20:58.702Z",
  "lastCollectedAt": "2026-12-07T06:43:37+09:00",
  "itemFiles": [
   "2026-12-07.json",
@@ -21,7 +21,8 @@
   "2026-07.json",
   "2026-08.json",
   "2026-09.json",
-  "2026-10.json"
+  "2026-10.json",
+  "2026-11.json"
  ],
  "reports": [
   {
@@ -61,6 +62,33 @@
    "industries": [
     "common",
     "telecom"
+   ]
+  },
+  {
+   "id": "2026-11-review",
+   "type": "review",
+   "date": "2026-11-30",
+   "headline": "11월: AI 감원은 다섯 곳 중 한 곳, 대신 현장에서는 파업과 노조 결성이 이어지다",
+   "itemCount": 10,
+   "ideaCount": 0,
+   "industries": [
+    "common",
+    "saas",
+    "ecommerce",
+    "travel",
+    "gaming",
+    "telecom",
+    "public",
+    "finance"
+   ],
+   "archive": true,
+   "scope": "month",
+   "period": {
+    "from": "2026-11-01",
+    "to": "2026-11-30"
+   },
+   "months": [
+    "2026-11"
    ]
   },
   {

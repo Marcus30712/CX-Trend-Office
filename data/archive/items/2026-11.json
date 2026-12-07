@@ -1,0 +1,241 @@
+{
+  "collectedAt": "2026-12-07T11:40:00+09:00",
+  "items": [
+    {
+      "id": "2026-11-arc-ai-01",
+      "bot": "ai",
+      "title": "가트너, 고객서비스 리더 21%가 AI 때문에 상담 인력 줄여…감원 폭은 평균 16.7%",
+      "summary": "가트너가 7~8월 고객서비스 리더 275명을 조사한 결과 21%가 AI를 이유로 상담 인력을 줄였고, 이들 조직의 감축 폭은 지난 18개월 동안 평균 16.7%였습니다. 감원 뒤 다시 사람을 뽑은 곳은 7%, 18개월 안에 재고용할 계획인 곳은 11%였습니다. 채용 동결은 45%, 상담사를 다른 역할로 옮기는 곳은 71%로 감원보다 재배치가 더 흔했습니다.",
+      "source": "Gartner",
+      "url": "https://www.gartner.com/en/newsroom/press-releases/2026-11-05-gartner-survey-finds-21-percent-of-service-and-support-leaders-have-reduced-human-agent-headcount-because-of-ai",
+      "published": "2026-11-05",
+      "industries": [
+        "common"
+      ],
+      "collected": "2026-12-07",
+      "archive": true
+    },
+    {
+      "id": "2026-11-arc-ai-02",
+      "bot": "ai",
+      "title": "마이크로소프트 장애로 다이내믹스 365 컨택센터 8시간 가까이 먹통",
+      "summary": "11월 12일 마이크로소프트 365 대규모 장애와 함께 다이내믹스 365 컨택센터가 8시간 가까이 멈춰 상담사들이 시스템에 접속하지 못했습니다. 마이크로소프트 예비 보고서는 7월 네트워크 게이트웨이 변경의 잠재 결함, 팀즈 장애 조치가 같은 게이트웨이로 몰린 일, 이미 꺼져 있던 용량 약 14%가 겹친 것을 원인으로 꼽았습니다. 클라우드 상담 플랫폼에 기대는 고객센터라면 장애 때 대체 운영 계획이 필요하다는 점을 보여 줍니다.",
+      "source": "CX Today",
+      "url": "https://cxtoday.com/microsoft-outage-cut-agents-off-from-the-contact-center",
+      "published": "2026-11-13",
+      "industries": [
+        "saas"
+      ],
+      "collected": "2026-12-07",
+      "archive": true
+    },
+    {
+      "id": "2026-11-arc-ai-03",
+      "bot": "ai",
+      "title": "웹엑스 컨택센터, 외부 보이스 AI와 통화 음성 분리 전송 지원",
+      "summary": "시스코는 웹엑스 컨택센터의 외부 가상 상담원 연결 기능에 웹소켓 방식을 더해 다른 회사의 음성 AI를 실시간 통화에 붙이기 쉽게 했습니다. 고객과 상담사 음성을 따로 외부 서비스로 보내 받아쓰기, 분석, 상담사 보조에 쓰는 기능도 추가했습니다. 이미 산 AI를 그대로 붙여 쓰는 개방형 플랫폼 경쟁이 이어지고 있다는 뜻입니다.",
+      "source": "CX Today",
+      "url": "https://cxtoday.com/in-brief/webex-contact-center-opens-up-to-outside-voice-ai-and-audio-streams",
+      "published": "2026-11-19",
+      "industries": [
+        "saas"
+      ],
+      "collected": "2026-12-07",
+      "archive": true
+    },
+    {
+      "id": "2026-11-arc-ops-01",
+      "bot": "ops",
+      "title": "연말 쇼핑철 고객 64%가 전화 상담에 30분 넘게 써…첫 통화 해결은 25%",
+      "summary": "폴리AI가 미국 소비자 1,000명 이상을 조사한 결과 64%가 연말 시즌에 주문 조회, 항공편 변경 같은 전화 상담에 30분 넘게 쓴다고 답했습니다. 첫 통화에 문제를 푼 비율은 25%뿐이었고, 3분의 2는 나쁜 고객 서비스 때문에 구매를 포기하거나 주문을 취소한 적이 있었습니다. 대기 없이 바로 응대한다면 음성 AI를 쓰겠다는 응답은 약 10명 중 7명이었습니다.",
+      "source": "CX Dive",
+      "url": "https://www.customerexperiencedive.com/news/consumers-dread-long-customer-service-calls-during-the-holidays/874824/",
+      "published": "2026-11-23",
+      "industries": [
+        "ecommerce",
+        "travel"
+      ],
+      "collected": "2026-12-07",
+      "archive": true,
+      "regions": [
+        "americas"
+      ]
+    },
+    {
+      "id": "2026-11-arc-ops-02",
+      "bot": "ops",
+      "title": "TTEC 3분기 매출 5.2% 감소…상담 운영 부문은 6.8% 줄었지만 이익률은 개선",
+      "summary": "TTEC의 3분기 매출은 4억 9,220만 달러로 1년 전보다 5.2% 줄었고, 상담 운영을 맡는 TTEC 인게이지 매출은 6.8% 감소했습니다. 반면 조정 EBITDA는 5,150만 달러로 매출 대비 10.5%까지 올라 수익성은 나아졌습니다. 회사는 올해 매출 전망 19억 4천만~19억 9천만 달러를 그대로 유지했습니다.",
+      "source": "GlobeNewswire (Finviz)",
+      "url": "https://finviz.com/news/419649/ttec-announces-third-quarter-2026-financial-results-and-reaffirms-outlook-for-full-year-2026",
+      "published": "2026-11-09",
+      "industries": [
+        "common"
+      ],
+      "collected": "2026-12-07",
+      "archive": true,
+      "regions": [
+        "americas"
+      ]
+    },
+    {
+      "id": "2026-11-arc-ops-03",
+      "bot": "ops",
+      "title": "태스크어스 3분기 매출 3억 1,470만 달러로 사상 최대…AI 서비스 27.7% 성장",
+      "summary": "태스크어스의 3분기 매출은 3억 1,470만 달러로 자체 전망 상단을 1,270만 달러 웃돌았고, AI 서비스 매출은 1년 전보다 27.7% 늘었습니다. 회사는 올해 매출 전망을 약 12억 5천만 달러로 2천만 달러 올렸습니다. 다만 조정 EBITDA 이익률은 21.2%에서 18.8%로 낮아졌습니다.",
+      "source": "24/7 Wall St.",
+      "url": "https://247wallst.com/cards/taskus-q3-2026-earnings-task-01m6m8y791hckh48bzzxm1q6c2",
+      "published": "2026-11-04",
+      "industries": [
+        "saas",
+        "gaming"
+      ],
+      "collected": "2026-12-07",
+      "archive": true
+    },
+    {
+      "id": "2026-11-arc-people-01",
+      "bot": "people",
+      "title": "이탈리아 아웃소싱 콜센터 전국 파업…노조는 일자리 1만 3천 개 위기 경고",
+      "summary": "이탈리아 3대 노조 연맹이 11월 11일 아웃소싱 콜센터 전국 파업을 벌이고 여러 도시에서 집회를 열었습니다. 노조는 진행 중인 분쟁의 감원 대상이 약 5,000명이고, 자동화와 AI로 통신 단체협약 적용 인력 약 4만 3천 명의 30%, 약 1만 3천 명이 구조적으로 남게 될 수 있다고 봅니다. 정부 상설 협의체와 입찰 가격 비중 제한, 재교육 재원을 요구했습니다.",
+      "source": "Il Sole 24 Ore",
+      "url": "https://en.ilsole24ore.com/art/call-centre-strike-trade-unions-sound-the-alarm-over-13000-jobs-AJbPzkBC",
+      "published": "2026-11-11",
+      "industries": [
+        "telecom"
+      ],
+      "collected": "2026-12-07",
+      "archive": true,
+      "regions": [
+        "europe"
+      ]
+    },
+    {
+      "id": "2026-11-arc-people-02",
+      "bot": "people",
+      "title": "쿠팡이츠 콜센터 재택 상담사들, 하청 노조 설립",
+      "summary": "쿠팡이츠 콜센터 하청 상담사들이 11월 17일 온라인 총회를 열고 서비스일반노조 산하 지회를 세웠습니다. 상담사 약 1천 명 가운데 95% 이상이 재택으로 일하는데, 월 10만 원이던 만근수당이 6만 원으로 줄었다가 올해 4월부터 끊겼다고 지회는 밝혔습니다. 지회는 수당 정상화, 공정한 평가, 감정노동 보호와 고용 안정을 내걸고 교섭에 나설 계획입니다.",
+      "source": "매일노동뉴스",
+      "url": "https://www.labortoday.co.kr/news/articleView.html?idxno=237821",
+      "published": "2026-11-19",
+      "industries": [
+        "ecommerce"
+      ],
+      "collected": "2026-12-07",
+      "archive": true
+    },
+    {
+      "id": "2026-11-arc-korea-01",
+      "bot": "korea",
+      "title": "120다산콜재단 노조, 임금협상 결렬로 전면파업…서울 120 상담 지연",
+      "summary": "서울시 민원 전화를 맡는 120다산콜재단 노조가 올해 임금협상 결렬로 11월 20일 새벽부터 전면파업에 들어갔습니다. 파업 기간 전화 연결이 늦어지고 상담은 담당 부서 번호 안내 위주로 운영되며 일부는 사무직이 응대했습니다. 챗봇 서울톡과 수어·외국어 상담은 정상 운영됐습니다.",
+      "source": "뉴스S",
+      "url": "https://news-s.kr/articles/L2611201639071bee",
+      "published": "2026-11-20",
+      "industries": [
+        "public"
+      ],
+      "collected": "2026-12-07",
+      "archive": true
+    },
+    {
+      "id": "2026-11-arc-korea-02",
+      "bot": "korea",
+      "title": "AI 활용 사례 400% 늘었지만 수익 낸 곳은 5개 중 1개…위탁 계약에 해결 기준 넣어야",
+      "summary": "아웃소싱타임스는 가트너 조사를 인용해 조직의 AI 활용 사례가 1년 새 평균 400% 넘게 늘었지만 투자 대비 수익을 낸 사례는 5개 중 1개라고 전했습니다. 타오바오 실험에서는 AI를 쓴 상담의 채팅 시간이 16.8% 줄었지만 고객 평점은 5점 만점에 약 0.41점 낮았습니다. 기사는 위탁 고객센터 계약에 해결 1건의 기준, 재문의 반영, 오류 재처리 비용 부담을 적어 두라고 권했습니다.",
+      "source": "아웃소싱타임스",
+      "url": "https://www.outsourcing.co.kr/news/articleView.html?idxno=204299",
+      "published": "2026-11-13",
+      "industries": [
+        "common",
+        "ecommerce"
+      ],
+      "collected": "2026-12-07",
+      "archive": true
+    },
+    {
+      "id": "2026-11-arc-korea-03",
+      "bot": "korea",
+      "title": "창원시, 하루 1,692건 응대하는 민원콜센터 상담사에 힐링 프로그램",
+      "summary": "창원특례시는 11월 26일 민원콜센터 상담사들을 대상으로 편백나무 크리스마스 트리 만들기 프로그램을 열었습니다. 하루 평균 1,692건의 민원을 받으며 쌓인 감정노동과 직무 스트레스를 덜기 위한 자리였습니다. 2012년 문을 연 이 콜센터에는 상담사 21명이 일하며, 시는 마음 건강 프로그램을 이어 가겠다고 밝혔습니다.",
+      "source": "한방통신사",
+      "url": "https://www.kbsn.kr/news/article.html?no=881566",
+      "published": "2026-11-26",
+      "industries": [
+        "public"
+      ],
+      "collected": "2026-12-07",
+      "archive": true
+    },
+    {
+      "id": "2026-11-arc-global-01",
+      "bot": "global",
+      "title": "필리핀 BPO, 비용 줄이려 바로 입주하는 사무실로…유연 오피스 수요 48% 증가",
+      "summary": "콜리어스 필리핀에 따르면 올해 1~9월 IT-BPM 기업이 메트로 마닐라 사무실 약 19만 7천㎡를 임차했고, 유연 업무 공간 수요는 48% 늘어 약 6만 4천㎡였습니다. BPO 기업들은 초기 비용을 줄이고 새 계약을 빨리 시작하려 바로 입주할 수 있는 사무실을 찾고 있습니다. 같은 기간 메트로 마닐라 전체 사무실 거래는 26% 줄었습니다.",
+      "source": "Outsource Accelerator",
+      "url": "https://news.outsourceaccelerator.com/philippine-bpo-ready-to-use-offices/",
+      "published": "2026-11-26",
+      "industries": [
+        "common"
+      ],
+      "collected": "2026-12-07",
+      "archive": true,
+      "regions": [
+        "apac"
+      ]
+    },
+    {
+      "id": "2026-11-arc-global-02",
+      "bot": "global",
+      "title": "인도 국내 BPO 채용 12% 늘고 지역 언어 수요 81% 급증…영어 요구는 32% 줄어",
+      "summary": "ETV 바라트는 AI 응대에 대한 고객 불만이 옛 BPO 일자리를 되돌리지는 못한다고 짚었습니다. 앱나 잡스 자료로는 2027 회계연도 상반기 인도 국내 BPO 채용 수요가 12% 늘었고, 인도 지역 언어 수요는 81% 늘어난 반면 영어 요구는 32% 줄었습니다. 크레스타 보고서 기준 AI만으로 끝나는 상담은 9%, AI와 사람이 함께 푸는 상담은 76%였습니다.",
+      "source": "ETV Bharat",
+      "url": "https://www.etvbharat.com/en/technology/press-1-for-a-human-why-customer-frustration-with-ai-support-isnt-bringing-old-bpo-jobs-back-enn26112506084",
+      "published": "2026-11-26",
+      "industries": [
+        "common"
+      ],
+      "collected": "2026-12-07",
+      "archive": true,
+      "regions": [
+        "apac"
+      ]
+    },
+    {
+      "id": "2026-11-arc-global-03",
+      "bot": "global",
+      "title": "iQor, 이집트 뉴카이로 센터 공식 개소…5년 안에 5,000명으로 확대",
+      "summary": "미국 BPO iQor가 이집트 정보통신기술산업개발청(ITIDA)과 함께 만든 뉴카이로 센터를 공식 개소했습니다. 1월 500석으로 문을 연 센터에 2027년 500석을 더하고, 5년 안에 이집트 인력을 5,000명으로 늘릴 계획입니다. 현재 8개 언어로 운영하며, 회사는 올해 매출의 88%가 AI 도구와 함께 제공된다고 밝혔습니다.",
+      "source": "Ahram Online",
+      "url": "https://english.ahram.org.eg/News/582947.aspx",
+      "published": "2026-11-20",
+      "industries": [
+        "common"
+      ],
+      "collected": "2026-12-07",
+      "archive": true,
+      "regions": [
+        "mea"
+      ]
+    },
+    {
+      "id": "2026-11-arc-global-04",
+      "bot": "global",
+      "title": "인도 버텍스그룹, 고객 유치 전문 IMMERGIX 인수…15개월 새 다섯 번째 인수",
+      "summary": "인도 CX 아웃소싱 기업 버텍스그룹이 300명 이상 규모의 고객 유치·관리 전문 기업 IMMERGIX를 300만 달러에 인수했습니다. IMMERGIX는 북미, 영국, 인도 고객을 두고 있으며 창업자는 버텍스의 북미 확장을 맡습니다. 버텍스는 2025년 이후 인수에 3천만 달러 이상을 썼고, 앞으로 3년간 해마다 두 건 이상 인수를 노립니다.",
+      "source": "Outsource Accelerator",
+      "url": "https://news.outsourceaccelerator.com/vertex-group-acquires-immergix/",
+      "published": "2026-11-26",
+      "industries": [
+        "telecom",
+        "finance"
+      ],
+      "collected": "2026-12-07",
+      "archive": true,
+      "regions": [
+        "apac",
+        "americas"
+      ]
+    }
+  ]
+}
