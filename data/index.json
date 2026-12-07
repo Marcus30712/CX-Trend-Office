@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-07T00:13:42.393Z",
+ "generatedAt": "2026-12-07T00:14:16.283Z",
  "lastCollectedAt": "2026-12-07T06:43:37+09:00",
  "itemFiles": [
   "2026-12-07.json",
@@ -57,6 +57,33 @@
    "industries": [
     "common",
     "telecom"
+   ]
+  },
+  {
+   "id": "2026-q2-review",
+   "type": "review",
+   "date": "2026-06-30",
+   "headline": "2분기: AI가 상담을 덜어 준다는 기대와 달리 남은 상담사의 짐과 사람 상담 수요가 커졌고, 감원 전망과 BPO 재편이 맞물리다",
+   "itemCount": 12,
+   "ideaCount": 0,
+   "industries": [
+    "common",
+    "public",
+    "finance",
+    "saas",
+    "telecom",
+    "ecommerce"
+   ],
+   "archive": true,
+   "scope": "quarter",
+   "period": {
+    "from": "2026-04-01",
+    "to": "2026-06-30"
+   },
+   "months": [
+    "2026-04",
+    "2026-05",
+    "2026-06"
    ]
   },
   {
