@@ -1,0 +1,264 @@
+{
+ "collectedAt": "2026-12-07T10:45:04+09:00",
+ "items": [
+  {
+   "id": "2026-10-arc-ai-01",
+   "bot": "ai",
+   "title": "캘리포니아, AI 상담 대신 사람과 연결될 권리 법제화…15분 안에 연결 노력해야",
+   "summary": "뉴섬 캘리포니아 주지사가 9월 28일 서명한 AB 1609는 연 매출 5억 달러가 넘는 기업에 고객 요청 후 15분 안에 사람 상담원과 연결하도록 노력할 의무를 지웁니다. 어렵다면 1영업일 안의 콜백이나 예약을 제시해야 하고, 챗봇과 대화 중임을 알려야 합니다. 챗봇 자체를 금지하지는 않습니다.",
+   "source": "Gadget Review",
+   "url": "https://www.gadgetreview.com/california-law-gives-consumers-the-right-to-reach-a-human-agent-instead-of-ai",
+   "published": "2026-10-01",
+   "industries": [
+    "common"
+   ],
+   "collected": "2026-12-07",
+   "archive": true,
+   "regions": [
+    "americas"
+   ]
+  },
+  {
+   "id": "2026-10-arc-ai-02",
+   "bot": "ai",
+   "title": "젠데스크 CEO의 개인 AI 에이전트, 나흘간 37번 연락해 통신 요금 3,150달러 절감",
+   "summary": "젠데스크 최고경영자 톰 에거마이어는 개인 AI 에이전트에게 케이블, 인터넷, 휴대전화 요금 재협상을 맡겼고, 에이전트는 나흘간 업체에 37번 연락해 3,150달러를 아꼈습니다. 그는 고객 쪽 AI가 매달 업체에 문의하게 되면서 기업이 받는 상담 건수가 크게 늘 것이라고 내다봤습니다.",
+   "source": "Newsweek",
+   "url": "https://newsweek.com/zendesk-ceo-ai-agents-could-reshape-customer-service-12580590",
+   "published": "2026-10-16",
+   "industries": [
+    "telecom"
+   ],
+   "collected": "2026-12-07",
+   "archive": true
+  },
+  {
+   "id": "2026-10-arc-ai-03",
+   "bot": "ai",
+   "title": "미국 대형 은행들, 고객 계정에 접속한 외부 AI 에이전트 차단 나서",
+   "summary": "모건스탠리는 외부 AI 에이전트의 플랫폼 접근을 막았고, JP모건체이스·뱅크오브아메리카·씨티도 접근을 제한하고 있습니다. 고객이 넘긴 로그인 정보로 AI가 금융 정보를 보거나 콜센터에 연락하고 거래까지 할 수 있다는 우려 때문입니다. 은행들은 조회만 허용하는 읽기 전용 연결 쪽으로 옮겨 가고 있습니다.",
+   "source": "eSecurity Planet",
+   "url": "https://www.esecurityplanet.com/artificial-intelligence/news-us-banks-restrict-ai-agents-customer-accounts/",
+   "published": "2026-10-23",
+   "industries": [
+    "finance"
+   ],
+   "collected": "2026-12-07",
+   "archive": true,
+   "regions": [
+    "americas"
+   ]
+  },
+  {
+   "id": "2026-10-arc-ai-04",
+   "bot": "ai",
+   "title": "소비자 35%, 개인 AI 에이전트로 고객센터 문의 경험…44%는 AI가 상담원 말을 반박",
+   "summary": "캐퍼시티가 미국 소비자 1,000명을 조사한 결과, 개인 AI 에이전트로 고객 문의를 해 본 사람이 35%였고 MZ세대에서는 49%였습니다. AI가 기업 상담원이나 회사 정책과 다른 답을 냈다는 응답이 44%였고, AI 덕분에 더 구체적인 질문을 하게 됐다는 응답은 34%였습니다. 상담원이 정책 근거를 설명해야 할 일이 늘 것으로 보입니다.",
+   "source": "PR Newswire (Capacity)",
+   "url": "https://www.prnewswire.com/news-releases/one-in-three-consumers-have-used-ai-agents-for-customer-service-new-research-finds-302920063.html",
+   "published": "2026-10-27",
+   "industries": [
+    "common"
+   ],
+   "collected": "2026-12-07",
+   "archive": true,
+   "regions": [
+    "americas"
+   ]
+  },
+  {
+   "id": "2026-10-arc-ops-01",
+   "bot": "ops",
+   "title": "ISG 3분기 지수, BPO 계약 12% 늘어 4분기 연속 두 자릿수 성장",
+   "summary": "ISG 3분기 지수에서 BPO 연간 계약 가치는 21억 달러로 12% 늘어 4분기 연속 두 자릿수 성장을 이어갔습니다. 업종 특화 서비스와 백오피스 묶음 계약이 성장을 이끌었고, 관리형 서비스 전체는 2.1% 늘어난 113억 달러였습니다. 클라우드를 포함한 전체 시장은 63% 늘어난 525억 달러로 최고치를 기록했습니다.",
+   "source": "Outsource Accelerator",
+   "url": "https://news.outsourceaccelerator.com/isg-index-q3-2026/",
+   "published": "2026-10-09",
+   "industries": [
+    "common"
+   ],
+   "collected": "2026-12-07",
+   "archive": true
+  },
+  {
+   "id": "2026-10-arc-ops-02",
+   "bot": "ops",
+   "title": "브라질, 고객센터 사람 상담 매일 12시간 의무화…통화 80%는 20초 안에 응답",
+   "summary": "브라질 정부가 10월 13일 고객센터 새 규정을 공포해 11월 2일부터 전화와 채팅·앱 등에서 오전 8시~오후 8시 매일 사람 상담을 제공하도록 했습니다. 통화의 80% 이상은 20초 안에 상담원과 연결해야 하고 메뉴는 5단계를 넘을 수 없습니다. 업계 협회는 약 140만 명이 일하는 이 업종에서 일자리가 늘 수 있다고 봤습니다.",
+   "source": "Teletime",
+   "url": "https://teletime.com.br/14/10/2026/abt-telesservicos-novas-regras-sac/",
+   "published": "2026-10-14",
+   "industries": [
+    "common"
+   ],
+   "collected": "2026-12-07",
+   "archive": true,
+   "regions": [
+    "americas"
+   ]
+  },
+  {
+   "id": "2026-10-arc-ops-03",
+   "bot": "ops",
+   "title": "미국 연방정부 서비스 만족도 68.6점으로 하락…인력 감축 기관일수록 떨어져",
+   "summary": "10월 20일 발표된 ACSI 조사에서 미국 연방정부 대국민 서비스 만족도는 68.6점으로 2.6% 하락해 2021년 이후 첫 하락을 기록했습니다. 인력이 43% 줄어든 중소기업청은 9% 떨어져 하락 폭이 가장 컸고, 전화와 온라인으로 도움을 받는 경험에 대한 만족도도 낮아졌습니다.",
+   "source": "Nextgov/FCW",
+   "url": "https://www.nextgov.com/people/2026/10/federal-workforce-cuts-linked-lower-satisfaction-scores-government-services/416858/",
+   "published": "2026-10-28",
+   "industries": [
+    "public"
+   ],
+   "collected": "2026-12-07",
+   "archive": true,
+   "regions": [
+    "americas"
+   ]
+  },
+  {
+   "id": "2026-10-arc-people-01",
+   "bot": "people",
+   "title": "영국 에이지UK 콜센터·사무직 200명, 임금 문제로 파업 찬반 투표",
+   "summary": "영국 노조 유나이트가 고령자 지원 단체 에이지UK의 콜센터·사무직 약 200명을 대상으로 파업 찬반 투표를 시작한다고 밝혔습니다. 노조는 2021년 이후 실질임금이 15.3% 떨어졌는데 회사가 2% 인상을 일방적으로 적용했다고 주장했습니다. 대상에는 상담 전화와 정서 지원 서비스 실버라인 담당 직원이 포함되며 투표는 10월 14일부터 11월 18일까지 진행됩니다.",
+   "source": "Unite the Union",
+   "url": "https://www.unitetheunion.org/news-events/news/2026/october/age-uk-call-centre-and-office-workers-pay-strike-ballot-opens",
+   "published": "2026-10-12",
+   "industries": [
+    "public"
+   ],
+   "collected": "2026-12-07",
+   "archive": true,
+   "regions": [
+    "europe"
+   ]
+  },
+  {
+   "id": "2026-10-arc-people-02",
+   "bot": "people",
+   "title": "이탈리아 콜센터 노조, AI·해외 이전 위기에 11월 11일 전국 파업 선언",
+   "summary": "이탈리아 3대 노조 연맹이 CRM·BPO 업계 전체 노동자를 대상으로 11월 11일 하루 전면 파업을 선언했습니다. 노동부 조정이 합의 없이 끝났고, 코네크타R과 콜맷 등 약 1,500명이 폐쇄 위기에 놓였으며 연말까지 최대 5,000명의 추가 해고가 우려된다고 밝혔습니다. 노조는 자동화·AI로 인한 물량 감소와 해외 이전을 원인으로 들며 범부처 협의체 구성을 요구했습니다.",
+   "source": "SLC CGIL",
+   "url": "https://www.slc-cgil.it/notizie-tlc-ed-emittenza/5300-call-center-in-appalto-sciopero-per-l-intero-turno-l-11-novembre.html",
+   "published": "2026-10-13",
+   "industries": [
+    "telecom"
+   ],
+   "collected": "2026-12-07",
+   "archive": true,
+   "regions": [
+    "europe"
+   ]
+  },
+  {
+   "id": "2026-10-arc-korea-01",
+   "bot": "korea",
+   "title": "120다산콜, 상담사 감정노동 줄이려 통화 20분 자동 종료 도입",
+   "summary": "서울 120다산콜재단이 10월 20일부터 통화 시작 20분이 지나면 자동으로 끊기는 시스템을 운영합니다. 연결 전 안내 음성으로 시간 제한을 알리고, 15분이 되면 5분 뒤 종료된다는 안내가 나갑니다. 욕설 등 장시간 통화로 인한 상담사 부담과 다른 시민의 대기시간을 함께 줄이려는 조치입니다.",
+   "source": "내 손안에 서울",
+   "url": "https://mediahub.seoul.go.kr/archives/2019782",
+   "published": "2026-10-20",
+   "industries": [
+    "public"
+   ],
+   "collected": "2026-12-07",
+   "archive": true
+  },
+  {
+   "id": "2026-10-arc-korea-02",
+   "bot": "korea",
+   "title": "건보공단, AI 음성봇 200채널 추가하는 AI 고도화 사업 추진",
+   "summary": "국민건강보험공단이 약 106억 9천만 원을 들여 고객 상담과 내부 업무의 AI 고도화에 나섭니다. 고객 상담 분야에는 AI 음성봇 200채널을 추가하고, 문의 의도를 파악해 답변하다 필요하면 상담사에게 넘기도록 합니다. 기존 규칙형 챗봇은 새 AI 챗봇으로 통합해 단순 반복 민원을 연중무휴로 처리할 계획입니다.",
+   "source": "데일리메디",
+   "url": "https://dailymedi.com/news/news_view.php?wr_id=941845",
+   "published": "2026-10-26",
+   "industries": [
+    "public"
+   ],
+   "collected": "2026-12-07",
+   "archive": true
+  },
+  {
+   "id": "2026-10-arc-korea-03",
+   "bot": "korea",
+   "title": "유베이스, AI 상담 엔진 핵심 기술 2건 특허 출원",
+   "summary": "유베이스 그룹이 AI 상담 엔진의 대화 기술 2건을 개발해 특허를 출원했습니다. 여러 AI 에이전트가 협력하는 기술은 응답 속도를 0.8초 이내로 줄이고 한국어 주어 생략이나 말 끊김에도 맥락을 이어 갑니다. 다른 하나는 상담 기록과 상품 문서를 분석해 AICC 업무 절차를 자동으로 만들고 갱신하는 기술입니다.",
+   "source": "SBS Biz",
+   "url": "https://biz.sbs.co.kr/amp/article/20000342759",
+   "published": "2026-10-28",
+   "industries": [
+    "common"
+   ],
+   "collected": "2026-12-07",
+   "archive": true
+  },
+  {
+   "id": "2026-10-arc-global-01",
+   "bot": "global",
+   "title": "9월 글로벌 컨택센터 신규 일자리 5,600개…필리핀·이집트가 주도",
+   "summary": "사이트셀렉션그룹 집계에 따르면 9월 신규·확장 발표는 9건, 일자리 5,600개로 8월의 두 배가 넘었고 모두 BPO 기업 발표였습니다. 필리핀이 2,600개, 이집트 카이로가 2,000개로 가장 많았습니다. 올해 9개월 누적으로는 5만 2,153개가 발표됐고 7,584개가 폐쇄·축소로 사라졌습니다.",
+   "source": "Site Selection Group",
+   "url": "https://info.siteselectiongroup.com/blog/global-contact-center-market-activity-october-2026",
+   "published": "2026-10-05",
+   "industries": [
+    "common"
+   ],
+   "collected": "2026-12-07",
+   "archive": true,
+   "regions": [
+    "apac",
+    "mea",
+    "americas"
+   ]
+  },
+  {
+   "id": "2026-10-arc-global-02",
+   "bot": "global",
+   "title": "TP 필리핀, AI 우려 속 세부·카가얀데오로에서 6천 명 채용",
+   "summary": "TP(텔레퍼포먼스) 필리핀이 세부와 카가얀데오로에서 약 6,000개 일자리 채용에 나섰습니다. 통신, 헬스케어, 금융, 유통 분야의 고객경험·업무지원 직무로, 신입과 경력 전환자도 지원할 수 있습니다. AI 자동화가 확산되는 가운데 진출 30년을 맞은 대규모 채용입니다.",
+   "source": "SunStar Cebu",
+   "url": "https://www.sunstar.com.ph/cebu/bpo-firm-hiring-thousands-in-cebu-amid-ai-threats",
+   "published": "2026-10-09",
+   "industries": [
+    "common"
+   ],
+   "collected": "2026-12-07",
+   "archive": true,
+   "regions": [
+    "apac"
+   ]
+  },
+  {
+   "id": "2026-10-arc-global-03",
+   "bot": "global",
+   "title": "포어에버, 아이데미아 전 CEO 피에르 바리알을 새 최고경영자로 선임",
+   "summary": "글로벌 BPO 기업 포어에버가 신원·보안 기술 기업 아이데미아를 5년간 이끈 피에르 바리알을 CEO로 선임했습니다. 임시 CEO였던 브누아 르클레르크는 이사회 의장으로 자리를 옮깁니다. 포어에버는 45개국 이상에서 약 13만 명이 근무하며 800여 개 브랜드를 지원하고 있습니다.",
+   "source": "CMSWire",
+   "url": "https://www.cmswire.com/the-wire/foundever-appoints-pierre-barrial-as-chief-executive-officer/",
+   "published": "2026-10-13",
+   "industries": [
+    "common"
+   ],
+   "collected": "2026-12-07",
+   "archive": true,
+   "regions": [
+    "europe"
+   ]
+  },
+  {
+   "id": "2026-10-arc-global-04",
+   "bot": "global",
+   "title": "자메이카 BPO 고용, 정점 6만 명에서 4만~5만 명으로 감소",
+   "summary": "자메이카 BPO 업계 고용은 최대 6만 명에서 현재 업계 추산 약 4만 명, 정부 집계 5만 명 수준으로 줄었습니다. 업계는 감소 원인으로 AI보다 높은 전기요금, 운영 비효율, 해외 홍보 부족을 꼽았습니다. 지난해 매출은 7억 8천만 달러였고, 연 10억 달러 회복을 목표로 하고 있습니다.",
+   "source": "Jamaica Observer",
+   "url": "https://www.jamaicaobserver.com/2026/10/13/bpo-leaders-bullish-despite-decline-employment-numbers/",
+   "published": "2026-10-13",
+   "industries": [
+    "common"
+   ],
+   "collected": "2026-12-07",
+   "archive": true,
+   "regions": [
+    "americas"
+   ]
+  }
+ ]
+}
