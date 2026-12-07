@@ -53,7 +53,7 @@ test('renderSettings: tour button, offline states, install, credits', () => {
   assert.match(renderSettings({ ...base, offline: 'none' }), /이 브라우저는 오프라인을 지원하지 않아요/);
   assert.match(renderSettings({ ...base, standalone: true }), /이미 홈 화면에서 열고 계세요/);
   assert.match(renderSettings(base), /아이폰/);
-  assert.ok(renderSettings(base).includes('CX 트렌드 오피스 v1.0 · 그림: 사용자 제공 · 글꼴: Pretendard (SIL OFL)'));
+  assert.ok(renderSettings(base).includes('CX 트렌드 오피스 · 그림: 사용자 제공 · 글꼴: Pretendard (SIL OFL)'));
 });
 
 test('renderTour: four cards with art, callName applied, last says 시작하기', () => {

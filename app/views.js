@@ -327,7 +327,7 @@ export function renderIdeas(ideas) {
 
 const row = (label, value) => `<li class="kv"><span>${label}</span><span>${value}</span></li>`;
 
-export function renderSettings({ config, index, items, prefs, offline, standalone, now }) {
+export function renderSettings({ config, index, items, prefs, offline, standalone, now, appVersion = '' }) {
   const st = officeStats(index, items, config, now);
   const last = st.lastCollectedAt
     ? `${formatSeoul(new Date(st.lastCollectedAt))}${st.stale ? ` <b class="warn">${SETTINGS.staleMark}</b>` : ''}`
@@ -353,6 +353,10 @@ export function renderSettings({ config, index, items, prefs, offline, standalon
     + row(SETTINGS.nextQuarterly, st.next.quarterly ? formatSeoul(st.next.quarterly) : '-')
     + `</ul><p class="muted">${SETTINGS.items(st.itemCount)} · ${SETTINGS.reports(st.briefingCount, st.weeklyCount, st.monthlyCount, st.quarterlyCount)}</p><ul class="kvs small">${industries}</ul></section>`
     + `<section class="panel"><h2 class="label">${SETTINGS.tourLabel}</h2><p class="muted">${SETTINGS.tourHelp}</p><button type="button" class="btn" id="tour-replay">${SETTINGS.tourButton}</button></section>`
+    + `<section class="panel"><h2 class="label">${SETTINGS.updateLabel}</h2><p class="muted">${SETTINGS.updateHelp}</p>`
+    + `<p>${SETTINGS.appVersion} <b id="app-version">${escapeHtml(appVersion || '-')}</b></p>`
+    + `<button type="button" class="btn" id="check-update">${SETTINGS.updateButton}</button>`
+    + `<p class="muted" id="update-status" role="status" aria-live="polite"></p></section>`
     + `<section class="panel"><h2 class="label">${SETTINGS.offlineLabel}</h2><p class="offline ${offline}" role="status">${off}</p></section>`
     + `<section class="panel"><label class="label" for="posts-key">${SETTINGS.postsKeyLabel}</label><p class="muted">${SETTINGS.postsKeyHelp}</p>`
     + (prefs.postsKey

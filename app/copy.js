@@ -115,6 +115,17 @@ export const SETTINGS = {
   tourHelp: '민소민 PM의 소개 카드 네 장을 다시 봐요.',
   tourButton: '보기',
   offlineLabel: '오프라인',
+  updateLabel: '업데이트',
+  updateHelp: '보고서와 소식은 열 때마다 새로 받아요. 새 기능이나 화면이 바뀌었을 때 여기서 확인하세요.',
+  appVersion: '화면 버전',
+  updateButton: '업데이트 확인',
+  update: {
+    checking: '확인하는 중…',
+    latest: '지금이 최신이에요.',
+    updating: '새 버전을 받는 중이에요. 다 받으면 화면이 한 번 새로고침돼요.',
+    offline: '인터넷에 연결되면 다시 눌러 주세요.',
+    none: '이 브라우저에서는 확인할 수 없어요. 앱을 완전히 닫았다가 다시 열어 주세요.',
+  },
   offline: {
     ready: '오프라인에서도 볼 수 있어요. 최근 30일치 보고와 소식을 이 휴대폰에 저장해 둬요.',
     wait: '오프라인 준비 중… 잠시 뒤 다시 확인해 주세요.',
@@ -130,7 +141,7 @@ export const SETTINGS = {
   installed: '이미 홈 화면에서 열고 계세요.',
   iphone: '아이폰: 사파리 아래 가운데 공유 버튼 → "홈 화면에 추가"',
   android: '안드로이드: 크롬 오른쪽 위 ⋮ 메뉴 → "홈 화면에 추가" 또는 "앱 설치"',
-  credits: `CX 트렌드 오피스 ${'v1.0'} · 그림: 사용자 제공 · 글꼴: Pretendard (SIL OFL)`,
+  credits: `CX 트렌드 오피스 · 그림: 사용자 제공 · 글꼴: Pretendard (SIL OFL)`,
 };
 
 export const TOUR = [
