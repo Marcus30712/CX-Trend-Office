@@ -1,0 +1,296 @@
+{
+ "collectedAt": "2026-12-07T10:00:17+09:00",
+ "items": [
+  {
+   "id": "2026-07-arc-ai-01",
+   "bot": "ai",
+   "title": "가트너, 고객은 기업 챗봇보다 외부 생성형 AI를 3배 더 많이 쓴다",
+   "summary": "가트너가 2026년 2~3월 고객 3,566명을 조사한 결과, 고객이 서비스 문제를 풀 때 기업이 제공한 챗봇보다 챗GPT 같은 외부 생성형 AI를 쓸 가능성이 약 3배 높았습니다. 외부 생성형 AI 사용은 1년 새 거의 두 배로 늘었지만 기업 챗봇 사용은 2022년 이후 제자리였습니다. 생성형 AI 사용자의 58%(B2B는 74%)는 AI에게 업무 처리를 대신 맡긴 적이 있다고 답했습니다.",
+   "source": "Gartner",
+   "url": "https://www.gartner.com/en/newsroom/press-releases/2026-07-08-gartner-survey-finds-customers-are-three-times-more-likely-to-use-third-party-genai-than-company-provided-chatbots-for-customer-service",
+   "published": "2026-07-08",
+   "industries": [
+    "common"
+   ],
+   "collected": "2026-12-07",
+   "archive": true
+  },
+  {
+   "id": "2026-07-arc-ai-02",
+   "bot": "ai",
+   "title": "오픈AI, 기업용 음성·채팅 상담 에이전트 플랫폼 '프레즌스' 공개",
+   "summary": "오픈AI가 고객과 직원 요청을 처리하는 음성·채팅 에이전트를 만드는 기업용 서비스 프레즌스를 제한적 공개 프로그램으로 내놓았습니다. 오픈AI는 자사 영어 전화 상담에 적용해 인바운드 문의의 75%를 사람 개입 없이 해결하고 있다고 밝혔고, BBVA·소프트뱅크·IAG가 시험 또는 검토 중입니다. 애널리스트들은 초기 인력 영향이 해고보다 신규 채용 둔화로 나타날 가능성이 크다고 봤습니다.",
+   "source": "CIO 코리아",
+   "url": "https://www.cio.com/article/4201695/%EC%98%A4%ED%94%88ai-%ED%94%84%EB%A0%88%EC%A6%8C%EC%8A%A4%EB%A1%9C-%EC%BD%9C%EC%84%BC%ED%84%B0-%EC%8B%9C%EC%9E%A5-%EC%A7%84%EC%9E%85ai%EA%B0%80-%EC%9D%BC%EC%83%81-%EC%9A%94%EC%B2%AD.html",
+   "published": "2026-07-27",
+   "industries": [
+    "common"
+   ],
+   "collected": "2026-12-07",
+   "archive": true
+  },
+  {
+   "id": "2026-07-arc-ai-03",
+   "bot": "ai",
+   "title": "제네시스 조사, 소비자 절반 이상 고객센터 연락 꺼려…76%는 AI든 사람이든 해결만 되면 그만",
+   "summary": "제네시스가 20여 개국 소비자 5,811명과 CX 리더 1,560명을 조사한 결과, 소비자 절반 이상이 고객센터에 연락하느니 다른 일을 하겠다고 답했고 85%는 나쁜 서비스 때문에 지출을 줄이거나 거래를 끊은 적이 있었습니다. 76%는 빠르고 완전하게 해결되면 AI든 사람이든 상관없다고 했지만 84%는 가상 상담원에게 세 번 이하의 기회만 주겠다고 답했습니다. 기업의 48%는 가상 상담원과 사람 상담원 사이에 정보를 자동으로 넘기지 못하고 있었습니다.",
+   "source": "Business Wire (Genesys)",
+   "url": "https://www.businesswire.com/news/home/20260714875540/en/More-Than-Half-of-Consumers-Would-Rather-Do-Anything-Else-Than-Contact-Customer-Service-Genesys-Research-Finds",
+   "published": "2026-07-14",
+   "industries": [
+    "common"
+   ],
+   "collected": "2026-12-07",
+   "archive": true
+  },
+  {
+   "id": "2026-07-arc-ai-04",
+   "bot": "ai",
+   "title": "마이크로소프트·우버·CBA, AI 확대 속 고객서비스 인력 줄여",
+   "summary": "블룸버그 보도에 따르면 마이크로소프트의 고객지원 인력(정규직·계약직)은 약 5만 명에서 4만 명으로 줄었고 회사는 AI로 연간 약 7억5천만 달러의 지원 비용을 아낀다고 밝혔습니다. 우버는 고객서비스 직무의 10%를 줄였고, 호주 커먼웰스은행은 남아공 외주사 소속이 대부분인 채팅 상담 인력 수백 명을 정리했습니다. 브링크스 홈은 AI로 콜 물량이 약 3분의 2 줄며 상담 인력이 약 800명에서 400명으로 감소했습니다.",
+   "source": "Staffing Industry Analysts (Bloomberg)",
+   "url": "https://www.staffingindustry.com/news/global-daily-news/uber-hyatt-and-others-pick-ai-over-human-customer-service",
+   "published": "2026-07-28",
+   "industries": [
+    "saas",
+    "finance",
+    "travel",
+    "common"
+   ],
+   "collected": "2026-12-07",
+   "archive": true
+  },
+  {
+   "id": "2026-07-arc-ops-01",
+   "bot": "ops",
+   "title": "영국 고객만족지수 78.3점, 4년 연속 상승했지만 증가세 둔화…은행이 처음으로 1위 업종",
+   "summary": "영국 고객서비스협회의 7월 UKCSI가 78.3점으로 전년보다 1.0점 올라 4년 연속 상승했지만 6개월 전보다는 0.1점 오르는 데 그쳤습니다. 2008년 지수 시작 이후 처음으로 은행·주택금융조합이 유통업을 제치고 최고 업종이 됐으며, 네이션와이드가 87.3점으로 1위였습니다. 9~10점을 준 고객의 재구매 의향은 97.0%로 8점 고객의 65.8%보다 크게 높았습니다.",
+   "source": "Retail Times",
+   "url": "https://retailtimes.co.uk/retail-loses-top-spot-in-uk-customer-satisfaction-index-for-first-time-since-2008/",
+   "published": "2026-07-07",
+   "industries": [
+    "finance",
+    "ecommerce",
+    "common"
+   ],
+   "collected": "2026-12-07",
+   "archive": true,
+   "regions": [
+    "europe"
+   ]
+  },
+  {
+   "id": "2026-07-arc-ops-02",
+   "bot": "ops",
+   "title": "브리티시가스 모회사 센트리카, 고객센터 포함 1,300명 감원…통화량 20% 감소",
+   "summary": "센트리카가 디지털·AI 도구 확대와 함께 2년에 걸쳐 1,300명을 줄이기로 했으며, 영향받는 인력의 약 14% 규모입니다. 최고경영자는 AI보다 고객 행동 변화가 주된 이유라며 고객 90%가 디지털 채널로 먼저 연락하고 통화량은 전년보다 20% 줄었다고 설명했습니다. 노조와 고령층 단체는 전화 지원 축소가 서비스 품질과 고령 고객에게 피해를 줄 수 있다고 우려했습니다.",
+   "source": "International Business Times UK",
+   "url": "https://www.ibtimes.co.uk/british-gas-owners-ai-drive-leaves-1300-call-centre-workers-without-jobs-1810750",
+   "published": "2026-07-27",
+   "industries": [
+    "common"
+   ],
+   "collected": "2026-12-07",
+   "archive": true,
+   "regions": [
+    "europe"
+   ]
+  },
+  {
+   "id": "2026-07-arc-ops-03",
+   "bot": "ops",
+   "title": "ISG 상반기 지수, 관리형 서비스 중 BPO 계약 47% 증가…전체 관리형 서비스 성장은 2.7%",
+   "summary": "ISG의 2026년 상반기 지수에서 기술서비스 연간계약가치는 35% 늘었지만 관리형 서비스 성장률은 2.7%에 그쳤습니다. 관리형 서비스 가운데 BPO는 47% 늘어난 반면 ITO는 6% 줄었고, 지역별로는 미주 6% 감소, EMEA 13%·아태 10% 증가였습니다. ISG는 공급사가 AI 비용 절감을 전제로 가격을 매기고 있으며 AI 결과 검증에 전문 인력이 필요해 초기에는 일이 늘 수 있다고 분석했습니다.",
+   "source": "ISG",
+   "url": "https://isg-one.com/articles/index-insider---1h26-isg-index-recap",
+   "published": "2026-07-10",
+   "industries": [
+    "common"
+   ],
+   "collected": "2026-12-07",
+   "archive": true
+  },
+  {
+   "id": "2026-07-arc-people-01",
+   "bot": "people",
+   "title": "중동·북아프리카 노조, BPO 상담원 번아웃을 직업병으로 인정하라 요구",
+   "summary": "국제노조 UNI 글로벌 유니언이 모로코 카사블랑카에서 연 세미나에서 중동·북아프리카 각국 정부에 BPO 업무의 심리사회적 위험을 직업병으로 분류하라고 촉구했습니다. 참가자들은 플랫폼 경제의 양질의 일자리에 관한 ILO 협약 비준도 요구했습니다. 모로코 UMT와 튀니지 UGTT 등 현지 노총이 참석해 상담원 정신건강 보호를 노동권 의제로 끌어올렸습니다.",
+   "source": "Outsource Accelerator",
+   "url": "https://news.outsourceaccelerator.com/?p=84731",
+   "published": "2026-07-15",
+   "industries": [
+    "common"
+   ],
+   "collected": "2026-12-07",
+   "archive": true,
+   "regions": [
+    "mea"
+   ]
+  },
+  {
+   "id": "2026-07-arc-people-02",
+   "bot": "people",
+   "title": "케이프타운 BPO, 연간 일자리 1만1,496개 사상 최대…팀장 육성 프로그램 출범",
+   "summary": "남아공 케이프타운의 BPO 산업이 2025/26 회계연도에 1만1,496개의 일자리를 만들어 전년 1만427개를 넘어섰습니다. 이 산업은 웨스턴케이프 경제에 연 240억 랜드를 기여하고 있으며, 직전 회계연도 신규 해외직접투자는 36억 랜드였습니다. 케이프타운시와 업계 단체 CapeBPO는 팀 리더를 관리자로 키우는 리더십 우수 프로그램을 함께 시작했습니다.",
+   "source": "Outsource Accelerator",
+   "url": "https://news.outsourceaccelerator.com/cape-town-bpo-record-jobs/",
+   "published": "2026-07-02",
+   "industries": [
+    "common"
+   ],
+   "collected": "2026-12-07",
+   "archive": true,
+   "regions": [
+    "mea"
+   ]
+  },
+  {
+   "id": "2026-07-arc-people-03",
+   "bot": "people",
+   "title": "필리핀 IBPAP, 통신사 컨버지와 BPO 인력 AI 역량 강화 협력",
+   "summary": "필리핀 IT·BPM 협회(IBPAP)가 통신사 컨버지 ICT를 플래티넘 회원으로 맞아 AI 확산 속 BPO 인력의 역량 강화에 협력하기로 했습니다. IBPAP는 400개 이상 회원사를 둔 단체로, 업계는 약 190만 명을 고용하고 약 400억 달러의 수출 매출을 올리며 국내총생산의 8% 이상을 차지합니다. AI로 상담 업무가 바뀌는 가운데 업계 차원의 재교육 수요가 커지고 있음을 보여 줍니다.",
+   "source": "Outsource Accelerator",
+   "url": "https://news.outsourceaccelerator.com/converge-ibpap-ai-upskilling/",
+   "published": "2026-07-09",
+   "industries": [
+    "telecom",
+    "common"
+   ],
+   "collected": "2026-12-07",
+   "archive": true,
+   "regions": [
+    "apac"
+   ]
+  },
+  {
+   "id": "2026-07-arc-korea-01",
+   "bot": "korea",
+   "title": "콜센터 노동자 하루 멈춤의 날, 원청 실질 교섭과 AI 고용안정 요구",
+   "summary": "7월 15일 콜센터 노동자들이 서울고용노동청 앞에서 하루 멈춤의 날 집회를 열고 민주노총 총파업에 합류했습니다. 이들은 노동조건을 실제로 정하는 원청이 직접 교섭에 나서야 한다며 감정노동 보호와 AI 도입에 따른 고용안정 대책을 요구했습니다. 개정 노조법 시행 4개월이 지났지만 원청 교섭이 제대로 이뤄지지 않고 있으며, 1357 중소기업통합콜센터 노조는 중기부가 대형 로펌을 선임해 교섭을 거부하고 있다고 주장했습니다.",
+   "source": "매일노동뉴스",
+   "url": "https://www.labortoday.co.kr/news/articleView.html?idxno=235727",
+   "published": "2026-07-16",
+   "industries": [
+    "public",
+    "finance",
+    "common"
+   ],
+   "collected": "2026-12-07",
+   "archive": true
+  },
+  {
+   "id": "2026-07-arc-korea-02",
+   "bot": "korea",
+   "title": "칼 들고 찾아가겠다는 민원인에도 문단속 당부뿐…1357 콜센터 상담사들의 원청 교섭 요구",
+   "summary": "1357 중소기업통합콜센터 상담사가 쓴 기고에 따르면 한 민원인이 며칠간 하루 수십 통씩 욕설과 협박 전화를 하다 칼을 들고 찾아가겠다고 했지만 중기부의 답은 문단속을 잘하라는 것이었습니다. 6월 18일 충남지방노동위원회는 중기부가 용역 상담사 노동조건에 실질적 영향력을 행사하는 사용자라고 판단했으며, 이는 개정 노조법 시행 후 정부 부처 첫 사용자성 인정 사례입니다. 노조는 7월 15일 원청 교섭을 요구하며 파업에 나섰습니다.",
+   "source": "오마이뉴스",
+   "url": "https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003250583",
+   "published": "2026-07-11",
+   "industries": [
+    "public"
+   ],
+   "collected": "2026-12-07",
+   "archive": true
+  },
+  {
+   "id": "2026-07-arc-korea-03",
+   "bot": "korea",
+   "title": "23년차 상담사 기본급 그대로…콜센터 하청 구조가 임금 상승 막는다",
+   "summary": "라이나생명 콜센터에서 23년 일한 상담사는 기고에서 경력이 5년이든 20년이든 기본급이 같고 임금은 최저임금 인상분 정도만 오른다고 밝혔습니다. 원청이 계약 갱신 때 최저가 하청사를 고르는 경우가 많아 상담사의 임금 인상분이 원점으로 돌아간다고 지적했습니다. 일부 기업은 AI를 이유로 상담 인력을 줄였다가 다시 채용하기도 했다며 7월 15일 원청 교섭 요구 파업 참여를 알렸습니다.",
+   "source": "오마이뉴스",
+   "url": "https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003250433&PAGE_CD=N0002&CMPT_CD=M0117",
+   "published": "2026-07-10",
+   "industries": [
+    "finance"
+   ],
+   "collected": "2026-12-07",
+   "archive": true
+  },
+  {
+   "id": "2026-07-arc-korea-04",
+   "bot": "korea",
+   "title": "LG유플러스, 상담부터 자동 품질관리까지 묶은 차세대 AI 컨택센터 공개",
+   "summary": "LG유플러스가 7월 14~16일 코엑스에서 열린 AXIS 2026에서 고객 의도를 파악해 적합한 AI 에이전트를 연결하는 오케스트레이션 엔진 기반 AICC를 선보였습니다. 자연어 요구사항으로 상담 시나리오를 만드는 기능, 배포 전 상담 품질을 점검하는 평가 도구, 실시간 상담 보조, 자동 품질분석(Auto QA)도 함께 소개했습니다. 기사는 국내 AICC 시장이 2020년 약 581억 원에서 2030년 4,840억 원으로 커질 것으로 전망했습니다.",
+   "source": "서울경제TV",
+   "url": "https://www.sentv.co.kr/article/view/sentv202607140056",
+   "published": "2026-07-14",
+   "industries": [
+    "telecom"
+   ],
+   "collected": "2026-12-07",
+   "archive": true
+  },
+  {
+   "id": "2026-07-arc-global-01",
+   "bot": "global",
+   "title": "TP(텔레퍼포먼스) 상반기 매출 48.8억 유로로 1.7% 감소…AI 기반 서비스는 두 자릿수 성장",
+   "summary": "TP의 2026년 상반기 매출은 48억8,300만 유로로 동일 기준 1.7%, 환율 포함 4.5% 줄었고 2분기 감소폭은 1.2%로 1분기보다 완화됐습니다. 콘텐츠 검수(트러스트앤세이프티)를 빼면 매출은 1.7% 늘었고, 핵심 서비스의 AI 결합 솔루션은 두 자릿수 성장했습니다. 회사는 연간 목표를 유지하고 연 1억5천만~1억7천만 유로 절감을 노리는 효율화 계획을 확대했습니다.",
+   "source": "ABC Bourse",
+   "url": "https://www.abcbourse.com/marches/tp-limite-le-recul-de-son-activite-au-premier-semestre-2026-et-confirme-ses-obje_700741",
+   "published": "2026-07-30",
+   "industries": [
+    "common"
+   ],
+   "collected": "2026-12-07",
+   "archive": true,
+   "regions": [
+    "europe"
+   ]
+  },
+  {
+   "id": "2026-07-arc-global-02",
+   "bot": "global",
+   "title": "독일 BPO 게보콤, 케냐 진출 위해 독일 개발기구와 협약",
+   "summary": "독일 드레스덴의 BPO·컨택센터 기업 게보콤이 독일국제협력공사(GIZ) 케냐와 현지 비즈니스 서비스 산업 성장을 지원하는 양해각서를 맺었습니다. 독일에서 열린 케냐·독일 비즈니스 데이에서 체결된 10건의 협약 중 하나이며, 2026~2028년 3년간 약 6천만 달러 규모의 협력 패키지가 BPO를 투자 분야로 명시했습니다. 케냐가 유럽 기업의 영어권 아웃소싱 거점으로 주목받는 흐름을 보여 줍니다.",
+   "source": "Outsource Accelerator",
+   "url": "https://news.outsourceaccelerator.com/kenya-german-bpo-gevekom/",
+   "published": "2026-07-30",
+   "industries": [
+    "common"
+   ],
+   "collected": "2026-12-07",
+   "archive": true,
+   "regions": [
+    "mea"
+   ]
+  },
+  {
+   "id": "2026-07-arc-global-03",
+   "bot": "global",
+   "title": "커니, AI가 필리핀 BPO 위협…경제 기반 다변화 촉구",
+   "summary": "컨설팅사 커니는 필리핀이 고중소득국으로 올라선 만큼 AI 위협을 받는 BPO에만 기대지 말고 제조업과 관광 등 다른 성장 동력을 키워야 한다고 조언했습니다. 기사에 따르면 필리핀 BPO 산업은 2024년 매출 380억 달러, 고용 182만 명을 기록했으며, 커니는 2023년에 AI로 최대 10만 개 일자리가 사라질 수 있다고 전망한 바 있습니다. 커니는 다변화를 위해 인프라 투자가 더 시급하다고 강조했습니다.",
+   "source": "Philstar",
+   "url": "https://www.philstar.com/cebu-entertainment/2026/07/16/2542368/philippines-urged-diversify-economic-base-ai-threatens-bpos",
+   "published": "2026-07-16",
+   "industries": [
+    "common"
+   ],
+   "collected": "2026-12-07",
+   "archive": true,
+   "regions": [
+    "apac"
+   ]
+  },
+  {
+   "id": "2026-07-arc-global-04",
+   "bot": "global",
+   "title": "6월 글로벌 컨택센터 동향, 신규·확장 일자리 9천여 개…미국 iQor 확장, 이집트 5천 명 신규 거점",
+   "summary": "사이트 셀렉션 그룹이 집계한 2026년 6월 글로벌 컨택센터 동향에서 신규 거점과 확장으로 9,075개 이상의 일자리가 발표됐고 폐쇄·축소는 4건이었습니다. 미국에서는 iQor가 샬럿 1,000명, 미시시피 300명 확장을 발표한 반면 JP모건은 텍사스 플레이노에서 244명을 줄이고 AT&T는 두 곳을 재택근무로 전환했습니다. iQor는 이집트 뉴카이로에 5,000명 규모 신규 거점을, 호주 NAB는 인도와 베트남 호찌민에 각각 500명 확장을 발표했습니다.",
+   "source": "Site Selection Group",
+   "url": "https://info.siteselectiongroup.com/blog/global-contact-center-market-activity-july-2026",
+   "published": "2026-07-02",
+   "industries": [
+    "finance",
+    "telecom",
+    "common"
+   ],
+   "collected": "2026-12-07",
+   "archive": true,
+   "regions": [
+    "americas",
+    "mea",
+    "apac"
+   ]
+  }
+ ]
+}

@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-07T00:14:16.283Z",
+ "generatedAt": "2026-12-07T01:00:44.761Z",
  "lastCollectedAt": "2026-12-07T06:43:37+09:00",
  "itemFiles": [
   "2026-12-07.json",
@@ -17,7 +17,8 @@
   "2026-03.json",
   "2026-04.json",
   "2026-05.json",
-  "2026-06.json"
+  "2026-06.json",
+  "2026-07.json"
  ],
  "reports": [
   {
@@ -57,6 +58,32 @@
    "industries": [
     "common",
     "telecom"
+   ]
+  },
+  {
+   "id": "2026-07-review",
+   "type": "review",
+   "date": "2026-07-31",
+   "headline": "7월: 고객은 외부 AI로 먼저 풀고 기업은 상담 인력을 줄이는 사이, 국내 콜센터는 원청 교섭을 요구하며 멈추다",
+   "itemCount": 10,
+   "ideaCount": 0,
+   "industries": [
+    "common",
+    "saas",
+    "finance",
+    "travel",
+    "ecommerce",
+    "public",
+    "telecom"
+   ],
+   "archive": true,
+   "scope": "month",
+   "period": {
+    "from": "2026-07-01",
+    "to": "2026-07-31"
+   },
+   "months": [
+    "2026-07"
    ]
   },
   {
