@@ -227,3 +227,5 @@ details.role[open] summary { margin-bottom: 8px; }
 .iv-q { border-top: 1px solid var(--line); padding: 10px 0; }
 .iv-who { margin: 0 0 4px; font-size: 13px; color: var(--muted); }
 .iv-question { margin: 0 0 4px; font-weight: 600; line-height: 1.5; }
+details.iv-past { margin: 16px 0 0; }
+details.iv-past > summary { cursor: pointer; font-weight: 700; padding: 10px 2px; color: var(--muted); }

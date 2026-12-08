@@ -11,6 +11,7 @@ import { precacheKey, dataKeepList } from '../lib/cache.js';
 import { latestCurrent } from '../lib/pm.js';
 import { openPostFiles } from '../lib/posts.js';
 import { openSealedFiles } from '../lib/advice.js';
+import { seoulDate } from '../lib/dates.js';
 import { checkForUpdate, shortVersion, shouldAutoCheck } from '../lib/update.js';
 import { reportMarkdown } from './markdown.js';
 import { DETAIL, SETTINGS } from './copy.js';
@@ -258,7 +259,7 @@ async function interviewsView() {
   const files = state.index?.interviewFiles ?? [];
   const raw = await Promise.all(files.map((f) => getJson(`${DATA}/interview/${encodeURIComponent(f)}`)));
   const { opened, wrongKey } = await openSealedFiles(raw, privateKey);
-  return renderInterviews({ config: state.config, hasKey: true, error: wrongKey, cards: opened, itemsById: byId(await items()) });
+  return renderInterviews({ config: state.config, hasKey: true, error: wrongKey, cards: opened, itemsById: byId(await items()), today: seoulDate(new Date()) });
 }
 
 function copyText(btn, text) {
