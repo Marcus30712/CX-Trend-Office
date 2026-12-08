@@ -4,9 +4,9 @@ import { readFileSync, statSync, existsSync } from 'node:fs';
 
 const readme = readFileSync(new URL('../README.md', import.meta.url), 'utf8');
 
-test('README: 카드뉴스 네 장이 있고 대체 글이 붙어 있다', () => {
+test('README: 카드뉴스 다섯 장이 있고 대체 글이 붙어 있다', () => {
   const cards = [...readme.matchAll(/<img src="(docs\/img\/card-ko-0\d\.png)" alt="([^"]+)"/g)];
-  assert.deepEqual(cards.map((m) => m[1]), [1, 2, 3, 4].map((n) => `docs/img/card-ko-0${n}.png`));
+  assert.deepEqual(cards.map((m) => m[1]), [1, 2, 3, 4, 5].map((n) => `docs/img/card-ko-0${n}.png`));
   for (const [, src, alt] of cards) {
     const file = new URL(`../${src}`, import.meta.url);
     assert.ok(statSync(file).size <= 700 * 1024, `${src} 는 700KB 이하`);
@@ -24,6 +24,11 @@ test('README: 짧게 유지하고, 운영 안내는 따로 둔다', () => {
   }
   const ops = readFileSync(new URL('../docs/operations.md', import.meta.url), 'utf8');
   for (const must of ['06:43', 'tools/sw_list.py', 'npm test', 'config/office.json', '최근 수집 없음']) assert.ok(ops.includes(must), must);
+});
+
+test('README: 자문단과 실험실 넷을 소개한다', () => {
+  for (const must of ['순욱', '곽가', '가후', '자문실', '어려운 콜 실험실', 'AI 인계 실험실']) assert.ok(readme.includes(must), must);
+  assert.match(readFileSync(new URL('../docs/operations.md', import.meta.url), 'utf8'), /카드 5장/);
 });
 
 test('README: 맨 아래에 저작권 문구가 있다', () => {
