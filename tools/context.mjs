@@ -8,6 +8,8 @@ import {
 import { loadData } from './data-io.mjs';
 import { flowTable, periodLabel, weeklyIn } from '../lib/periods.js';
 import { reviewPeriod } from '../lib/schema.js';
+import { ROLES, ADVISORS } from '../lib/advice.js';
+import { daysBetween } from '../lib/dates.js';
 
 const args = process.argv.slice(2);
 const mode = args[0];
@@ -16,7 +18,7 @@ const opt = (name, fallback) => {
   return i >= 0 ? args[i + 1] : fallback;
 };
 const date = opt('--date', seoulDate(new Date()));
-const { items, reports, archiveItems } = loadData(opt('--data', 'data'));
+const { items, reports, archiveItems, advice } = loadData(opt('--data', 'data'));
 
 let out;
 if (mode === 'collect') {
@@ -69,6 +71,20 @@ if (mode === 'collect') {
   };
   if (mode === 'archive') out = { month, ...out };
   else out = { quarter: opt('--quarter'), months: p.months, ...out, monthReviews: reports.filter((r) => r.type === 'review' && r.scope === 'month' && p.months.some((m) => r.id === `${m}-review`)) };
+} else if (mode === 'advice') {
+  // 책사 자문: 그날 주간 보고와 그 소식, 최근 60일 소식(근거 후보), 지난 자문(같은 말 되풀이 피하기)
+  const weekly = reports.find((r) => r.type === 'weekly' && r.date === date) ?? null;
+  const cited = new Set(weekly ? [...weekly.itemIds, ...(weekly.trends ?? []).flatMap((t) => t.itemIds ?? [])] : []);
+  const prev = advice.filter((a) => a.date < date).sort((a, b) => b.date.localeCompare(a.date))[0] ?? null;
+  out = {
+    date,
+    weekly,
+    items: items.filter((it) => cited.has(it.id)),
+    recentItems: items.filter((it) => it.collected <= date && daysBetween(it.collected, date) <= 60),
+    prevAdvice: prev ? (({ name, ...a }) => a)(prev) : null,
+    roles: ROLES,
+    advisors: ADVISORS,
+  };
 } else {
   console.error('사용법: node tools/context.mjs collect|briefing|weekly|monthly|quarterly [--date YYYY-MM-DD] [--data 폴더]');
   process.exit(2);

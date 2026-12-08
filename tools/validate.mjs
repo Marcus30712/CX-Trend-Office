@@ -5,6 +5,18 @@ import { briefingWindow, weeklyWindow, itemsInWindow, pastIdeaTitles } from '../
 import { loadConfig, loadData } from './data-io.mjs';
 import { flowTable, periodFor, weeklyIn } from '../lib/periods.js';
 import { seoulDate } from '../lib/dates.js';
+import { validateAdvice } from '../lib/advice.js';
+import { readdirSync, statSync } from 'node:fs';
+import { join, relative } from 'node:path';
+
+function walk(dir, out = [], base = dir) {
+  for (const name of readdirSync(dir)) {
+    const p = join(dir, name);
+    if (statSync(p).isDirectory()) walk(p, out, base);
+    else out.push(relative(base, p).split('\\').join('/'));
+  }
+  return out;
+}
 
 const args = process.argv.slice(2);
 const di = args.indexOf('--date');
@@ -73,6 +85,25 @@ for (const p of data.posts) {
   if (!ok) errors.push(`posts/${p.name}: 잠긴 X 글 모양이 아닙니다 (node tools/seal-posts.mjs 로 만드세요)`);
   if (p.name !== `${p.reportId}.json` || p.id !== p.reportId) errors.push(`posts/${p.name}: 파일 이름과 reportId가 다릅니다`);
   if (!reportIds.has(p.reportId)) errors.push(`posts/${p.name}: 짝이 되는 보고서가 없습니다`);
+}
+
+// data 안에는 알려진 폴더의 .json만 둔다. 다른 파일(예: 잠그기 전 면접 초안)이 섞이면 공개 기록에 남는다.
+const ALLOWED = [/^index\.json$/, /^(items|reports|posts|advice|interview)\/[^/]+\.json$/, /^archive\/items\/[^/]+\.json$/];
+for (const rel of walk(dataDir)) if (!ALLOWED.some((re) => re.test(rel))) errors.push(`${rel}: data 안에 둘 수 없는 파일입니다`);
+
+// 책사 자문: 매일 소식을 근거로, 그날 주간 보고를 읽고 쓴다
+for (const a of data.advice) {
+  const { name, ...advice } = a;
+  errors.push(...validateAdvice(advice, { itemsById: byId, reportIds, name }));
+}
+// 잠긴 면접 자문: 안쪽은 볼 수 없다. 잠긴 칸 밖에는 회사 이름 같은 것이 새지 않게 id, date, sealed만.
+for (const f of data.interviews) {
+  const { name, ...file } = f;
+  const at = `interview/${name}`;
+  if (Object.keys(file).sort().join(',') !== 'date,id,sealed') errors.push(`${at}: 잠긴 칸 밖에는 id, date, sealed만 둡니다`);
+  const ok = typeof file.sealed?.key === 'string' && typeof file.sealed?.iv === 'string' && typeof file.sealed?.data === 'string';
+  if (!ok) errors.push(`${at}: 잠긴 면접 자문 모양이 아닙니다 (node tools/seal-interview.mjs 로 만드세요)`);
+  if (name !== `${file.id}.json` || !/^\d{4}-\d{2}-\d{2}-\d+$/.test(file.id ?? '') || !String(file.id).startsWith(file.date ?? '-')) errors.push(`${at}: 파일 이름과 id가 다릅니다 (YYYY-MM-DD-N)`);
 }
 
 if (errors.length) {

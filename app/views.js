@@ -1,7 +1,8 @@
 import { isStale, botHasNew } from '../lib/status.js';
 import { filterReports, itemsForIndustry, itemsForBot } from '../lib/feed.js';
 import { seoulDate } from '../lib/dates.js';
-import { COPY, DETAIL, SETTINGS, TOUR, TOUR_UI, koDate, weekdayOf } from './copy.js';
+import { COPY, DETAIL, SETTINGS, TOUR, TOUR_UI, ADVICE, koDate, weekdayOf } from './copy.js';
+import { ROLES } from '../lib/advice.js';
 import { officeStats, formatSeoul } from '../lib/schedule.js';
 import { pmArt } from './pm-art.js';
 import { pmState, latestCurrent } from '../lib/pm.js';
@@ -28,7 +29,7 @@ export function reportKind(r) {
 
 export function renderNav(active) {
   const tabs = [
-    ['home', '#/', '🏠'], ['reports', '#/reports', '📄'], ['drawers', '#/drawers', '🗂️'], ['ideas', '#/ideas', '💡'], ['settings', '#/settings', '⚙️'],
+    ['home', '#/', '🏠'], ['reports', '#/reports', '📄'], ['drawers', '#/drawers', '🗂️'], ['ideas', '#/ideas', '💡'], ['advice', '#/advice', '🏛️'], ['settings', '#/settings', '⚙️'],
   ];
   return `<nav class="tabbar">${tabs.map(([key, href, icon]) =>
     `<a href="${href}"${key === active ? ' aria-current="page"' : ''}><span aria-hidden="true">${icon}</span>${COPY.nav[key]}</a>`,
@@ -70,6 +71,15 @@ function renderBots(config, index, lastSeen) {
   }).join('')}</ul>`;
 }
 
+// 홈: 조사팀 아래 자문단 줄. 누르면 자문실.
+function renderAdvisorsRow(config) {
+  const list = config.advisors ?? [];
+  if (!list.length) return '';
+  return `<h2 class="team">${ADVICE.homeLabel}</h2><a class="advisors" href="#/advice">${list.map((a) =>
+    `<span class="adv"><img class="adv-face" src="${escapeHtml(a.face)}" alt="" onerror="this.remove()">`
+    + `<span class="adv-name">${escapeHtml(a.name)}</span><span class="adv-title">${escapeHtml(a.title)}</span></span>`).join('')}</a>`;
+}
+
 function renderChips(config, industry) {
   const chips = [{ id: 'all', name: COPY.all }, ...config.industries];
   return `<div class="chips" role="group" aria-label="${COPY.industriesLabel}">${chips.map((c) =>
@@ -102,6 +112,7 @@ export function renderHome({ config, index, lastSeen, industry, now, latestRepor
     + stale
     + renderPmCard(pmState({ index, latestReport, now }), config, index, callName)
     + renderBots(config, index, lastSeen)
+    + renderAdvisorsRow(config)
     + renderChips(config, industry)
     + feed;
 }
@@ -290,6 +301,80 @@ export function renderBot(botId, items, reports, config) {
       : `<p class="empty">${DETAIL.botEmpty}</p>`);
 }
 
+// ---- 자문실 ----
+const mark = (s) => escapeHtml(s).replaceAll(escapeHtml(PLACEHOLDER), `<mark>${escapeHtml(PLACEHOLDER)}</mark>`);
+function adviceHead(config, tab) {
+  const link = (id, href) => `<a href="${href}"${tab === id ? ' aria-current="page"' : ''}>${ADVICE.tabs[id]}</a>`;
+  const faces = (config.advisors ?? []).map((a) => `<img class="adv-face" src="${escapeHtml(a.face)}" alt="" onerror="this.remove()">`).join('');
+  return `<header class="top advice-head"><div class="adv-faces" aria-hidden="true">${faces}</div><div><h1>${ADVICE.title}</h1>`
+    + `<p class="tagline">${tab === 'me' ? ADVICE.meLead : ADVICE.lead}</p></div></header>`
+    + `<nav class="subtabs" aria-label="${ADVICE.tabsLabel}">${link('week', '#/advice')}${link('me', '#/advice/me')}</nav>`;
+}
+const advisorOf = (config, id) => (config.advisors ?? []).find((a) => a.id === id) ?? { id, name: id, title: '', face: '' };
+function sources(ids, itemsById) {
+  const links = (ids ?? []).map((id) => itemsById.get(id)).filter(Boolean)
+    .map((it) => `<a href="${escapeHtml(it.url)}" target="_blank" rel="noopener">${escapeHtml(it.title)}</a>`);
+  return links.length ? `<p class="src">${ADVICE.basis}: ${links.join(', ')}</p>` : '';
+}
+function advisorBlock(config, id, body) {
+  const a = advisorOf(config, id);
+  return `<section class="panel adv-block" data-advisor="${id}"><h2 class="adv-head">`
+    + `<img class="adv-face" src="${escapeHtml(a.face)}" alt="" onerror="this.remove()">`
+    + `<span>${escapeHtml(a.name)} · ${escapeHtml(a.title)}</span></h2>${body}</section>`;
+}
+const tipList = (list, itemsById) => `<ul class="tips">${(list ?? []).map((t) => `<li>${mark(t.text)}${sources(t.itemIds, itemsById)}</li>`).join('')}</ul>`;
+
+// 이번 주 자문(또는 #/advice/<날짜>의 지난 자문). list: 날짜 내림차순, current: 보여 줄 한 편
+export function renderAdvice({ config, list = [], current = null, itemsById = new Map(), role = '', missing = '' }) {
+  const head = adviceHead(config, 'week');
+  if (!current) return `${head}<p class="empty">${ADVICE.empty}</p>`;
+  const open = (r) => (r === role && ROLES.includes(role) ? ' open' : '');
+  const roleTips = ROLES.map((r) => `<details class="role"${open(r)} data-role="${r}"><summary>${ADVICE.roles[r]}</summary>`
+    + `${tipList(current.xunyu?.roles?.[r], itemsById)}</details>`).join('');
+  const interview = ROLES.map((r) => {
+    const q = current.guojia?.interview?.[r];
+    if (!q) return '';
+    return `<details class="role"${open(r)} data-interview-role="${r}"><summary>${ADVICE.roles[r]}: ${escapeHtml(q.question)}</summary>`
+      + `<p class="muted">${ADVICE.plot}</p><ol class="plot">${(q.plot ?? []).map((s) => `<li>${mark(s)}</li>`).join('')}</ol>`
+      + `${sources(q.itemIds, itemsById)}</details>`;
+  }).join('');
+  const risks = (current.jiaxu?.risks ?? []).map((x) => `<li><p>${mark(x.risk)}</p><p class="prepare"><b>${ADVICE.prepare}</b> ${mark(x.prepare)}</p>${sources(x.itemIds, itemsById)}</li>`).join('');
+  const past = list.filter((a) => a.date !== current.date);
+  return head
+    + (missing ? `<p class="stale" role="status">${escapeHtml(ADVICE.missing(missing))}</p>` : '')
+    + `<p class="adv-date">${koDate(current.date)} · <a href="#/reports/${encodeURIComponent(current.weeklyId)}">${ADVICE.weekly}</a></p>`
+    + `<h2 class="adv-headline">${escapeHtml(current.headline)}</h2>`
+    + advisorBlock(config, 'xunyu', `<h3>${ADVICE.view}</h3><p>${mark(current.xunyu?.view ?? '')}</p><h3>${ADVICE.rolesTitle}</h3>${roleTips}`)
+    + advisorBlock(config, 'guojia', `<h3>${ADVICE.now}</h3>${tipList(current.guojia?.now, itemsById)}<h3>${ADVICE.watch}</h3>${tipList(current.guojia?.watch, itemsById)}`
+      + `<h3>${ADVICE.interviewTitle}</h3>${interview}`)
+    + advisorBlock(config, 'jiaxu', `<h3>${ADVICE.risks}</h3><ul class="tips risks">${risks}</ul>`)
+    + (past.length ? `<h2 class="team">${ADVICE.past}</h2><ul class="feed">${past.map((a) =>
+      `<li><a class="row" href="#/advice/${encodeURIComponent(a.date)}">${koDate(a.date)} · ${escapeHtml(a.headline)}</a></li>`).join('')}</ul>` : '');
+}
+
+// 내 면접(잠금). cards: [{ id, date, content }] 열쇠로 연 것
+export function renderInterviews({ config, hasKey, error = false, cards = [], itemsById = new Map() }) {
+  const head = adviceHead(config, 'me');
+  if (!hasKey) return `${head}<p class="empty">${ADVICE.locked}</p>`;
+  if (error) return `${head}<p class="empty">${ADVICE.badKey}</p>`;
+  if (!cards.length) return `${head}<p class="empty">${ADVICE.meEmpty}</p>`;
+  const order = [...cards].sort((a, b) => (a.content.interviewDate || '9999').localeCompare(b.content.interviewDate || '9999') || a.id.localeCompare(b.id));
+  return head + order.map(({ id, content: c }) => {
+    const qs = (c.questions ?? []).map((q) => {
+      const a = advisorOf(config, q.by);
+      return `<li class="iv-q" data-by="${escapeHtml(q.by)}"><p class="iv-who"><img class="adv-face sm" src="${escapeHtml(a.face)}" alt="" onerror="this.remove()">${escapeHtml(a.name)}</p>`
+        + `<p class="iv-question">${escapeHtml(q.question)}</p><ol class="plot">${(q.plot ?? []).map((s) => `<li>${mark(s)}</li>`).join('')}</ol>${sources(q.itemIds, itemsById)}</li>`;
+    }).join('');
+    return `<article class="panel iv" data-interview="${escapeHtml(id)}"><h2 class="iv-company">${escapeHtml(c.company)}</h2>`
+      + `<p class="muted">${escapeHtml(ADVICE.ivMeta(c.roleLabel, c.interviewDate ? koDate(c.interviewDate) : ''))}</p>`
+      + `<h3>${ADVICE.intro}</h3><ol class="plot">${(c.intro ?? []).map((s) => `<li>${mark(s)}</li>`).join('')}</ol>`
+      + `<h3>${ADVICE.questions}</h3><ul class="iv-qs">${qs}</ul>`
+      + `<h3>${ADVICE.askThem}</h3><ul class="tips">${(c.askThem ?? []).map((s) => `<li>${escapeHtml(s)}</li>`).join('')}</ul>`
+      + `<h3>${ADVICE.traps}</h3><ul class="tips risks">${(c.traps ?? []).map((t) => `<li><p>${escapeHtml(t.trap)}</p><p class="prepare"><b>${ADVICE.instead}</b> ${mark(t.instead)}</p></li>`).join('')}</ul>`
+      + `<p class="muted">${ADVICE.ivBasis}: ${escapeHtml(c.basis ?? '')}</p></article>`;
+  }).join('');
+}
+
 function ideasHead(tab) {
   const link = (id, href) => `<a href="${href}"${tab === id ? ' aria-current="page"' : ''}>${DETAIL.ideasTabs[id]}</a>`;
   return `<header class="top ideas-head">${pmImg('ideas', COPY.pmAlt, 'pm-think')}<div><h1>${DETAIL.ideasTitle}</h1>`
@@ -335,6 +420,9 @@ export function renderSettings({ config, index, items, prefs, offline, standalon
   const theme = ['system', 'light', 'dark'].includes(prefs.theme) ? prefs.theme : 'system';
   const themeBtns = SETTINGS.themes.map(([v, label]) =>
     `<button type="button" role="radio" data-theme-pick="${v}" aria-checked="${v === theme}">${label}</button>`).join('');
+  const role = ROLES.includes(prefs.role) ? prefs.role : '';
+  const roleBtns = [['', SETTINGS.roleNone], ...ROLES.map((r) => [r, ADVICE.roles[r]])].map(([v, label]) =>
+    `<button type="button" role="radio" data-role-pick="${v}" aria-checked="${v === role}">${label}</button>`).join('');
   const industries = config.industries.map((i) => row(escapeHtml(i.name), SETTINGS.count(st.byIndustry[i.id] ?? 0))).join('');
   const off = SETTINGS.offline[offline] ?? SETTINGS.offline.wait;
   const install = standalone
@@ -343,6 +431,7 @@ export function renderSettings({ config, index, items, prefs, offline, standalon
   return `<header class="top settings-head">${pmImg('waiting', COPY.pmAlt, 'settings-art')}<div><h1>${SETTINGS.title}</h1><p class="tagline">${SETTINGS.lead}</p></div></header>`
     + `<section class="panel"><label class="label" for="call-name">${SETTINGS.nameLabel}</label><p class="muted">${SETTINGS.nameHelp}</p>`
     + `<input id="call-name" type="text" maxlength="9" autocomplete="nickname" placeholder="${SETTINGS.namePlaceholder}" value="${escapeHtml(prefs.name ?? '')}"></section>`
+    + `<section class="panel"><h2 class="label" id="role-label">${SETTINGS.roleLabel}</h2><p class="muted">${SETTINGS.roleHelp}</p><div class="seg" role="radiogroup" aria-labelledby="role-label">${roleBtns}</div></section>`
     + `<section class="panel"><h2 class="label" id="theme-label">${SETTINGS.themeLabel}</h2><div class="seg" role="radiogroup" aria-labelledby="theme-label">${themeBtns}</div></section>`
     + `<section class="panel"><h2 class="label">${SETTINGS.statusLabel}</h2><ul class="kvs">`
     + row(SETTINGS.lastCollect, last)

@@ -1,5 +1,5 @@
 // CX 트렌드 오피스 오프라인 저장 장치. 이 파일은 tools/sw_list.py 가 만든다 (직접 고치지 말 것: sw.js.template 을 고친 뒤 다시 실행).
-const CACHE = 'cxto-49a5adfc';
+const CACHE = 'cxto-e06ea77e';
 const DATA_CACHE = 'cxto-data';
 const PRECACHE = [
  "./",
@@ -23,11 +23,15 @@ const PRECACHE = [
  "assets/pm/weekly.jpg",
  "assets/team/ai.jpg",
  "assets/team/global.jpg",
+ "assets/team/guojia.jpg",
+ "assets/team/jiaxu.jpg",
  "assets/team/korea.jpg",
  "assets/team/ops.jpg",
  "assets/team/people.jpg",
+ "assets/team/xunyu.jpg",
  "config/office.json",
  "index.html",
+ "lib/advice.js",
  "lib/cache.js",
  "lib/dates.js",
  "lib/feed.js",
@@ -65,7 +69,9 @@ function dataKeepList(index) {
     if (periodic || recent.has(r.date)) keep.push(`data/reports/${r.id}.json`);
     if (periodic) for (const d of r.itemDates ?? []) if (itemDates.includes(d)) keepItems.add(d);
   }
-  const archive = [...(index.archiveFiles ?? []).map((f) => `data/archive/items/${f}`), ...(index.postFiles ?? []).map((f) => `data/posts/${f}`)];
+  const archive = [...(index.archiveFiles ?? []).map((f) => `data/archive/items/${f}`), ...(index.postFiles ?? []).map((f) => `data/posts/${f}`),
+    // 잠긴 면접 자문은 주인만 열 수 있어 모든 방문자 휴대폰에 미리 받아 두지 않는다
+    ...(index.adviceFiles ?? []).map((f) => `data/advice/${f}`)];
   return [keep[0], ...[...keepItems].map((d) => `data/items/${d}.json`), ...keep.slice(1).filter((p) => !p.startsWith('data/items/')), ...archive];
 }
 

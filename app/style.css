@@ -58,8 +58,8 @@ a { color: inherit; }
 .counts { font-size: 13px; color: var(--live); font-weight: 600; }
 .empty { margin: 28px 0; color: var(--muted); font-size: 15px; line-height: 1.6; }
 
-.tabbar { position: fixed; left: 0; right: 0; bottom: 0; display: grid; grid-template-columns: repeat(5, 1fr); background: var(--tab); border-top: 1px solid var(--line); padding: 6px 0 calc(6px + env(safe-area-inset-bottom)); backdrop-filter: blur(8px); }
-.tabbar a { display: flex; flex-direction: column; align-items: center; gap: 2px; font-size: 12px; color: var(--muted); text-decoration: none; padding: 4px 0; }
+.tabbar { position: fixed; left: 0; right: 0; bottom: 0; display: grid; grid-template-columns: repeat(6, 1fr); background: var(--tab); border-top: 1px solid var(--line); padding: 6px 0 calc(6px + env(safe-area-inset-bottom)); backdrop-filter: blur(8px); }
+.tabbar a { display: flex; flex-direction: column; align-items: center; gap: 2px; font-size: 11px; white-space: nowrap; letter-spacing: -0.02em; color: var(--muted); text-decoration: none; padding: 4px 0; }
 .tabbar a span { font-size: 20px; filter: grayscale(1); opacity: .7; }
 .tabbar a[aria-current="page"] { color: var(--ink); font-weight: 600; }
 .tabbar a[aria-current="page"] span { filter: none; opacity: 1; }
@@ -194,3 +194,36 @@ h2 { font-size: 15px; font-weight: 700; margin: 28px 0 4px; color: var(--muted);
 .xbtns { display: flex; gap: 8px; margin-top: 10px; }
 .xbtns .btn { flex: 1; text-align: center; text-decoration: none; }
 #posts-key { width: 100%; box-sizing: border-box; font: 12px/1.4 ui-monospace, monospace; padding: 8px; border-radius: 10px; border: 1px solid var(--line); background: var(--bg); color: var(--ink); margin: 6px 0 8px; }
+
+/* 자문실: 조조 진영 책사 3인방 */
+.advisors { display: flex; gap: 10px; margin: 4px 0 16px; padding: 10px; border-radius: 14px; background: var(--card); border: 1px solid var(--line); text-decoration: none; color: var(--ink); }
+.advisors .adv { flex: 1; display: flex; flex-direction: column; align-items: center; gap: 2px; min-width: 0; }
+.adv-face { width: 48px; height: 48px; border-radius: 50%; object-fit: cover; border: 2px solid var(--line); background: var(--bg); }
+.adv-face.sm { width: 24px; height: 24px; border-width: 1px; vertical-align: middle; margin-right: 6px; }
+.adv-name { font-weight: 700; font-size: 14px; }
+.adv-title { font-size: 11px; color: var(--muted); white-space: nowrap; }
+.advice-head { display: flex; gap: 12px; align-items: center; }
+.adv-faces { display: flex; flex-shrink: 0; }
+.adv-faces .adv-face { width: 40px; height: 40px; margin-left: -10px; }
+.adv-faces .adv-face:first-child { margin-left: 0; }
+.adv-date { margin: 0 0 4px; font-size: 13px; color: var(--muted); }
+.adv-headline { margin: 0 0 12px; font-size: 18px; line-height: 1.45; }
+.adv-block h3 { margin: 14px 0 6px; font-size: 14px; color: var(--muted); }
+.adv-head { display: flex; align-items: center; gap: 10px; margin: 0; font-size: 16px; }
+.adv-head .adv-face { width: 40px; height: 40px; }
+.tips { margin: 0; padding-left: 18px; }
+.tips li { margin: 0 0 10px; line-height: 1.6; }
+.tips li p { margin: 0; }
+.tips .prepare { margin-top: 4px; }
+.tips .src, .iv .src { margin: 2px 0 0; font-size: 12px; color: var(--muted); }
+details.role { border: 1px solid var(--line); border-radius: 12px; padding: 8px 12px; margin: 0 0 8px; background: var(--bg); }
+details.role summary { cursor: pointer; font-weight: 600; line-height: 1.5; }
+details.role[open] summary { margin-bottom: 8px; }
+.plot { margin: 4px 0 8px; padding-left: 20px; line-height: 1.6; }
+.plot mark, .tips mark { background: var(--warn-bg, #fff1c2); color: inherit; border-radius: 4px; padding: 0 2px; }
+.iv-company { margin: 0; font-size: 18px; }
+.iv h3 { margin: 14px 0 6px; font-size: 14px; color: var(--muted); }
+.iv-qs { list-style: none; margin: 0; padding: 0; }
+.iv-q { border-top: 1px solid var(--line); padding: 10px 0; }
+.iv-who { margin: 0 0 4px; font-size: 13px; color: var(--muted); }
+.iv-question { margin: 0 0 4px; font-weight: 600; line-height: 1.5; }

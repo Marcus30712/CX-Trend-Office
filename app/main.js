@@ -1,5 +1,5 @@
 import {
-  renderHome, renderNav, renderReport, renderReports, renderDrawers, renderDrawer, renderBot, renderIdeas, renderXPosts,
+  renderHome, renderNav, renderReport, renderReports, renderDrawers, renderDrawer, renderBot, renderIdeas, renderXPosts, renderAdvice, renderInterviews,
   renderSettings, renderTour, reportKind,
 } from './views.js';
 import { allIdeas } from '../lib/feed.js';
@@ -10,6 +10,7 @@ import { resolveTheme } from '../lib/theme.js';
 import { precacheKey, dataKeepList } from '../lib/cache.js';
 import { latestCurrent } from '../lib/pm.js';
 import { openPostFiles } from '../lib/posts.js';
+import { openSealedFiles } from '../lib/advice.js';
 import { checkForUpdate, shortVersion, shouldAutoCheck } from '../lib/update.js';
 import { reportMarkdown } from './markdown.js';
 import { DETAIL, SETTINGS } from './copy.js';
@@ -118,9 +119,15 @@ async function route() {
     tab = 'settings';
     html = renderSettings({
       config: state.config, index: state.index, items: await items(),
-      prefs: { name: store.get('cxto.name', ''), theme: store.get('cxto.theme', 'system'), postsKey: store.get('cxto.postsKey', '') },
+      prefs: { name: store.get('cxto.name', ''), theme: store.get('cxto.theme', 'system'), postsKey: store.get('cxto.postsKey', ''), role: store.get('cxto.role', '') },
       offline: await offlineState(), standalone: isStandalone(), now: new Date(), appVersion: await appVersion(),
     });
+  } else if (section === 'advice' && key === 'me') {
+    tab = 'advice';
+    html = await interviewsView();
+  } else if (section === 'advice') {
+    tab = 'advice';
+    html = await adviceView(key);
   } else if (section === 'ideas' && key === 'x') {
     tab = 'ideas';
     html = await xPostsView();
@@ -233,6 +240,27 @@ async function xPostsView() {
   return renderXPosts({ hasKey: true, groups, error, itemsById: byId(await items()) });
 }
 
+// 자문실: 자문 파일은 작아서 모두 받아 목록을 만든다. key가 날짜면 그 자문, 없으면 가장 최근 것.
+async function adviceView(key) {
+  const files = [...(state.index?.adviceFiles ?? [])].sort().reverse();
+  const list = (await Promise.all(files.map((f) => getJson(`${DATA}/advice/${encodeURIComponent(f)}`)))).filter(Boolean);
+  // 없는 날짜면 가장 최근 자문을 보여 준다
+  const found = key ? list.find((a) => a.date === key) : null;
+  const current = found || list[0] || null;
+  const missing = key && !found && current ? key : '';
+  return renderAdvice({ config: state.config, list, current, itemsById: byId(await items()), role: store.get('cxto.role', ''), missing });
+}
+
+// 내 면접: X 글과 같은 열쇠로 잠긴 면접 자문을 연다 (열쇠가 없으면 내려받지도 않는다)
+async function interviewsView() {
+  const privateKey = store.get('cxto.postsKey', '');
+  if (!privateKey) return renderInterviews({ config: state.config, hasKey: false });
+  const files = state.index?.interviewFiles ?? [];
+  const raw = await Promise.all(files.map((f) => getJson(`${DATA}/interview/${encodeURIComponent(f)}`)));
+  const { opened, wrongKey } = await openSealedFiles(raw, privateKey);
+  return renderInterviews({ config: state.config, hasKey: true, error: wrongKey, cards: opened, itemsById: byId(await items()) });
+}
+
 function copyText(btn, text) {
   const label = btn.textContent;
   const done = () => { btn.textContent = DETAIL.xCopied; setTimeout(() => { btn.textContent = label; }, 2000); };
@@ -272,6 +300,12 @@ document.addEventListener('click', (e) => {
   if (e.target.closest('#posts-key-clear')) { store.set('cxto.postsKey', ''); route(); return; }
   const copyBtn = e.target.closest('#copy-md');
   if (copyBtn) { copyReport(copyBtn); return; }
+  const rolePick = e.target.closest('[data-role-pick]');
+  if (rolePick) {
+    store.set('cxto.role', rolePick.dataset.rolePick);
+    document.querySelectorAll('[data-role-pick]').forEach((b) => b.setAttribute('aria-checked', String(b === rolePick)));
+    return;
+  }
   const pick = e.target.closest('[data-theme-pick]');
   if (pick) {
     store.set('cxto.theme', pick.dataset.themePick);
