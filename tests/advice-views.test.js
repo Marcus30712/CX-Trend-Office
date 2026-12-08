@@ -97,3 +97,19 @@ test('review: an unknown date says so and shows the latest advice', () => {
   const html = renderAdvice({ config, list: [advice()], current: advice(), itemsById, role: '', missing: '1999-01-01' });
   assert.match(html, /1999-01-01 자문은 없어요\. 가장 최근 자문을 보여 드려요\./);
 });
+
+test('my interviews: past interview dates move to a folded "past" box, newest first', () => {
+  const card = (id, company, interviewDate) => ({ id, date: '2026-12-01', content: draft({ company, interviewDate }) });
+  const cards = [card('a', '지난A', '2026-12-01'), card('b', '다음B', '2026-12-20'), card('c', '오늘C', '2026-12-08'), card('d', '지난D', '2026-12-05'), card('e', '날짜없음', '')];
+  const html = renderInterviews({ config, hasKey: true, cards, itemsById, today: '2026-12-08' });
+  const [upcoming, past] = html.split('<details class="iv-past"');
+  assert.ok(past, 'a past box');
+  const names = (s) => [...s.matchAll(/<h2 class="iv-company">([^<]+)<\/h2>/g)].map((m) => m[1]);
+  assert.deepEqual(names(upcoming), ['오늘C', '다음B', '날짜없음']);
+  assert.deepEqual(names(past), ['지난D', '지난A']);
+  assert.match(html, /<details class="iv-past"><summary>지난 면접 2건<\/summary>/);
+  const none = renderInterviews({ config, hasKey: true, cards: [card('b', '다음B', '2026-12-20')], itemsById, today: '2026-12-08' });
+  assert.doesNotMatch(none, /iv-past/);
+  const onlyPast = renderInterviews({ config, hasKey: true, cards: [card('a', '지난A', '2026-12-01')], itemsById, today: '2026-12-08' });
+  assert.match(onlyPast, /다가오는 면접이 없어요/);
+});

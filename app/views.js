@@ -353,13 +353,18 @@ export function renderAdvice({ config, list = [], current = null, itemsById = ne
 }
 
 // 내 면접(잠금). cards: [{ id, date, content }] 열쇠로 연 것
-export function renderInterviews({ config, hasKey, error = false, cards = [], itemsById = new Map() }) {
+// today(YYYY-MM-DD)보다 면접일이 앞선 것은 접힌 "지난 면접" 칸으로 (최근 것이 위). 지우지는 않는다.
+export function renderInterviews({ config, hasKey, error = false, cards = [], itemsById = new Map(), today = '' }) {
   const head = adviceHead(config, 'me');
   if (!hasKey) return `${head}<p class="empty">${ADVICE.locked}</p>`;
   if (error) return `${head}<p class="empty">${ADVICE.badKey}</p>`;
   if (!cards.length) return `${head}<p class="empty">${ADVICE.meEmpty}</p>`;
-  const order = [...cards].sort((a, b) => (a.content.interviewDate || '9999').localeCompare(b.content.interviewDate || '9999') || a.id.localeCompare(b.id));
-  return head + order.map(({ id, content: c }) => {
+  const isPast = (c) => Boolean(today && c.content.interviewDate && c.content.interviewDate < today);
+  const upcoming = cards.filter((c) => !isPast(c))
+    .sort((a, b) => (a.content.interviewDate || '9999').localeCompare(b.content.interviewDate || '9999') || a.id.localeCompare(b.id));
+  const past = cards.filter(isPast)
+    .sort((a, b) => b.content.interviewDate.localeCompare(a.content.interviewDate) || a.id.localeCompare(b.id));
+  const card = ({ id, content: c }) => {
     const qs = (c.questions ?? []).map((q) => {
       const a = advisorOf(config, q.by);
       return `<li class="iv-q" data-by="${escapeHtml(q.by)}"><p class="iv-who"><img class="adv-face sm" src="${escapeHtml(a.face)}" alt="" onerror="this.remove()">${escapeHtml(a.name)}</p>`
@@ -372,7 +377,10 @@ export function renderInterviews({ config, hasKey, error = false, cards = [], it
       + `<h3>${ADVICE.askThem}</h3><ul class="tips">${(c.askThem ?? []).map((s) => `<li>${escapeHtml(s)}</li>`).join('')}</ul>`
       + `<h3>${ADVICE.traps}</h3><ul class="tips risks">${(c.traps ?? []).map((t) => `<li><p>${escapeHtml(t.trap)}</p><p class="prepare"><b>${ADVICE.instead}</b> ${mark(t.instead)}</p></li>`).join('')}</ul>`
       + `<p class="muted">${ADVICE.ivBasis}: ${escapeHtml(c.basis ?? '')}</p></article>`;
-  }).join('');
+  };
+  return head
+    + (upcoming.length ? upcoming.map(card).join('') : `<p class="empty">${ADVICE.noUpcoming}</p>`)
+    + (past.length ? `<details class="iv-past"><summary>${ADVICE.pastInterviews(past.length)}</summary>${past.map(card).join('')}</details>` : '');
 }
 
 function ideasHead(tab) {

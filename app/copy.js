@@ -122,6 +122,8 @@ export const ADVICE = {
   traps: '조심할 함정',
   instead: '대신',
   ivBasis: '근거로 쓴 보고서',
+  pastInterviews: (n) => `지난 면접 ${n}건`,
+  noUpcoming: '다가오는 면접이 없어요. 지난 면접은 아래에 모여 있어요.',
 };
 
 export const VERSION = 'v1.0';
