@@ -114,7 +114,7 @@ async function route() {
     tab = 'drawers';
     html = renderDrawers(state.config, await items());
   } else if (section === 'bots' && key) {
-    html = renderBot(key, await items(), await allReports(), state.config);
+    html = renderBot(key, await items(), await allReports(), state.config, { share: Boolean(store.get('cxto.postsKey', '')) });
     markSeen(key, state.index?.bots?.[key]);
   } else if (section === 'settings') {
     tab = 'settings';

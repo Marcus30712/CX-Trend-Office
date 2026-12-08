@@ -6,7 +6,7 @@ import { ROLES } from '../lib/advice.js';
 import { officeStats, formatSeoul } from '../lib/schedule.js';
 import { pmArt } from './pm-art.js';
 import { pmState, latestCurrent } from '../lib/pm.js';
-import { PLACEHOLDER, X_LIMIT, xLength, intentUrl } from '../lib/posts.js';
+import { PLACEHOLDER, X_LIMIT, xLength, intentUrl, shareText } from '../lib/posts.js';
 import { periodFor, periodLabel } from '../lib/periods.js';
 import { applyName, DEFAULT_CALL } from '../lib/prefs.js';
 
@@ -126,14 +126,17 @@ function sourceLink(it) {
   return url ? `<a href="${escapeHtml(url)}" target="_blank" rel="noopener">${label}</a>` : label;
 }
 
-export function renderItem(it, config) {
+// share: 주인 휴대폰(X 글 열쇠가 있을 때)에서만 "X에서 쓰기" 버튼을 붙인다
+export function renderItem(it, config, { share = false } = {}) {
   const regionName = (id) => config.regions?.find((r) => r.id === id)?.name ?? id;
   const regions = (Array.isArray(it.regions) ? it.regions : []).map((id) => `<span class="tag region">${escapeHtml(regionName(id))}</span>`).join('');
   const tags = regions + it.industries.map((id) => `<span class="tag">${escapeHtml(industryName(config, id))}</span>`).join('');
   return `<li class="item"><h3>${escapeHtml(it.title)}</h3>`
     + `<p>${escapeHtml(it.summary)}</p>`
     + `<p class="src">${sourceLink(it)} · ${DETAIL.published(koDate(it.published))}</p>`
-    + `<p class="tags">${tags}</p></li>`;
+    + `<p class="tags">${tags}</p>`
+    + (share ? `<p class="xbtns"><a class="btn x-share" href="${escapeHtml(intentUrl(shareText(it.title, it.url), it.url))}" target="_blank" rel="noopener">${DETAIL.xWrite}</a></p>` : '')
+    + '</li>';
 }
 
 function evidence(ids, itemsById) {
@@ -276,7 +279,7 @@ export function renderDrawer(industryId, items, config) {
       : `<p class="empty">${DETAIL.drawerEmpty}</p>`);
 }
 
-export function renderBot(botId, items, reports, config) {
+export function renderBot(botId, items, reports, config, { share = false } = {}) {
   const bot = config.bots.find((b) => b.id === botId);
   if (!bot) return `${back}<p class="empty">${DETAIL.botNotFound}</p>`;
   const avatar = botId === 'editor' ? pmImg('face', COPY.pmAlt, 'face big pm-avatar')
@@ -297,7 +300,7 @@ export function renderBot(botId, items, reports, config) {
   }
   const list = itemsForBot(items, botId);
   return `${head}<h2>${DETAIL.botItems}</h2>`
-    + (list.length ? `<ul class="list">${list.map((it) => renderItem(it, config)).join('')}</ul>`
+    + (list.length ? `<ul class="list">${list.map((it) => renderItem(it, config, { share })).join('')}</ul>`
       : `<p class="empty">${DETAIL.botEmpty}</p>`);
 }
 
