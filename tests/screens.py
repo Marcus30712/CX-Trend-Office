@@ -137,6 +137,36 @@ with sync_playwright() as p:
     page.reload(); page.wait_for_selector('.subtabs'); page.wait_for_timeout(400)
     check('열쇠가 맞지 않아요' in page.inner_text('#app'), 'x: 다른 열쇠인데 안내가 없음')
     page.evaluate("localStorage.removeItem('cxto.postsKey')")
+    # ---- 자문실: 확인용 자문 한 편과 확인용 열쇠로 잠근 면접 자문 ----
+    os.makedirs(os.path.join(x_dir, 'advice'), exist_ok=True)
+    gen = _sp.run(['node', '--input-type=module', '-e',
+                   "import('./tests/advice-fixtures.js').then(m=>console.log(JSON.stringify({a:m.advice(),d:m.draft({company:'확인용회사'})})))"],
+                  cwd=ROOT, check=True, capture_output=True, text=True)
+    ex = _js.loads(gen.stdout)
+    _js.dump(ex['a'], open(os.path.join(x_dir, 'advice/2026-12-05.json'), 'w'), ensure_ascii=False)
+    import tempfile as _tf
+    d_path = os.path.join(_tf.mkdtemp(), 'iv-draft.json')  # 초안은 저장소 밖에
+    _js.dump(ex['d'], open(d_path, 'w'), ensure_ascii=False)
+    si = _sp.run(['node', 'tools/seal-interview.mjs', d_path, '--data', 'tests/screens/x-data', '--key', keys['publicKey'], '--date', '2026-12-08'], cwd=ROOT, capture_output=True, text=True)
+    check(si.returncode == 0, 'advice: 확인용 면접 자문을 잠그지 못함 ' + si.stdout + si.stderr)
+    _sp.run(['node', 'tools/build-index.mjs', 'tests/screens/x-data'], cwd=ROOT, check=True, capture_output=True)
+    v = _sp.run(['node', 'tools/validate.mjs', 'tests/screens/x-data'], cwd=ROOT, capture_output=True, text=True)
+    check(v.returncode == 0, 'advice: 확인용 데이터가 검사를 통과하지 못함 ' + v.stdout)
+    # 같은 문서에서 주소의 # 뒤만 바뀌면 새 목록(index)을 읽지 않으므로 다시 불러온다
+    page.goto(f'{BASE}/index.html?data=tests/screens/x-data#/advice'); page.reload(); page.wait_for_selector('[data-advisor="jiaxu"]')
+    check(page.locator('.tabbar a').count() == 6, 'advice: 아래 메뉴가 여섯 칸이 아님')
+    check(page.evaluate('document.documentElement.scrollWidth') <= 390, 'advice: 화면이 옆으로 넘침')
+    check(page.evaluate("[...document.querySelectorAll('.tabbar a')].every(a => a.scrollWidth <= a.clientWidth + 1)"), 'advice: 메뉴 글자가 칸을 넘침')
+    page.screenshot(path=os.path.join(OUT, 'advice.png'), full_page=True)
+    page.goto(f'{BASE}/index.html?data=tests/screens/x-data#/advice/me'); page.wait_for_selector('.subtabs')
+    check('오피스 주인만' in page.inner_text('#app'), 'advice: 열쇠 없이 잠금 안내가 안 보임')
+    page.evaluate("k => localStorage.setItem('cxto.postsKey', JSON.stringify(k))", keys['privateKey'])
+    page.reload(); page.wait_for_selector('.iv')
+    check('확인용회사' in page.inner_text('.iv-company'), 'advice: 잠긴 면접 자문이 열리지 않음')
+    page.screenshot(path=os.path.join(OUT, 'advice-me.png'), full_page=True)
+    page.evaluate("localStorage.removeItem('cxto.postsKey')")
+    page.goto(f'{BASE}/index.html?data=tests/screens/x-data#/'); page.wait_for_selector('.advisors')
+    page.screenshot(path=os.path.join(OUT, 'home-advisors.png'), full_page=True)
     page.goto(f'{BASE}/index.html?data={DATA}#/')
 
     shot('reports', '#/reports')

@@ -13,7 +13,7 @@ export const COPY = {
   stale: (date) => `최근 수집 없음 (마지막: ${date})`,
   empty: '아직 첫 보고서가 없어요. 봇들이 매일 아침 6시 40분쯤 조사를 시작해요.',
   emptyIndustry: '이 산업의 보고서는 아직 없어요. 전체를 눌러 다른 보고서를 볼 수 있어요.',
-  nav: { home: '홈', reports: '보고서', drawers: '산업 서랍', ideas: '아이디어', settings: '설정' },
+  nav: { home: '홈', reports: '보고서', drawers: '산업 서랍', ideas: '아이디어', advice: '자문실', settings: '설정' },
   botsLabel: '봇 팀',
   teamLabel: '조사팀',
   roleSuffix: '담당',
@@ -89,6 +89,41 @@ export const DETAIL = {
   copyFallback: '자동 복사가 안 되는 환경이에요. 아래 글을 길게 눌러 복사해 주세요.',
 };
 
+// 자문실: 조조 진영 책사 3인방 (설계 docs/superpowers/specs/2026-12-08-advisors-design.md)
+export const ADVICE = {
+  title: '자문실',
+  lead: '조조 진영 책사 3인방이 조사팀 보고를 읽고 운영 전략과 직급별 팁, 면접 한 수를 자문합니다.',
+  meLead: '지원하는 회사에 맞춘 면접 자문이에요. 오피스 주인의 휴대폰에서만 열려요.',
+  tabsLabel: '자문실 탭',
+  tabs: { week: '이번 주 자문', me: '내 면접' },
+  homeLabel: '자문단',
+  empty: '첫 자문은 토요일 주간 보고 뒤에 올라와요.',
+  weekOf: (date) => `${date} 자문`,
+  missing: (date) => `${date} 자문은 없어요. 가장 최근 자문을 보여 드려요.`,
+  view: '운영 전반',
+  rolesTitle: '직급별 이번 주 할 일',
+  roles: { manager: '매니저', submanager: '부매니저', teamlead: '팀장' },
+  now: '지금 움직일 것',
+  watch: '지켜볼 것',
+  interviewTitle: '면접 한 수',
+  plot: '답의 뼈대',
+  risks: '위험과 대비책',
+  prepare: '대비',
+  basis: '근거',
+  past: '지난 자문',
+  weekly: '읽은 주간 보고',
+  locked: '이 칸은 오피스 주인만 볼 수 있어요.',
+  badKey: '열쇠가 맞지 않아요. 설정에서 X 글 열쇠를 다시 넣어 주세요.',
+  meEmpty: '채팅으로 회사, 직급, 면접 날짜를 알려 주시면 세 책사가 면접 자문을 써서 여기에 잠가 둡니다.',
+  ivMeta: (roleLabel, date) => `${roleLabel}${date ? ` · ${date} 면접` : ''}`,
+  intro: '1분 자기소개 뼈대',
+  questions: '예상 질문',
+  askThem: '그 회사에 던질 질문',
+  traps: '조심할 함정',
+  instead: '대신',
+  ivBasis: '근거로 쓴 보고서',
+};
+
 export const VERSION = 'v1.0';
 
 export const SETTINGS = {
@@ -97,6 +132,9 @@ export const SETTINGS = {
   nameLabel: '부를 이름',
   nameHelp: '민소민 PM이 부를 호칭이에요. 비워 두면 "사장님"이고, 끝에 "님"이 없으면 붙여 드려요.',
   namePlaceholder: '예: 팀장',
+  roleLabel: '내 직급',
+  roleHelp: '자문실에서 이 직급의 할 일과 면접 한 수를 먼저 펼쳐요. 이 휴대폰에만 저장돼요.',
+  roleNone: '고르지 않음',
   themeLabel: '화면',
   themes: [['system', '시스템 따라가기'], ['light', '밝게'], ['dark', '어둡게']],
   statusLabel: '오피스 현황',

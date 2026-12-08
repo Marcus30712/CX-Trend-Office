@@ -1,0 +1,99 @@
+import { test } from 'node:test';
+import assert from 'node:assert/strict';
+import { renderNav, renderAdvice, renderInterviews, renderHome, renderSettings } from '../app/views.js';
+import { PLACEHOLDER } from '../lib/posts.js';
+import { config, item } from './helpers.js';
+import { advice, draft } from './advice-fixtures.js';
+
+const itemsById = new Map([['2026-12-02-ai-01', item()], ['2026-12-02-ops-01', item({ id: '2026-12-02-ops-01', title: '운영 소식', url: 'https://example.com/ops' })]]);
+const count = (html, re) => (html.match(re) ?? []).length;
+
+test('config: three advisors with name, title, face and what they cover', () => {
+  assert.deepEqual(config.advisors.map((a) => [a.id, a.name, a.title]), [
+    ['xunyu', '순욱', '기획조정실장'], ['guojia', '곽가', '전략기획팀장'], ['jiaxu', '가후', '위기관리팀장']]);
+  for (const a of config.advisors) {
+    assert.equal(a.face, `assets/team/${a.id}.jpg`);
+    assert.ok(a.covers.length > 5);
+  }
+  assert.deepEqual(config.schedule.advice, { days: [6], time: '09:41' });
+});
+
+test('the menu has six places, the advice room among them', () => {
+  const html = renderNav('advice');
+  assert.equal(count(html, /<a href=/g), 6);
+  assert.match(html, /<a href="#\/advice" aria-current="page"><span aria-hidden="true">🏛️<\/span>자문실<\/a>/);
+});
+
+test('advice room: two tabs, the latest advice by three advisors, past list', () => {
+  const older = advice({ id: '2026-11-28-advice', date: '2026-11-28', headline: '지난주 자문' });
+  const html = renderAdvice({ config, list: [advice(), older], current: advice(), itemsById, role: '' });
+  assert.match(html, /<nav class="subtabs"[^>]*><a href="#\/advice" aria-current="page">이번 주 자문<\/a><a href="#\/advice\/me">내 면접<\/a><\/nav>/);
+  assert.match(html, /조조 진영 책사 3인방/);
+  assert.deepEqual([...html.matchAll(/data-advisor="(\w+)"/g)].map((m) => m[1]), ['xunyu', 'guojia', 'jiaxu']);
+  assert.match(html, /순욱 · 기획조정실장/);
+  assert.match(html, new RegExp(advice().xunyu.view));
+  assert.equal(count(html, /<details class="role"[^>]*data-role=/g), 3, 'role tips');
+  assert.equal(count(html, /<details class="role" open/g), 0, 'no role chosen');
+  assert.equal(count(html, /data-interview-role=/g), 3);
+  assert.match(html, /<mark>\[내 경험 한 줄\]<\/mark>/);
+  assert.match(html, /<a href="https:\/\/example\.com\/ops" target="_blank" rel="noopener">운영 소식<\/a>/);
+  assert.match(html, /<a class="row" href="#\/advice\/2026-11-28">[^<]*지난주 자문<\/a>/);
+  assert.doesNotMatch(html, /href="#\/advice\/2026-12-05"/, 'the shown one is not repeated in the list');
+});
+
+test('role pref opens that role first; an odd value opens none', () => {
+  const html = renderAdvice({ config, list: [advice()], current: advice(), itemsById, role: 'teamlead' });
+  assert.match(html, /<details class="role" open data-role="teamlead"/);
+  assert.equal(count(html, /<details class="role" open/g), 2, 'the tip and the interview card of that role');
+  const odd = renderAdvice({ config, list: [advice()], current: advice(), itemsById, role: 'ceo' });
+  assert.equal(count(odd, /<details class="role" open/g), 0);
+});
+
+test('empty advice room and an old advice date that is missing', () => {
+  const html = renderAdvice({ config, list: [], current: null, itemsById, role: '' });
+  assert.match(html, /첫 자문은 토요일 주간 보고 뒤에 올라와요\./);
+  assert.match(html, /이번 주 자문<\/a>/);
+});
+
+test('my interviews: locked, wrong key, empty, and cards nearest date first', () => {
+  assert.match(renderInterviews({ config, hasKey: false }), /이 칸은 오피스 주인만 볼 수 있어요\./);
+  assert.doesNotMatch(renderInterviews({ config, hasKey: false }), /설정/);
+  assert.match(renderInterviews({ config, hasKey: true, error: true, cards: [] }), /열쇠가 맞지 않아요/);
+  assert.match(renderInterviews({ config, hasKey: true, cards: [] }), /채팅으로 회사, 직급, 면접 날짜를 알려 주시면/);
+  const a = { id: '2026-12-08-1', date: '2026-12-08', content: draft({ company: 'A사', interviewDate: '2026-12-30' }) };
+  const b = { id: '2026-12-08-2', date: '2026-12-08', content: draft({ company: 'B사', interviewDate: '2026-12-15' }) };
+  const c = { id: '2026-12-08-3', date: '2026-12-08', content: draft({ company: '<C사>', interviewDate: '' }) };
+  const html = renderInterviews({ config, hasKey: true, cards: [a, b, c], itemsById });
+  assert.deepEqual([...html.matchAll(/<h2 class="iv-company">([^<]+)<\/h2>/g)].map((m) => m[1]), ['B사', 'A사', '&lt;C사&gt;']);
+  assert.match(html, /<a href="#\/advice\/me" aria-current="page">내 면접<\/a>/);
+  assert.match(html, /고객센터 운영 매니저 · 12월 15일 면접/);
+  assert.equal(count(html, /class="iv-q"/g), 15);
+  assert.match(html, /<li class="iv-q" data-by="jiaxu">/);
+  assert.match(html, /그 회사에 던질 질문/);
+  assert.match(html, /조심할 함정/);
+  assert.match(html, /<mark>\[내 경험 한 줄\]<\/mark>/);
+});
+
+test('home shows the advisors under the research team', () => {
+  const index = { reports: [], lastCollectedAt: '2026-12-08T06:43:00+09:00', bots: {} };
+  const html = renderHome({ config, index, lastSeen: {}, industry: 'all', now: new Date('2026-12-08T09:00:00+09:00') });
+  assert.ok(html.indexOf('자문단') > html.indexOf('조사팀'));
+  assert.match(html, /<a class="advisors" href="#\/advice">/);
+  assert.equal(count(html, /src="assets\/team\/(xunyu|guojia|jiaxu)\.jpg"/g), 3);
+  assert.match(html, /곽가/);
+});
+
+test('settings: my role, kept on this phone', () => {
+  const base = { config, index: { reports: [], bots: {} }, items: [], offline: 'ready', standalone: true, now: new Date('2026-12-08T09:00:00+09:00') };
+  const html = renderSettings({ ...base, prefs: { name: '', theme: 'system', role: 'submanager' } });
+  assert.match(html, /내 직급/);
+  assert.match(html, /<button type="button" role="radio" data-role-pick="submanager" aria-checked="true">부매니저<\/button>/);
+  assert.match(html, /<button type="button" role="radio" data-role-pick="" aria-checked="false">고르지 않음<\/button>/);
+  const none = renderSettings({ ...base, prefs: { name: '', theme: 'system', role: 'ceo' } });
+  assert.match(none, /data-role-pick="" aria-checked="true"/);
+});
+
+test('review: an unknown date says so and shows the latest advice', () => {
+  const html = renderAdvice({ config, list: [advice()], current: advice(), itemsById, role: '', missing: '1999-01-01' });
+  assert.match(html, /1999-01-01 자문은 없어요\. 가장 최근 자문을 보여 드려요\./);
+});

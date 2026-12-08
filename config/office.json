@@ -145,7 +145,36 @@
         1
       ],
       "time": "09:38"
+    },
+    "advice": {
+      "days": [
+        6
+      ],
+      "time": "09:41"
     }
   },
-  "postsKey": "MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEA4/tPckAu+gz9br+YRBx32TRdH9+DXyVFxZ50jiiU8iRF2FyGlQZnGN03XYd2/Q+lvP+z/9WSSm6vJ8kF5Xq/KUkIQb2iaMhr4aDjKEk9SIwa+mvK9n2cTzphTnnVOtV4Oh7wDcZbUcWeWDfrrK3I1ycouEmgj4tBDSg/jTSWNpFygpWOSAoXL3kgH6qlBqKo/kM8hwIyY9vsSyNkXBl1V2DgIq4RWl1y2SQFd5Td+oYoDW/KhNneBy6UGBiwDx08KY1t0cDJ9f/ex1BJ90E1ISG1zzT7vui0CKSiwL6P+nZUzdTf5wraVGjMwiuveyvXMYVccMd8amNCHIDH3kxkUwIDAQAB"
+  "postsKey": "MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEA4/tPckAu+gz9br+YRBx32TRdH9+DXyVFxZ50jiiU8iRF2FyGlQZnGN03XYd2/Q+lvP+z/9WSSm6vJ8kF5Xq/KUkIQb2iaMhr4aDjKEk9SIwa+mvK9n2cTzphTnnVOtV4Oh7wDcZbUcWeWDfrrK3I1ycouEmgj4tBDSg/jTSWNpFygpWOSAoXL3kgH6qlBqKo/kM8hwIyY9vsSyNkXBl1V2DgIq4RWl1y2SQFd5Td+oYoDW/KhNneBy6UGBiwDx08KY1t0cDJ9f/ex1BJ90E1ISG1zzT7vui0CKSiwL6P+nZUzdTf5wraVGjMwiuveyvXMYVccMd8amNCHIDH3kxkUwIDAQAB",
+  "advisors": [
+    {
+      "id": "xunyu",
+      "name": "순욱",
+      "title": "기획조정실장",
+      "face": "assets/team/xunyu.jpg",
+      "covers": "이번 주 흐름이 센터 운영 전반에 주는 뜻과 직급별 이번 주 할 일"
+    },
+    {
+      "id": "guojia",
+      "name": "곽가",
+      "title": "전략기획팀장",
+      "face": "assets/team/guojia.jpg",
+      "covers": "지금 움직일 것과 지켜볼 것, 직급별 면접 한 수"
+    },
+    {
+      "id": "jiaxu",
+      "name": "가후",
+      "title": "위기관리팀장",
+      "face": "assets/team/jiaxu.jpg",
+      "covers": "놓치면 사고가 나는 것과 대비책"
+    }
+  ]
 }

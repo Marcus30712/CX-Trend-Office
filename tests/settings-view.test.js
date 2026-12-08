@@ -11,9 +11,9 @@ const index = buildIndex(d.itemFiles, d.reports, config, new Date());
 const now = new Date('2026-12-02T09:00:00+09:00');
 const base = { config, index, items: d.items, prefs: { name: '', theme: 'system' }, offline: 'ready', standalone: false, now };
 
-test('renderNav: five tabs including settings', () => {
+test('renderNav: six tabs including settings', () => {
   const html = renderNav('settings');
-  assert.equal((html.match(/<a /g) || []).length, 5);
+  assert.equal((html.match(/<a /g) || []).length, 6);
   assert.match(html, /href="#\/settings"[^>]*aria-current="page"/);
   assert.match(html, /설정/);
 });
