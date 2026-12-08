@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-08T21:45:30.862Z",
+ "generatedAt": "2026-12-08T23:48:02.562Z",
  "lastCollectedAt": "2026-12-09T06:45:27+09:00",
  "itemFiles": [
   "2026-12-09.json",
@@ -12,7 +12,8 @@
  ],
  "postFiles": [
   "2026-12-07-briefing.json",
-  "2026-12-08-briefing.json"
+  "2026-12-08-briefing.json",
+  "2026-12-09-briefing.json"
  ],
  "adviceFiles": [
   "2026-12-05.json"
@@ -32,6 +33,20 @@
   "2026-11.json"
  ],
  "reports": [
+  {
+   "id": "2026-12-09-briefing",
+   "type": "briefing",
+   "date": "2026-12-09",
+   "headline": "AI 상담은 숫자로 커지고, 검사와 사람 인계가 따라붙는다",
+   "itemCount": 7,
+   "ideaCount": 2,
+   "industries": [
+    "common",
+    "finance",
+    "saas",
+    "ecommerce"
+   ]
+  },
   {
    "id": "2026-12-08-briefing",
    "type": "briefing",
@@ -448,7 +463,7 @@
    "newCount": 1
   },
   "editor": {
-   "lastRun": "2026-12-08T08:47:52+09:00",
+   "lastRun": "2026-12-09T08:47:45+09:00",
    "newCount": 1
   }
  }
