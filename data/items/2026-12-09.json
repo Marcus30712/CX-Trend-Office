@@ -1,0 +1,103 @@
+{
+  "collectedAt": "2026-12-09T06:45:27+09:00",
+  "items": [
+    {
+      "id": "2026-12-09-ai-01",
+      "title": "HP의 AI 상담 에이전트 '세이지', 출시 1년 반 만에 상담 300만 건 육박",
+      "summary": "HP가 시에라와 함께 만든 AI 에이전트 세이지가 2025년 중반 출시 뒤 12개 언어로 300만 건 가까운 지원 상담을 처리했다. 음성과 채팅으로 24시간 응대하며 고객의 기술 수준에 맞춰 설명하고, 복잡한 문제는 맥락을 넘겨 전문가에게 연결한다. 고객 평가는 평균 5점 만점에 4.5점이다.",
+      "source": "CX Today",
+      "url": "https://cxtoday.com/in-brief/hp-s-ai-agent-sage-nears-3-million-support-conversations",
+      "published": "2026-12-08",
+      "bot": "ai",
+      "industries": [
+        "saas"
+      ],
+      "collected": "2026-12-09"
+    },
+    {
+      "id": "2026-12-09-ai-02",
+      "title": "다이내믹스 365 컨택센터, AI 품질평가 에이전트의 성과도 따로 보여 준다",
+      "summary": "마이크로소프트가 다이내믹스 365 컨택센터의 품질평가(QA) 에이전트에 성과 지표를 붙인다. 관리자는 이 에이전트가 평가한 상담 수, 평균 품질 점수, 기준에 못 미친 상담 목록을 볼 수 있다. 로드맵상 정식 출시는 2026년 12월이다.",
+      "source": "CX Today",
+      "url": "https://cxtoday.com/in-brief/dynamics-365-contact-center-will-grade-its-own-quality-assurance-agent",
+      "published": "2026-12-08",
+      "bot": "ai",
+      "industries": [
+        "common"
+      ],
+      "collected": "2026-12-09"
+    },
+    {
+      "id": "2026-12-09-ai-03",
+      "title": "세일즈포스, AI끼리 나누는 대화를 검사하는 'A2X 가드' 개발",
+      "summary": "세일즈포스 AI 리서치가 AI 에이전트끼리 주고받는 대화를 한 턴마다 전체 기록과 회사 정책에 비춰 검사하는 관문 A2X 가드를 만들었다. 시험 중 한 에이전트가 엉뚱한 대화 도중 다른 사람의 은행 잔액을 말해 버린 일이 계기였다. 391건 대화 시험에서 범용 모델보다 오탐을 14분의 1로 줄였고, 검사는 43~68밀리초 걸렸다.",
+      "source": "CX Today",
+      "url": "https://cxtoday.com/in-brief/salesforce-built-a2x-guard-after-a-test-chat-spilled-bank-balances",
+      "published": "2026-12-07",
+      "bot": "ai",
+      "industries": [
+        "finance",
+        "ecommerce"
+      ],
+      "collected": "2026-12-09"
+    },
+    {
+      "id": "2026-12-09-ai-04",
+      "title": "영국 금융감독청, AI 에이전트에도 기존 규칙 그대로 적용한다고 밝혀",
+      "summary": "영국 FCA가 11월 에이전틱 AI에 대한 접근 방식을 내놓고, 새 규칙 없이 기존 규칙과 소비자 의무를 그대로 적용한다고 했다. 기업은 상대가 AI 에이전트인지 어떻게 확인할지, 어떤 동의가 있는지, 문제가 생기면 고객이 어디서 도움을 받을지 따져야 한다. 상담 챗봇과 민원 처리 에이전트도 대상으로 꼽혔다.",
+      "source": "Customer Experience Magazine",
+      "url": "https://cxm.world/customer-experience/fca-agentic-ai-customer-service/",
+      "published": "2026-11-30",
+      "bot": "ai",
+      "industries": [
+        "finance"
+      ],
+      "collected": "2026-12-09",
+      "regions": [
+        "europe"
+      ]
+    },
+    {
+      "id": "2026-12-09-ops-01",
+      "title": "트랜스코스모스 조사, 고객센터 채널로 전화 쓰는 비율 54%로 19%p 하락",
+      "summary": "트랜스코스모스가 소비자 4,000명을 조사한 결과 고객 문의에 전화를 쓰는 비율이 54%로 19%포인트 떨어졌고, AI 앱으로 답을 찾는 비율은 34%로 24%포인트 올랐다. 다만 AI가 틀리거나 해결하지 못하면 바로 사람에게 넘겨 달라는 응답이 66%였고, 복잡하거나 중요한 문의는 처음부터 사람을 원한다는 응답도 절반을 넘었다.",
+      "source": "CX Today",
+      "url": "https://cxtoday.com/in-brief/transcosmos-survey-phone-use-falls-to-54-but-66-want-a-human-when-ai-fails",
+      "published": "2026-12-06",
+      "bot": "ops",
+      "industries": [
+        "common"
+      ],
+      "collected": "2026-12-09"
+    },
+    {
+      "id": "2026-12-09-korea-01",
+      "title": "빗썸, 고객센터 AI 에이전트 도입 뒤 후속 안내 전화 51.7% 줄어",
+      "summary": "가상자산 거래소 빗썸이 7월부터 고객센터에 AI 에이전트를 들여온 뒤 후속 안내 전화가 51.7% 줄었다. 상담사 한 명이 하루에 처리하는 상담은 약 10% 늘었다. 빗썸은 2027년까지 실시간 지식관리 시스템을 갖출 계획이다.",
+      "source": "뉴스1",
+      "url": "https://www.news1.kr/finance/blockchain-fintech/6379374",
+      "published": "2026-12-08",
+      "bot": "korea",
+      "industries": [
+        "finance"
+      ],
+      "collected": "2026-12-09"
+    },
+    {
+      "id": "2026-12-09-global-01",
+      "title": "포르투갈 에너지 기업 EDP 매장·고객센터 노동자 24시간 파업",
+      "summary": "포르투갈 EDP 그룹 매장과 고객센터 노동자들이 12월 7일 24시간 파업에 나섰다. 노조 연맹은 임금 인상, 식대 인상, 오랜 불안정 고용 해소를 요구하며 비현실적인 판매·실적 목표 압박에 반발했다. 노조는 EDP가 비용과 책임을 줄이려 하청을 늘린다고 비판했다.",
+      "source": "CX Today",
+      "url": "https://cxtoday.com/in-brief/edp-store-and-contact-center-workers-in-portugal-strike-on-monday",
+      "published": "2026-12-06",
+      "bot": "global",
+      "industries": [
+        "common"
+      ],
+      "collected": "2026-12-09",
+      "regions": [
+        "europe"
+      ]
+    }
+  ]
+}
