@@ -3,6 +3,7 @@ import { filterReports, itemsForIndustry, itemsForBot } from '../lib/feed.js';
 import { seoulDate } from '../lib/dates.js';
 import { COPY, DETAIL, SETTINGS, TOUR, TOUR_UI, ADVICE, koDate, weekdayOf } from './copy.js';
 import { ROLES } from '../lib/advice.js';
+import { paragraphs } from '../lib/text.js';
 import { officeStats, formatSeoul } from '../lib/schedule.js';
 import { pmArt } from './pm-art.js';
 import { pmState, latestCurrent } from '../lib/pm.js';
@@ -27,12 +28,24 @@ export function reportKind(r) {
   return r.type === 'weekly' ? COPY.weekly : COPY.briefing(weekdayOf(r.date));
 }
 
+// 아래 메뉴 아이콘: 같은 굵기의 선 그림(글자색을 따른다)
+const ICONS = {
+  home: '<path d="M4 10.5 12 4l8 6.5V20a1 1 0 0 1-1 1h-4.5v-6h-5v6H5a1 1 0 0 1-1-1z"/>',
+  reports: '<path d="M7 3h7l5 5v12a1 1 0 0 1-1 1H7a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1z"/><path d="M14 3v5h5M9 13h7M9 17h5"/>',
+  drawers: '<rect x="4" y="4" width="16" height="7" rx="1.5"/><rect x="4" y="13" width="16" height="7" rx="1.5"/><path d="M10 7.5h4M10 16.5h4"/>',
+  ideas: '<path d="M9 18h6M10 21h4M12 3a6 6 0 0 0-3.6 10.8c.6.5 1 1.2 1 2V16h5.2v-.2c0-.8.4-1.5 1-2A6 6 0 0 0 12 3z"/>',
+  advice: '<path d="M3 9 12 4l9 5M5 9v9M9.5 9v9M14.5 9v9M19 9v9M3 20h18"/>',
+  settings: '<circle cx="12" cy="12" r="3"/><path d="M12 2.5v2.2M12 19.3v2.2M2.5 12h2.2M19.3 12h2.2M5.3 5.3l1.6 1.6M17.1 17.1l1.6 1.6M5.3 18.7l1.6-1.6M17.1 6.9l1.6-1.6"/>',
+};
+const icon = (key) => `<svg class="ic" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${ICONS[key]}</svg>`;
+
+// 긴 글을 두 문장씩 문단으로
+const paraHtml = (text) => paragraphs(text).map((x) => `<p>${escapeHtml(x)}</p>`).join('');
+
 export function renderNav(active) {
-  const tabs = [
-    ['home', '#/', '🏠'], ['reports', '#/reports', '📄'], ['drawers', '#/drawers', '🗂️'], ['ideas', '#/ideas', '💡'], ['advice', '#/advice', '🏛️'], ['settings', '#/settings', '⚙️'],
-  ];
-  return `<nav class="tabbar">${tabs.map(([key, href, icon]) =>
-    `<a href="${href}"${key === active ? ' aria-current="page"' : ''}><span aria-hidden="true">${icon}</span>${COPY.nav[key]}</a>`,
+  const tabs = [['home', '#/'], ['reports', '#/reports'], ['drawers', '#/drawers'], ['ideas', '#/ideas'], ['advice', '#/advice'], ['settings', '#/settings']];
+  return `<nav class="tabbar">${tabs.map(([key, href]) =>
+    `<a href="${href}"${key === active ? ' aria-current="page"' : ''}>${icon(key)}${COPY.nav[key]}</a>`,
   ).join('')}</nav>`;
 }
 
@@ -48,7 +61,7 @@ export function renderPmCard(state, config, index, callName = DEFAULT_CALL) {
     ? `<a class="pm-link" href="#/reports/${encodeURIComponent(state.reportId)}">${COPY.pmOpen}</a>` : '';
   return `<section class="pm-card">${pmImg(state.pose, COPY.pmAlt)}`
     + `<div class="pm-body"><p class="pm-who">${escapeHtml(pm?.name ?? '')}${kind}</p>`
-    + `<p class="pm-note">${escapeHtml(applyName(state.text, callName))}</p>${link}</div></section>`;
+    + `<div class="pm-note">${paraHtml(applyName(state.text, callName))}</div>${link}</div></section>`;
 }
 
 // 조사팀 얼굴: 그림이 있으면 그림, 없거나 못 불러오면 이모지
@@ -204,7 +217,7 @@ function renderReviewBody(report, itemsById, config) {
   const themes = report.themes ?? [];
   if (themes.length) {
     body += `<h2>${DETAIL.reviewThemes(report.scope)}</h2><ul class="trends">${themes.map((t) =>
-      `<li><h3>${escapeHtml(t.title)}</h3><p>${escapeHtml(t.body)}</p>${evidence(t.itemIds ?? [], itemsById)}</li>`).join('')}</ul>`;
+      `<li><h3>${escapeHtml(t.title)}</h3>${paraHtml(t.body)}${evidence(t.itemIds ?? [], itemsById)}</li>`).join('')}</ul>`;
   }
   const items = (report.itemIds ?? []).map((id) => itemsById.get(id)).filter(Boolean);
   if (items.length) body += `<h2>${DETAIL.reviewItems}</h2><ul class="list">${items.map((it) => renderItem(it, config)).join('')}</ul>`;
@@ -228,7 +241,7 @@ function renderDailyBody(report, itemsById, config) {
   let body = '';
   if (report.type === 'weekly') {
     body += `<h2>${DETAIL.trends}</h2><ul class="trends">${report.trends.map((t) =>
-      `<li><h3>${escapeHtml(t.title)}${tagChip(t.tag)}</h3><p>${escapeHtml(t.body)}</p>${evidence(t.itemIds ?? [], itemsById)}</li>`,
+      `<li><h3>${escapeHtml(t.title)}${tagChip(t.tag)}</h3>${paraHtml(t.body)}${evidence(t.itemIds ?? [], itemsById)}</li>`,
     ).join('')}</ul>`;
   }
   body += `<h2>${DETAIL.items}</h2>`;
@@ -249,7 +262,7 @@ export function renderReport(report, itemsById, config, callName = DEFAULT_CALL)
   const body = report.type === 'review' ? renderReviewBody(report, itemsById, config)
     : periodic ? renderPeriodicBody(report, itemsById, config) : renderDailyBody(report, itemsById, config);
   const note = report.pmNote
-    ? `<section class="pm-note-box">${pmImg('face', COPY.pmAlt, 'pm-face')}<div><p class="pm-who">${escapeHtml(config.bots.find((b) => b.id === 'editor')?.name ?? '')}</p><p class="pm-note">${escapeHtml(applyName(report.pmNote, callName))}</p></div></section>`
+    ? `<section class="pm-note-box">${pmImg('face', COPY.pmAlt, 'pm-face')}<div><p class="pm-who">${escapeHtml(config.bots.find((b) => b.id === 'editor')?.name ?? '')}</p><div class="pm-note">${paraHtml(applyName(report.pmNote, callName))}</div></div></section>`
     : '';
   const copy = `<div class="copy-row"><button type="button" class="btn" id="copy-md">${DETAIL.copyButton}</button></div><div id="copy-out"></div>`;
   const badge = report.archive ? ` <span class="badge-archive">${COPY.archiveBadge}</span>` : '';
@@ -267,7 +280,7 @@ export function renderDrawers(config, items) {
   return `<header class="top"><h1>${DETAIL.drawersTitle}</h1><p class="tagline">${DETAIL.drawersLead}</p></header>`
     + `<ul class="drawers">${config.industries.map((ind) => {
       const n = items.filter((it) => it.industries.includes(ind.id)).length;
-      return `<li><a class="drawer" href="#/drawers/${ind.id}"><span>${escapeHtml(ind.name)}</span><span class="n">${DETAIL.count(n)}</span></a></li>`;
+      return `<li><a class="drawer${n ? '' : ' is-empty'}" href="#/drawers/${ind.id}"><span>${escapeHtml(ind.name)}</span><span class="n">${DETAIL.count(n)}</span></a></li>`;
     }).join('')}</ul>`;
 }
 
@@ -347,7 +360,7 @@ export function renderAdvice({ config, list = [], current = null, itemsById = ne
     + (missing ? `<p class="stale" role="status">${escapeHtml(ADVICE.missing(missing))}</p>` : '')
     + `<p class="adv-date">${koDate(current.date)} · <a href="#/reports/${encodeURIComponent(current.weeklyId)}">${ADVICE.weekly}</a></p>`
     + `<h2 class="adv-headline">${escapeHtml(current.headline)}</h2>`
-    + advisorBlock(config, 'xunyu', `<h3>${ADVICE.view}</h3><p>${mark(current.xunyu?.view ?? '')}</p><h3>${ADVICE.rolesTitle}</h3>${roleTips}`)
+    + advisorBlock(config, 'xunyu', `<h3>${ADVICE.view}</h3>${paragraphs(current.xunyu?.view ?? '').map((x) => `<p>${mark(x)}</p>`).join('')}<h3>${ADVICE.rolesTitle}</h3>${roleTips}`)
     + advisorBlock(config, 'guojia', `<h3>${ADVICE.now}</h3>${tipList(current.guojia?.now, itemsById)}<h3>${ADVICE.watch}</h3>${tipList(current.guojia?.watch, itemsById)}`
       + `<h3>${ADVICE.interviewTitle}</h3>${interview}`)
     + advisorBlock(config, 'jiaxu', `<h3>${ADVICE.risks}</h3><ul class="tips risks">${risks}</ul>`)

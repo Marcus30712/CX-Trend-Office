@@ -1,4 +1,5 @@
 import { test } from 'node:test';
+import { paragraphs } from '../lib/text.js';
 import assert from 'node:assert/strict';
 import { escapeHtml, renderHome, renderNav, reportKind } from '../app/views.js';
 import { buildIndex } from '../lib/windows.js';
@@ -94,7 +95,7 @@ test('renderHome: PM card first, with pose art, note and report link', () => {
   assert.ok(card >= 0 && card < html.indexOf('class="bots"'));
   assert.match(html, /<img[^>]*src="assets\/pm\/weekly\.jpg"[^>]*alt="[^"]+"[^>]*onerror="this\.remove\(\)"/);
   assert.match(html, /민소민 PM/);
-  assert.ok(html.includes(latestReport.pmNote));
+  for (const part of paragraphs(latestReport.pmNote)) assert.ok(html.includes(`<p>${part}</p>`), part);
   assert.match(html, /href="#\/reports\/2026-12-05-weekly"/);
 });
 
