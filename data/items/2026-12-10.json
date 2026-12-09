@@ -1,0 +1,63 @@
+{
+  "collectedAt": "2026-12-10T06:43:44+09:00",
+  "items": [
+    {
+      "id": "2026-12-10-ai-01",
+      "title": "캘리포니아, 챗봇 대화 중 사람 상담 요청하면 15분 안에 응답 의무화",
+      "summary": "캘리포니아 AB 1609는 연 매출 5억 달러가 넘는 기업에 고객이 챗봇 상담 중 사람을 찾으면 15분 안에 응답하거나 영업일 하루 안에 통화를 잡도록 요구한다. 어기면 건당 최대 5,000달러, 반복 위반은 1만 달러의 벌금을 문다. 기사는 국내에서도 대형 플랫폼에 실시간 응대와 상담원 연결을 요구하는 규정이 시행되고 있다고 짚었다.",
+      "source": "테크42",
+      "url": "https://www.tech42.co.kr/ai-%EA%B3%A0%EA%B0%9D%EC%84%BC%ED%84%B0-%EC%B1%97%EB%B4%87-%EB%BA%91%EB%BA%91%EC%9D%B4%EC%97%90-%EC%98%A4%EB%8B%B5-%EA%B2%80%EC%83%89%EA%B9%8C%EC%A7%80-%EC%82%AC%EB%9E%8C%EC%9D%B4/",
+      "published": "2026-12-09",
+      "bot": "ai",
+      "industries": [
+        "common"
+      ],
+      "collected": "2026-12-10",
+      "regions": [
+        "americas"
+      ]
+    },
+    {
+      "id": "2026-12-10-korea-01",
+      "title": "AI 비서 상담 요청 한 달 새 8.8배…은행들, 본인 확인 어려워 상담 제한",
+      "summary": "고객 대신 AI 비서가 은행에 연락하는 사례가 빠르게 늘어, 우리은행은 10월 38건이던 AI 비서 요청이 다음 달 335건으로 뛰었고 농협은행도 1건에서 253건으로 늘었다. 은행들은 고객이 AI에 권한을 맡겼는지 확인하기 어렵고 개인정보 유출과 보이스피싱 위험이 있다며 이런 상담을 제한하고 있다. 올해 상반기 국내 13개 은행 상담 가운데 AI 상담 비중은 58.9%였다.",
+      "source": "서울신문",
+      "url": "https://seoul.co.kr/news/economy/2026/12/09/20261209029002",
+      "published": "2026-12-08",
+      "bot": "korea",
+      "industries": [
+        "finance"
+      ],
+      "collected": "2026-12-10"
+    },
+    {
+      "id": "2026-12-10-people-01",
+      "title": "영국 에이지UK 콜센터·사무직 200명, 임금 문제로 12월 9일 파업",
+      "summary": "영국 자선단체 에이지UK의 콜센터와 사무직 노동자 200명이 12월 9일 파업에 들어가며, 해결이 안 되면 파업을 늘리겠다고 노조 유나이트가 밝혔다. 노조는 2021년 이후 실질 임금이 15.3% 떨어졌고, 일부 직원은 물가상승률 4.1%보다 낮은 2% 인상을 받았다고 주장한다.",
+      "source": "Unite the union",
+      "url": "https://www.unitetheunion.org/news-events/news/2026/december/age-uk-workers-strike-over-poverty-pay",
+      "published": "2026-12-02",
+      "bot": "people",
+      "industries": [
+        "public"
+      ],
+      "collected": "2026-12-10",
+      "regions": [
+        "europe"
+      ]
+    },
+    {
+      "id": "2026-12-10-people-02",
+      "title": "BPO 기업 휴넥트, 관리자 대상 리더십 교육·노무 타운홀 열어",
+      "summary": "국내 BPO 기업 휴넥트가 현장 관리자를 모아 노무 전문가와의 인사·노무 타운홀과 컨택센터 맞춤 리더십 교육을 진행했다. 대표는 AI로 일하는 방식이 바뀔수록 관리자의 리더십이 경쟁력을 가른다고 강조했다.",
+      "source": "아웃소싱타임스",
+      "url": "https://www.outsourcing.co.kr/news/articleView.html?idxno=204532",
+      "published": "2026-12-04",
+      "bot": "people",
+      "industries": [
+        "common"
+      ],
+      "collected": "2026-12-10"
+    }
+  ]
+}
