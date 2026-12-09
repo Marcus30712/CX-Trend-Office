@@ -59,7 +59,7 @@ export const DETAIL = {
   botReports: '최근에 쓴 보고서',
   botEmpty: '아직 모은 소식이 없어요.',
   ideasTitle: '아이디어',
-  ideasLead: '트렌드에서 나온, 고객센터 사람들에게 쓸모 있을 만한 만들 거리예요.',
+  ideasLead: '트렌드에서 나온, 고객센터에 쓸모 있을 만들 거리예요.',
   ideasEmpty: '아직 아이디어가 없어요. 첫 보고서가 나오면 여기에 모여요.',
   ideasTabs: { make: '만들거리', x: 'X 글' },
   ideasTabsLabel: '아이디어 종류',
@@ -92,8 +92,8 @@ export const DETAIL = {
 // 자문실: 조조 진영 책사 3인방 (설계 docs/superpowers/specs/2026-12-08-advisors-design.md)
 export const ADVICE = {
   title: '자문실',
-  lead: '조조 진영 책사 3인방이 조사팀 보고를 읽고 운영 전략과 직급별 팁, 면접 한 수를 자문합니다.',
-  meLead: '지원하는 회사에 맞춘 면접 자문이에요. 오피스 주인의 휴대폰에서만 열려요.',
+  lead: '세 책사가 매주 운영 전략과 직급별 팁, 면접 한 수를 자문해요.',
+  meLead: '지원 회사에 맞춘 면접 자문. 주인 휴대폰에서만 열려요.',
   tabsLabel: '자문실 탭',
   tabs: { week: '이번 주 자문', me: '내 면접' },
   homeLabel: '자문단',

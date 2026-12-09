@@ -21,14 +21,14 @@ test('config: three advisors with name, title, face and what they cover', () => 
 test('the menu has six places, the advice room among them', () => {
   const html = renderNav('advice');
   assert.equal(count(html, /<a href=/g), 6);
-  assert.match(html, /<a href="#\/advice" aria-current="page"><span aria-hidden="true">🏛️<\/span>자문실<\/a>/);
+  assert.match(html, /<a href="#\/advice" aria-current="page"><svg class="ic"[^>]*>.*?<\/svg>자문실<\/a>/);
 });
 
 test('advice room: two tabs, the latest advice by three advisors, past list', () => {
   const older = advice({ id: '2026-11-28-advice', date: '2026-11-28', headline: '지난주 자문' });
   const html = renderAdvice({ config, list: [advice(), older], current: advice(), itemsById, role: '' });
   assert.match(html, /<nav class="subtabs"[^>]*><a href="#\/advice" aria-current="page">이번 주 자문<\/a><a href="#\/advice\/me">내 면접<\/a><\/nav>/);
-  assert.match(html, /조조 진영 책사 3인방/);
+  assert.match(html, /세 책사가 매주/);
   assert.deepEqual([...html.matchAll(/data-advisor="(\w+)"/g)].map((m) => m[1]), ['xunyu', 'guojia', 'jiaxu']);
   assert.match(html, /순욱 · 기획조정실장/);
   assert.match(html, new RegExp(advice().xunyu.view));
