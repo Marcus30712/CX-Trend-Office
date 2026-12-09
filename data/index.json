@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-09T21:46:53.711Z",
+ "generatedAt": "2026-12-09T23:47:44.816Z",
  "lastCollectedAt": "2026-12-10T06:43:44+09:00",
  "itemFiles": [
   "2026-12-10.json",
@@ -14,7 +14,8 @@
  "postFiles": [
   "2026-12-07-briefing.json",
   "2026-12-08-briefing.json",
-  "2026-12-09-briefing.json"
+  "2026-12-09-briefing.json",
+  "2026-12-10-briefing.json"
  ],
  "adviceFiles": [
   "2026-12-05.json"
@@ -34,6 +35,19 @@
   "2026-11.json"
  ],
  "reports": [
+  {
+   "id": "2026-12-10-briefing",
+   "type": "briefing",
+   "date": "2026-12-10",
+   "headline": "AI가 앞에 설수록 '사람 연결'과 현장 사람이 다시 중요해져요",
+   "itemCount": 4,
+   "ideaCount": 2,
+   "industries": [
+    "common",
+    "finance",
+    "public"
+   ]
+  },
   {
    "id": "2026-12-09-briefing",
    "type": "briefing",
@@ -464,7 +478,7 @@
    "newCount": 0
   },
   "editor": {
-   "lastRun": "2026-12-09T08:47:45+09:00",
+   "lastRun": "2026-12-10T08:47:29+09:00",
    "newCount": 1
   }
  }
