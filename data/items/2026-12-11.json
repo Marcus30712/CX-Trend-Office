@@ -1,0 +1,92 @@
+{
+  "collectedAt": "2026-12-11T06:45:30+09:00",
+  "items": [
+    {
+      "id": "2026-12-11-ai-01",
+      "title": "고객센터 리더 열에 아홉은 AI 예산 늘렸지만, 단순 업무 감소는 '어느 정도'에 그쳐",
+      "summary": "버린트 조사에서 2026년 컨택센터 리더 열 명 중 아홉 명 가까이가 AI 지출을 늘렸지만, 53%는 반복 업무가 조금 줄어든 정도라고 답했다. 분석가 존 아널드는 이 격차를 유행에 뒤처질까 하는 두려움과 잘못 쓸까 하는 두려움이 함께 만든 현상으로 보고, 관리자가 실제로 검토하는 상담 기록은 2~3%뿐이라고 지적했다.",
+      "source": "CX Today",
+      "url": "https://cxtoday.com/contact-center-ai-spend-is-up-so-where-are-the-results",
+      "published": "2026-12-09",
+      "bot": "ai",
+      "industries": [
+        "common"
+      ],
+      "collected": "2026-12-11"
+    },
+    {
+      "id": "2026-12-11-ai-02",
+      "title": "기업 56%, 고객의 개인 AI 에이전트와 상담한 적 있어…29%는 사기성 시도 적발",
+      "summary": "메트리지 조사를 인용한 줌 글에 따르면 기업 56%가 고객의 개인 AI 에이전트와의 상담을 확인했고, 약 29%는 사기성 에이전트 시도를 찾아냈다. 응답 기업 73%는 2027년 말까지 개인 에이전트가 전체 상담의 10%를 넘을 것으로 내다봤으며, 무조건 막기보다 업무 위험도에 따라 단계적으로 허용하라는 조언이 담겼다. 업체 블로그지만 개인 AI 에이전트 응대가 업계 과제로 떠오른 흐름을 보여 준다.",
+      "source": "Zoom 블로그 (Metrigy 조사 인용)",
+      "url": "https://www.zoom.com/en/blog/personal-ai-agents-contact-center/",
+      "published": "2026-12-04",
+      "bot": "ai",
+      "industries": [
+        "common"
+      ],
+      "collected": "2026-12-11"
+    },
+    {
+      "id": "2026-12-11-people-01",
+      "title": "상담사 31%가 반년 안에 떠날 생각…번아웃은 개인 문제가 아니라 설계 문제",
+      "summary": "버린트가 대형 컨택센터 상담사 1,000명에게 물은 결과 31%가 6개월 안에 그만둘 가능성이 높다고 답했고, 가장 큰 불만은 비현실적인 성과 기대(47%)와 유연하지 않은 근무 일정(45%)이었다. 기사는 AI가 쉬운 콜을 가져가는 만큼 공정한 콜 배분, 회복 시간을 넣은 일정, 속도보다 해결 중심의 평가로 예산을 늘리지 않고도 이탈을 줄일 수 있다고 제안한다.",
+      "source": "Customer Experience Magazine",
+      "url": "https://cxm.world/customer-experience/contact-centre-attrition-agent-burnout-ai/",
+      "published": "2026-12-10",
+      "bot": "people",
+      "industries": [
+        "common"
+      ],
+      "collected": "2026-12-11"
+    },
+    {
+      "id": "2026-12-11-global-01",
+      "title": "남아공 GBS 산업, 지난해 해외 고객용 일자리 2만 6,346개 만들어…AI 시대 고부가 서비스로 전환 촉구",
+      "summary": "남아공 GBS 산업은 2025년 해외 고객을 위한 일자리 2만 6,346개를 만들고 4억 2,200만 달러가 넘는 수출 매출을 올렸으며, 새 일자리 열에 아홉은 청년에게 돌아갔다. 케이프타운에서 열린 BPESA 콘퍼런스에서 업계 대표들은 전통적인 콜센터 업무를 넘어 더 높은 가치의 서비스로 옮겨 가야 한다고 강조했다.",
+      "source": "The National (South Africa)",
+      "url": "https://thenational.co.za/news/2026-11-12-south-africa-s-gbs-sector-adds-26-346-jobs-as-ai-reshapes-outsourcing/",
+      "published": "2026-11-12",
+      "bot": "global",
+      "industries": [
+        "common"
+      ],
+      "collected": "2026-12-11",
+      "regions": [
+        "mea"
+      ]
+    },
+    {
+      "id": "2026-12-11-global-02",
+      "title": "TP, 텔레포니카 독일의 고객센터 두 곳 인수",
+      "summary": "TP(옛 텔레퍼포먼스)가 텔레포니카 도이칠란트가 운영하던 로스토크와 브레멘의 고객서비스 센터 두 곳을 인수했다. 인수 금액은 공개되지 않았고, 두 센터에는 각각 약 240명과 180명이 일한다. 통신사가 직접 운영하던 고객센터를 대형 BPO가 넘겨받는 사례다.",
+      "source": "Nearshore Americas",
+      "url": "https://nearshoreamericas.com/tp-acquires-two-telefonica-cx-centers-to-expand-in-germany/",
+      "published": "2026-11-10",
+      "bot": "global",
+      "industries": [
+        "telecom"
+      ],
+      "collected": "2026-12-11",
+      "regions": [
+        "europe"
+      ]
+    },
+    {
+      "id": "2026-12-11-global-03",
+      "title": "파라과이 BPO 업계, 올해 성장 전망을 15%로 낮춰",
+      "summary": "파라과이 BPO 업계가 2026년 성장 전망을 당초 20~25%에서 15%로 낮췄다. 과라니화 강세로 페루 등과 비교한 비용 경쟁력이 떨어졌고, 기대한 계약 일부가 예상만큼 들어오지 않았으며, 특히 이른 아침 근무 인력을 구하기 어려운 점이 이유로 꼽혔다.",
+      "source": "Nearshore Americas",
+      "url": "https://nearshoreamericas.com/paraguay-bpo-sector-lowers-growth-forecast-to-15/",
+      "published": "2026-11-12",
+      "bot": "global",
+      "industries": [
+        "common"
+      ],
+      "collected": "2026-12-11",
+      "regions": [
+        "americas"
+      ]
+    }
+  ]
+}
