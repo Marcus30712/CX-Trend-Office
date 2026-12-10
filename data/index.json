@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-10T21:45:31.087Z",
+ "generatedAt": "2026-12-10T23:48:47.396Z",
  "lastCollectedAt": "2026-12-11T06:45:30+09:00",
  "itemFiles": [
   "2026-12-11.json",
@@ -16,7 +16,8 @@
   "2026-12-07-briefing.json",
   "2026-12-08-briefing.json",
   "2026-12-09-briefing.json",
-  "2026-12-10-briefing.json"
+  "2026-12-10-briefing.json",
+  "2026-12-11-briefing.json"
  ],
  "adviceFiles": [
   "2026-12-05.json"
@@ -36,6 +37,18 @@
   "2026-11.json"
  ],
  "reports": [
+  {
+   "id": "2026-12-11-briefing",
+   "type": "briefing",
+   "date": "2026-12-11",
+   "headline": "AI 예산은 늘었는데, 성과와 사람 문제는 아직 숙제예요",
+   "itemCount": 5,
+   "ideaCount": 2,
+   "industries": [
+    "common",
+    "telecom"
+   ]
+  },
   {
    "id": "2026-12-10-briefing",
    "type": "briefing",
@@ -479,7 +492,7 @@
    "newCount": 3
   },
   "editor": {
-   "lastRun": "2026-12-10T08:47:29+09:00",
+   "lastRun": "2026-12-11T08:48:32+09:00",
    "newCount": 1
   }
  }
