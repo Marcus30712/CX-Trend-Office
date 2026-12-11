@@ -131,6 +131,22 @@ with sync_playwright() as p:
     check(page.locator('.xtext mark').count() == 1, 'x: 빈칸 표시가 없음')
     check('x.com/intent/post' in (page.get_attribute('.xpost a.btn.primary', 'href') or ''), 'x: X에서 쓰기 링크가 이상함')
     page.screenshot(path=os.path.join(OUT, 'ideas-x.png'), full_page=True)
+    # ---- LinkedIn 탭: 주간 보고에 확인용 영어 초안 2개를 잠가 열어 본다 ----
+    wk = next(r for r in _js.load(open(os.path.join(x_dir, 'index.json'), encoding='utf-8'))['reports'] if r['type'] == 'weekly')
+    wk_item = _js.load(open(os.path.join(x_dir, 'reports', f"{wk['id']}.json"), encoding='utf-8'))['itemIds'][0]
+    para = 'Contact centers keep adding AI tools, but the work that stays with people gets harder and more emotional every week. Teams that plan for that shift early tend to keep their best agents longer and their customers calmer.'
+    li = [{'text': f'AI is changing which calls reach people.\n\n{para}\n\n[one line from my experience] Planning breaks and coaching around hard calls is cheaper than hiring again.\n\n#CustomerExperience #ContactCenter', 'url': 'https://example.com/a', 'itemId': wk_item, 'kind': 'insight', 'replay': 'recovery-lab'},
+          {'text': f'Which hard calls are left for your agents now?\n\n{para}\n\nIf you lead a team, what changed first for you when AI took the easy questions?\n\n#CustomerExperience', 'itemId': wk_item, 'kind': 'question'}]
+    li_path = os.path.join(ROOT, 'tests/screens/li-draft.json')
+    _js.dump(li, open(li_path, 'w'), ensure_ascii=False)
+    sl = _sp.run(['node', 'tools/seal-linkedin.mjs', li_path, '--report', wk['id'], '--data', 'tests/screens/x-data', '--key', keys['publicKey']], cwd=ROOT, capture_output=True, text=True)
+    check(sl.returncode == 0, 'linkedin: 확인용 초안을 잠그지 못함 ' + sl.stdout + sl.stderr)
+    _sp.run(['node', 'tools/build-index.mjs', 'tests/screens/x-data'], cwd=ROOT, check=True, capture_output=True)
+    page.goto(f'{BASE}/index.html?data=tests/screens/x-data#/ideas/linkedin'); page.reload(); page.wait_for_selector('.lipost')
+    check(page.locator('.lipost').count() == 2, 'linkedin: 초안 2개가 안 보임')
+    check('share-offsite' in (page.get_attribute('.lipost a.li-open', 'href') or ''), 'linkedin: 공유 창 링크가 이상함')
+    check('recovery-lab/?lang=en' in page.inner_text('.lipost'), 'linkedin: CX 2회차 한 줄이 없음')
+    page.screenshot(path=os.path.join(OUT, 'ideas-linkedin.png'), full_page=True)
     other = _js.loads(_sp.run(['node', '--input-type=module', '-e', "import('./lib/seal.js').then(async m=>console.log(JSON.stringify(await m.makeKeyPair())))"],
                               cwd=ROOT, check=True, capture_output=True, text=True).stdout)
     page.evaluate("k => localStorage.setItem('cxto.postsKey', JSON.stringify(k))", other['privateKey'])

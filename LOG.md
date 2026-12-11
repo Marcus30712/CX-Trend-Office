@@ -208,3 +208,11 @@
 
 ### 28. 언어 드롭다운 옆 국기 — 2026-12-11 (브랜치 `lang-flags`)
 - 드롭다운 옆 🌐 대신 지금 언어의 국기를 보여 줍니다: 한국어 🇰🇷, English 🇺🇸.
+
+### 29. 영어 LinkedIn 초안과 CX 2회차 연결 — 2026-12-11 (브랜치 `linkedin`)
+- 수익화 첫 단계(수요 확인)로 링크드인에 영어 글을 꾸준히 올리기 위한 기능. 설계 `docs/superpowers/specs/2026-12-11-linkedin-design.md`.
+- 토요일 주간 보고 끝에 봇이 영어 초안 2개(`insight` 생각, `question` 질문)를 X 글과 같은 열쇠로 잠가 `data/linkedin/`에 둡니다(`bots/linkedin.md`, `tools/seal-linkedin.mjs`).
+- 말투 검사(`lib/linkedin.js`): 60~120단어, 첫 줄 150자 이하, 문단 2~4개, 해시태그 1~3개, 이모지 1개 이하, 상투어 목록 금지, 지어낸 경험담 금지(`[one line from my experience]` 빈칸), 근거 소식에 없는 숫자 금지, 한글·Boss·본문 주소 금지.
+- CX 2회차 연결: `config/office.json`의 `replay`에 운영 페이지 12곳. 맞는 주에만 insight 끝에 "I built a small practice lab for this: …" 한 줄(`?lang=en` 주소, CX 2회차 LOG 127과 함께).
+- 화면: '아이디어'에 LinkedIn 탭(주인만). 단어 수, 빈칸 강조, "복사하고 LinkedIn 열기"(글을 복사하고 공식 공유 창을 연다. 링크드인은 본문을 채워 주지 않아 붙여 넣기 한 번). 최근에 모은 소식에도 영어 제목이 있으면 LinkedIn 버튼.
+- 시험: 검사 규칙, 잠그기 도구, 목록·검사·오프라인, 화면, 지시문, 화면 점검(LinkedIn 탭).
