@@ -23,6 +23,9 @@ const COPY_KO = {
   pmAlt: '민소민 PM',
   industriesLabel: '산업 고르기',
   newMark: '새 소식',
+  reportLink: (date) => `${date} 보고서`,
+  pending: '번역 준비 중',
+  langBtn: { to: 'en', label: 'EN', aria: 'English로 보기' },
 };
 
 const WEEKDAYS = ['일요일', '월요일', '화요일', '수요일', '목요일', '금요일', '토요일'];
@@ -90,6 +93,7 @@ const DETAIL_KO = {
   copyButton: '문서용 복사',
   copied: '복사했어요',
   copyFallback: '자동 복사가 안 되는 환경이에요. 아래 글을 길게 눌러 복사해 주세요.',
+  md: { period: (from, to) => `기간: ${from} ~ ${to}`, date: (d) => `날짜: ${d}`, sources: '출처' },
 };
 
 // 자문실: 조조 진영 책사 3인방 (설계 docs/superpowers/specs/2026-12-08-advisors-design.md)
@@ -142,6 +146,8 @@ const SETTINGS_KO = {
   roleNone: '고르지 않음',
   themeLabel: '화면',
   themes: [['system', '시스템 따라가기'], ['light', '밝게'], ['dark', '어둡게']],
+  langLabel: '언어',
+  langs: [['ko', '한국어'], ['en', 'English']],
   statusLabel: '오피스 현황',
   lastCollect: '마지막 수집',
   noCollect: '아직 수집 전',
@@ -220,6 +226,9 @@ const COPY_EN = {
   pmAlt: 'PM Min Somin',
   industriesLabel: 'Choose an industry',
   newMark: 'New',
+  reportLink: (date) => `${date} report`,
+  pending: 'Translation coming soon',
+  langBtn: { to: 'ko', label: '한국어', aria: 'View in Korean' },
 };
 
 const DETAIL_EN = {
@@ -273,6 +282,7 @@ const DETAIL_EN = {
   copyButton: 'Copy for docs',
   copied: 'Copied',
   copyFallback: "Automatic copy isn't available here. Press and hold the text below to copy it.",
+  md: { period: (from, to) => `Period: ${from} to ${to}`, date: (d) => `Date: ${d}`, sources: 'Sources' },
 };
 
 const ADVICE_EN = {
@@ -322,6 +332,8 @@ const SETTINGS_EN = {
   roleNone: 'None',
   themeLabel: 'Display',
   themes: [['system', 'Match system'], ['light', 'Light'], ['dark', 'Dark']],
+  langLabel: 'Language',
+  langs: [['ko', '한국어'], ['en', 'English']],
   statusLabel: 'Office status',
   lastCollect: 'Last collection',
   noCollect: 'Not collected yet',

@@ -22,7 +22,7 @@ test('조사팀 다섯 번째: 글로벌 BPO 사라 젠슨', () => {
 });
 
 test('대륙 목록 네 개', () => {
-  assert.deepEqual(config.regions, [
+  assert.deepEqual(config.regions.map(({ id, name }) => ({ id, name })), [
     { id: 'apac', name: '아시아·태평양' },
     { id: 'americas', name: '미주' },
     { id: 'europe', name: '유럽' },

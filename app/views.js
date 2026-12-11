@@ -1,10 +1,11 @@
 import { isStale, botHasNew } from '../lib/status.js';
 import { filterReports, itemsForIndustry, itemsForBot } from '../lib/feed.js';
 import { seoulDate } from '../lib/dates.js';
-import { COPY, DETAIL, SETTINGS, TOUR, TOUR_UI, ADVICE, koDate, weekdayOf } from './copy.js';
+import { COPY, DETAIL, SETTINGS, TOUR, TOUR_UI, ADVICE, koDate, weekdayOf, getLang } from './copy.js';
+import { hasHangul } from '../lib/i18n.js';
 import { ROLES } from '../lib/advice.js';
 import { paragraphs } from '../lib/text.js';
-import { officeStats, formatSeoul } from '../lib/schedule.js';
+import { officeStats, formatSeoul as formatSeoulIn } from '../lib/schedule.js';
 import { pmArt } from './pm-art.js';
 import { pmState, latestCurrent } from '../lib/pm.js';
 import { PLACEHOLDER, X_LIMIT, xLength, intentUrl, shareText } from '../lib/posts.js';
@@ -23,7 +24,7 @@ export function escapeHtml(s) {
 export function reportKind(r) {
   if (r.type === 'review') return COPY.review(r.scope, r.period?.from ?? r.date);
   if (r.type === 'monthly' || r.type === 'quarterly') {
-    return COPY.periodic(r.type, periodLabel(r.type, r.period ?? periodFor(r.type, r.date)));
+    return COPY.periodic(r.type, periodLabel(r.type, r.period ?? periodFor(r.type, r.date), getLang()));
   }
   return r.type === 'weekly' ? COPY.weekly : COPY.briefing(weekdayOf(r.date));
 }
@@ -121,9 +122,11 @@ export function renderHome({ config, index, lastSeen, industry, now, latestRepor
       ? `<ul class="feed">${shown.map(renderReportRow).join('')}</ul>`
       : `<p class="empty">${COPY.emptyIndustry}</p>`;
   }
-  return `<header class="top"><h1>${COPY.title}</h1><p class="tagline">${COPY.tagline}</p></header>`
+  const lb = COPY.langBtn;
+  const langBtn = `<button class="lang-btn" type="button" data-lang="${lb.to}" lang="${lb.to}" aria-label="${lb.aria}">${lb.label}</button>`;
+  return `<header class="top home-head"><div><h1>${COPY.title}</h1><p class="tagline">${COPY.tagline}</p></div>${langBtn}</header>`
     + stale
-    + renderPmCard(pmState({ index, latestReport, now }), config, index, callName)
+    + renderPmCard(pmState({ index, latestReport, now, lang: getLang() }), config, index, callName)
     + renderBots(config, index, lastSeen)
     + renderAdvisorsRow(config)
     + renderChips(config, industry)
@@ -140,11 +143,15 @@ function sourceLink(it) {
 }
 
 // share: 주인 휴대폰(X 글 열쇠가 있을 때)에서만 "X에서 쓰기" 버튼을 붙인다
+// 영어 화면인데 아직 번역이 없는 글: 한국어 그대로 보이고 작은 꼬리표를 붙인다
+const pendingEn = (...texts) => getLang() === 'en' && texts.some(hasHangul);
+const pendingTag = (...texts) => (pendingEn(...texts) ? `<span class="pending-en">${COPY.pending}</span>` : '');
+
 export function renderItem(it, config, { share = false } = {}) {
   const regionName = (id) => config.regions?.find((r) => r.id === id)?.name ?? id;
   const regions = (Array.isArray(it.regions) ? it.regions : []).map((id) => `<span class="tag region">${escapeHtml(regionName(id))}</span>`).join('');
   const tags = regions + it.industries.map((id) => `<span class="tag">${escapeHtml(industryName(config, id))}</span>`).join('');
-  return `<li class="item"><h3>${escapeHtml(it.title)}</h3>`
+  return `<li class="item${pendingEn(it.title, it.summary) ? ' is-pending' : ''}">${pendingTag(it.title, it.summary)}<h3>${escapeHtml(it.title)}</h3>`
     + `<p>${escapeHtml(it.summary)}</p>`
     + `<p class="src">${sourceLink(it)} · ${DETAIL.published(koDate(it.published))}</p>`
     + `<p class="tags">${tags}</p>`
@@ -163,7 +170,7 @@ function renderIdeaList(ideas, itemsById) {
   ).join('')}</ul>`;
 }
 
-const back = `<a class="back" href="#/">← ${DETAIL.back}</a>`;
+const backLink = () => `<a class="back" href="#/">← ${DETAIL.back}</a>`;
 
 const tagChip = (tag) => (tag ? ` <span class="flow-tag">${escapeHtml(tag)}</span>` : '');
 
@@ -257,7 +264,7 @@ function renderDailyBody(report, itemsById, config) {
 }
 
 export function renderReport(report, itemsById, config, callName = DEFAULT_CALL) {
-  if (!report) return `${back}<p class="empty">${DETAIL.notFound}</p>`;
+  if (!report) return `${backLink()}<p class="empty">${DETAIL.notFound}</p>`;
   const periodic = report.type === 'monthly' || report.type === 'quarterly';
   const body = report.type === 'review' ? renderReviewBody(report, itemsById, config)
     : periodic ? renderPeriodicBody(report, itemsById, config) : renderDailyBody(report, itemsById, config);
@@ -266,7 +273,7 @@ export function renderReport(report, itemsById, config, callName = DEFAULT_CALL)
     : '';
   const copy = `<div class="copy-row"><button type="button" class="btn" id="copy-md">${DETAIL.copyButton}</button></div><div id="copy-out"></div>`;
   const badge = report.archive ? ` <span class="badge-archive">${COPY.archiveBadge}</span>` : '';
-  return `${back}<header class="top"><p class="meta">${reportKind(report)} · ${koDate(report.date)}${badge}</p>`
+  return `${backLink()}<header class="top${pendingEn(report.headline, report.pmNote) ? ' is-pending' : ''}">${pendingTag(report.headline, report.pmNote)}<p class="meta">${reportKind(report)} · ${koDate(report.date)}${badge}</p>`
     + `<h1>${escapeHtml(report.headline)}</h1></header>${copy}${note}${body}`;
 }
 
@@ -294,14 +301,14 @@ export function renderDrawer(industryId, items, config) {
 
 export function renderBot(botId, items, reports, config, { share = false } = {}) {
   const bot = config.bots.find((b) => b.id === botId);
-  if (!bot) return `${back}<p class="empty">${DETAIL.botNotFound}</p>`;
+  if (!bot) return `${backLink()}<p class="empty">${DETAIL.botNotFound}</p>`;
   const avatar = botId === 'editor' ? pmImg('face', COPY.pmAlt, 'face big pm-avatar')
     : botFace(bot, 'face big');
   // 담당자가 있으면 이름을 크게, 맡은 분야를 그 아래에
   const title = bot.person
     ? `<h1>${escapeHtml(bot.person)}</h1><p class="role">${escapeHtml(bot.name)} ${COPY.roleSuffix}</p>`
     : `<h1>${escapeHtml(bot.name)}</h1>`;
-  const head = `${back}<header class="top bot-head${bot.person ? ' has-role' : ''}">${avatar}`
+  const head = `${backLink()}<header class="top bot-head${bot.person ? ' has-role' : ''}">${avatar}`
     + `${title}<p class="tagline">${escapeHtml(bot.topics)}</p></header>`;
   if (botId === 'editor') {
     const rows = [...reports].sort((a, b) => b.date.localeCompare(a.date)).slice(0, 20).map((r) => renderReportRow({
@@ -430,7 +437,7 @@ export function renderIdeas(ideas) {
   if (!ideas.length) return `${head}<p class="empty">${DETAIL.ideasEmpty}</p>`;
   return `${head}<ul class="ideas">${ideas.map(({ idea, reportId, date }) =>
     `<li><h3>${escapeHtml(idea.title)}</h3><p>${escapeHtml(idea.description)}</p>`
-    + `<p class="src"><a href="#/reports/${encodeURIComponent(reportId)}">${koDate(date)} 보고서</a></p></li>`,
+    + `<p class="src"><a href="#/reports/${encodeURIComponent(reportId)}">${COPY.reportLink(koDate(date))}</a></p></li>`,
   ).join('')}</ul>`;
 }
 
@@ -438,6 +445,10 @@ const row = (label, value) => `<li class="kv"><span>${label}</span><span>${value
 
 export function renderSettings({ config, index, items, prefs, offline, standalone, now, appVersion = '' }) {
   const st = officeStats(index, items, config, now);
+  const lang = getLang();
+  const formatSeoul = (d) => formatSeoulIn(d, lang);
+  const langBtns = SETTINGS.langs.map(([v, label]) =>
+    `<button type="button" role="radio" data-lang-pick="${v}" aria-checked="${v === lang}" lang="${v}">${label}</button>`).join('');
   const last = st.lastCollectedAt
     ? `${formatSeoul(new Date(st.lastCollectedAt))}${st.stale ? ` <b class="warn">${SETTINGS.staleMark}</b>` : ''}`
     : SETTINGS.noCollect;
@@ -454,9 +465,10 @@ export function renderSettings({ config, index, items, prefs, offline, standalon
     : `<p class="muted">${SETTINGS.installHelp}</p><ul class="steps"><li>${SETTINGS.iphone}</li><li>${SETTINGS.android}</li></ul>`;
   return `<header class="top settings-head">${pmImg('waiting', COPY.pmAlt, 'settings-art')}<div><h1>${SETTINGS.title}</h1><p class="tagline">${SETTINGS.lead}</p></div></header>`
     + `<section class="panel"><label class="label" for="call-name">${SETTINGS.nameLabel}</label><p class="muted">${SETTINGS.nameHelp}</p>`
-    + `<input id="call-name" type="text" maxlength="9" autocomplete="nickname" placeholder="${SETTINGS.namePlaceholder}" value="${escapeHtml(prefs.name ?? '')}"></section>`
+    + `<input id="call-name" type="text" maxlength="${lang === 'en' ? 20 : 9}" autocomplete="nickname" placeholder="${SETTINGS.namePlaceholder}" value="${escapeHtml(prefs.name ?? '')}"></section>`
     + `<section class="panel"><h2 class="label" id="role-label">${SETTINGS.roleLabel}</h2><p class="muted">${SETTINGS.roleHelp}</p><div class="seg" role="radiogroup" aria-labelledby="role-label">${roleBtns}</div></section>`
     + `<section class="panel"><h2 class="label" id="theme-label">${SETTINGS.themeLabel}</h2><div class="seg" role="radiogroup" aria-labelledby="theme-label">${themeBtns}</div></section>`
+    + `<section class="panel"><h2 class="label" id="lang-label">${SETTINGS.langLabel}</h2><div class="seg" role="radiogroup" aria-labelledby="lang-label">${langBtns}</div></section>`
     + `<section class="panel"><h2 class="label">${SETTINGS.statusLabel}</h2><ul class="kvs">`
     + row(SETTINGS.lastCollect, last)
     + row(SETTINGS.nextCollect, st.next.collect ? formatSeoul(st.next.collect) : '-')
