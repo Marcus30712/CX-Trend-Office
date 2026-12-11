@@ -458,10 +458,11 @@ export function renderLinkedin({ hasKey, groups = [], error = false, itemsById =
   const post = (p) => {
     const it = itemsById.get(p.itemId);
     const replay = replayLine(config, p.replay);
-    const full = liCopyText(p.text, p.url, replay);
+    const full = liCopyText(p.text, p.url, replay, p.krUrl);
     const shown = escapeHtml(full).replaceAll(escapeHtml(LI_PLACEHOLDER), `<mark>${escapeHtml(LI_PLACEHOLDER)}</mark>`);
     const fill = p.text.includes(LI_PLACEHOLDER) ? `<p class="muted">${DETAIL.liFill}</p>` : '';
-    const src = it ? `<p class="src">${DETAIL.xSource}: <a href="${escapeHtml(it.url)}" target="_blank" rel="noopener">${escapeHtml(it.title)}</a></p>` : '';
+    const srcLine = (x) => (x ? `<p class="src">${DETAIL.xSource}: <a href="${escapeHtml(x.url)}" target="_blank" rel="noopener">${escapeHtml(x.title)}</a></p>` : '');
+    const src = srcLine(it) + srcLine(itemsById.get(p.krItemId));
     return `<li class="xpost lipost"><p class="xmeta"><span class="tag">${escapeHtml(DETAIL.liKinds[p.kind] ?? p.kind)}</span> <span class="lilen">${DETAIL.liWords(wordCount(p.text))}</span></p>`
       + `<p class="xtext litext">${shown}</p>${fill}${src}`
       + `<div class="xbtns"><a class="btn primary li-open" href="${escapeHtml(liShareUrl(p.url))}" target="_blank" rel="noopener" data-li-text="${escapeHtml(full)}">${DETAIL.liOpen}</a></div></li>`;

@@ -23,7 +23,7 @@ if (!report) { console.log(`보고서 ${reportId}를 찾을 수 없습니다. �
 const drafts = JSON.parse(readFileSync(draftPath, 'utf8'));
 const errors = checkLinkedinDrafts(drafts, report, new Map(items.map((it) => [it.id, it])), config);
 if (errors.length) { for (const e of errors) console.log(e); process.exit(1); }
-const clean = drafts.map(({ text, url, itemId, kind, replay }) => ({ text: text.trim(), ...(url ? { url } : {}), itemId, kind, ...(replay ? { replay } : {}) }));
+const clean = drafts.map(({ text, url, itemId, krItemId, krUrl, kind, replay }) => ({ text: text.trim(), ...(url ? { url } : {}), itemId, ...(krItemId ? { krItemId, krUrl } : {}), kind, ...(replay ? { replay } : {}) }));
 const out = { id: report.id, reportId: report.id, date: report.date, sealed: await sealJson(clean, key) };
 mkdirSync(join(dataDir, 'linkedin'), { recursive: true });
 writeFileSync(join(dataDir, 'linkedin', `${report.id}.json`), JSON.stringify(out, null, 1) + '\n');
