@@ -169,10 +169,25 @@ async function route() {
       latestReport, callName: callName(),
     });
   }
+  const chipsLeft = document.querySelector('.chips')?.scrollLeft;
   app.innerHTML = html;
+  keepChipInView(chipsLeft);
   nav.innerHTML = renderNav(tab);
   if (state.tourStep !== null) showTour(state.tourStep);
   if (section) window.scrollTo(0, 0);
+}
+
+// 화면을 새로 그려도 산업 칩 줄이 맨 앞으로 돌아가지 않게: 있던 자리로 되돌리고, 고른 칩이 가려져 있으면 보이게 민다
+function keepChipInView(prevLeft) {
+  const row = document.querySelector('.chips');
+  const on = row?.querySelector('[aria-pressed="true"]');
+  if (!on) return;
+  if (prevLeft !== undefined) row.scrollLeft = prevLeft;
+  const pad = 16;
+  const r = row.getBoundingClientRect();
+  const c = on.getBoundingClientRect();
+  if (c.left < r.left + pad) row.scrollLeft -= r.left + pad - c.left;
+  else if (c.right > r.right - pad) row.scrollLeft += c.right - (r.right - pad);
 }
 
 function isStandalone() {
