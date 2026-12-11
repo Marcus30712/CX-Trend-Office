@@ -1,5 +1,5 @@
 import {
-  renderHome, renderNav, renderReport, renderReports, renderDrawers, renderDrawer, renderBot, renderIdeas, renderXPosts, renderAdvice, renderInterviews,
+  renderHome, renderNav, renderReport, renderReports, renderDrawers, renderDrawer, renderBot, renderIdeas, renderXPosts, renderLinkedin, renderAdvice, renderInterviews,
   renderSettings, renderTour, reportKind,
 } from './views.js';
 import { allIdeas } from '../lib/feed.js';
@@ -16,7 +16,7 @@ import { checkForUpdate, shortVersion, shouldAutoCheck } from '../lib/update.js'
 import { reportMarkdown } from './markdown.js';
 import { COPY, DETAIL, SETTINGS, setLang, getLang } from './copy.js';
 import { pickLang, langParam } from '../lib/lang.js';
-import { overlay } from '../lib/i18n.js';
+import { overlay, hasHangul } from '../lib/i18n.js';
 import { localizeConfig } from '../lib/config-lang.js';
 import { dataBase } from './params.js';
 
@@ -136,7 +136,8 @@ async function route() {
     tab = 'drawers';
     html = renderDrawers(state.config, await items());
   } else if (section === 'bots' && key) {
-    html = renderBot(key, await items(), await allReports(), state.config, { share: Boolean(store.get('cxto.postsKey', '')) });
+    const share = Boolean(store.get('cxto.postsKey', ''));
+    html = renderBot(key, share ? await withEnTitles(await items()) : await items(), await allReports(), state.config, { share });
     markSeen(key, state.index?.bots?.[key]);
   } else if (section === 'settings') {
     tab = 'settings';
@@ -151,6 +152,9 @@ async function route() {
   } else if (section === 'advice') {
     tab = 'advice';
     html = await adviceView(key);
+  } else if (section === 'ideas' && key === 'linkedin') {
+    tab = 'ideas';
+    html = await linkedinView();
   } else if (section === 'ideas' && key === 'x') {
     tab = 'ideas';
     html = await xPostsView();
@@ -247,6 +251,30 @@ function showCopyFallback() {
   ta.select();
 }
 
+// LinkedIn 탭: X 글과 같은 열쇠로 잠긴 영어 초안을 연다
+async function linkedinView() {
+  const privateKey = store.get('cxto.postsKey', '');
+  if (!privateKey) return renderLinkedin({ hasKey: false, config: state.config });
+  const entries = new Map((state.index?.reports ?? []).map((r) => [r.id, r]));
+  const files = [...(state.index?.linkedinFiles ?? [])].sort().reverse();
+  const raw = await Promise.all(files.map((f) => getJson(`${DATA}/linkedin/${encodeURIComponent(f)}`)));
+  const { opened, wrongKey } = await openPostFiles(raw, privateKey);
+  const groups = opened.map((o) => ({ ...o, label: entries.get(o.reportId) ? reportKind(entries.get(o.reportId)) : o.reportId }));
+  return renderLinkedin({ hasKey: true, groups, error: wrongKey, itemsById: byId(await items()), config: state.config });
+}
+
+// 한국어 화면에서도 LinkedIn 버튼을 쓰도록, 번역이 있는 소식에 영어 제목(enTitle)을 붙인다
+async function withEnTitles(list) {
+  if (getLang() === 'en') return list;
+  const en = new Set(state.index?.en ?? []);
+  const files = (state.index?.itemFiles ?? []).map((f) => `items/${f}`).filter((p) => en.has(p));
+  const titles = new Map();
+  for (const f of await Promise.all(files.map((p) => getJson(`${DATA}/en/${p}`)))) {
+    for (const x of f?.items ?? []) if (x?.id && typeof x.title === 'string' && !hasHangul(x.title)) titles.set(x.id, x.title);
+  }
+  return list.map((it) => (titles.has(it.id) ? { ...it, enTitle: titles.get(it.id) } : it));
+}
+
 // X 글 탭: 이 휴대폰에 저장된 열쇠로 잠긴 초안을 연다 (열쇠가 없으면 내려받지도 않는다)
 async function xPostsView() {
   const privateKey = store.get('cxto.postsKey', '');
@@ -313,6 +341,16 @@ document.addEventListener('click', (e) => {
   if (e.target.closest('#tour-replay')) { state.tourStep = 0; showTour(0); return; }
   const upd = e.target.closest('#check-update');
   if (upd) { onCheckUpdate(upd); return; }
+  // LinkedIn: 글을 복사하고(링크는 그대로 새 창으로 열린다) 붙여 넣으라고 알려 준다
+  const liOpen = e.target.closest('.li-open');
+  if (liOpen) {
+    const text = liOpen.dataset.liText;
+    const label = liOpen.textContent;
+    const done = () => { liOpen.textContent = DETAIL.liCopied; setTimeout(() => { liOpen.textContent = label; }, 4000); };
+    if (navigator.clipboard?.writeText) navigator.clipboard.writeText(text).then(done, () => { state.copyText = text; showCopyFallback(); });
+    else { state.copyText = text; showCopyFallback(); }
+    return;
+  }
   const xCopy = e.target.closest('[data-copy]');
   if (xCopy) { copyText(xCopy, xCopy.dataset.copy); return; }
   if (e.target.closest('#posts-key-save')) {

@@ -9,6 +9,7 @@ import { officeStats, formatSeoul as formatSeoulIn } from '../lib/schedule.js';
 import { pmArt } from './pm-art.js';
 import { pmState, latestCurrent } from '../lib/pm.js';
 import { PLACEHOLDER, X_LIMIT, xLength, intentUrl, shareText } from '../lib/posts.js';
+import { LI_PLACEHOLDER, wordCount, liCopyText, liShareUrl, itemLinkedinText, replayLine } from '../lib/linkedin.js';
 import { periodFor, periodLabel } from '../lib/periods.js';
 import { applyName, DEFAULT_CALL } from '../lib/prefs.js';
 
@@ -155,6 +156,13 @@ const pendingTag = (...texts) => (pendingEn(...texts) ? `<span class="pending-en
 // 카드 하나(<li>)를 열 때: 번역이 아직이면 is-pending과 꼬리표
 const cardLi = (...texts) => (pendingEn(...texts) ? `<li class="is-pending">${pendingTag(...texts)}` : '<li>');
 
+// LinkedIn 버튼: 영어 제목이 있을 때만 (한국어 화면에서는 main.js가 붙여 준 enTitle)
+function liItemButton(it) {
+  const title = it.enTitle ?? (hasHangul(it.title) ? null : it.title);
+  if (!title) return '';
+  return `<a class="btn li-open" href="${escapeHtml(liShareUrl(it.url))}" target="_blank" rel="noopener" data-li-text="${escapeHtml(itemLinkedinText(title, it.url))}">${DETAIL.liItem}</a>`;
+}
+
 export function renderItem(it, config, { share = false } = {}) {
   const regionName = (id) => config.regions?.find((r) => r.id === id)?.name ?? id;
   const regions = (Array.isArray(it.regions) ? it.regions : []).map((id) => `<span class="tag region">${escapeHtml(regionName(id))}</span>`).join('');
@@ -163,7 +171,7 @@ export function renderItem(it, config, { share = false } = {}) {
     + `<p>${escapeHtml(it.summary)}</p>`
     + `<p class="src">${sourceLink(it)} · ${DETAIL.published(koDate(it.published))}</p>`
     + `<p class="tags">${tags}</p>`
-    + (share ? `<p class="xbtns"><a class="btn x-share" href="${escapeHtml(intentUrl(shareText(it.title, it.url), it.url))}" target="_blank" rel="noopener">${DETAIL.xWrite}</a></p>` : '')
+    + (share ? `<p class="xbtns"><a class="btn x-share" href="${escapeHtml(intentUrl(shareText(it.title, it.url), it.url))}" target="_blank" rel="noopener">${DETAIL.xWrite}</a>${liItemButton(it)}</p>` : '')
     + '</li>';
 }
 
@@ -418,8 +426,8 @@ export function renderInterviews({ config, hasKey, error = false, cards = [], it
 function ideasHead(tab) {
   const link = (id, href) => `<a href="${href}"${tab === id ? ' aria-current="page"' : ''}>${DETAIL.ideasTabs[id]}</a>`;
   return `<header class="top ideas-head">${pmImg('ideas', COPY.pmAlt, 'pm-think')}<div><h1>${DETAIL.ideasTitle}</h1>`
-    + `<p class="tagline">${tab === 'x' ? DETAIL.xLead : DETAIL.ideasLead}</p></div></header>`
-    + `<nav class="subtabs" aria-label="${DETAIL.ideasTabsLabel}">${link('make', '#/ideas')}${link('x', '#/ideas/x')}</nav>`;
+    + `<p class="tagline">${tab === 'x' ? DETAIL.xLead : tab === 'linkedin' ? DETAIL.liLead : DETAIL.ideasLead}</p></div></header>`
+    + `<nav class="subtabs" aria-label="${DETAIL.ideasTabsLabel}">${link('make', '#/ideas')}${link('x', '#/ideas/x')}${link('linkedin', '#/ideas/linkedin')}</nav>`;
 }
 
 // X 글 탭: 열쇠로 연 초안(groups)을 보고서별로 보여 준다
@@ -437,6 +445,26 @@ export function renderXPosts({ hasKey, groups = [], error = false, itemsById = n
       + `<p class="xmeta"><span class="xlen">${xLength(p.text, p.url)}/${X_LIMIT}</span></p>${src}`
       + `<div class="xbtns"><a class="btn primary" href="${escapeHtml(intentUrl(p.text, p.url))}" target="_blank" rel="noopener">${DETAIL.xWrite}</a>`
       + `<button type="button" class="btn" data-copy="${escapeHtml(p.url ? `${p.text} ${p.url}` : p.text)}">${DETAIL.xCopy}</button></div></li>`;
+  };
+  return head + '<div id="copy-out"></div>' + groups.map((g) => `<h2 class="xgroup">${escapeHtml(g.label)} · ${koDate(g.date)}</h2><ul class="xposts">${g.posts.map(post).join('')}</ul>`).join('');
+}
+
+// LinkedIn 탭: 열쇠로 연 영어 초안(groups)을 보고서별로 보여 준다
+export function renderLinkedin({ hasKey, groups = [], error = false, itemsById = new Map(), config }) {
+  const head = ideasHead('linkedin');
+  if (!hasKey) return `${head}<p class="empty">${DETAIL.xLocked}</p>`;
+  if (error) return `${head}<p class="empty">${DETAIL.xBadKey}</p>`;
+  if (!groups.length) return `${head}<p class="empty">${DETAIL.liEmpty}</p>`;
+  const post = (p) => {
+    const it = itemsById.get(p.itemId);
+    const replay = replayLine(config, p.replay);
+    const full = liCopyText(p.text, p.url, replay);
+    const shown = escapeHtml(full).replaceAll(escapeHtml(LI_PLACEHOLDER), `<mark>${escapeHtml(LI_PLACEHOLDER)}</mark>`);
+    const fill = p.text.includes(LI_PLACEHOLDER) ? `<p class="muted">${DETAIL.liFill}</p>` : '';
+    const src = it ? `<p class="src">${DETAIL.xSource}: <a href="${escapeHtml(it.url)}" target="_blank" rel="noopener">${escapeHtml(it.title)}</a></p>` : '';
+    return `<li class="xpost lipost"><p class="xmeta"><span class="tag">${DETAIL.liKinds[p.kind] ?? p.kind}</span> <span class="lilen">${DETAIL.liWords(wordCount(p.text))}</span></p>`
+      + `<p class="xtext litext">${shown}</p>${fill}${src}`
+      + `<div class="xbtns"><a class="btn primary li-open" href="${escapeHtml(liShareUrl(p.url))}" target="_blank" rel="noopener" data-li-text="${escapeHtml(full)}">${DETAIL.liOpen}</a></div></li>`;
   };
   return head + '<div id="copy-out"></div>' + groups.map((g) => `<h2 class="xgroup">${escapeHtml(g.label)} · ${koDate(g.date)}</h2><ul class="xposts">${g.posts.map(post).join('')}</ul>`).join('');
 }

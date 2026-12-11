@@ -6,9 +6,9 @@ import { dataKeepList } from '../lib/cache.js';
 import { PLACEHOLDER } from '../lib/posts.js';
 import { config, item } from './helpers.js';
 
-test('아이디어 화면: 탭 두 개, 만들거리가 기본', () => {
+test('아이디어 화면: 탭 세 개(만들거리 · X 글 · LinkedIn), 만들거리가 기본', () => {
   const html = renderIdeas([]);
-  assert.match(html, /<nav class="subtabs"[^>]*><a href="#\/ideas" aria-current="page">만들거리<\/a><a href="#\/ideas\/x">X 글<\/a><\/nav>/);
+  assert.match(html, /<nav class="subtabs"[^>]*><a href="#\/ideas" aria-current="page">만들거리<\/a><a href="#\/ideas\/x">X 글<\/a><a href="#\/ideas\/linkedin">LinkedIn<\/a><\/nav>/);
 });
 
 test('X 글 탭: 열쇠가 없으면 잠긴 안내만', () => {
