@@ -1,0 +1,49 @@
+{
+  "_source": "b0828c9a28c0",
+  "id": "2026-12-05-weekly",
+  "headline": "This week: AI agents are plugging in fast, but results, human handoff and agent protection are still open tasks",
+  "pmNote": "Happy weekend morning, Boss! This week Amazon, Microsoft and Genesys all launched AI agents that plug straight into existing contact centers, yet a Gartner survey found only 4% of organizations got the returns they expected. That means operations and human handoff, not adoption, decide success, so I'd love for you to start with the \"handoff between AI and people\" trend.",
+  "trends": [
+    {
+      "tag": "AI-agent-operations",
+      "title": "A race to bolt on AI agents without switching platforms, but few have seen results",
+      "body": "Amazon Connect, Microsoft Contact Center Intelligence and Genesys's standalone AI agents all pitched quick layering onto existing contact centers, and NiCE revamped Cognigy, saying AI bots are harder to run. Yet in a Gartner survey only 4% of customer service organizations got the expected return on AI investment, and AI makes up just 12-15% of vendor revenue. On the floor, what matters is less the choice of tool than the operational ability to manage data and knowledge and to start narrow and expand."
+    },
+    {
+      "tag": "human-connection",
+      "title": "The \"handoff\" between AI and agents shapes the customer experience",
+      "body": "Customers research with their own AI first and expect agents to confirm and actually resolve the issue, and in surveys in the US, UK and Canada, 55% said they are less likely to buy when AI answers the phone. In Korea, KTis and Toss Bank pass AI conversations to agents as-is so customers don't repeat themselves, while KT and Shinhan Bank expanded their voicebots to outage reports and retirement pension inquiries. But only 8% of companies have formalized when to hand off to an agent, making handoff criteria and handoff notes a key task on the floor."
+    },
+    {
+      "tag": "agent-protection",
+      "title": "Tough calls and calls from AI assistants: agents need safeguards",
+      "body": "An analysis found that as AI takes easy inquiries, complex and emotionally draining calls pile up on people. In Korea, the 3 major telecom carriers and Naver restricted connections after the AI assistant Pickle began calling contact centers on users' behalf, and a column urged detecting and filtering AI-originated calls. The Seoul Metropolitan Council demanded a check on whether protections for 120 Dasan Call agents work, and the foundation is sharing its methods for handling abusive complaints with district offices and other institutions."
+    },
+    {
+      "tag": "BPO-restructuring",
+      "title": "The outsourcing industry, caught between shrinking volume and role redesign",
+      "body": "After TP lowered its full-year revenue target, UBS downgraded it to sell, saying AI will reduce outsourced volume, and the global call center workforce has shrunk for 8 straight quarters. A Philippine BPO workers' group announced a work stoppage against restructuring. Meanwhile, Gartner figures show 85% of leaders are expanding agent roles, and cases of AI coaching and simulated calls speeding up proficiency are emerging, as the industry moves toward redesigning the human role."
+    }
+  ],
+  "ideas": [
+    {
+      "title": "Spotting AI assistant calls: a quick card",
+      "description": "A one-page card and short quiz covering the signs that a call was placed by an AI assistant, phrases for declining requests that require identity verification, and what can be handled. For new-hire training and on-the-job reference."
+    },
+    {
+      "title": "30-second drill: confirming the customer's AI homework",
+      "description": "A short game using mock conversations to practice confirming, within the first 30 seconds, what a customer already looked up with AI and moving on to actual resolution. Great for team leads to use in morning huddles or training sessions."
+    },
+    {
+      "title": "Tough-call simulation set before the first call",
+      "description": "A collection of simulated call scenarios built from the complex, emotionally draining situations left for people after AI takes simple inquiries. New hires use it to check their own readiness before their first call."
+    }
+  ],
+  "industrySummary": {
+    "common": "AI agent launches kept coming, but only 4% of organizations achieved the expected returns, while forecasts of shrinking outsourcing volume and agent role redesign emerged together.",
+    "saas": "Genesys, NiCE and Dialpad introduced ways to plug in AI agents quickly and use them alongside agents, and a breach of Nate's outsourced support system raised security concerns.",
+    "telecom": "KT expanded its AI voicebot to troubleshooting and repair dispatch requests, and the 3 major carriers restricted AI assistants from connecting to their contact centers.",
+    "finance": "Shinhan Bank expanded AI to retirement pension inquiries and Toss Bank to card inquiries, with complex cases handed off to agents.",
+    "public": "The 120 Dasan Call Foundation is sharing its service know-how and methods for handling abusive complaints with other institutions, while facing calls to check whether its agent protections work."
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "_source": "c8a7350bf4f9",
+  "items": [
+    {
+      "id": "2026-12-01-ai-01",
+      "title": "Customers do their \"homework\" with AI, then call an agent",
+      "summary": "A Liveops survey of 750 US adults in October found that many customers first research billing or refund issues with their own AI tools before contacting an agent. What customers want from agents is confirmation and actual resolution rather than explanation, and many had to repeat what they had already told a chatbot."
+    },
+    {
+      "id": "2026-12-01-ai-02",
+      "title": "NiCE revamps Cognigy, saying AI bots are harder to run than to build",
+      "summary": "NiCE launched the new Cognigy, putting the ongoing operation of AI agents after they are built at the center. The accompanying AI Assist targets non-developers such as small businesses and contact center managers and team leads, letting them build bots themselves."
+    },
+    {
+      "id": "2026-12-01-ops-01",
+      "title": "TP (Teleperformance) cuts its full-year revenue target after a Q3 decline",
+      "summary": "Q3 revenue at TP, the world's largest CX outsourcing company, fell 1.2% on a like-for-like basis. Excluding content moderation (Trust & Safety) it grew 2.0%, but the decline in that segment and weaker market conditions led TP to lower its 2026 revenue target."
+    },
+    {
+      "id": "2026-12-01-korea-01",
+      "title": "At KTis contact centers, AI becomes the agent's \"coworker\"",
+      "summary": "KTis, which runs KT's contact centers, passes voicebot conversations to agents in real time so customers don't have to repeat themselves. After-call note time dropped from 1 minute 30 seconds to as little as 25 seconds, and AI is also used to handle abusive customers.",
+      "source": "News Tomato"
+    },
+    {
+      "id": "2026-12-01-ai-03",
+      "title": "Amazon Connect adds AI agents for prediction, autonomous resolution and supervisor assistance",
+      "summary": "On November 30, Amazon added to Amazon Connect a predictive feature that anticipates customer intent, a capability that completes multi-step tasks such as refunds end to end, a conversational assistant for supervisors, and evaluation tools for each AI agent. Amazon said the predictive feature identifies intent with over 90% accuracy, and Affirm and Flybuys were presented as early adopters."
+    },
+    {
+      "id": "2026-12-01-ai-04",
+      "title": "Microsoft launches Contact Center Intelligence, AI that plugs into existing contact centers",
+      "summary": "On November 17, Microsoft made generally available Contact Center Intelligence, which lets other vendors' contact centers use the AI agent features of Dynamics 365 Contact Center. It highlighted partnerships with Avaya, Cisco and Five9, with pricing based on Copilot credit consumption; no prices or performance figures were disclosed."
+    },
+    {
+      "id": "2026-12-01-people-01",
+      "title": "As AI takes the easy calls, agents are left with the harder ones",
+      "summary": "An analysis finds that as AI absorbs simple inquiries, complex and emotionally draining calls are piling up on human agents, driving burnout. Citing several surveys, it reports that 93% of leaders say calls reaching humans have become more complex, and 31% of agents may leave within 6 months. It recommends adjusting routing and metrics, scheduling recovery time, and forecasting AI-to-human handoff volume separately."
+    },
+    {
+      "id": "2026-12-01-korea-02",
+      "title": "Seoul Metropolitan Council urges a check on whether emotional labor protections for 120 Dasan Call agents actually work",
+      "summary": "During the Seoul Metropolitan Council's administrative audit, members called for a review of whether the 120 Dasan Call Foundation's emotional labor protections and measures against abusive complaints are effective. Counseling sessions for agents rose from 127 in 2024 to 257 as of September 2026, but members asked the foundation to measure stress before and after the program rather than count sessions.",
+      "source": "Newspim"
+    },
+    {
+      "id": "2026-12-01-korea-03",
+      "title": "Iran sets up a public service call center modeled on Seoul's 120 Dasan Call Foundation",
+      "summary": "The 120 Dasan Call Foundation said it carried out 19 international exchanges, including overseas visits and MOUs, from 2023 through October this year, and that Iran benchmarked the foundation to set up an administrative call center. The foundation provides Seoul city information in 5 foreign languages and launched English text support earlier this month.",
+      "source": "Dailian"
+    }
+  ]
+}
