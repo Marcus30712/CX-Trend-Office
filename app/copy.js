@@ -25,7 +25,7 @@ const COPY_KO = {
   newMark: '새 소식',
   reportLink: (date) => `${date} 보고서`,
   pending: '번역 준비 중',
-  langBtn: { to: 'en', label: 'EN', aria: 'English로 보기' },
+  langPick: '언어',
 };
 
 const WEEKDAYS = ['일요일', '월요일', '화요일', '수요일', '목요일', '금요일', '토요일'];
@@ -228,7 +228,7 @@ const COPY_EN = {
   newMark: 'New',
   reportLink: (date) => `${date} report`,
   pending: 'Translation coming soon',
-  langBtn: { to: 'ko', label: '한국어', aria: 'View in Korean' },
+  langPick: 'Language',
 };
 
 const DETAIL_EN = {

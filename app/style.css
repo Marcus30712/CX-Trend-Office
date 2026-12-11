@@ -267,6 +267,8 @@ h2, h2.team { font-size: 14px; font-weight: 700; letter-spacing: -0.01em; color:
 
 /* ---- 영어 버전 (LOG 26) ---- */
 .home-head { display: flex; align-items: flex-start; justify-content: space-between; gap: 12px; }
-.lang-btn { flex: none; margin-top: 4px; padding: 6px 12px; border-radius: 999px; border: 1px solid var(--line); background: var(--panel, transparent); color: var(--ink); font: inherit; font-size: 13px; font-weight: 700; cursor: pointer; }
-.lang-btn:focus-visible { outline: 2px solid var(--live); outline-offset: 2px; }
+.lang-pick { flex: none; margin-top: 4px; display: inline-flex; align-items: center; gap: 4px; padding: 4px 6px 4px 10px; border-radius: 999px; border: 1px solid var(--line); background: var(--panel, transparent); font-size: 13px; }
+.lang-pick select { appearance: auto; border: 0; background: transparent; color: var(--ink); font: inherit; font-size: 13px; font-weight: 700; padding: 2px 0; cursor: pointer; }
+.lang-pick:focus-within { outline: 2px solid var(--live); outline-offset: 2px; }
+.lang-pick select:focus { outline: none; }
 .pending-en { display: inline-block; margin: 0 0 6px; padding: 2px 9px; border-radius: 999px; font-size: 13px; font-weight: 600; color: var(--muted); border: 1px dashed var(--line); }

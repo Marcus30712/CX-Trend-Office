@@ -73,13 +73,17 @@ test('영어 화면: 아직 번역 없는 보고서 머리에도 표시', () => 
   assert.match(renderReport(raw, byId, config, 'Boss'), /class="pending-en">Translation coming soon</);
 });
 
-test('언어 버튼: 홈 머리에 반대 언어로 가는 버튼', () => {
+test('언어 고르기: 홈 머리에 드롭다운', () => {
   setLang('en');
   const h = renderHome({ config, index: enIndex, lastSeen: {}, industry: 'all', now, callName: 'Boss' });
-  assert.match(h, /<button class="lang-btn" type="button" data-lang="ko" lang="ko"[^>]*>한국어<\/button>/);
+  // 홈 언어 고르기: 드롭다운(🌐), 지금 언어가 골라져 있고 각 항목은 그 언어로 쓴다
+  assert.match(h, /<label class="lang-pick"><span aria-hidden="true">🌐<\/span><select id="lang-select" aria-label="Language">/);
+  assert.match(h, /<option value="ko" lang="ko">한국어<\/option><option value="en" lang="en" selected>English<\/option><\/select><\/label>/);
+  assert.doesNotMatch(h, /lang-btn/);
   setLang('ko');
   const k = renderHome({ config: koConfig, index, lastSeen: {}, industry: 'all', now });
-  assert.match(k, /<button class="lang-btn" type="button" data-lang="en" lang="en"[^>]*>EN<\/button>/);
+  assert.match(k, /<select id="lang-select" aria-label="언어">/);
+  assert.match(k, /<option value="ko" lang="ko" selected>한국어<\/option><option value="en" lang="en">English<\/option>/);
 });
 
 test('설정: 언어 고르기 줄', () => {

@@ -26,7 +26,7 @@ test('영어 화면 글자: 한국어와 같은 모양, 한글 없음', () => {
   const kl = leaves(ko); const el = leaves(en);
   assert.deepEqual([...el.keys()].sort(), [...kl.keys()].sort());
   // 한국어로 바꾸는 버튼 이름만 일부러 한국어
-  const KOREAN_ON_PURPOSE = new Set(['SETTINGS.langs[0][1]', 'COPY.langBtn.label']);
+  const KOREAN_ON_PURPOSE = new Set(['SETTINGS.langs[0][1]']);
   for (const [p, v] of el) if (typeof v === 'string' && !KOREAN_ON_PURPOSE.has(p)) assert.ok(!hasHangul(v), `${p}: ${v}`);
   copy.setLang('ko');
   assert.equal(copy.COPY, ko.COPY);

@@ -122,8 +122,11 @@ export function renderHome({ config, index, lastSeen, industry, now, latestRepor
       ? `<ul class="feed">${shown.map(renderReportRow).join('')}</ul>`
       : `<p class="empty">${COPY.emptyIndustry}</p>`;
   }
-  const lb = COPY.langBtn;
-  const langBtn = `<button class="lang-btn" type="button" data-lang="${lb.to}" lang="${lb.to}" aria-label="${lb.aria}">${lb.label}</button>`;
+  // 언어 고르기 드롭다운: 항목 이름은 그 언어로 쓴다 (한국어 / English)
+  const cur = getLang();
+  const langBtn = `<label class="lang-pick"><span aria-hidden="true">🌐</span><select id="lang-select" aria-label="${COPY.langPick}">`
+    + SETTINGS.langs.map(([v, label]) => `<option value="${v}" lang="${v}"${v === cur ? ' selected' : ''}>${label}</option>`).join('')
+    + '</select></label>';
   return `<header class="top home-head"><div><h1>${COPY.title}</h1><p class="tagline">${COPY.tagline}</p></div>${langBtn}</header>`
     + stale
     + renderPmCard(pmState({ index, latestReport, now, lang: getLang() }), config, index, callName)
