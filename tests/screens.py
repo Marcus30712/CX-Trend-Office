@@ -161,6 +161,20 @@ with sync_playwright() as p:
     page.click('.lipost a.li-open'); page.wait_for_timeout(400)
     check(page.url == before and len(page.context.pages) == n_pages, 'linkedin: 첫 누름에 다른 창이 열림')
     check(page.get_attribute('.lipost a.li-open', 'data-copied') == '1', 'linkedin: 첫 누름 뒤 복사 상태가 아님')
+    # 폰(터치 화면)에서는 공유 창을 띄운다: 다른 창을 열지 않고 글 전체를 넘긴다
+    cm = browser.new_context(viewport={'width': 390, 'height': 844}, has_touch=True, is_mobile=True, locale='ko-KR')
+    cm.add_init_script("try { localStorage.setItem('cxto.tourDone', 'true'); } catch (e) {}")
+    cm.add_init_script("window.__shared = []; navigator.share = (d) => { window.__shared.push(d); return Promise.resolve(); };")
+    pm = cm.new_page()
+    pm.goto(f'{BASE}/index.html?data=tests/screens/x-data#/ideas/linkedin')
+    pm.evaluate("k => localStorage.setItem('cxto.postsKey', JSON.stringify(k))", keys['privateKey'])
+    pm.reload(); pm.wait_for_selector('.lipost')
+    for _ in range(2):
+        pm.tap('.lipost a.li-open'); pm.wait_for_timeout(300)
+    shared = pm.evaluate('window.__shared')
+    check(len(shared) == 2 and 'AI is changing which calls reach people.' in shared[0].get('text', '') and 'https://example.com/a' in shared[0].get('text', ''), 'linkedin: 폰에서 공유 창에 글이 안 넘어감')
+    check(len(cm.pages) == 1 and 'linkedin.com' not in pm.url, 'linkedin: 폰에서 다른 창이 열림')
+    cm.close()
     other = _js.loads(_sp.run(['node', '--input-type=module', '-e', "import('./lib/seal.js').then(async m=>console.log(JSON.stringify(await m.makeKeyPair())))"],
                               cwd=ROOT, check=True, capture_output=True, text=True).stdout)
     page.evaluate("k => localStorage.setItem('cxto.postsKey', JSON.stringify(k))", other['privateKey'])

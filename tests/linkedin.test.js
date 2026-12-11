@@ -193,3 +193,13 @@ test('복사할 글: 해외 주소 다음에 한국 주소가 (Korean) 표시와
   assert.equal(out, 'Body.\n\nhttps://example.com/a\nhttps://example.kr/k (Korean)\n\n#A');
   assert.equal(liCopyText('Body.\n\n#A', 'https://example.com/a', null), 'Body.\n\nhttps://example.com/a\n\n#A');
 });
+
+// 폰에서는 공유 창 (LOG 32): 설치한 앱의 링크는 로그인 안 된 앱 속 브라우저로 열리기 때문
+test('LinkedIn 버튼: 폰(터치 + 공유 가능)은 누를 때마다 공유 창, 컴퓨터는 복사 뒤 열기', async () => {
+  const { liOpenMode } = await import('../lib/linkedin.js');
+  assert.equal(liOpenMode({ canShare: true, coarse: true, copied: false }), 'share');
+  assert.equal(liOpenMode({ canShare: true, coarse: true, copied: true }), 'share');
+  assert.equal(liOpenMode({ canShare: true, coarse: false, copied: false }), 'copy');
+  assert.equal(liOpenMode({ canShare: false, coarse: true, copied: false }), 'copy');
+  assert.equal(liOpenMode({ canShare: false, coarse: false, copied: true }), 'open');
+});
