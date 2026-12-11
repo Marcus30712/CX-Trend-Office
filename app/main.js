@@ -17,6 +17,7 @@ import { reportMarkdown } from './markdown.js';
 import { COPY, DETAIL, SETTINGS, setLang, getLang } from './copy.js';
 import { pickLang, langParam } from '../lib/lang.js';
 import { overlay } from '../lib/i18n.js';
+import { liOpenMode } from '../lib/linkedin.js';
 import { localizeConfig } from '../lib/config-lang.js';
 import { dataBase } from './params.js';
 
@@ -362,7 +363,24 @@ document.addEventListener('click', (e) => {
   if (upd) { onCheckUpdate(upd); return; }
   // LinkedIn: 첫 번째 누름은 복사만(이 화면에 머물러 실패도 보인다), 두 번째 누름에 LinkedIn이 열린다
   const liOpen = e.target.closest('.li-open');
-  if (liOpen && !liOpen.dataset.copied) {
+  const liMode = liOpen && liOpenMode({
+    canShare: typeof navigator.share === 'function',
+    coarse: window.matchMedia?.('(pointer: coarse)').matches ?? false,
+    copied: Boolean(liOpen.dataset.copied),
+  });
+  if (liMode === 'share') {
+    // 폰: 공유 창에서 LinkedIn 앱을 고른다. 앱이 글을 안 받을 때를 대비해 복사도 해 둔다
+    e.preventDefault();
+    const text = liOpen.dataset.liText;
+    navigator.clipboard?.writeText?.(text).catch(() => {});
+    liOpen.textContent = DETAIL.liShared;
+    navigator.share({ text }).catch((err) => {
+      if (err?.name === 'AbortError') return; // 공유 창을 그냥 닫음
+      state.copyText = text; showCopyFallback(); document.getElementById('copy-out')?.scrollIntoView({ block: 'center' });
+    });
+    return;
+  }
+  if (liMode === 'copy') {
     e.preventDefault();
     const text = liOpen.dataset.liText;
     liOpen.dataset.copied = '1';
