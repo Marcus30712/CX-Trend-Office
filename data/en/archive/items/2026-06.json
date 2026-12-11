@@ -1,0 +1,73 @@
+{
+ "_source": "613decbbbe11",
+ "items": [
+  {
+   "id": "2026-06-arc-ai-01",
+   "title": "Salesforce to buy AI service company Fin (formerly Intercom) for $3.6 billion",
+   "summary": "Salesforce signed a deal to acquire Fin, the AI customer service company formerly called Intercom, for about $3.6 billion. It said Fin's AI agent resolves an average of 76% of conversations end to end, serves more than 30,000 customers, and supports chat, email, WhatsApp and phone. The deal is expected to close in Q4 of Salesforce's FY2027."
+  },
+  {
+   "id": "2026-06-arc-ai-02",
+   "title": "CCW 2026 brings a flood of tools to build, run and monitor AI agents quickly",
+   "summary": "At CCW 2026 in Las Vegas, Talkdesk previewed a tool for building AI agents in natural language, and AWS previewed conversation design and screen integration features for Amazon Connect. Saks Fifth Avenue was presented as a case that went live in 6 weeks. A CallMiner survey shown alongside found 49% of leaders worried about AI security and regulatory risk."
+  },
+  {
+   "id": "2026-06-arc-ai-03",
+   "title": "65% of CX leaders call AI a success, yet 43% of projects are delayed or halted",
+   "summary": "In Lively's 2026 AI adoption index, 65% of CX leaders rated their recent AI projects a success, but 43% of projects were delayed or stalled and 53% went over budget. 28% said they lost revenue because AI could not handle complex inquiries. 78% expect to save costs by cutting service staff, and 44% plan cuts within 12 months."
+  },
+  {
+   "id": "2026-06-arc-ops-01",
+   "title": "Deloitte global contact center survey: AI-mature organizations are 85% more profitable; 35% use agentic AI",
+   "summary": "In Deloitte Digital's 2026 global contact center survey, contact centers with mature AI capabilities were 85% more profitable than others and had lower attrition and cost per contact. 35% already use agentic AI in operations. Consumers said they spend 36% more with companies that give good service, yet fewer than 1 in 5 leaders think their current strategy is effective enough."
+  },
+  {
+   "id": "2026-06-arc-ops-02",
+   "title": "Valoir survey: 59% of contact centers have no plans to cut staff despite AI, and only 30% changed their KPIs",
+   "summary": "A Valoir survey of about 150 North American contact center leaders found 59% had no plans to reduce staff, 19% had already cut and 22% plan cuts within 12 months. 95% had adopted at least 1 AI or automation capability, but only about 1 in 5 had changed pay to fit new roles, and 30% had changed their KPIs. Data integration was the biggest barrier to AI agent results."
+  },
+  {
+   "id": "2026-06-arc-people-01",
+   "title": "Forrester expects 49% of customer service jobs to be lost to AI by 2030",
+   "summary": "Forrester predicts that 49% of today's customer service jobs will be lost to AI by 2030, estimating that a high-volume contact center of 1,191 people would shrink 58% to 504 in 5 years. It advises using natural attrition, averaging about 60% a year, to avoid mass layoffs and to invest in reskilling, citing IKEA, which moved some 8,500 agents into interior design advisory roles."
+  },
+  {
+   "id": "2026-06-arc-people-02",
+   "title": "Verizon CEO says AI agents will replace a large share of customer service jobs",
+   "summary": "Verizon CEO Dan Schulman said AI could replace a large share of customer service roles. He said a trial over the past three months that replaced some agent work with AI agents improved customer satisfaction by 1,280 bp. Verizon set aside $20 million to reskill affected staff, and he added that complex inquiries should be handled by people and AI together."
+  },
+  {
+   "id": "2026-06-arc-korea-01",
+   "title": "4 in 10 subscription services have no phone customer center; Seoul asks for clearer contact details",
+   "summary": "When Seoul's e-commerce center reviewed 19 subscription services in 6 categories such as shopping, delivery and taxis, 8 (42.1%) had no phone customer center, and reaching an agent took 4.8 steps on average. Consumers preferred phone (46.5%) and 1:1 chat (35.8%), with AI chatbots at 4.1%. The city asked the businesses to make their contact details easier to find.",
+   "source": "Money Today"
+  },
+  {
+   "id": "2026-06-arc-korea-02",
+   "title": "3 months into the Yellow Envelope Act, 0 real bargaining sessions with contact center prime contractors; KCTU plans a July general strike",
+   "summary": "At a June 16 press conference, the KCTU said that since the amended Trade Union Act took effect on March 10 it had requested bargaining from about 500 prime contractors, but none had actually come to the table. The Korea Student Aid Foundation was recognized as an employer by a regional labor relations commission on June 10, while the KCTU said the National Tax Service split the bargaining units and rejected every agenda item. The KCTU announced a general strike for July 15.",
+   "source": "KCTU"
+  },
+  {
+   "id": "2026-06-arc-korea-03",
+   "title": "60.8% of agents at AICC workplaces say conditions worsened; 87.5% prefer human service",
+   "summary": "In an FKTU research institute survey, 60.8% of agents at workplaces that introduced AICC said their working conditions had worsened, and daily complaints rose about 17%. In finance, satisfaction with AI service was 20% and dissatisfaction 54.2%, and 87.5% preferred human agents. KT handles about 40% of weekday service with AI, and the article notes there are still no rules guaranteeing AI service quality or a path to a human agent.",
+   "source": "Kuki News"
+  },
+  {
+   "id": "2026-06-arc-global-01",
+   "title": "Concentrix to add 5 centers and 11,000 jobs in Egypt",
+   "summary": "Concentrix will open 5 new service centers in the Delta, Upper Egypt and elsewhere within 2 years and hire about 11,000 people. It currently runs 13 centers with about 24,000 staff in Egypt and plans to reach 28,000 by the end of 2026. Egypt is the company's 3rd-largest operating hub worldwide, after India and the Philippines."
+  },
+  {
+   "id": "2026-06-arc-global-02",
+   "title": "Philippine contact center and BPM workforce grows 4% to 1.68 million despite AI worries",
+   "summary": "According to the Contact Center Association of the Philippines (CXAP), the contact center and BPM workforce grew 4% in 2025 to 1.68 million, and revenue rose 6.9% to $33.9 billion. The 2026 forecast is 1.73 million workers and $35.7 billion in revenue. The industry named talent readiness as the biggest obstacle to wider AI adoption."
+  },
+  {
+   "id": "2026-06-arc-global-03",
+   "title": "Concentrix shares plunge 21% on a lower annual outlook, and Teleperformance falls 13% with it",
+   "summary": "When Concentrix cut its 2026 revenue outlook to $9.93-10.03 billion, its shares fell more than 21% in premarket trading, and operating income dropped from $148.3 million 1 year earlier to $95.4 million. Teleperformance, with no news of its own, also fell about 13%, renewing investor fears that AI will erode the business base of large BPOs."
+  }
+ ]
+}

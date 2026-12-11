@@ -88,3 +88,46 @@ test('overlay: 목록은 id로 짝짓고, 길이가 달라진 묵은 목록은 �
   assert.deepEqual(checkOverlay(src, { _source: 'h', items: [{ id: 'b', title: 'B' }, { id: 'a', title: 'A' }] }, { hash: 'h' }).errors, []);
   assert.ok(checkOverlay(src, { _source: 'h', items: [{ id: 'zz', title: 'Z' }] }, { hash: 'h' }).errors.some((e) => e.includes('zz')));
 });
+
+test('sameNumbers: 천만·백만·천억 같은 겹단위', () => {
+  assert.equal(sameNumbers('7천만~9천만 유로', '€70-90 million'), true);
+  assert.equal(sameNumbers('5백만 명', '5 million people'), true);
+  assert.equal(sameNumbers('3천억 원', '300 billion won'), true);
+  assert.equal(sameNumbers('7천만 유로', '€7,000'), false);
+});
+
+test('sameNumbers: "in 2025 to $7.3 billion"의 2025는 범위가 아니다', () => {
+  assert.equal(sameNumbers('2025년 14% 줄어든 73억 달러', 'fell 14% in 2025 to $7.3 billion'), true);
+  assert.equal(sameNumbers('185만~214만 명', '1.85-2.14 million people'), true);
+});
+
+test('sameNumbers: 81만 9,902건처럼 단위 뒤 맨숫자', () => {
+  assert.equal(sameNumbers('81만 9,902건에서 56만 3,143건으로', 'from 819,902 to 563,143'), true);
+  assert.equal(sameNumbers('2023년 81만 9,902건', 'in 2023, 819,902'), true);
+});
+
+test('sameNumbers: 띄어 쓰지 않은 1만1,496개', () => {
+  assert.equal(sameNumbers('일자리 1만1,496개', '11,496 jobs'), true);
+});
+
+test('sameNumbers: 1만427개 (단위 바로 뒤 세 자리)', () => {
+  assert.equal(sameNumbers('전년 1만427개', '10,427 the year before'), true);
+});
+
+test('sameNumbers: 4~6월 같은 달 범위는 달 이름으로', () => {
+  assert.equal(sameNumbers('2025년 4~6월', 'April to June 2025'), true);
+  assert.equal(sameNumbers('7월 14~16일', 'July 14-16'), true);
+});
+
+test('sameNumbers: B2B의 2B는 20억이 아니다', () => {
+  assert.equal(sameNumbers('58%(B2B는 74%)', '58% (74% in B2B)'), true);
+});
+
+test('sameNumbers: R24 billion 같은 통화 기호 뒤 단위는 그대로', () => {
+  assert.equal(sameNumbers('연 240억 랜드', 'R24 billion a year'), true);
+});
+
+test('sameNumbers: 제50조는 조(兆)가 아니라 조항', () => {
+  assert.equal(sameNumbers('EU AI법 제50조가', 'Article 50 of the EU AI Act'), true);
+  assert.equal(sameNumbers('50조 원', '50 trillion won'), true);
+});

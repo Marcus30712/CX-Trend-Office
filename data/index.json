@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-11T07:03:27.957Z",
+ "generatedAt": "2026-12-11T08:41:54.484Z",
  "lastCollectedAt": "2026-12-11T06:45:30+09:00",
  "itemFiles": [
   "2026-12-11.json",
@@ -26,8 +26,16 @@
  "en": [
   "advice/2026-12-05.json",
   "archive/items/2026-01.json",
+  "archive/items/2026-02.json",
   "archive/items/2026-03.json",
+  "archive/items/2026-04.json",
   "archive/items/2026-05.json",
+  "archive/items/2026-06.json",
+  "archive/items/2026-07.json",
+  "archive/items/2026-08.json",
+  "archive/items/2026-09.json",
+  "archive/items/2026-10.json",
+  "archive/items/2026-11.json",
   "items/2026-12-01.json",
   "items/2026-12-02.json",
   "items/2026-12-05.json",
@@ -36,12 +44,16 @@
   "items/2026-12-08.json",
   "items/2026-12-09.json",
   "items/2026-12-10.json",
+  "items/2026-12-11.json",
   "reports/2026-01-review.json",
   "reports/2026-02-review.json",
   "reports/2026-03-review.json",
   "reports/2026-04-review.json",
   "reports/2026-05-review.json",
+  "reports/2026-06-review.json",
+  "reports/2026-07-review.json",
   "reports/2026-08-review.json",
+  "reports/2026-09-review.json",
   "reports/2026-10-review.json",
   "reports/2026-11-review.json",
   "reports/2026-12-02-briefing.json",
@@ -52,6 +64,7 @@
   "reports/2026-12-10-briefing.json",
   "reports/2026-12-11-briefing.json",
   "reports/2026-q1-review.json",
+  "reports/2026-q2-review.json",
   "reports/2026-q3-review.json"
  ],
  "archiveFiles": [
@@ -259,6 +272,7 @@
     "finance",
     "saas"
    ],
+   "enHeadline": "September: a failed first chatbot experience is hard to undo and customers want human service enough to pay more, while frontlines move to protect jobs and emotional labor through unions and law",
    "archive": true,
    "scope": "month",
    "period": {
@@ -309,6 +323,7 @@
     "public",
     "telecom"
    ],
+   "enHeadline": "July: as customers turn first to outside AI and companies cut service staff, Korean contact centers stop work to demand bargaining with prime contractors",
    "archive": true,
    "scope": "month",
    "period": {
@@ -334,6 +349,7 @@
     "telecom",
     "ecommerce"
    ],
+   "enHeadline": "Q2: contrary to hopes that AI would lighten the load, the burden on remaining agents and demand for human service grew, as job-cut forecasts and BPO restructuring collided",
    "archive": true,
    "scope": "quarter",
    "period": {
@@ -361,6 +377,7 @@
     "public",
     "finance"
    ],
+   "enHeadline": "June: amid forecasts that half of service jobs will vanish and big AI acquisitions, BPO stocks wobble and frontlines try to keep human service",
    "archive": true,
    "scope": "month",
    "period": {

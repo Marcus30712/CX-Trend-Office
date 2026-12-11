@@ -1,0 +1,84 @@
+{
+ "_source": "b22720ac312d",
+ "items": [
+  {
+   "id": "2026-11-arc-ai-01",
+   "title": "Gartner: 21% of customer service leaders cut agent headcount because of AI, by an average of 16.7%",
+   "summary": "A Gartner survey of 275 customer service leaders in July-August found 21% had reduced agent headcount because of AI, and those organizations cut an average of 16.7% over the past 18 months. 7% have rehired people after cuts, and 11% plan to rehire within 18 months. Hiring freezes (45%) and moving agents into other roles (71%) were more common than layoffs."
+  },
+  {
+   "id": "2026-11-arc-ai-02",
+   "title": "Microsoft outage takes Dynamics 365 Contact Center down for nearly 8 hours",
+   "summary": "During a large Microsoft 365 outage on November 12, Dynamics 365 Contact Center was down for nearly 8 hours and agents could not log in. Microsoft's preliminary report blamed a latent defect from a July network gateway change, Teams failover traffic converging on the same gateway, and about 14% of capacity that was already offline. It shows that contact centers relying on cloud service platforms need a fallback plan for outages."
+  },
+  {
+   "id": "2026-11-arc-ai-03",
+   "title": "Webex Contact Center supports external voice AI and separate audio streams for calls",
+   "summary": "Cisco added a WebSocket option to Webex Contact Center's external virtual agent connector, making it easier to plug other companies' voice AI into live calls. It also added a feature that sends customer and agent audio separately to external services for transcription, analytics and agent assist. Competition among open platforms that let companies plug in AI they have already bought continues."
+  },
+  {
+   "id": "2026-11-arc-ops-01",
+   "title": "64% of holiday shoppers spend over 30 minutes on phone support, and only 25% resolve it on the first call",
+   "summary": "A PolyAI survey of more than 1,000 US consumers found 64% spend more than 30 minutes on phone support during the holiday season for things like order status or flight changes. Only 25% resolved their issue on the first call, and 2/3 had abandoned a purchase or canceled an order because of bad customer service. About 7 in 10 said they would use voice AI if it answered right away with no wait."
+  },
+  {
+   "id": "2026-11-arc-ops-02",
+   "title": "TTEC Q3 revenue down 5.2%; service operations down 6.8% but margins improve",
+   "summary": "TTEC's Q3 revenue was $492.2 million, down 5.2% from 1 year earlier, and revenue at TTEC Engage, which runs service operations, fell 6.8%. Adjusted EBITDA, however, rose to $51.5 million, or 10.5% of revenue, improving profitability. The company kept its revenue outlook for the year at $1.94-1.99 billion."
+  },
+  {
+   "id": "2026-11-arc-ops-03",
+   "title": "TaskUs posts record Q3 revenue of $314.7 million as AI services grow 27.7%",
+   "summary": "TaskUs's Q3 revenue was $314.7 million, $12.7 million above the top of its own guidance, and AI services revenue rose 27.7% from 1 year earlier. The company raised its revenue outlook for the year by $20 million to about $1.25 billion. Its adjusted EBITDA margin, however, fell from 21.2% to 18.8%."
+  },
+  {
+   "id": "2026-11-arc-people-01",
+   "title": "Italy's outsourced call centers strike nationwide as unions warn 13,000 jobs are at risk",
+   "summary": "Italy's 3 largest union confederations held a national strike of outsourced call centers on November 11, with rallies in several cities. The unions say ongoing disputes put about 5,000 jobs on the line, and that automation and AI could leave 30% of the roughly 43,000 workers under the telecom collective agreement, about 13,000 people, structurally surplus. They called for a permanent government task force, a cap on the weight of price in tenders, and funding for reskilling."
+  },
+  {
+   "id": "2026-11-arc-people-02",
+   "title": "Coupang Eats' remote call center agents form a subcontractor union",
+   "summary": "Subcontracted agents at the Coupang Eats call center held an online general meeting on November 17 and set up a branch under the Service General Workers' Union. More than 95% of the roughly 1,000 agents work from home, and the branch said a perfect-attendance allowance of 100,000 won a month was cut to 60,000 won and then stopped from April this year. The branch plans to bargain for restoring the allowance, fair evaluations, emotional labor protection and job security.",
+   "source": "Maeil Labor News"
+  },
+  {
+   "id": "2026-11-arc-korea-01",
+   "title": "120 Dasan Call Foundation union goes on full strike after pay talks break down, delaying Seoul's 120 service",
+   "summary": "The union at the 120 Dasan Call Foundation, which handles Seoul's citizen service line, began a full strike early on November 20 after this year's pay talks broke down. During the strike, calls took longer to connect, service focused mainly on giving out the relevant department's number, and some calls were handled by office staff. The Seoul Talk chatbot and sign language and foreign language services ran normally.",
+   "source": "News S"
+  },
+  {
+   "id": "2026-11-arc-korea-02",
+   "title": "AI use cases up 400%, but only 1 in 5 pays off: outsourcing contracts need a resolution standard",
+   "summary": "Citing a Gartner survey, Outsourcing Times reported that organizations' AI use cases grew more than 400% on average in 1 year, yet only 1 in 5 delivered a return on investment. In a Taobao experiment, AI-assisted chats were 16.8% shorter, but customer ratings were about 0.41 points lower out of 5. The article advises writing into outsourced contact center contracts what counts as 1 resolution, how repeat contacts are counted, and who pays to rework errors.",
+   "source": "Outsourcing Times"
+  },
+  {
+   "id": "2026-11-arc-korea-03",
+   "title": "Changwon runs a wellness program for citizen call center agents who handle 1,692 calls a day",
+   "summary": "On November 26, Changwon Special City held a cypress-wood Christmas tree making program for its citizen call center agents. It was meant to ease the emotional labor and job stress built up from handling an average of 1,692 calls a day. The call center opened in 2012 and has 21 agents, and the city said it will continue its mental health programs.",
+   "source": "Hanbang News"
+  },
+  {
+   "id": "2026-11-arc-global-01",
+   "title": "Philippine BPOs turn to move-in-ready offices to cut costs as flexible office demand rises 48%",
+   "summary": "According to Colliers Philippines, IT-BPM companies leased about 197,000 sq m of office space in Metro Manila from January to September this year, and demand for flexible workspace rose 48% to about 64,000 sq m. BPO firms are looking for move-in-ready offices to cut upfront costs and start new contracts quickly. Over the same period, total office transactions in Metro Manila fell 26%."
+  },
+  {
+   "id": "2026-11-arc-global-02",
+   "title": "India's domestic BPO hiring up 12% as regional-language demand jumps 81% and English requirements fall 32%",
+   "summary": "ETV Bharat noted that customer frustration with AI service will not bring old BPO jobs back. Apna Jobs data show demand for domestic BPO hiring in India rose 12% in the first half of FY2027, with demand for Indian regional languages up 81% and English requirements down 32%. According to a Cresta report, 9% of service conversations are resolved by AI alone, and 76% are solved by AI and people together."
+  },
+  {
+   "id": "2026-11-arc-global-03",
+   "title": "iQor officially opens its New Cairo center in Egypt, growing to 5,000 staff within 5 years",
+   "summary": "US BPO iQor officially opened its New Cairo center, built with Egypt's Information Technology Industry Development Agency (ITIDA). The center opened with 500 seats in January, will add 500 more in 2027, and the company plans to grow its Egypt workforce to 5,000 within 5 years. It currently operates in 8 languages, and the company said 88% of its revenue this year is delivered with AI tools."
+  },
+  {
+   "id": "2026-11-arc-global-04",
+   "title": "India's Vertex Group buys customer acquisition specialist IMMERGIX, its 5th acquisition in 15 months",
+   "summary": "Indian CX outsourcing company Vertex Group acquired IMMERGIX, a customer acquisition and management specialist with more than 300 staff, for $3 million. IMMERGIX serves clients in North America, the UK and India, and its founder will lead Vertex's North American expansion. Vertex has spent more than $30 million on acquisitions since 2025 and aims for 2 or more acquisitions a year over the next 3 years."
+  }
+ ]
+}

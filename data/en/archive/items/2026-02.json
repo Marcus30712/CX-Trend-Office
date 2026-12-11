@@ -1,0 +1,88 @@
+{
+ "_source": "b62fbb8cad74",
+ "items": [
+  {
+   "id": "2026-02-arc-ai-01",
+   "title": "Gartner: 91% of customer service leaders feel executive pressure to adopt AI",
+   "summary": "A Gartner survey of 321 customer service and support leaders in October 2025 found that 91% are under pressure from executives to implement AI. Their top priorities for the year were customer satisfaction, operational efficiency and self-service success. 84% of the organizations plan to add new skills to agent roles and change hiring profiles, and 58% plan to develop agents into knowledge management specialists."
+  },
+  {
+   "id": "2026-02-arc-ai-02",
+   "title": "84.7% of consumers prefer human agents over AI, but positive experiences with AI text support are rising",
+   "summary": "A Metrigy survey of 503 consumers found that 84.7% prefer talking to a human agent over an AI agent, and 80.1% would still choose a human even if resolution were guaranteed. Positive experiences with AI text support rose from 35.9% at the end of 2024 to 48.9% at the end of 2025. Consumers found AI most useful for routing to the right person, checking deliveries and orders, and changing bookings."
+  },
+  {
+   "id": "2026-02-arc-ai-03",
+   "title": "OpenAI hires OpenClaw developer as personal AI agents that contact companies for customers move closer",
+   "summary": "OpenAI hired the developer of OpenClaw, an open-source AI agent that links messengers and everyday apps to book flights or cancel subscriptions on a user's behalf. The article notes that AI acting for consumers will soon contact company contact centers, and cites an analysis that inquiry volume could grow 3-5 times as a result. Identity verification and fraud liability for AI-originated requests remain unsolved."
+  },
+  {
+   "id": "2026-02-arc-ops-01",
+   "title": "ISG: BPO contract value fell 14% in 2025 to its lowest since 2020, with a rebound expected this year",
+   "summary": "According to ISG, annual contract value (ACV) for BPO fell 14% in 2025 to $7.3 billion, the lowest since 2020, with declines in all three regions. Financial services dropped 25% to its lowest since 2017, while healthcare grew 7% and energy 18%. With Q4 ACV recovering to $2.2 billion, ISG expects a rebound in 2026 led by industry-specific BPO."
+  },
+  {
+   "id": "2026-02-arc-ops-02",
+   "title": "WFM survey: absenteeism and lateness remain the top scheduling headache, and few use AI yet",
+   "summary": "In the 2026 state of WFM report by Peopleware and Call Centre Helper, 40% of respondents named absenteeism and lateness as their biggest scheduling problem, down from 47% in 2024. WFM system use hit a record 66%, but more than 60% still build forecasts and schedules in spreadsheets, and about 60% do not use AI in WFM. This is a vendor report."
+  },
+  {
+   "id": "2026-02-arc-ops-03",
+   "title": "US customer satisfaction (ACSI) flat at 76.9, with no meaningful gain since 2017",
+   "summary": "Based on about 200,000 customer responses, the American Customer Satisfaction Index put the national score for Q4 2025 at 76.9 out of 100. That matched the score 6 months earlier to the first decimal place and was 0.5% lower than 1 year before. ACSI said national customer satisfaction has seen no real improvement since 2017."
+  },
+  {
+   "id": "2026-02-arc-people-01",
+   "title": "Gartner: half of companies that cut service staff because of AI will rehire by 2027",
+   "summary": "Gartner predicts that 50% of companies that cut staff because of AI will rehire people for similar work under new job titles by 2027. In its survey of 321 customer service leaders, only 20% said they had reduced agent headcount because of AI, and most were keeping headcount steady while supporting more customers. Gartner said recent layoffs were driven more by economic conditions than by automation."
+  },
+  {
+   "id": "2026-02-arc-people-02",
+   "title": "Philippine Senate begins review of 1.9 million IT-BPM jobs at risk from AI",
+   "summary": "At a February 18 hearing, the Philippine Senate science and technology committee raised concerns that AI and cybersecurity threats could shake the country's position as an IT-BPM hub, and a resolution was filed to review the industry's AI readiness. The industry employs about 1.9 million people. One local firm lost clients to automation and shrank from more than 300 staff to under 100, with cuts concentrated in entry-level roles."
+  },
+  {
+   "id": "2026-02-arc-people-03",
+   "title": "Workday cuts about 400 jobs, mostly in customer operations, as support teams keep shrinking",
+   "summary": "Workday disclosed in a regulatory filing that it will cut about 400 people, roughly 2% of its workforce, mainly in non-revenue roles in its global customer operations team. The article also points to support staff cuts at Salesforce and Atlassian. By contrast, ServiceNow is changing its support model without layoffs, even though AI has sharply reduced customer inquiry demand."
+  },
+  {
+   "id": "2026-02-arc-korea-01",
+   "title": "K Bank cuts handling time by over 1 minute with a contact-center AI assistant",
+   "summary": "K Bank built an AI assistant for its contact center that analyzes agent-customer conversations in real time, identifies the question, and searches the internal knowledge management system (KMS) to suggest answers. It runs on a finance-specific private LLM introduced last February, and product and promotion changes are reflected in real time. After launch, average handling time per inquiry fell by more than 1 minute.",
+   "source": "Asia Economy"
+  },
+  {
+   "id": "2026-02-arc-korea-02",
+   "title": "NHIS contact center union leader ends hunger strike after 17 days as a mediation plan on permanent status emerges",
+   "summary": "A Korean Public Service and Transport Workers' Union branch leader, who had been fasting to demand that National Health Insurance Service contact center agents become permanent employees without probation, ended the hunger strike after 17 days. Mediation by a National Assembly member discussed job security during the 3-month probation, 15 days of annual leave, and guaranteed conversion for foreign-national agents. The timing of the subsidiary's launch and the conversion date remained unresolved, with further mediation set for March 4.",
+   "source": "Maeil Labor News"
+  },
+  {
+   "id": "2026-02-arc-korea-03",
+   "title": "OpenAI's new voice model points contact centers toward technology-led operations",
+   "summary": "Outsourcing Times argued that gpt-realtime-1.5, the voice model OpenAI released on February 23, could shift contact center operations from people-led to technology-led. It processes speech directly instead of converting it to text in several steps, and alpha tester Genspark said its issue rate fell from 4.2% to 2.1%. The article expects growing pressure to automate simple inquiries and redesign outsourced operations.",
+   "source": "Outsourcing Times"
+  },
+  {
+   "id": "2026-02-arc-global-01",
+   "title": "Teleperformance posts €10.2 billion in 2025 revenue and names a former McKinsey partner as CEO",
+   "summary": "Teleperformance (TP), the world's largest CX outsourcing company, reported 2025 revenue of €10,209 million, up 1.3% like for like. It guided to 0-2% revenue growth for 2026, and former McKinsey senior partner Jorge Amar becomes CEO on March 16. Alongside a medium-term plan targeting 4-6% annual growth through 2028, it flagged €70-90 million in restructuring costs for 2026."
+  },
+  {
+   "id": "2026-02-arc-global-02",
+   "title": "TaskUs Q4 revenue up 14%, beating market expectations",
+   "summary": "US-based BPO TaskUs reported Q4 2025 revenue of $313 million, up 14.1% year on year and about 3% above market expectations. Full-year 2025 revenue was $1,184 million, and Q1 2026 revenue guidance was about $297 million. The company provides customer experience management and content moderation alongside AI data services."
+  },
+  {
+   "id": "2026-02-arc-global-03",
+   "title": "Kenya's 4 largest BPOs form an outsourcing alliance targeting 100,000 jobs",
+   "summary": "CCI Kenya, CloudFactory, Teleperformance Kenya and Sama, the 4 biggest of Kenya's BPO and digital services firms, formed the Outsourcing Alliance of Kenya (OAK). The alliance aims to create 100,000 additional jobs over the long term and is calling for wider special economic zone tax benefits for BPOs employing more than 300 people. Kenya's BPO and IT services industry currently employs over 60,000 people directly."
+  },
+  {
+   "id": "2026-02-arc-global-04",
+   "title": "India's IT-BPM industry expects $315 billion in FY2026 revenue",
+   "summary": "India's IT industry body Nasscom forecast technology industry revenue of $315 billion for FY2026, up 6.1%. Exports are estimated at $246 billion and net new hiring at 135,000, and AI-related revenue was disclosed for the first time at $10-12 billion. These figures cover the whole technology industry, including BPM."
+  }
+ ]
+}

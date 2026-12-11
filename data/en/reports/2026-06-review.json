@@ -1,0 +1,41 @@
+{
+ "_source": "ab802530dc10",
+ "headline": "June: amid forecasts that half of service jobs will vanish and big AI acquisitions, BPO stocks wobble and frontlines try to keep human service",
+ "pmNote": "Boss, looking back, June was the month predictions poured in that AI would sharply cut service jobs. In the news Park Minji brought us, Forrester expects 49% of customer service jobs to disappear by 2030, yet in practice more contact centers, 59%, had no plans to cut staff.",
+ "themes": [
+  {
+   "title": "Forecasts of job losses versus mixed frontline plans",
+   "body": "Forrester expects 49% of customer service jobs to be lost to AI by 2030, and Verizon's CEO said AI agents could replace much of the work while setting aside $20 million for reskilling. Yet in a Valoir survey, 59% of North American contact centers had no plans to cut staff, while a Lively survey found 44% planning cuts within 1 year. With such a gap between forecasts and actual plans, the frontline challenge is how to use natural attrition and reskilling."
+  },
+  {
+   "title": "AI service platforms race through big acquisitions and fast builds",
+   "body": "Salesforce agreed to buy AI service company Fin (formerly Intercom) for about $3.6 billion, and CCW 2026 was full of tools and cases for building AI agents in natural language and going live in a few weeks. AI service is no longer a separate experiment but is being bundled as a core feature of CRM and contact center platforms."
+  },
+  {
+   "title": "Results depend on maturity, and projects often stall",
+   "body": "In a Deloitte survey, contact centers with mature AI capabilities were 85% more profitable, yet fewer than 1 in 5 leaders think their current strategy is good enough. A Lively survey found 43% of AI projects delayed or halted, and in a Valoir survey only 30% had updated their KPIs for new roles. Data integration and redesigned metrics and rewards, more than adoption itself, are deciding success."
+  },
+  {
+   "title": "In Korea, reaching a person by phone gets harder and the debate over agent pay and conditions grows",
+   "body": "A Seoul city review found that 8 of 19 subscription services had no phone customer center, while 46.5% of consumers preferred the phone, far ahead of AI chatbots at 4.1%. In an FKTU research institute survey, 60.8% of agents at workplaces with AICC said working conditions had worsened, and the KCTU announced a general strike for July, saying there was still no real bargaining with contact center prime contractors 3 months after the Yellow Envelope Act took effect."
+  },
+  {
+   "title": "BPO: stock shocks and site expansion pull in opposite directions",
+   "body": "When Concentrix lowered its annual revenue outlook, its shares fell more than 21%, and Teleperformance dropped 13% alongside it. Meanwhile Concentrix plans to add 5 centers and 11,000 jobs in Egypt, and the Philippine contact center and BPM workforce grew 4% to 1.68 million. Investors worry about AI erosion, but employment in low-cost hubs is still growing."
+  }
+ ],
+ "industrySummary": {
+  "common": "Forecasts of service job losses, AI agent announcements at CCW 2026, stalled AI projects and falling BPO stocks led the month.",
+  "saas": "Salesforce agreed to acquire AI service company Fin for about $3.6 billion.",
+  "telecom": "Verizon's CEO spoke of AI agents replacing service roles, and KT handles about 40% of weekday service with AI.",
+  "finance": "Satisfaction with AI service in Korean finance was only 20%, and 87.5% preferred human agents.",
+  "ecommerce": "4 in 10 subscription services had no phone customer center, so the Seoul city government asked them to improve contact information.",
+  "public": "The KCTU announced a general strike, saying there was no real bargaining with public contact center prime contractors 3 months after the Yellow Envelope Act took effect."
+ },
+ "regionSummary": {
+  "apac": "The Philippine contact center and BPM workforce grew 4% to 1.68 million.",
+  "americas": "Concentrix shares fell more than 21% after it lowered its annual revenue outlook.",
+  "europe": "Teleperformance shares also fell about 13% in the wake of the Concentrix shock.",
+  "mea": "Concentrix plans to add 5 centers and 11,000 jobs in Egypt."
+ }
+}

@@ -1,0 +1,104 @@
+{
+ "_source": "f44413537e82",
+ "items": [
+  {
+   "id": "2026-09-arc-ai-01",
+   "title": "Gartner: only 27% of customers who had a bad chatbot experience will try it again",
+   "summary": "A Gartner survey of 3,566 customers in February-March 2026 found only 27% would use a chatbot again after a negative experience. 49% said they would have used a chatbot if the company offered one, but only 7% actually used one in their most recent service interaction. A failed first experience is a major barrier to moving customers to self-service."
+  },
+  {
+   "id": "2026-09-arc-ai-02",
+   "title": "Genesys reports about $2.9 billion in cloud ARR and unveils a wave of AI agent orchestration tools",
+   "summary": "At Xperience 2026, Genesys said its cloud annual recurring revenue reached about $2.9 billion, up more than 30% year on year, and AI-related revenue topped $400 million. It released AI control and context-awareness features immediately and unveiled a virtual agent built on a large action model. A Brazilian apparel retailer was cited as raising customer retention from 30% to 84%."
+  },
+  {
+   "id": "2026-09-arc-ai-03",
+   "title": "Australia's Telstra automates outage compensation refunds with Salesforce AI agents",
+   "summary": "Australian telco Telstra put AI agents built on Salesforce Agentforce into live work. They automatically check refund eligibility, calculate amounts and update records for customers waiting on fixed-line repairs, aiming to ease the admin load on more than 1,000 service staff. Agents for billing and payment inquiries and for sorting enterprise sales emails will be added next."
+  },
+  {
+   "id": "2026-09-arc-ai-04",
+   "title": "43% of consumers would pay more for guaranteed human service; 44% say AI made reaching a person harder",
+   "summary": "An Alchemer survey of 2,009 US consumers found 44% said AI has made it harder to reach a person when they need one. 43% would pay more for a product that guarantees human service, 37% had AI misunderstand their question, and 26% had received wrong information."
+  },
+  {
+   "id": "2026-09-arc-ops-01",
+   "title": "Philippines' IBPAP forms an investment coalition targeting Australia, Japan, the Middle East and the UK to reduce US reliance",
+   "summary": "The IT and Business Process Association of the Philippines formed a coalition with advisory firms, property developers, banks and investment promotion agencies to attract foreign companies. It plans to target Australia, Japan, the Middle East and the UK to reduce dependence on the US market, focusing mainly on mid-sized firms in finance, insurance and healthcare. In the best case, the industry projects $50.5 billion in revenue and 2.14 million jobs by 2028."
+  },
+  {
+   "id": "2026-09-arc-ops-02",
+   "title": "BPO M&A reaches 32 deals this year, while contact center deals fall to 6",
+   "summary": "According to Capstone Partners' September BPO market report, industry M&A reached 32 deals so far this year, 2 more than the year before, with private equity's share at a record 62.5%. Contact center deals, however, fell to 6 from 7 in the same period last year. Since 2024, the average deal value has been 2.5 times revenue, up from 1.6 times in 2022-2023."
+  },
+  {
+   "id": "2026-09-arc-ops-03",
+   "title": "Arizona's 90,000 call center workers face job insecurity between offshoring and AI",
+   "summary": "Nearly 90,000 people work in call centers in Arizona, and unions worry that overseas competition and AI together threaten their jobs. Senators Gallego and Justice are asking the FCC to require disclosure when calls are routed to overseas call centers, a choice to reach a US-based agent, and a guaranteed path to a person when AI answers."
+  },
+  {
+   "id": "2026-09-arc-people-01",
+   "title": "750 WestJet call center employees in Calgary vote 89% in favor of unionizing",
+   "summary": "750 employees at WestJet's Calgary contact center voted 89% in favor of joining Canadian union Unifor. The union said about 400 jobs have moved to TELUS Digital in El Salvador since October 2024 and local hiring has been frozen. Outsourcing, schedules, discipline and pay were cited as the main reasons for unionizing."
+  },
+  {
+   "id": "2026-09-arc-people-02",
+   "title": "Michigan lawmakers and CWA push for a vote on bills requiring notice before moving call centers overseas",
+   "summary": "Michigan lawmakers and the Communications Workers of America (CWA) called for a vote on bills (HB 6069 and 6070) that would require companies to notify the state before moving call center jobs overseas. If passed, the state could claw back loans, grants and tax breaks the company received. Earlier bills were vetoed by the governor, and the union noted that the existing WARN Act failed to prevent the closure of a dozen or so CWA call centers."
+  },
+  {
+   "id": "2026-09-arc-people-03",
+   "title": "From October 30, UK employers are liable for customer harassment of staff; contact centers need to prepare",
+   "summary": "From October 30 in the UK, employers are liable when 3rd parties such as customers harass their staff, and are exempt only if they can show they took all reasonable steps. In an Institute of Customer Service survey, 42% of frontline staff had faced hostile behavior in the past 6 months. The article advises contact centers to review handling time targets and set criteria and reporting procedures that let agents end abusive calls."
+  },
+  {
+   "id": "2026-09-arc-people-04",
+   "title": "CCMA report: AI has widened frontline agents' authority, but emotionally demanding contacts are rising",
+   "summary": "The 2026 contact center evolution report by the UK's Customer Contact Management Association (CCMA) with Cresta found AI is building frontline capability while making operations more complex. It confirmed a trend of simple inquiries being automated and agents being left with long, emotionally demanding contacts. The report named communicating constant change, psychological safety and frontline capability building as key leadership tasks."
+  },
+  {
+   "id": "2026-09-arc-korea-01",
+   "title": "ElevenLabs helps Korean CCaaS firm Matrix Cloud build AI contact centers",
+   "summary": "ElevenLabs supplied its voice AI agent platform to cloud contact center company Matrix Cloud. Matrix Cloud had struggled with response delays of more than 3 seconds and high maintenance costs from separately chaining speech recognition, language models and speech synthesis. It said switching to a single managed conversation flow cut the time to build AI agents and its infrastructure costs.",
+   "source": "Byline Network"
+  },
+  {
+   "id": "2026-09-arc-korea-02",
+   "title": "Bank AI service expands to multimodal as complaints grow; Financial Supervisory Service considers a contact center review",
+   "summary": "Major banks are expanding AI service with generative AI voice agents and service that links calls and screens. But complaints continue about the so-called AI runaround, where questions are misunderstood or reaching an agent is delayed. The Financial Supervisory Service is reportedly considering a review of bank contact center operations and complaint handling, including delays in reaching agents.",
+   "source": "News Tomato"
+  },
+  {
+   "id": "2026-09-arc-korea-03",
+   "title": "LG Uplus pursues an AI-native contact center aiming for 0 customer wait time by 2030",
+   "summary": "LG Uplus said it will build an AI-native contact center that eliminates customer wait time by 2030. The average time to reach an agent fell about 90%, from 47 seconds in 2024 to 5 seconds this year, and total service time fell 16%. It targets more than 50% average annual growth in AICC revenue, and customers aged 65 and over are connected to agents first.",
+   "source": "Herald Business"
+  },
+  {
+   "id": "2026-09-arc-korea-04",
+   "title": "Hana Bank and KB Kookmin Bank agree with subcontracted call center unions to form emotional labor protection councils",
+   "summary": "Hana Bank and KB Kookmin Bank agreed with subcontracted call center unions to form councils of prime contractors, subcontractors and unions from October to discuss emotional labor protection. The unions withdrew the mediation request they filed with the National Labor Relations Commission on September 9. It was seen as the first case since the amended Trade Union Act took effect in which labor and management set their own bargaining agenda in a prime-subcontractor mediation.",
+   "source": "Money Today Broadcasting (MTN)"
+  },
+  {
+   "id": "2026-09-arc-global-01",
+   "title": "One month into France's telemarketing rules, small Moroccan call centers close while large firms keep hiring",
+   "summary": "Since France made prior consent mandatory, small call centers with 50-100 staff in Casablanca and elsewhere have closed one after another. Large firms, by contrast, are moving outbound staff into customer service and continuing to hire. Morocco's call center workforce is about 150,000, with telemarketing about 15% of the work."
+  },
+  {
+   "id": "2026-09-arc-global-02",
+   "title": "Kenya plans to spread BPO and GBS jobs to regional cities beyond Nairobi",
+   "summary": "Kenya's government said it will expand BPO and global business services hubs beyond Nairobi and Mombasa to Nakuru, Nyeri, Kericho and Eldoret. Of Kenya's 350,000 digital economy jobs, more than 40,000 are in BPO and GBS. Teleperformance runs more than 2,500 seats locally and keeps expanding."
+  },
+  {
+   "id": "2026-09-arc-global-03",
+   "title": "Concentrix Q3 revenue down 1.2%, with a large loss on a $1.05 billion goodwill impairment",
+   "summary": "Concentrix's revenue for the third quarter ended in late August was $2,453.7 million, down 1.2% from 1 year earlier. A non-cash goodwill impairment of $1,050 million drove a net loss of $988.1 million. It expects Q4 revenue to fall 3-5% in constant currency."
+  },
+  {
+   "id": "2026-09-arc-global-04",
+   "title": "India's GCCs could cut up to 30,000 jobs this year because of AI",
+   "summary": "About 2.4-2.5 million people work at India's 2,100-plus global capability centers (GCCs). An industry analyst estimated AI could cut 25,000-30,000 jobs this year, and actual layoffs have occurred at PayPal, Visa and others. 55% of the work portfolio was found to be exposed to AI replacement to some degree."
+  }
+ ]
+}

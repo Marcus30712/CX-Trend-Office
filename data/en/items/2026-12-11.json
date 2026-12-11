@@ -1,0 +1,36 @@
+{
+ "_source": "71d6a7fa24ce",
+ "items": [
+  {
+   "id": "2026-12-11-ai-01",
+   "title": "9 in 10 contact center leaders raised AI budgets, but routine work fell only 'somewhat'",
+   "summary": "In a Verint survey, nearly 9 in 10 contact center leaders increased AI spending in 2026, but 53% said repetitive work fell only slightly. Analyst John Arnold attributes the gap to a mix of fear of falling behind and fear of getting it wrong, and points out that managers actually review only 2-3% of interaction records."
+  },
+  {
+   "id": "2026-12-11-ai-02",
+   "title": "56% of companies have served customers' personal AI agents; 29% caught fraudulent attempts",
+   "summary": "According to a Zoom post citing Metrigy research, 56% of companies have confirmed interactions with customers' personal AI agents, and about 29% detected fraudulent agent attempts. 73% of respondents expect personal agents to exceed 10% of all interactions by the end of 2027, and the post advises allowing them step by step according to task risk instead of blocking them outright. It is a vendor blog, but it shows handling personal AI agents emerging as an industry issue.",
+   "source": "Zoom blog (citing Metrigy research)"
+  },
+  {
+   "id": "2026-12-11-people-01",
+   "title": "31% of agents plan to leave within 6 months: burnout is a design problem, not a personal one",
+   "summary": "When Verint asked 1,000 agents at large contact centers, 31% said they were likely to quit within 6 months, and their biggest complaints were unrealistic performance expectations (47%) and inflexible schedules (45%). The article suggests that as AI takes the easy calls, fair call distribution, schedules with recovery time built in, and evaluation focused on resolution over speed can cut attrition without a bigger budget."
+  },
+  {
+   "id": "2026-12-11-global-01",
+   "title": "South Africa's GBS industry created 26,346 jobs for overseas clients last year and is urged to move to higher-value services in the AI era",
+   "summary": "South Africa's GBS industry created 26,346 jobs for overseas clients in 2025 and earned more than $422 million in export revenue, and 9 in 10 new jobs went to young people. At the BPESA conference in Cape Town, industry leaders stressed the need to move beyond traditional call center work into higher-value services."
+  },
+  {
+   "id": "2026-12-11-global-02",
+   "title": "TP acquires two customer centers from Telefónica Germany",
+   "summary": "TP (formerly Teleperformance) acquired two customer service centers in Rostock and Bremen that Telefónica Deutschland had been running. The price was not disclosed, and the two centers employ about 240 and 180 people. It is a case of a large BPO taking over customer centers a telecom operator had run in-house."
+  },
+  {
+   "id": "2026-12-11-global-03",
+   "title": "Paraguay's BPO industry cuts this year's growth outlook to 15%",
+   "summary": "Paraguay's BPO industry lowered its 2026 growth outlook from an initial 20-25% to 15%. A strong guaraní weakened its cost competitiveness against Peru and others, some expected contracts did not come in as hoped, and difficulty finding staff for early-morning shifts in particular was cited as a reason."
+  }
+ ]
+}
