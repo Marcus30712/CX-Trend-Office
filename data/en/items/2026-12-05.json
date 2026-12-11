@@ -1,0 +1,92 @@
+{
+  "_source": "842590326f18",
+  "items": [
+    {
+      "id": "2026-12-05-ai-01",
+      "title": "Gartner: only 4% of customer service organizations got the expected return on AI investment",
+      "summary": "Gartner surveyed 275 service and support leaders from 7/2026 to 8/2026 and found that only 4% of customer service organizations said they got the expected return on their AI initiatives. Gartner expects organizations that run AI as a portfolio, rather than as individual use cases, to deliver 2x the business value by 2028. It said leading organizations invest about 1.8 times more in data and knowledge management foundations than in the AI use cases themselves."
+    },
+    {
+      "id": "2026-12-05-ops-01",
+      "title": "Philippine BPO workers' group threatens collective work stoppage over AI layoffs",
+      "summary": "BES, a Philippine BPO workers' group, held its first general assembly on November 28 and said closures and restructuring have affected more than 1,000 regular BPO employees. It warned of a nationwide work stoppage if the government does not respond. Its demands are fair redeployment, income protection, retraining and job matching."
+    },
+    {
+      "id": "2026-12-05-ops-02",
+      "title": "The value of 1 interaction over headcount cuts: why customer service leaders are redesigning agent work",
+      "summary": "This article sums up vendor trends at the Gartner customer service conference and cites Gartner figures showing that only 21% of leaders have cut agent headcount with AI, while 85% are expanding agent roles. It outlines four operational shifts, including moving from fixed plans to real-time operations and from a human-centered workforce to a blended human-and-AI workforce."
+    },
+    {
+      "id": "2026-12-05-people-01",
+      "title": "After AI coaching, the customer rating gap between top and bottom agents narrows by 19.4%",
+      "summary": "A Metrigy survey of 108 companies found that after adopting AI coaching, customer rating scores (out of 10) rose from 6.4 to 7.9 for top agents and from 5.1 to 6.8 for bottom agents. The gap between the two groups narrowed from 1.3 to 1.0 points, or 19.4%. Among companies that compare ratings, 46.4% said AI coaching narrowed the gap, up from 34.8% the year before."
+    },
+    {
+      "id": "2026-12-05-people-02",
+      "title": "AI mock calls check new hire readiness before the first call, with proficiency reached 56% faster",
+      "summary": "According to a COPC column, one outsourcer reported that after using AI conversation simulations, agents reached proficiency 56% faster and agent attrition fell 32%. Yet in COPC benchmarks, only 29% of employees said they had been trained on how to use AI tools at work. The column also notes that training is only one of several factors in lower turnover."
+    },
+    {
+      "id": "2026-12-05-korea-01",
+      "title": "Ubase launches AI customer service company XbACE",
+      "summary": "Contact center outsourcer Ubase Group unveiled XbACE, a company specializing in AI customer service, on November 26. It said it will use 30 million hours of service interaction data a year to build AI agents specialized for customer service. It aims to sign at least 15 clients by Q1 next year.",
+      "source": "News1"
+    },
+    {
+      "id": "2026-12-05-korea-02",
+      "title": "Korea's 3 mobile carriers and Naver restrict AI assistant Pickle from reaching their customer centers",
+      "summary": "Ahead of the AI call-on-your-behalf feature in \"AI for Everyone,\" due out in December, Korea's 3 mobile carriers, Naver and others decided to restrict AI assistants like Pickle from connecting to their customer centers. They cited unclear agent authority and the risk of exposing personal data. SKT said it will narrow the feature to tasks that need no identity check, such as reservations and scheduling.",
+      "source": "AI Times"
+    },
+    {
+      "id": "2026-12-05-korea-03",
+      "title": "When AI assistants make the calls, who protects the agents?",
+      "summary": "In a column, Professor Jang Jeong-bin notes that AI assistant Pickle passed 200,000 monthly users within one month of its Korean launch, and cites a Federation of Korean Trade Unions survey in which 60.8% of agents at workplaces that adopted AI customer centers said their working conditions got worse. The column proposes three principles to protect agents: detect AI-originated calls, filter them and route them separately.",
+      "source": "Outsourcing Times"
+    },
+    {
+      "id": "2026-12-05-ai-02",
+      "title": "Genesys launches standalone AI agents that go live in days without a platform migration",
+      "summary": "CX Today covered vendors' moves to get AI service agents into live operation without replacing the whole platform. Genesys introduced standalone AI agents it says can go live within days, plus Genesys Arena with more than 50 prebuilt kits, and is shifting pricing from AI tokens to Experience Units. Talkdesk's preview product Voyager was also featured."
+    },
+    {
+      "id": "2026-12-05-korea-04",
+      "title": "Shinhan Bank extends AI voicebot to retirement pension inquiries",
+      "summary": "Shinhan Bank upgraded its AI voicebot for retirement pension customers, including IRP and DC plans. After identity verification, customers can check their holdings in real time and simulate expected returns when switching products, and the bot also explains by voice the NAV application date and processing time for fund switches. The bank said it made the improvements using service data accumulated at its customer contact center.",
+      "source": "Financial News"
+    },
+    {
+      "id": "2026-12-05-korea-05",
+      "title": "Toss Bank expands AI chat agent for card inquiries to all customers",
+      "summary": "Toss Bank opened its generative AI chat agent to all customers, handling card delivery tracking, reasons for declined payments, loss reports and more, 24 hours a day. The company said handling time dropped by about 90%, from usually 5 minutes or more to around 30 seconds. Suspected voice phishing cases and long conversations are handed to agents along with the prior AI conversation history.",
+      "source": "Insight Korea"
+    },
+    {
+      "id": "2026-12-05-ai-03",
+      "title": "55% of consumers are less likely to buy when AI answers the phone",
+      "summary": "In a May survey of 6,000 adults in the US, UK and Canada, commissioned by answering service AnswerConnect and conducted by OnePoll, 55% said they are less likely to become customers of a company where AI, not a person, answers the phone. The share who find AI agents frustrating rose from 54% last year to 59%, and 31% said they would hang up when connected to one. Note that the survey comes from a company that sells human answering services."
+    },
+    {
+      "id": "2026-12-05-ai-04",
+      "title": "Dialpad and Ada demo an AI agent and a human agent resolving one case together",
+      "summary": "Dialpad partnered with AI customer service company Ada to show a direction that unifies business communications (UC) and the contact center (CC). At a November analyst briefing, they demoed an AI agent and a staff member picking up a sports team customer's seating and parking request in turn and resolving it together. The two companies say they have more than 50,000 customers combined."
+    },
+    {
+      "id": "2026-12-05-ops-03",
+      "title": "UBS downgrades TP to 'sell,' saying AI will shrink outsourcing volumes",
+      "summary": "On December 1, UBS downgraded TP (formerly Teleperformance) from neutral to sell and cut its price target from 55 euros to 40 euros. It expects AI to reduce the work clients outsource and forecasts revenue to decline about 1% a year over 2026-2030. TP is developing AI tools and an outcome-based pricing model."
+    },
+    {
+      "id": "2026-12-05-korea-06",
+      "title": "Breach of Nate customer center's outsourced service system, with signs email addresses were extracted",
+      "summary": "Signs were found that an unauthorized party viewed and extracted customer email addresses on December 1-2 from an external service system used by the Nate customer center. Operator Spectra detected unauthorized access to some servers on the 2nd and reported it to KISA (Korea Internet & Security Agency); the scale of damage and whether data leaked externally are still being checked. It shows that outsourced service systems can be a weak link in personal data security.",
+      "source": "Digital Daily"
+    },
+    {
+      "id": "2026-12-05-korea-07",
+      "title": "Seoul 120 Dasan Call Center Foundation shares service know-how and abusive-caller handling with district offices",
+      "summary": "Seoul's 120 Dasan Call Center Foundation visited the Guro, Gwangjin and Seongdong district offices this year through its \"120 Connect\" program to share service know-how. Of the foundation's 9,803 standard service database entries, 4,917, about half, cover district office work. In October, it also trained agents at the Incheon Social Service Agency on handling abusive callers.",
+      "source": "Seoul Economic Daily"
+    }
+  ]
+}

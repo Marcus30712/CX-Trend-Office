@@ -1,0 +1,41 @@
+{
+  "_source": "e0e136608eb3",
+  "items": [
+    {
+      "id": "2026-12-07-ai-01",
+      "title": "ElevenLabs report: AI agents should resolve inquiries and hand off to humans, not deflect them",
+      "summary": "A report on the agentic contact center from voice AI company ElevenLabs argues that AI agents should aim for resolution and handoff to agents, not blocking inquiries. In an Accenture consumer survey, 18% said technology had greatly improved service, and CCW data shows 65% of organizations lose most context when customers switch channels. Note that this is a vendor report."
+    },
+    {
+      "id": "2026-12-07-ai-02",
+      "title": "ServiceNow avoided 9,500 hires with AI; Zendesk claims 80-90% AI resolution",
+      "summary": "According to a weekly CX industry roundup, ServiceNow's CEO said AI saved the company from hiring about 9,500 new people while headcount stayed flat, though it booked $167 million in separation-related costs over 9 months. Zendesk's CEO said AI resolves 80-90% of interactions at its most advanced customers. AI's impact is showing up as hiring restraint rather than layoffs."
+    },
+    {
+      "id": "2026-12-07-ops-01",
+      "title": "US November layoff plans jump 71%, with more than one in four citing AI",
+      "summary": "Per Challenger, Gray & Christmas, US layoff plans in November rose 71% from the prior month to 75,321, and 20,992 (28%) of them cited AI. In a Gartner survey, 45% of customer service leaders have paused hiring because of AI, while 21% actually cut agent headcount. In workforce planning, hiring freezes are coming before layoffs."
+    },
+    {
+      "id": "2026-12-07-korea-01",
+      "title": "2027 as AICC's turning point: the year AI agents take over repetitive work",
+      "summary": "In an Outsourcing Times contact center column, the author, an industry association executive, sees 2027 as the turning point when agentic AI takes over structured work. Citing Salesforce research, the column notes that the share of service organizations using AI agents grew from 39% in 2025 to 66% in 2026, and points to uncertain ROI and legacy system integration as factors slowing adoption.",
+      "source": "Outsourcing Times"
+    },
+    {
+      "id": "2026-12-07-global-01",
+      "title": "Kenya becomes the cheapest English-speaking outsourcing hub at about $9 an hour per agent",
+      "summary": "In the 2026 BPO Cost Index comparing 18 countries, Kenya's average agent rate was about $9 an hour, roughly 25% lower than the Philippines (about $12). Egypt was at $12, India and South Africa at $13, and the US at $35. Kenya also scored higher than the Philippines on English proficiency, as East Africa emerges as a new competitive hub."
+    },
+    {
+      "id": "2026-12-07-global-02",
+      "title": "Philippines' IBPAP lowers 2028 targets and aims for 2 million AI-skilled workers",
+      "summary": "The IT & Business Process Association of the Philippines (IBPAP) lowered its 2028 targets from 2.5 million workers and $59 billion in revenue to a range of 1.85-2.14 million workers and $43.3-50.5 billion in revenue, and instead set a new goal of 2 million digital workers who can work with AI. In 2025, the industry added about 80,000 jobs, with employment up 4% and revenue up 5%. A pattern of employment growing more slowly than revenue is taking hold."
+    },
+    {
+      "id": "2026-12-07-global-03",
+      "title": "Some BPOs are turning the AI threat into technology services revenue",
+      "summary": "According to Nearshore Americas analysis, traditional BPO revenue is shrinking while technology and AI services revenue is growing fast. It notes that results at Genpact, EXL and TaskUs show AI-related services growing faster than general outsourcing. Large BPOs are shifting their weight from supplying labor to AI operations services."
+    }
+  ]
+}

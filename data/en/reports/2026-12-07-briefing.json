@@ -1,0 +1,16 @@
+{
+  "_source": "1108b982d531",
+  "id": "2026-12-07-briefing",
+  "headline": "AI assistant calls pour in, and staffing shifts to hiring freezes before layoffs",
+  "pmNote": "Good morning, Boss! This time, AI assistants calling customer centers directly has spread on the floor, and AI's workforce impact is showing up first as hiring freezes rather than layoffs. In a survey Choi Eunjin on our Korea desk found, 88.8% of National Health Insurance customer center agents get at least 1 AI assistant call a day, so centers need a standard for how far to handle these calls. Please start with this story and the US layoff count!",
+  "ideas": [
+    {
+      "title": "Worksheet for setting how to handle AI assistant calls",
+      "description": "A team lead's checklist tool for sorting, as a team, inquiries that need no identity check and cases where it is fine to end the call right away, and for drafting the scripts agents will use."
+    },
+    {
+      "title": "30-second exception log",
+      "description": "An agent logging tool for capturing the key points within 30 seconds right after solving a problem outside the manual, building shared knowledge for both coworkers and AI agents."
+    }
+  ]
+}

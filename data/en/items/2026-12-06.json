@@ -1,0 +1,28 @@
+{
+  "_source": "5c789ebba295",
+  "items": [
+    {
+      "id": "2026-12-06-ai-01",
+      "title": "Firstsource survey: AI agents are running ahead of the business context companies hold",
+      "summary": "Indian BPO firm Firstsource surveyed 101 customer operations leaders: 49% said resolving issues often requires knowledge outside documented procedures, yet only 17% capture knowledge from exception handling as it happens. Confidence in accessing the needed context fell from 46% for employees to 16% when AI agents handle cases directly."
+    },
+    {
+      "id": "2026-12-06-ai-02",
+      "title": "88% of companies expect AI service this year, and 74% have rolled back an AI agent at least once",
+      "summary": "Sinch surveyed 2,527 decision-makers in 10 countries and found that 88% expect AI agents to handle part of their customer conversations by the end of this year. Of organizations running AI agents, 74% have rolled back an agent at least once, and 22% withdrew one over hallucinations or brand risk. As the biggest impact of AI service failures, 34% cited reputational damage and loss of customer trust.",
+      "source": "The Sumter Item (provided by Sinch)"
+    },
+    {
+      "id": "2026-12-06-korea-01",
+      "title": "88.8% of National Health Insurance customer center agents get at least 1 AI assistant call a day",
+      "summary": "A survey of 439 agents by the National Health Insurance Customer Center branch of the Korean Public Service and Transport Workers' Union found that 88.8% receive an average of at least 1 service call a day from AI assistants, and 92% face repeated questions and communication difficulties. The National Health Insurance Service reportedly issued a guideline to tell AI assistant callers that no service is provided and then end the call. A case in which an AI assistant called a recruiter on behalf of a job seeker also sparked debate.",
+      "source": "Korea Economic Daily"
+    },
+    {
+      "id": "2026-12-06-korea-02",
+      "title": "AI assistants call and AI call centers answer: rules needed for disclosing AI calls and assigning liability",
+      "summary": "When a reporter used an AI assistant to call a hospital and a restaurant, staff on the other end were unsure whether they were talking to a person, and one call dropped because the AI mistook the number of people waiting for the wait time. The article says that with AI call centers spreading, AI-to-AI calls are now a reality, and argues for a duty to disclose AI calls in advance and clear liability rules for errors.",
+      "source": "Financial News"
+    }
+  ]
+}
