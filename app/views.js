@@ -62,7 +62,7 @@ export function renderPmCard(state, config, index, callName = DEFAULT_CALL) {
     ? `<a class="pm-link" href="#/reports/${encodeURIComponent(state.reportId)}">${COPY.pmOpen}</a>` : '';
   return `<section class="pm-card">${pmImg(state.pose, COPY.pmAlt)}`
     + `<div class="pm-body"><p class="pm-who">${escapeHtml(pm?.name ?? '')}${kind}</p>`
-    + `<div class="pm-note">${paraHtml(applyName(state.text, callName))}</div>${link}</div></section>`;
+    + `<div class="pm-note">${paraHtml(applyName(state.text, callName, getLang()))}</div>${link}</div></section>`;
 }
 
 // 조사팀 얼굴: 그림이 있으면 그림, 없거나 못 불러오면 이모지
@@ -269,7 +269,7 @@ export function renderReport(report, itemsById, config, callName = DEFAULT_CALL)
   const body = report.type === 'review' ? renderReviewBody(report, itemsById, config)
     : periodic ? renderPeriodicBody(report, itemsById, config) : renderDailyBody(report, itemsById, config);
   const note = report.pmNote
-    ? `<section class="pm-note-box">${pmImg('face', COPY.pmAlt, 'pm-face')}<div><p class="pm-who">${escapeHtml(config.bots.find((b) => b.id === 'editor')?.name ?? '')}</p><div class="pm-note">${paraHtml(applyName(report.pmNote, callName))}</div></div></section>`
+    ? `<section class="pm-note-box">${pmImg('face', COPY.pmAlt, 'pm-face')}<div><p class="pm-who">${escapeHtml(config.bots.find((b) => b.id === 'editor')?.name ?? '')}</p><div class="pm-note">${paraHtml(applyName(report.pmNote, callName, getLang()))}</div></div></section>`
     : '';
   const copy = `<div class="copy-row"><button type="button" class="btn" id="copy-md">${DETAIL.copyButton}</button></div><div id="copy-out"></div>`;
   const badge = report.archive ? ` <span class="badge-archive">${COPY.archiveBadge}</span>` : '';
@@ -500,8 +500,8 @@ export function renderTour(step, callName = DEFAULT_CALL) {
     + `<button type="button" class="tour-x" id="tour-close" aria-label="${TOUR_UI.close}">✕</button>`
     + pmImg(card.pose, COPY.pmAlt, 'tour-art')
     + `<p class="tour-step">${TOUR_UI.step(i + 1, TOUR.length)}</p>`
-    + `<h2 id="tour-title">${escapeHtml(applyName(card.title, callName))}</h2>`
-    + `<p>${escapeHtml(applyName(card.body, callName))}</p>`
+    + `<h2 id="tour-title">${escapeHtml(applyName(card.title, callName, getLang()))}</h2>`
+    + `<p>${escapeHtml(applyName(card.body, callName, getLang()))}</p>`
     + `<button type="button" class="btn primary" id="tour-next" data-step="${i}">${last ? TOUR_UI.start : TOUR_UI.next}</button>`
     + `</section></div>`;
 }

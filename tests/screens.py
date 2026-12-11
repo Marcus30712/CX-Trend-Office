@@ -253,7 +253,7 @@ with sync_playwright() as p:
     live = os.path.join(ROOT, 'tests/screens/data')
     shutil.rmtree(live, ignore_errors=True)
     shutil.copytree(os.path.join(ROOT, DATA), live)
-    c3 = browser.new_context(viewport={'width': 390, 'height': 844}, service_workers='allow')
+    c3 = browser.new_context(viewport={'width': 390, 'height': 844}, service_workers='allow', locale='ko-KR')
     c3.add_init_script("try { localStorage.setItem('cxto.tourDone', 'true'); } catch (e) {}")
     p3 = c3.new_page()
     url = f'{BASE}/index.html?data=tests/screens/data#/'

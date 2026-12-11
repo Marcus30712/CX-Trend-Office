@@ -14,13 +14,16 @@ import { openSealedFiles } from '../lib/advice.js';
 import { seoulDate } from '../lib/dates.js';
 import { checkForUpdate, shortVersion, shouldAutoCheck } from '../lib/update.js';
 import { reportMarkdown } from './markdown.js';
-import { DETAIL, SETTINGS } from './copy.js';
+import { COPY, DETAIL, SETTINGS, setLang, getLang } from './copy.js';
+import { pickLang, langParam } from '../lib/lang.js';
+import { overlay } from '../lib/i18n.js';
+import { localizeConfig } from '../lib/config-lang.js';
 import { dataBase } from './params.js';
 
 const DATA = dataBase(location.search);
 const SEEN_KEY = 'cxto.lastSeen';
 
-const state = { config: null, index: null, industry: 'all', items: null, reports: new Map(), tourStep: null };
+const state = { koConfig: null, rawIndex: null, config: null, index: null, industry: 'all', items: null, reports: new Map(), tourStep: null };
 
 export async function loadIndex(base) {
   try {
@@ -43,7 +46,7 @@ export function markSeen(botId, botStatus) {
   store.set(SEEN_KEY, seen);
 }
 
-const callName = () => normalizeName(store.get('cxto.name', ''));
+const callName = () => normalizeName(store.get('cxto.name', ''), getLang());
 
 const darkQuery = globalThis.matchMedia ? matchMedia('(prefers-color-scheme: dark)') : null;
 export function applyTheme() {
@@ -62,24 +65,37 @@ async function getJson(url) {
   }
 }
 
-export async function loadItems(base, index) {
-  const files = await Promise.all((index?.itemFiles ?? []).map((f) => getJson(`${base}/items/${f}`)));
+// 데이터 파일 하나(data/ 아래 상대 경로). 영어 화면이고 영어 덧씌우기가 있으면 겹쳐서 돌려준다.
+export async function getData(base, index, rel, lang = 'ko') {
+  const src = await getJson(`${base}/${rel}`);
+  if (!src || lang !== 'en' || !(index?.en ?? []).includes(rel)) return src;
+  return overlay(src, await getJson(`${base}/en/${rel}`));
+}
+
+// 영어 화면의 보고서 목록 제목: 번역이 있으면 영어
+export function localizeIndex(index, lang) {
+  if (!index || lang !== 'en') return index;
+  return { ...index, reports: (index.reports ?? []).map((r) => (r.enHeadline ? { ...r, headline: r.enHeadline } : r)) };
+}
+
+export async function loadItems(base, index, lang = 'ko') {
+  const files = await Promise.all((index?.itemFiles ?? []).map((f) => getData(base, index, `items/${f}`, lang)));
   return files.filter(Boolean).flatMap((f) => f.items ?? []);
 }
 
 async function items() {
-  if (!state.items) state.items = await loadItems(DATA, state.index);
+  if (!state.items) state.items = await loadItems(DATA, state.index, getLang());
   return state.items;
 }
 
 // 지난 기록(돌아보기)이 쓰는 달의 지난 소식. 파일이 없거나 못 받으면 빈 목록.
 async function archiveItems(months) {
-  const files = await Promise.all((months ?? []).map((m) => getJson(`${DATA}/archive/items/${encodeURIComponent(m)}.json`)));
+  const files = await Promise.all((months ?? []).map((m) => getData(DATA, state.index, `archive/items/${encodeURIComponent(m)}.json`, getLang())));
   return files.flatMap((f) => f?.items ?? []);
 }
 
 async function report(id) {
-  if (!state.reports.has(id)) state.reports.set(id, await getJson(`${DATA}/reports/${encodeURIComponent(id)}.json`));
+  if (!state.reports.has(id)) state.reports.set(id, await getData(DATA, state.index, `reports/${encodeURIComponent(id)}.json`, getLang()));
   return state.reports.get(id);
 }
 
@@ -120,7 +136,7 @@ async function route() {
     tab = 'settings';
     html = renderSettings({
       config: state.config, index: state.index, items: await items(),
-      prefs: { name: store.get('cxto.name', ''), theme: store.get('cxto.theme', 'system'), postsKey: store.get('cxto.postsKey', ''), role: store.get('cxto.role', '') },
+      prefs: { lang: getLang(), name: store.get('cxto.name', ''), theme: store.get('cxto.theme', 'system'), postsKey: store.get('cxto.postsKey', ''), role: store.get('cxto.role', '') },
       offline: await offlineState(), standalone: isStandalone(), now: new Date(), appVersion: await appVersion(),
     });
   } else if (section === 'advice' && key === 'me') {
@@ -244,7 +260,7 @@ async function xPostsView() {
 // 자문실: 자문 파일은 작아서 모두 받아 목록을 만든다. key가 날짜면 그 자문, 없으면 가장 최근 것.
 async function adviceView(key) {
   const files = [...(state.index?.adviceFiles ?? [])].sort().reverse();
-  const list = (await Promise.all(files.map((f) => getJson(`${DATA}/advice/${encodeURIComponent(f)}`)))).filter(Boolean);
+  const list = (await Promise.all(files.map((f) => getData(DATA, state.index, `advice/${encodeURIComponent(f)}`, getLang())))).filter(Boolean);
   // 없는 날짜면 가장 최근 자문을 보여 준다
   const found = key ? list.find((a) => a.date === key) : null;
   const current = found || list[0] || null;
@@ -301,6 +317,14 @@ document.addEventListener('click', (e) => {
   if (e.target.closest('#posts-key-clear')) { store.set('cxto.postsKey', ''); route(); return; }
   const copyBtn = e.target.closest('#copy-md');
   if (copyBtn) { copyReport(copyBtn); return; }
+  const langBtn = e.target.closest('[data-lang], [data-lang-pick]');
+  if (langBtn) {
+    const next = langBtn.dataset.lang ?? langBtn.dataset.langPick;
+    store.set('cxto.lang', next);
+    applyLang(next);
+    route();
+    return;
+  }
   const rolePick = e.target.closest('[data-role-pick]');
   if (rolePick) {
     store.set('cxto.role', rolePick.dataset.rolePick);
@@ -328,10 +352,25 @@ document.addEventListener('keydown', (e) => {
   if (e.key === 'Escape' && document.getElementById('tour')) closeTour();
 });
 
+// 화면 언어를 바꾼다: 글자·이름·제목을 바꾸고, 받아 둔 글은 다시 받게 비운다
+function applyLang(lang) {
+  setLang(lang);
+  document.documentElement.lang = getLang();
+  document.title = COPY.title;
+  state.config = localizeConfig(state.koConfig, getLang());
+  state.index = localizeIndex(state.rawIndex, getLang());
+  state.items = null;
+  state.reports = new Map();
+}
+
 async function start() {
   applyTheme();
-  state.config = await (await fetch('config/office.json')).json();
-  state.index = await loadIndex(DATA);
+  state.koConfig = await (await fetch('config/office.json')).json();
+  state.rawIndex = await loadIndex(DATA);
+  // ?lang=en 링크로 들어오면 그 선택을 저장해 다른 화면으로 가도 유지한다
+  const param = langParam(location.search);
+  if (param) store.set('cxto.lang', param);
+  applyLang(pickLang({ param, saved: store.get('cxto.lang', null), navLang: navigator.language }));
   if (!store.get('cxto.tourDone', false)) state.tourStep = 0;
   window.addEventListener('hashchange', route);
   route();
