@@ -1,0 +1,128 @@
+import { test } from 'node:test';
+import assert from 'node:assert/strict';
+import {
+  LI_PLACEHOLDER, wordCount, liCopyText, liShareUrl, itemLinkedinText, replayLine, checkLinkedinDrafts,
+} from '../lib/linkedin.js';
+import { numbersFoundIn } from '../lib/i18n.js';
+
+const report = { id: '2026-12-12-weekly', type: 'weekly', itemIds: ['i1', 'i2'], trends: [{ itemIds: ['i2'] }] };
+const items = new Map([
+  ['i1', { id: 'i1', title: '상담사 31%가 반년 안에 떠날 생각', summary: '버린트가 상담사 1,000명에게 물은 결과 31%가 6개월 안에 그만둘 가능성이 높다.', url: 'https://example.com/a' }],
+  ['i2', { id: 'i2', title: 'AI 예산 늘렸지만', summary: '리더 53%는 반복 업무가 조금 줄었다고 답했다. 기록 검토는 2~3%뿐.', url: 'https://example.com/b' }],
+]);
+const config = { replay: { base: 'https://marcus30712.github.io/Contact-Center-Management/', pages: [
+  { id: 'recovery-lab', path: 'recovery-lab', title: 'Recovery Lab', kind: 'lab' },
+  { id: 'om-sop', path: 'om-sop', title: 'Operation Manager SOP Library', kind: 'guide' },
+] } };
+
+const insight = [
+  '31% of agents say they may leave within 6 months.',
+  '',
+  "That number isn't about pay alone. In the Verint survey the top complaints were unrealistic targets and rigid schedules, which are things operations can actually change without a bigger budget.",
+  '',
+  `${LI_PLACEHOLDER} Fair call distribution and a few minutes to recover after a hard call cost less than replacing someone who walks out.`,
+  '',
+  '#CustomerExperience #ContactCenter',
+].join('\n');
+const question = [
+  'Most contact center leaders raised AI budgets this year. Only some saw routine work drop.',
+  '',
+  'Managers review just 2-3% of interaction records, so a lot of what AI changes on the floor goes unseen. Spending is easy to report; impact on the queue is harder to show.',
+  '',
+  'If you run a contact center, how are you checking whether AI actually took work off your agents? What would you measure first?',
+  '',
+  '#CustomerExperience #AI',
+].join('\n');
+const good = () => [
+  { text: insight, url: 'https://example.com/a', itemId: 'i1', kind: 'insight', replay: 'recovery-lab' },
+  { text: question, url: 'https://example.com/b', itemId: 'i2', kind: 'question' },
+];
+const check = (drafts) => checkLinkedinDrafts(drafts, report, items, config);
+
+test('wordCount: 해시태그 줄은 빼고, 하이픈·숫자 덩어리는 한 낱말', () => {
+  assert.equal(wordCount('Hello world.\n\nA well-known 12-15% gap.\n\n#One #Two'), 6);
+  assert.equal(wordCount(''), 0);
+});
+
+test('liShareUrl / itemLinkedinText / liCopyText', () => {
+  assert.equal(liShareUrl('https://example.com/a?x=1'), 'https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fexample.com%2Fa%3Fx%3D1');
+  assert.equal(liShareUrl(), 'https://www.linkedin.com/feed/');
+  assert.equal(itemLinkedinText('AI budgets rise', 'https://e.com/x'),
+    `AI budgets rise\n\n${LI_PLACEHOLDER}\n\nhttps://e.com/x\n\n#CustomerExperience #ContactCenter`);
+  // 주소와 CX 2회차 줄은 해시태그 줄 바로 앞에
+  assert.equal(liCopyText('Body line.\n\n#A #B', 'https://e.com/x', 'I built a small practice lab for this: https://r'),
+    'Body line.\n\nI built a small practice lab for this: https://r\n\nhttps://e.com/x\n\n#A #B');
+  assert.equal(liCopyText('Body line.\n\n#A', ''), 'Body line.\n\n#A');
+});
+
+test('replayLine: 종류별 한 줄과 ?lang=en 주소, 없는 id는 null', () => {
+  assert.equal(replayLine(config, 'recovery-lab'), 'I built a small practice lab for this: https://marcus30712.github.io/Contact-Center-Management/recovery-lab/?lang=en');
+  assert.equal(replayLine(config, 'om-sop'), 'I wrote a short step-by-step guide on this: https://marcus30712.github.io/Contact-Center-Management/om-sop/?lang=en');
+  assert.equal(replayLine(config, 'nope'), null);
+  assert.equal(replayLine(config, undefined), null);
+});
+
+test('numbersFoundIn: 영어 글의 숫자는 원문에 있는 값이어야', () => {
+  assert.equal(numbersFoundIn('31% of agents within 6 months', '31%가 6개월 안에'), true);
+  assert.equal(numbersFoundIn('40% of agents', '31%가 6개월 안에'), false);
+  assert.equal(numbersFoundIn('3 million people', '300만 명'), true);
+  assert.equal(numbersFoundIn('2-3% of records', '2~3%뿐'), true);
+});
+
+test('checkLinkedinDrafts: 좋은 초안은 통과', () => {
+  assert.deepEqual(check(good()), []);
+});
+
+test('checkLinkedinDrafts: 개수·종류', () => {
+  assert.ok(check([good()[0]]).some((e) => e.includes('2개')));
+  const two = good(); two[1].kind = 'insight';
+  assert.ok(check(two).some((e) => e.includes('insight 1개와 question 1개')));
+});
+
+test('checkLinkedinDrafts: 단어 수·첫 줄·문단·해시태그·이모지', () => {
+  const cases = [
+    [(t) => t.split('\n\n').slice(0, 1).join('\n\n') + '\n\n#A', '60~120단어'],
+    [(t) => `${'Very long first line '.repeat(10)}\n\n${t}`, '첫 줄'],
+    [(t) => t.replace(/\n\n/g, ' ').replace(' #CustomerExperience', '\n\n#CustomerExperience'), '문단'],
+    [(t) => t.replace('#CustomerExperience #ContactCenter', '#A #B #C #D'), '해시태그'],
+    [(t) => t.replace('#CustomerExperience #ContactCenter', 'no tags here'), '해시태그'],
+    [(t) => t.replace('31% of agents', '🚀🔥 31% of agents'), '이모지'],
+  ];
+  for (const [f, word] of cases) {
+    const d = good(); d[0].text = f(d[0].text);
+    assert.ok(check(d).some((e) => e.includes(word)), `${word}: ${check(d).join(' | ')}`);
+  }
+});
+
+test('checkLinkedinDrafts: 한글·Boss·주소·상투어·지어낸 경험·질문', () => {
+  const bad = [
+    [(t) => t.replace('That number', '그 숫자'), '한글'],
+    [(t) => t.replace('That number', 'Boss, that number'), 'Boss'],
+    [(t) => t.replace('That number', 'See https://x.com, that number'), '주소'],
+    [(t) => t.replace('That number', "In today's fast-paced world, that number"), '상투어'],
+    [(t) => t.replace('That number', 'That game-changer number'), '상투어'],
+    [(t) => t.replace(`${LI_PLACEHOLDER} `, 'When I was a team lead, I learned this. '), '경험'],
+  ];
+  for (const [f, word] of bad) {
+    const d = good(); d[0].text = f(d[0].text);
+    assert.ok(check(d).some((e) => e.includes(word)), `${word}: ${check(d).join(' | ')}`);
+  }
+  const q = good(); q[1].text = q[1].text.replace(/\?/g, '.');
+  assert.ok(check(q).some((e) => e.includes('물음표')));
+});
+
+test('checkLinkedinDrafts: 소식에 없는 숫자, 이 보고서의 소식이 아닌 itemId', () => {
+  const d = good(); d[0].text = d[0].text.replace('31% of agents', '45% of agents');
+  assert.ok(check(d).some((e) => e.includes('숫자')));
+  const e = good(); e[0].itemId = 'zz';
+  assert.ok(check(e).some((x) => x.includes('itemId')));
+});
+
+test('checkLinkedinDrafts: CX 2회차 연결은 insight에만, 목록에 있는 것, 하나까지', () => {
+  const a = good(); a[0].replay = 'nope';
+  assert.ok(check(a).some((e) => e.includes('replay')));
+  const b = good(); b[1].replay = 'om-sop';
+  assert.ok(check(b).some((e) => e.includes('replay')));
+  const c = good(); delete c[0].replay;
+  assert.deepEqual(check(c), []);
+});
