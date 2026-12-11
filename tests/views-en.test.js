@@ -88,3 +88,10 @@ test('설정: 언어 고르기 줄', () => {
   assert.match(s, /data-lang-pick="en"[^>]*aria-checked="true"/);
   assert.match(s, /data-lang-pick="ko"[^>]*>한국어</);
 });
+
+test('영어 홈 조사팀 줄: 아바타 밑에는 짧은 이름', () => {
+  setLang('en');
+  const h = renderHome({ config, index: enIndex, lastSeen: {}, industry: 'all', now, callName: 'Boss' });
+  const names = [...h.matchAll(/<span class="name">([^<]+)<\/span>/g)].map((m) => m[1]);
+  assert.deepEqual(names.slice(0, 5), ['AI', 'Ops &amp; WFM', 'People', 'Korea', 'Global BPO']);
+});

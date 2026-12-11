@@ -10,7 +10,8 @@
       "en": {
         "name": "AI & Automation",
         "person": "Lee Sora",
-        "topics": "AI service, chatbots, voicebots, agent-assist AI, automated QA, customers’ AI assistants, AI regulation"
+        "topics": "AI service, chatbots, voicebots, agent-assist AI, automated QA, customers’ AI assistants, AI regulation",
+        "short": "AI"
       }
     },
     {
@@ -23,7 +24,8 @@
       "en": {
         "name": "Operations & WFM",
         "person": "Kim Jiyoon",
-        "topics": "Staffing, shrinkage, attrition, quality assurance (QA), CX metrics (CSAT, NPS, FCR), channel operations, outsourcing and the BPO market"
+        "topics": "Staffing, shrinkage, attrition, quality assurance (QA), CX metrics (CSAT, NPS, FCR), channel operations, outsourcing and the BPO market",
+        "short": "Ops & WFM"
       }
     },
     {
@@ -36,7 +38,8 @@
       "en": {
         "name": "People & Coaching",
         "person": "Park Minji",
-        "topics": "Training, coaching, hiring and onboarding, work arrangements (remote, flexible), leadership, agent experience and burnout, careers"
+        "topics": "Training, coaching, hiring and onboarding, work arrangements (remote, flexible), leadership, agent experience and burnout, careers",
+        "short": "People"
       }
     },
     {
@@ -49,7 +52,8 @@
       "en": {
         "name": "Korean Market",
         "person": "Choi Eunjin",
-        "topics": "Korean contact center news, emotional labor laws and policy, public contact centers, Korean BPO companies, Korean company cases"
+        "topics": "Korean contact center news, emotional labor laws and policy, public contact centers, Korean BPO companies, Korean company cases",
+        "short": "Korea"
       }
     },
     {
@@ -62,7 +66,8 @@
       "en": {
         "name": "Global BPO",
         "person": "Sarah Jensen",
-        "topics": "BPO markets by region (APAC, Americas, Europe, Middle East & Africa): site expansions and exits, workforce and wages, regulation, major BPO companies"
+        "topics": "BPO markets by region (APAC, Americas, Europe, Middle East & Africa): site expansions and exits, workforce and wages, regulation, major BPO companies",
+        "short": "Global BPO"
       }
     },
     {

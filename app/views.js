@@ -79,7 +79,7 @@ function renderBots(config, index, lastSeen) {
     const isNew = botHasNew(index?.bots?.[b.id], lastSeen[b.id] ?? null);
     return `<li><a href="#/bots/${b.id}" data-bot="${b.id}" class="bot${isNew ? ' is-new' : ''}">`
       + `<span class="ring">${botFace(b)}</span>`
-      + `<span class="name">${escapeHtml(b.name)}</span>`
+      + `<span class="name">${escapeHtml(b.short ?? b.name)}</span>`
       + (isNew ? `<span class="sr-only">${COPY.newMark}</span>` : '')
       + '</a></li>';
   }).join('')}</ul>`;
