@@ -323,9 +323,9 @@ document.addEventListener('click', (e) => {
   if (e.target.closest('#posts-key-clear')) { store.set('cxto.postsKey', ''); route(); return; }
   const copyBtn = e.target.closest('#copy-md');
   if (copyBtn) { copyReport(copyBtn); return; }
-  const langBtn = e.target.closest('[data-lang], [data-lang-pick]');
+  const langBtn = e.target.closest('[data-lang-pick]');
   if (langBtn) {
-    const next = langBtn.dataset.lang ?? langBtn.dataset.langPick;
+    const next = langBtn.dataset.langPick;
     store.set('cxto.lang', next);
     applyLang(next);
     route();
@@ -347,6 +347,14 @@ document.addEventListener('click', (e) => {
   const chip = e.target.closest('[data-industry]');
   if (!chip) return;
   state.industry = chip.dataset.industry;
+  route();
+});
+
+// 홈의 언어 드롭다운
+document.addEventListener('change', (e) => {
+  if (e.target.id !== 'lang-select') return;
+  store.set('cxto.lang', e.target.value);
+  applyLang(e.target.value);
   route();
 });
 
