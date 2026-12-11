@@ -89,9 +89,16 @@ for (const p of data.posts) {
   if (p.name !== `${p.reportId}.json` || p.id !== p.reportId) errors.push(`posts/${p.name}: 파일 이름과 reportId가 다릅니다`);
   if (!reportIds.has(p.reportId)) errors.push(`posts/${p.name}: 짝이 되는 보고서가 없습니다`);
 }
+// 잠긴 링크드인 글 초안: X 글과 같은 모양
+for (const p of data.linkedin) {
+  const ok = typeof p.sealed?.key === 'string' && typeof p.sealed?.iv === 'string' && typeof p.sealed?.data === 'string';
+  if (!ok) errors.push(`linkedin/${p.name}: 잠긴 LinkedIn 글 모양이 아닙니다 (node tools/seal-linkedin.mjs 로 만드세요)`);
+  if (p.name !== `${p.reportId}.json` || p.id !== p.reportId) errors.push(`linkedin/${p.name}: 파일 이름과 reportId가 다릅니다`);
+  if (!reportIds.has(p.reportId)) errors.push(`linkedin/${p.name}: 짝이 되는 보고서가 없습니다`);
+}
 
 // data 안에는 알려진 폴더의 .json만 둔다. 다른 파일(예: 잠그기 전 면접 초안)이 섞이면 공개 기록에 남는다.
-const ALLOWED = [/^index\.json$/, /^(items|reports|posts|advice|interview)\/[^/]+\.json$/, /^archive\/items\/[^/]+\.json$/,
+const ALLOWED = [/^index\.json$/, /^(items|reports|posts|linkedin|advice|interview)\/[^/]+\.json$/, /^archive\/items\/[^/]+\.json$/,
   /^en\/(items|reports|advice)\/[^/]+\.json$/, /^en\/archive\/items\/[^/]+\.json$/];
 for (const rel of walk(dataDir)) if (!ALLOWED.some((re) => re.test(rel))) errors.push(`${rel}: data 안에 둘 수 없는 파일입니다`);
 

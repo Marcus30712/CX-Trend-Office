@@ -261,5 +261,150 @@
         "covers": "What could go wrong if missed, and how to prepare"
       }
     }
-  ]
+  ],
+  "replay": {
+    "base": "https://marcus30712.github.io/Contact-Center-Management/",
+    "pages": [
+      {
+        "id": "recovery-lab",
+        "path": "recovery-lab",
+        "title": "Recovery Lab",
+        "kind": "lab",
+        "topics": [
+          "recovery time after hard calls",
+          "burnout",
+          "attrition",
+          "break planning"
+        ]
+      },
+      {
+        "id": "ai-proxy-lab",
+        "path": "ai-proxy-lab",
+        "title": "AI Proxy Lab",
+        "kind": "lab",
+        "topics": [
+          "customers' AI assistants contacting the contact center",
+          "identity verification",
+          "AI agents calling for customers"
+        ]
+      },
+      {
+        "id": "ai-handoff-lab",
+        "path": "ai-handoff-lab",
+        "title": "AI Handoff Lab",
+        "kind": "lab",
+        "topics": [
+          "chatbot or voicebot handoff to a human agent",
+          "customers repeating themselves",
+          "escalation from AI"
+        ]
+      },
+      {
+        "id": "hard-call-lab",
+        "path": "hard-call-lab",
+        "title": "Hard Call Lab",
+        "kind": "lab",
+        "topics": [
+          "hard calls left after AI takes easy questions",
+          "emotional calls",
+          "new agent readiness"
+        ]
+      },
+      {
+        "id": "staffing-calculator",
+        "path": "staffing-calculator",
+        "title": "Staffing Lab",
+        "kind": "lab",
+        "topics": [
+          "staffing and Erlang",
+          "service level",
+          "WFM forecasting",
+          "channel mix"
+        ]
+      },
+      {
+        "id": "om-sop",
+        "path": "om-sop",
+        "title": "Operation Manager SOP Library",
+        "kind": "guide",
+        "topics": [
+          "P and L check",
+          "SLA and penalties",
+          "staffing budget",
+          "business review"
+        ]
+      },
+      {
+        "id": "am-sop",
+        "path": "am-sop",
+        "title": "Assistant Manager SOP Library",
+        "kind": "guide",
+        "topics": [
+          "weekly meeting",
+          "escalation reports",
+          "risk register",
+          "client requests"
+        ]
+      },
+      {
+        "id": "sop-library",
+        "path": "sop-library",
+        "title": "Team Leader SOP Library",
+        "kind": "guide",
+        "topics": [
+          "coaching",
+          "calibration",
+          "onboarding",
+          "incident handling"
+        ]
+      },
+      {
+        "id": "om-lifecycle",
+        "path": "om-lifecycle",
+        "title": "Project Lifecycle",
+        "kind": "guide",
+        "topics": [
+          "contract takeover",
+          "launch and hypercare",
+          "expansion",
+          "renewal and transition"
+        ]
+      },
+      {
+        "id": "am-lifecycle",
+        "path": "am-lifecycle",
+        "title": "Team Leader Lifecycle",
+        "kind": "guide",
+        "topics": [
+          "selecting team leaders",
+          "first three months",
+          "performance management"
+        ]
+      },
+      {
+        "id": "agent-lifecycle",
+        "path": "agent-lifecycle",
+        "title": "The Agent Lifecycle",
+        "kind": "guide",
+        "topics": [
+          "hiring",
+          "onboarding and nesting",
+          "coaching",
+          "retention"
+        ]
+      },
+      {
+        "id": "tl-support",
+        "path": "tl-support",
+        "title": "TL Support Lifecycle",
+        "kind": "guide",
+        "topics": [
+          "supporting agents",
+          "QA",
+          "trainers",
+          "SME support"
+        ]
+      }
+    ]
+  }
 }

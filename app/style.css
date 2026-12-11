@@ -273,3 +273,8 @@ h2, h2.team { font-size: 14px; font-weight: 700; letter-spacing: -0.01em; color:
 .lang-pick:focus-within { outline: 2px solid var(--live); outline-offset: 2px; }
 .lang-pick select:focus { outline: none; }
 .pending-en { display: inline-block; margin: 0 0 6px; padding: 2px 9px; border-radius: 999px; font-size: 13px; font-weight: 600; color: var(--muted); border: 1px dashed var(--line); }
+
+/* ---- 링크드인 초안 (LOG 29) ---- */
+.litext { white-space: pre-line; }
+.lilen { font-size: 13px; color: var(--muted); }
+.btn.li-open:not(.primary) { margin-left: 6px; }
