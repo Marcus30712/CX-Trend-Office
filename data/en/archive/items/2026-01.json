@@ -1,0 +1,73 @@
+{
+  "_source": "85ec099ecdfe",
+  "items": [
+    {
+      "id": "2026-01-arc-ai-01",
+      "title": "Gartner predicts GenAI cost per resolution in customer service will exceed offshore agent costs by 2030",
+      "summary": "Gartner predicts that by 2030, generative AI's cost per resolution in customer service will top $3, exceeding the cost of many B2C offshore agents. Rising data center costs and AI vendors' shift toward profitability were cited as causes. Gartner also expects regulations guaranteeing access to a human agent to increase staffed service volume by 30% by 2028."
+    },
+    {
+      "id": "2026-01-arc-ai-02",
+      "title": "Google unveils Gemini Enterprise for CX, combining shopping and customer service",
+      "summary": "At NRF 2026, Google unveiled Gemini Enterprise for Customer Experience, which integrates shopping agents and customer support agents. With customer consent, it can add items to the cart and complete checkout, and it includes CX Agent Studio, a tool for building service agents. Kroger, Lowe's and Woolworths Group are among those that have adopted it or plan to."
+    },
+    {
+      "id": "2026-01-arc-ai-03",
+      "title": "ServiceNow and OpenAI expand partnership, targeting resolution with voice agents and screen-level automation",
+      "summary": "ServiceNow and OpenAI expanded their multiyear partnership, making OpenAI models such as GPT-5.2 a preferred intelligence option on the ServiceNow platform. The core features are real-time voice agents that process speech directly without converting it to text, and automation that operates legacy systems without APIs through their screens. A governance layer for auditing AI actions is also included."
+    },
+    {
+      "id": "2026-01-arc-ops-01",
+      "title": "UK Customer Satisfaction Index hits 78.2, rising for 3rd straight time; willingness to pay more for good service at record high",
+      "summary": "The Institute of Customer Service's January UKCSI score was 78.2, up 2.1 points year on year and the 3rd consecutive rise. Satisfaction improved in all 13 sectors surveyed, and every dimension except complaint handling improved by more than 2 points. The share willing to spend more for excellent service reached 36%, the highest since tracking began in 2014."
+    },
+    {
+      "id": "2026-01-arc-ops-02",
+      "title": "94% of European contact centers say system integration is key to improving performance and cost",
+      "summary": "Contact center solutions provider Puzzel released a vendor report surveying 1,505 CX leaders and contact center practitioners in 5 countries, including the UK and the Nordics. 94% of respondents said integrating multiple systems is important, and they used about 4 systems on average. 85% said they were ready for AI adoption, but only about 1 in 3 said they were fully ready."
+    },
+    {
+      "id": "2026-01-arc-people-01",
+      "title": "75% of agents would recommend the job, but 40% have received no AI training",
+      "summary": "WEM provider Calabrio released a vendor report surveying more than 500 contact center workers in Europe and North America. 75% said they would recommend the job to friends, but 40% had received no AI training and 55% were worried or unsure about how automation would affect their jobs. The share who received a pay raise fell to 52% from 79% the previous year."
+    },
+    {
+      "id": "2026-01-arc-people-02",
+      "title": "More than 3 in 4 frontline workers experienced burnout; flexibility and financial stability top priorities",
+      "summary": "HR technology company UKG surveyed more than 8,000 frontline workers in 10 countries and found that more than 3 in 4 experienced burnout in 2025. After pay, schedule flexibility was the biggest factor in deciding whether to leave. 47% said their company has separate cultures for frontline and other employees."
+    },
+    {
+      "id": "2026-01-arc-korea-01",
+      "title": "Agent working conditions worsen after AI call center adoption, Federation of Korean Trade Unions survey finds",
+      "summary": "At a forum hosted by the Federation of Korean Trade Unions' research institute, survey results were presented on how AI contact centers (AICC) have affected service quality and working conditions. Of 706 citizens who had used an AICC, 54.2% were dissatisfied and 87.5% preferred a human agent. In a survey of 168 agents, daily complaints rose from 8.55 to 10.08 on average after adoption, and 60.8% at workplaces that adopted AICC said working conditions had worsened.",
+      "source": "Newsis"
+    },
+    {
+      "id": "2026-01-arc-korea-02",
+      "title": "Ministry of Employment and Labor's AI labor law advice tops 117,000 cumulative uses; 2.8 billion won to expand features this year",
+      "summary": "The Ministry of Employment and Labor's AI labor law advice service passed 117,000 cumulative uses about 1 year after launch. After a tie-up with the Danggeun Alba job platform in September 2025, average daily use rose from 251 to 466, topping 1,000 a day in January 2026, and 37.7% of use came at night or on weekends. The ministry plans to spend 2.8 billion won this year to add features such as image analysis of employment contracts and pay statements.",
+      "source": "Etoday"
+    },
+    {
+      "id": "2026-01-arc-korea-03",
+      "title": "Ubase partners with Seoul National University NLP lab to advance Korean-language AI customer service",
+      "summary": "Contact center outsourcing company Ubase Group signed an industry-academia partnership with the natural language processing lab of Seoul National University's Department of Linguistics. Over 6 months, the two plan to develop voice service technology that reads customer intent and emotion, reflecting features of Korean such as frequent omissions and honorifics, and to build related evaluation metrics. Ubase said it also expects AI to provide a 1st layer of relief from agents' emotional labor.",
+      "source": "Byline Network"
+    },
+    {
+      "id": "2026-01-arc-global-01",
+      "title": "Philippine IT-BPM industry hits record high with 2025 revenue above $40 billion",
+      "summary": "The IT and Business Process Association of the Philippines (IBPAP) said industry revenue topped $40 billion in 2025, up about $2 billion from the previous year. Export revenue grew 5%, and the digital workforce is expected to reach 1.9 million by year-end. The association said the country hosts about 160 global capability centers (GCCs), ranking No. 2 after India, and expects GCCs to grow faster than traditional BPO in 2026."
+    },
+    {
+      "id": "2026-01-arc-global-02",
+      "title": "Philippine Senate pushes BPO worker protection bill, holds hearing on working conditions",
+      "summary": "At a January 21 hearing, Senator Raffy Tulfo, chair of the Philippine Senate labor committee, called for stronger protections for BPO workers. He noted that BPO employment has reached 1.82 million, and workers raised a lack of health insurance benefits, limits on unionizing, and perfunctory labor department inspections. Tulfo supports Senate Bill 1493, which covers job security, overtime and leave pay, mandatory breaks and the right to organize."
+    },
+    {
+      "id": "2026-01-arc-global-03",
+      "title": "Concentrix posts Q4 loss on $1.5 billion goodwill impairment; Teleperformance shares also fall",
+      "summary": "US CX outsourcing company Concentrix posted a net loss for Q4 of fiscal 2025 after a goodwill impairment of about $1.5 billion. On the news, shares of French rival Teleperformance (TP) fell about 3% in Paris, and Morgan Stanley cut its TP price target from €128 to €115. TP shares have fallen about 32% over the past 6 months."
+    }
+  ]
+}

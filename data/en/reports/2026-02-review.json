@@ -1,0 +1,40 @@
+{
+  "_source": "789db8df47ea",
+  "id": "2026-02-review",
+  "headline": "February: Caught between executive pressure for AI and customers who want a human, jobs and the BPO market catch their breath",
+  "pmNote": "Boss, looking back, February was the month the gap became clear: leadership says hurry up with AI, while customers still look for a person. In a Gartner survey, 91% of service leaders said they are under pressure to adopt AI, but in a Metrigy survey, 84.7% of consumers wanted a human agent. Gartner also expects half of the companies that cut staff because of AI to rehire by 2027!",
+  "themes": [
+    {
+      "title": "Pressure to adopt AI collides with preference for human service",
+      "body": "In a Gartner survey, 91% of customer service leaders said they face pressure from executives to adopt AI. In contrast, a Metrigy survey found 84.7% of consumers prefer a human agent, and while positive experiences with AI text support rose to 48.9%, they still fell short of half. Designing where to use AI and where to hand off to a human remains the task."
+    },
+    {
+      "title": "Customers' AI assistants and voice AI shake up the service model",
+      "body": "As OpenAI hired the developer of OpenClaw, a personal agent that handles bookings and cancellations on customers' behalf, analysts said the era of AI calling customer service centers is drawing near. Regarding an OpenAI voice model released the same month, a Korean trade publication predicted call center operations would shift from people-centered to technology-centered. Rising inquiry volume and identity verification for AI-originated requests become new operational challenges."
+    },
+    {
+      "title": "Service jobs: between layoffs and rehiring",
+      "body": "Workday cut about 400 jobs, mainly in its customer operations organization, and the Philippine Senate began a review, warning that AI could shake 1.9 million IT-BPM jobs. Yet Gartner found only 20% have cut service staff because of AI, and expects half of companies that cut staff citing AI to rehire by 2027. Cuts are concentrated in entry-level roles, making role redesign and reskilling more important."
+    },
+    {
+      "title": "BPO market pauses while hubs expand",
+      "body": "By ISG's count, BPO contract value fell 14% in 2025 to its lowest since 2020, and TP set a low 2026 growth outlook of 0-2% while unveiling a new CEO and an AI integration strategy. In contrast, TaskUs grew Q4 revenue 14%, 4 major BPOs in Kenya formed an alliance targeting 100,000 jobs, and India's Nasscom disclosed AI revenue for the first time. The weight is shifting from traditional call center volume toward AI and specialized services."
+    },
+    {
+      "title": "Frontline operations: AI assistance alongside calls for better conditions",
+      "body": "K Bank cut handling time per inquiry by more than 1 minute with an AI assistant that suggests answers to agents. In a WFM survey, absence and lateness remained the biggest scheduling concern and more than 60% still used spreadsheets, while the American Customer Satisfaction Index stayed at 76.9. In Korea, a hunger strike at the National Health Insurance Service customer center over the terms of conversion to permanent employment ended for now through mediation."
+    }
+  ],
+  "industrySummary": {
+    "common": "Industry-wide trends led the month, including pressure to adopt AI, preference for human service and a slowing BPO market.",
+    "finance": "K Bank introduced an AI assistant for agents, and ISG data showed financial services BPO contracts down 25%.",
+    "public": "Terms for converting National Health Insurance Service customer center agents to permanent employment were discussed through National Assembly mediation.",
+    "saas": "Workday cut about 400 jobs, mainly in its customer operations organization."
+  },
+  "regionSummary": {
+    "apac": "The Philippine Senate reviewed AI's impact on IT-BPM jobs, and India's Nasscom forecast tech industry revenue of $315 billion.",
+    "americas": "TaskUs beat expectations with 14% Q4 revenue growth.",
+    "europe": "TP reported 2025 revenue of €10.2 billion, named a new CEO and issued a low 2026 growth outlook.",
+    "mea": "4 major Kenyan BPOs formed an outsourcing alliance targeting 100,000 jobs."
+  }
+}

@@ -1,0 +1,94 @@
+{
+  "_source": "580bf6f75994",
+  "items": [
+    {
+      "id": "2026-03-arc-ai-01",
+      "title": "Salesforce launches Agentforce Contact Center, unifying voice, digital channels and AI agents",
+      "summary": "At Enterprise Connect 2026, Salesforce announced Agentforce Contact Center, which combines voice, digital channels, CRM data and AI agents into a single system. It is running an early adopter program focused on its first 100 customers, with Accenture, Deloitte, IBM Consulting and PwC supporting implementation. Salesforce said it has spent the past 15 months building its own voice and telephony infrastructure and will continue working with its 17 existing contact center partners."
+    },
+    {
+      "id": "2026-03-arc-ai-02",
+      "title": "Zendesk acquires agentic AI customer service startup Forethought",
+      "summary": "Zendesk announced it is acquiring AI customer service startup Forethought, with the deal expected to close by the end of March. As of 2025, Forethought supported more than 1 billion customer interactions a month, counts Upwork and Grammarly among its customers, and has raised $115 million to date. The purchase price was not disclosed."
+    },
+    {
+      "id": "2026-03-arc-ai-03",
+      "title": "AWS makes Amazon Connect Health, a suite of AI agents for healthcare providers, generally available",
+      "summary": "AWS launched Amazon Connect Health into general availability to support patient engagement and point-of-care work. Patient identity verification and automated clinical documentation are generally available, while appointment management, patient insights and medical coding are in preview. AWS said it can be connected to existing contact centers, electronic health records and telehealth tools within days; for now it is available only in 2 US regions."
+    },
+    {
+      "id": "2026-03-arc-ai-04",
+      "title": "Gartner: By 2028, more than half of customer service organizations will double technology spending without cutting headcount",
+      "summary": "Gartner predicts that by 2028, more than 50% of customer service organizations will double their technology spending without a corresponding reduction in staff. In an October 2025 survey of 321 customer service leaders, 20% said they had reduced agent headcount because of AI, about 80% planned to move some agents into new roles, and 84% planned to add new skills to frontline jobs."
+    },
+    {
+      "id": "2026-03-arc-ops-01",
+      "title": "Companies citing AI for layoffs fall to 17.4%; supervisor-to-agent ratio goes from 1:10 to 1:15",
+      "summary": "In a Metrigy survey of 656 companies, 17.4% said they had laid off staff because of contact center AI, down from 27% in 2024, and 23.1% said they had not backfilled natural attrition. As efficiency improved, with automated quality management saving supervisors 11.9 hours a week, the supervisor-to-agent ratio widened from 1:10 3 years ago to an average of 1:15. For 2026, 51.1% plan to increase agent headcount and 16.1% plan to reduce it."
+    },
+    {
+      "id": "2026-03-arc-ops-02",
+      "title": "UK contact center KPI survey: first-call resolution flat at 40.9%; 60% plan to boost AI investment",
+      "summary": "In a MaxContact benchmark surveying 300 UK contact center leaders, the inbound abandonment rate fell to 4.1% from 4.4% a year earlier, while average handle time was unchanged at 7.8 minutes. Average speed of answer rose slightly to 17.4 seconds, and first-call resolution held near the prior year at 40.9%. 60% of responding centers said they plan to increase AI and automation investment next year."
+    },
+    {
+      "id": "2026-03-arc-ops-03",
+      "title": "Talkdesk unveils an operations center for managing human and AI agents as one team",
+      "summary": "At Enterprise Connect, Talkdesk unveiled the CXA Operations Center, which helps run human agents and AI agents as a single team. It includes real-time tracking of AI agent activity, failure diagnostics and performance comparison across versions. The article highlighted the concern that when AI takes the easy inquiries, human average handle time can rise, which existing workforce management (WFM) tools may misinterpret."
+    },
+    {
+      "id": "2026-03-arc-people-01",
+      "title": "UK's first National Contact Centre Day promotes contact center work as a lifelong career",
+      "summary": "The UK's Customer Contact Management Association (CCMA) held the first National Contact Centre Day on March 4. This year's theme was the contact center as a career, aiming to raise the profile of an industry that employs about 1 million people and attract new talent. Participating organizations invited schools, universities, members of Parliament and local officials to events showcasing today's contact center work."
+    },
+    {
+      "id": "2026-03-arc-people-02",
+      "title": "After AI rollout, fewer calls but longer ones, leaving agents with only the hard work",
+      "summary": "A Hankook Ilbo special series interviewed 15 people, including call center workers and academics, and reported that because AI customer service was introduced without consulting the front line, complex and emotional inquiries are piling up on agents. One agent said her workload fell from around 200 calls a day to 120-130, but calls became 2-3 times longer. The series also pointed to the burden of supplying call recordings for AI training and real-time monitoring, and the lack of standards for who is responsible for AI errors.",
+      "source": "Hankook Ilbo"
+    },
+    {
+      "id": "2026-03-arc-people-03",
+      "title": "Companies that cut staff citing AI are quietly rehiring customer-facing roles",
+      "summary": "The Washington Times reported that companies that cut staff citing AI are refilling roles they eliminated, including customer-facing positions. In a CareerMinds survey, about 1 in 3 companies with AI-related layoffs rehired 25-50% of the cut positions, and 35.6% rehired more than half. According to a Challenger tally, AI-attributed layoffs in the US totaled about 55,000 in 2025."
+    },
+    {
+      "id": "2026-03-arc-korea-01",
+      "title": "National Health Insurance Service AI contact center project stalls as union refuses to provide call data",
+      "summary": "The National Health Insurance Service's intelligent customer service platform project, launched in March 2025 with a budget of 4.4 billion won, is being delayed by the union's refusal to cooperate with data collection. Half of the roughly 1,600 people at its customer center are union members, and the union has demanded a 100% job succession guarantee and a ban on comparing AI and agent performance, among other things. The agency has been piloting an AI agent since earlier this year with the consent of non-union staff.",
+      "source": "Herald Business"
+    },
+    {
+      "id": "2026-03-arc-korea-02",
+      "title": "With the Yellow Envelope Act in force, subcontracted call center unions demand bargaining with the National Tax Service, KAMCO and other prime contractors",
+      "summary": "When the amended Trade Union Act took effect on March 10, public-sector call center unions, including the National Tax Service call center branch and the KAMCO CS branch, sent bargaining demands to their prime contractors. Targets included the National Tax Service, Korea Asset Management Corporation, Korea Student Aid Foundation and Seoul Housing & Communities Corporation. Korea has an estimated 400,000 call center workers, 78.2% of whom are indirectly employed, and the National Tax Service reportedly asked the Ministry of Employment and Labor to rule on whether it counts as an employer.",
+      "source": "Herald Business"
+    },
+    {
+      "id": "2026-03-arc-korea-03",
+      "title": "AICC & CX Insight 2026: Beyond cost savings to agentic AI customer service",
+      "summary": "About 440 industry professionals attended the 13th AICC & CX Insight 2026, held in Seoul on March 24. KT presented an AICC strategy combining LLMs and AI agents, while Persona AI, Sendbird and others showcased autonomous customer service and predictive, problem-preventing services. Speakers concluded that AICC is evolving from cost-saving automation into a platform that creates customer value.",
+      "source": "Electronic Times"
+    },
+    {
+      "id": "2026-03-arc-global-01",
+      "title": "Philippines' IBPAP asks to temporarily ease 50% BPO work-from-home cap as oil prices surge",
+      "summary": "The IT & Business Process Association of the Philippines (IBPAP) asked the Philippine Economic Zone Authority (PEZA) to temporarily lift the work-from-home cap, as rising oil prices driven by Middle East tensions increased the commuting burden on employees. PEZA-registered IT-BPM operations are currently limited to 50% remote work. The association proposed treating the situation as a business continuity scenario."
+    },
+    {
+      "id": "2026-03-arc-global-02",
+      "title": "UK's Capita: contact center revenue down 17.5%; shares fall 15% on forecast of a loss this year",
+      "summary": "Adjusted revenue in UK outsourcer Capita's contact center division fell 17.5% in 2025, and the company expects the division to post a loss in 2026. This is expected to lower this year's adjusted operating margin, and the shares fell 15% on the day of the announcement. Capita said 2/3 of its revenue is AI-enabled and that it has cut the time to build an AI agent from 6 weeks to 10 days."
+    },
+    {
+      "id": "2026-03-arc-global-03",
+      "title": "Concentrix Q1 revenue up 5.4% to $2.5 billion, but net income down 69%",
+      "summary": "Concentrix's revenue for Q1 of fiscal 2026 (ended late February) rose 5.4% to $2.5 billion, or 1.9% in constant currency. Net income fell 69% year over year to $21.6 million, and operating income also dropped 30%. The company guided full-year revenue of $10.035-10.18 billion and highlighted strong large-deal momentum for its AI solution, iX Suite."
+    },
+    {
+      "id": "2026-03-arc-global-04",
+      "title": "TTEC to hire more than 330 additional staff at its Cairo, Egypt site by April",
+      "summary": "TTEC said it will hire more than 330 new staff at its Cairo, Egypt site by the end of April. The site currently has more than 500 people serving customers in 11 languages, and it is recruiting customer service and sales staff who speak English along with languages such as French, German and Turkish. In November 2025, TTEC signed a memorandum of understanding with Egypt's Information Technology Industry Development Agency (ITIDA) to grow its Cairo workforce to more than 4,000 by 2029."
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "_source": "2183d133f857",
+  "id": "2026-01-review",
+  "headline": "January: The industry starts rechecking the cost and quality of AI service, while Philippine BPO posts record revenue amid a debate over worker conditions",
+  "pmNote": "Boss, looking back, January was the month we started asking how far to trust AI customer service. In a Federation of Korean Trade Unions survey that Choi Eunjin on our Korea desk found, 60.8% of agents said their working conditions got worse after AI call centers arrived, and Gartner expects that by 2030 the cost per AI resolution could exceed the cost of many offshore agents.",
+  "themes": [
+    {
+      "title": "AI customer service: recalculating cost and quality",
+      "body": "Gartner expects generative AI's cost per resolution to top $3 by 2030, and regulations guaranteeing access to a human to increase staffed service volume. In Korea, a Federation of Korean Trade Unions survey found 54.2% of citizens who used AI call centers were dissatisfied, and the complaints agents receive actually rose. The assumption that AI is cheap and good enough needs to be rechecked against real-world numbers."
+    },
+    {
+      "title": "Big Tech enters the customer service AI platform race directly",
+      "body": "Google launched an offering that combines shopping and customer support in a single agent, and ServiceNow teamed up with OpenAI to promote voice agents and screen-level automation. In Korea, Ubase began developing voice service technology with Seoul National University that reflects the features of the Korean language. Customer service AI is shifting from a standalone solution to part of commerce and work platforms."
+    },
+    {
+      "title": "Agents take pride in their work but lack AI training and flexibility",
+      "body": "In a Calabrio survey, 75% of agents said they would recommend the job, but 40% had received no AI training; in the Federation of Korean Trade Unions survey, 79.2% of agents said they had received no explanation or training on AI adoption. A UKG survey found burnout widespread among frontline workers, with schedule flexibility second only to pay in deciding whether they leave. Alongside AI adoption, training and schedule design are key to retention."
+    },
+    {
+      "title": "BPO market: record highs in the Philippines, falling value for listed firms",
+      "body": "The Philippine IT-BPM industry hit a record high with 2025 revenue above $40 billion, but the Senate held a hearing on pay, conditions and the right to organize for 1.82 million BPO workers. The same month, Concentrix posted a loss on a $1.5 billion goodwill impairment, and TP shares fell with it. Volume is growing, but the market is valuing BPO low in the AI era."
+    },
+    {
+      "title": "Customer satisfaction recovers; operations face a system integration challenge",
+      "body": "The UK Customer Satisfaction Index rose for a 3rd consecutive time to 78.2, and the share willing to pay more for good service hit a record. In a European contact center survey, 94% said connecting multiple systems is key to performance and cost, yet only about 1 in 3 said they were fully ready for AI. With investment in service quality paying off, the signal is to consolidate tools first."
+    }
+  ],
+  "industrySummary": {
+    "common": "Industry-wide news led the month, including AI service cost forecasts, surveys of agent working conditions and recovering customer satisfaction.",
+    "ecommerce": "Google unveiled an agent combining shopping and customer support at a retail event.",
+    "saas": "ServiceNow and OpenAI expanded their partnership around voice agents and screen-level automation.",
+    "public": "The Ministry of Employment and Labor's AI labor law advice service passed 117,000 cumulative consultations, with budget allocated to expand its features."
+  },
+  "regionSummary": {
+    "apac": "As Philippine IT-BPM revenue topped $40 billion, the Senate discussed a law to protect BPO workers.",
+    "americas": "Concentrix posted a quarterly loss on a $1.5 billion goodwill impairment.",
+    "europe": "In the wake of Concentrix's results, TP shares fell and its price target was cut."
+  }
+}
