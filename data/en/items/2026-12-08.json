@@ -1,0 +1,32 @@
+{
+  "_source": "6a80d972d58c",
+  "items": [
+    {
+      "id": "2026-12-08-ai-01",
+      "title": "ECS Telecom launches solution that detects personal AI assistant calls and routes them to an AI callbot",
+      "summary": "ECS Telecom launched a gateway (PAG) that identifies personal AI assistants calling on behalf of customers and answers them automatically. Regular customer calls go to agents, while AI assistant calls are handled by an AI callbot within a set scope and call duration. It can be added to existing IVR and contact center systems and also works on closed networks; the core technology was filed for a provisional patent on November 30.",
+      "source": "Seoul Shinmun"
+    },
+    {
+      "id": "2026-12-08-ai-02",
+      "title": "New York City bill would require large companies' customer centers to offer a one-step path to a human agent",
+      "summary": "A bill (Int. 1187-2026) introduced in the New York City Council on November 19 would require companies with annual revenue over $500 million to let customers request a human agent in one step during automated service. Companies would have to try to connect within 15 minutes of the request or offer an appointment within 1 business day, with caps of 15 minutes per wait and 1 hour of cumulative wait. Violations carry fines of up to $5,000 for a first offense and up to $10,000 thereafter, and on October 20 the city's Department of Consumer and Worker Protection also proposed rules for automated service, including AI chatbots."
+    },
+    {
+      "id": "2026-12-08-people-01",
+      "title": "How to make time for agent training: a WFM expert on the difficulty of scheduling coaching",
+      "summary": "WFM consultant Dan Smitley notes that pulling 20 agents off the phones for training has an immediate, visible cost but a less visible benefit, so training tends to get pushed back. Remote and hybrid work has reduced the spare capacity once used for coaching, and automating even 5% of inquiries makes a staffing discussion unavoidable, he says. He adds that tools that automatically schedule coaching and training are easing the problem."
+    },
+    {
+      "id": "2026-12-08-korea-01",
+      "title": "Labor Ministry customer contact center sets interim guideline limiting service for calls placed by AI assistants",
+      "summary": "The Ministry of Employment and Labor's customer contact center has set an interim guideline restricting service calls placed by AI assistants on someone's behalf. Agents first direct these calls to the chatbot or online services, and may end the call if personal data or specific fact verification is needed. The move follows the Korean Public Sector Solidarity Union's November 13 demand for the right to refuse and end AI calls.",
+      "source": "Kyunghyang Shinmun"
+    },
+    {
+      "id": "2026-12-08-global-01",
+      "title": "IMF warns the Philippines is among the 5 economies hit hardest if US demand for services falls",
+      "summary": "The IMF's December report on the Philippines finds that as US demand for business services declines, the Philippines ranks among the 5 most exposed economies, along with Ireland, India, Singapore and others. Less than 1/4 of Philippine services exports go to Asia-Pacific. The IMF estimates that if 24 economies in the region jointly opened services trade, Philippine real consumption could rise 2.5%."
+    }
+  ]
+}
