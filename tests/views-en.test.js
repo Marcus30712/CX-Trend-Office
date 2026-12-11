@@ -77,12 +77,13 @@ test('언어 고르기: 홈 머리에 드롭다운', () => {
   setLang('en');
   const h = renderHome({ config, index: enIndex, lastSeen: {}, industry: 'all', now, callName: 'Boss' });
   // 홈 언어 고르기: 드롭다운(🌐), 지금 언어가 골라져 있고 각 항목은 그 언어로 쓴다
-  assert.match(h, /<label class="lang-pick"><span aria-hidden="true">🌐<\/span><select id="lang-select" aria-label="Language">/);
+  // 드롭다운 옆 그림은 지금 언어의 국기 (영어 🇺🇸, 한국어 🇰🇷)
+  assert.match(h, /<label class="lang-pick"><span class="lang-flag" aria-hidden="true">🇺🇸<\/span><select id="lang-select" aria-label="Language">/);
   assert.match(h, /<option value="ko" lang="ko">한국어<\/option><option value="en" lang="en" selected>English<\/option><\/select><\/label>/);
   assert.doesNotMatch(h, /lang-btn/);
   setLang('ko');
   const k = renderHome({ config: koConfig, index, lastSeen: {}, industry: 'all', now });
-  assert.match(k, /<select id="lang-select" aria-label="언어">/);
+  assert.match(k, /<span class="lang-flag" aria-hidden="true">🇰🇷<\/span><select id="lang-select" aria-label="언어">/);
   assert.match(k, /<option value="ko" lang="ko" selected>한국어<\/option><option value="en" lang="en">English<\/option>/);
 });
 

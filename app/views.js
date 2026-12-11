@@ -109,6 +109,9 @@ export function renderReportRow(r) {
     + '</a></li>';
 }
 
+// 드롭다운 옆에 보이는 지금 언어의 국기
+const LANG_FLAG = { ko: '🇰🇷', en: '🇺🇸' };
+
 export function renderHome({ config, index, lastSeen, industry, now, latestReport = null, callName = DEFAULT_CALL }) {
   const reports = index?.reports ?? [];
   const stale = index && isStale(index.lastCollectedAt, now)
@@ -124,7 +127,7 @@ export function renderHome({ config, index, lastSeen, industry, now, latestRepor
   }
   // 언어 고르기 드롭다운: 항목 이름은 그 언어로 쓴다 (한국어 / English)
   const cur = getLang();
-  const langBtn = `<label class="lang-pick"><span aria-hidden="true">🌐</span><select id="lang-select" aria-label="${COPY.langPick}">`
+  const langBtn = `<label class="lang-pick"><span class="lang-flag" aria-hidden="true">${LANG_FLAG[cur] ?? ''}</span><select id="lang-select" aria-label="${COPY.langPick}">`
     + SETTINGS.langs.map(([v, label]) => `<option value="${v}" lang="${v}"${v === cur ? ' selected' : ''}>${label}</option>`).join('')
     + '</select></label>';
   return `<header class="top home-head"><div><h1>${COPY.title}</h1><p class="tagline">${COPY.tagline}</p></div>${langBtn}</header>`
