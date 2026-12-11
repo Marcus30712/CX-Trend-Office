@@ -1,0 +1,40 @@
+{
+  "_source": "e48e98a3fc10",
+  "id": "2026-05-review",
+  "headline": "May: Customers still want human agents, only the hard calls are left on the floor, and AI starts calling businesses on customers' behalf",
+  "pmNote": "Boss, looking back, May was the month when customers kept asking for people even as AI service grew, and agents were left with only the hard calls. In the news Choi Eunjin on our Korea desk found, Toss Bank's chatbot satisfaction was only half that of its call center, and 88% of bank call center staff were indirectly employed!",
+  "themes": [
+    {
+      "title": "More AI service, but customers still want people",
+      "body": "In a Verint survey, 61% of US consumers preferred human agents over AI, up 5 percentage points from 1 year earlier. In Korea, Toss Bank's chatbot satisfaction was 36%, half that of its call center (72%). The US customer satisfaction index stayed at its 2013 level, while customers who complained directly hit a record 17.5%. The signal: moving service to AI does not raise satisfaction by itself; what matters is whether issues actually get resolved."
+    },
+    {
+      "title": "Easy inquiries gone, only hard calls left for agents",
+      "body": "As automation took over simple inquiries, agents were handling complex, emotionally draining cases back to back. Korean bank call centers are also seeing complex inquiries on app authentication and account closure pile up as branches shrink, and 88% of their agents are indirectly employed. Add a survey finding that 71% of frontline shift workers considered quitting over scheduling issues, and workload distribution and break design become the key to stopping attrition."
+    },
+    {
+      "title": "AI that calls for the customer, and AI that calls the customer first",
+      "body": "Google said it will expand a Search feature that calls businesses on users' behalf to all US users, and Talkdesk launched proactive outbound AI agents that reach out to customers first. CMP Research benchmarking also named agentic AI a key priority for the next 2 years. A two-way shift has begun: contact centers now take calls from customers' AI assistants and use AI to reach out first."
+    },
+    {
+      "title": "Regulatory clock slows, evaluation shifts to empathy and resolution",
+      "body": "The EU provisionally agreed to delay high-risk obligations under the AI Act to December 2027, giving companies more time to prepare. In Korea's KSQI call center survey, the empathy index, which fell as AI automation spread, rebounded for a 2nd straight year, and KMAC advised judging AI performance by resolution rate rather than cost savings."
+    },
+    {
+      "title": "BPO: offshore share grows, cuts in Europe",
+      "body": "TTEC's Q1 revenue fell 7.1%, but it raised the offshore share of revenue to 38%, while Majorel began layoff proceedings for 769 workers in Spain. In the Philippines, call center and customer service jobs kept the No. 1 spot in job postings, and South Africa, Nigeria and Kenya were named Africa's top outsourcing hubs. The shift from cutting in high-cost regions to moving work offshore continued."
+    }
+  ],
+  "industrySummary": {
+    "common": "The focus was on preference for human agents, agent overload, AI that calls on customers' behalf, and the revised EU AI Act timeline.",
+    "finance": "Toss Bank's chatbot satisfaction was only half that of its call center, and 88% of bank call center staff turned out to be indirectly employed.",
+    "ecommerce": "Talkdesk launched proactive outbound AI agents that handle abandoned cart recovery and returns.",
+    "telecom": "The empathy index rebounded in the KSQI call center survey, with a recommendation to measure AI performance by resolution rate."
+  },
+  "regionSummary": {
+    "apac": "In the Philippines, call center and customer service roles stayed No. 1 at 13.9% of job postings.",
+    "americas": "TTEC's Q1 revenue fell 7.1%, but the offshore share of revenue rose to 38%.",
+    "europe": "Majorel began layoff proceedings for 769 workers across Spain.",
+    "mea": "South Africa, Nigeria and Kenya were named Africa's top outsourcing hubs."
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "_source": "4a66c27ee364",
+  "id": "2026-04-review",
+  "headline": "April: In AI-enabled call centers, the load on remaining agents grows, as the first Yellow Envelope Act ruling and BPO restructuring follow",
+  "pmNote": "Boss, looking back on April, it was a month when, contrary to hopes that AI would lighten the load, the burden on remaining agents and their intent to quit grew! According to the news Park Minji on our People desk brought in, 31% of agents said they might leave within six months, and in Korea the first ruling came down recognizing the National Tax Service as the employer for bargaining with Hometax agents.",
+  "themes": [
+    {
+      "title": "The burden and attrition of agents left behind after AI",
+      "body": "In a Verint survey, 31% of agents said they could leave within 6 months, and in a UJET survey, 93% of agents said they double-check AI output. In Korea, Kookmin Bank's call center staff shrank from 1,133 to 869, raising the daily calls handled by 1 agent from about 70 to 100-120, and many agents reassigned to new roles at a Hyundai Marine & Fire Insurance subsidiary also left. It became clear that AI adoption must go hand in hand with redesigning the work of the people who remain."
+    },
+    {
+      "title": "Widening, not shrinking: redefining the agent role",
+      "body": "In a Gartner survey, 85% of customer service leaders were actually expanding agent roles in the AI era, and 75% were moving agents into new roles. However, 31% had made or were planning AI-driven layoffs by Q1 2027, so redeployment and layoffs are happening side by side."
+    },
+    {
+      "title": "Voice AI agents and validation tools take off",
+      "body": "Microsoft made real-time voice agents generally available in Dynamics 365, Sprinklr released features that show and evaluate the reasoning behind AI customer service decisions, and ASAPP launched agents that validate deployments through simulated conversations beforehand. Attention is shifting from bolting on AI to confirming that AI can be trusted with the work."
+    },
+    {
+      "title": "Bargaining and safeguards take hold in public-sector customer service",
+      "body": "In the first ruling since the Yellow Envelope Act (the amended Trade Union Act extending bargaining duties to prime contractors) took effect, the National Tax Service was recognized as the employer, limited to bargaining on emotional labor protection for Hometax agents. Use of the Ministry of Employment and Labor's inquiry chatbot fell 31.3% over 2 years, but daily phone inquiries held at about 12,000, and the 120 Dasan Call Foundation shared an emotional labor response manual for public call centers. Since chatbots cannot replace phone calls, protecting human agents remains a priority."
+    },
+    {
+      "title": "BPO market: deals grow, contact centers shrink, and the landscape reshuffles",
+      "body": "By ISG's tally, Q1 BPO contract value rose 62%, but contact center services fell nearly 30%. TP's Q1 revenue fell 6.9%, and Startek and CCI Global combined into a company with 50,000 people across 22 countries. The Philippines allowed IT-BPM companies in economic zones up to 90% remote work, and South Africa added 8,180 offshore customer service jobs in three months."
+    }
+  ],
+  "industrySummary": {
+    "common": "Coverage centered on agent attrition surveys, expanding agent roles, voice AI agent launches and BPO market restructuring.",
+    "finance": "Kookmin Bank's call center headcount fell, raising call volumes for remaining agents, and many reassigned agents at a Hyundai Marine & Fire Insurance subsidiary left.",
+    "public": "The National Tax Service was recognized as the employer for bargaining on Hometax agents' emotional labor, and while use of the Ministry of Employment and Labor's chatbot fell, phone inquiries held steady."
+  },
+  "regionSummary": {
+    "apac": "The Philippines allowed IT-BPM companies in economic zones up to 90% remote work.",
+    "americas": "Startek and CCI Global completed their merger, forming a BPO with 50,000 people.",
+    "europe": "TP's Q1 revenue fell 6.9%, and it set a target of returning to growth by 2028.",
+    "mea": "South Africa's offshore customer service jobs grew by 8,180 in three months, and the Startek-CCI Global merger expanded its African footprint."
+  }
+}
