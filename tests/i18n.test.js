@@ -60,3 +60,10 @@ test('checkOverlay: 숫자가 달라지면 오류', () => {
   const r = checkOverlay(s, { _source: 'h', summary: 'AI share was 12-16%.' }, { hash: 'h' });
   assert.ok(r.errors.some((e) => e.includes('summary')), r.errors.join('\n'));
 });
+
+test('overlay: 숫자가 다르거나 한글이 섞인 영어는 쓰지 않고 원본', () => {
+  const s = { a: 'AI 몫은 12~15%였다.', b: '세 번째 문장' };
+  const out = overlay(s, { a: 'AI share was 12-16%.', b: '한글 English' });
+  assert.equal(out.a, s.a);
+  assert.equal(out.b, s.b);
+});

@@ -21,6 +21,7 @@ CX 트렌드 오피스를 운영하고 고칠 때 보는 문서입니다. 서비
   - 토 09:41 — 책사 자문 (`bots/advice.md`)
   - 매월 1일 08:56 — 월간 보고 (`bots/monthly.md`)
   - 1·4·7·10월 1일 09:38 — 분기 보고 (`bots/quarterly.md`)
+  - 매일 09:23, 15:23, 21:23 — CX 오피스 – 영어 번역 (`bots/translate.md`): 영어가 없거나 원본이 바뀐 글을 한 번에 25개까지 `data/en/`에 번역. 영어 화면은 번역이 오기 전까지 한국어 원문에 "Translation coming soon"을 붙여 보여 줍니다. `node tools/translate-todo.mjs`로 남은 일을, `node tools/validate.mjs --strict-en`으로 빠진 번역을 볼 수 있습니다.
 - 고장 확인: 홈 위쪽에 "최근 수집 없음" 노란 띠가 뜨면 26시간 넘게 수집이 안 된 것입니다. 저장소 커밋 목록에서 `data: collect` 커밋이 이어지는지 보고, Claude 예약 작업 목록에서 마지막 실행 결과를 확인합니다.
 - 주제·산업을 늘리려면 `config/office.json`과 `bots/collect.md`의 목록에 함께 **추가**합니다. 이미 있는 산업·봇 id는 지우거나 바꾸지 마세요. 예전 소식이 그 id를 쓰고 있어서, 지우면 검사기가 모든 업로드를 막습니다. 더 쓰지 않을 산업은 `bots/collect.md`에서만 빼면 됩니다.
 

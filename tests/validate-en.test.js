@@ -74,3 +74,12 @@ test('translateTodo: 새 것·묵음·빠짐을 오래된 것부터', () => {
   assert.ok(!todo.some((t) => t.path === REL), '다 된 것은 빠짐');
   assert.ok(todo.every((t, i, a) => i === 0 || a[i - 1].path.replace(/^\D+/, '') <= t.path.replace(/^\D+/, '')), '날짜 순');
 });
+
+test('validate: 원본이 바뀐(묵음) 영어의 내용 오류는 경고만 — 한국어 봇의 검사를 막지 않는다', () => {
+  const dir = copyFixtures();
+  writeEn(dir, REL, (en) => ({ ...en, _source: 'old', headline: '한글 남음' }));
+  const r = run(dir);
+  assert.equal(r.status, 0, r.stdout);
+  assert.match(r.stdout, /경고: en\/reports\/2026-12-02-briefing\.json: headline: 영어에 한글이 남아 있습니다/);
+  assert.equal(run(dir, '--strict-en').status, 1);
+});

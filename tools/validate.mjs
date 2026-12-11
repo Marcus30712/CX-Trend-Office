@@ -23,6 +23,7 @@ const args = process.argv.slice(2);
 const di = args.indexOf('--date');
 const today = di >= 0 ? args[di + 1] : seoulDate(new Date());
 const strictEn = args.includes('--strict-en');
+const warnings = [];
 const dataDir = args.filter((a, i) => !a.startsWith('--') && (di < 0 || i !== di + 1))[0] ?? 'data';
 const config = loadConfig();
 const errors = [];
@@ -114,12 +115,15 @@ for (const [rel, en] of data.en) {
   const at = `en/${rel}`;
   if (!existsSync(join(dataDir, rel))) { errors.push(`${at}: 원본 파일이 없습니다`); continue; }
   const st = overlayState(dataDir, rel, en);
-  errors.push(...st.errors.map((e) => `${at}: ${e}`));
+  // 원본이 바뀐 번역의 내용 오류는 번역 봇이 다시 고칠 일이라 경고만 (한국어 봇의 검사를 막지 않는다)
+  if (st.stale && !strictEn) warnings.push(...st.errors.map((e) => `${at}: ${e}`));
+  else errors.push(...st.errors.map((e) => `${at}: ${e}`));
   if (strictEn && st.stale) errors.push(`${at}: 원본이 바뀌어 다시 번역해야 합니다`);
   if (strictEn && st.missing.length) errors.push(`${at}: 번역이 빠졌습니다: ${st.missing.slice(0, 5).join(', ')}${st.missing.length > 5 ? ` 외 ${st.missing.length - 5}곳` : ''}`);
 }
 if (strictEn) for (const rel of sourceFiles(dataDir)) if (!data.en.has(rel)) errors.push(`번역이 없는 원본: ${rel}`);
 
+for (const w of warnings) console.log(`경고: ${w}`);
 if (errors.length) {
   for (const e of errors) console.log(e);
   process.exit(1);
