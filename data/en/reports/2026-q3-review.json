@@ -1,0 +1,41 @@
+{
+  "_source": "638728e89f48",
+  "id": "2026-q3-review",
+  "headline": "Q3: As AI began actually cutting service staff, customers pushed harder for human access, and agent protection became a matter of bargaining and law",
+  "pmNote": "Boss, looking back on Q3, while AI service led to staff cuts, customers came to value a path to a human even more. Following the news Lee Sora on our AI desk brought in, the same signal ran from 3x use of outside AI in July, to 87% demanding human access in August, to 43% willing to pay more for human support in September.",
+  "themes": [
+    {
+      "title": "Customers use AI but make human access a condition",
+      "body": "In a July Gartner survey, customers used outside generative AI about 3x more than company chatbots, and in August 87% said companies using generative AI must guarantee access to a human agent. In September, only 27% of customers disappointed once by a chatbot said they would try it again, and 43% said they would pay more for guaranteed human support. Throughout the quarter, AI's first-contact quality and the path to a human proved to be what decides customer trust."
+    },
+    {
+      "title": "Layoffs become real and AI takes on actual work",
+      "body": "In July, Microsoft, Uber and Centrica cut customer service staff, and OpenAI launched a service agent platform. In August, customer service leaders' AI spending rose 38%. In September, Telstra used AI agents to automatically process outage compensation refunds, and Genesys said its AI revenue topped $400 million. Yet in the same period the American Customer Satisfaction Index fell sharply, leaving open whether customer experience keeps pace with investment."
+    },
+    {
+      "title": "Korean call centers: from contractor bargaining to emotional labor councils",
+      "body": "In July, call center workers held a one-day stoppage demanding real bargaining with principal contractors and job security amid AI. In August, AI service in banking grew quickly, as with KT building an AICC for NH NongHyup Bank. In September, as the Financial Supervisory Service weighed call center inspections over complaints about banks' AI service, Hana Bank and KB Kookmin Bank agreed with subcontracted call center unions to form councils on emotional labor protection. AI expansion and contractor-subcontractor bargaining moved together within a single quarter."
+    },
+    {
+      "title": "Agent protection and jobs become union and legal issues",
+      "body": "In July, Middle East and North Africa unions demanded that BPO agent burnout be recognized as an occupational disease, and in August 69% of U.S. frontline workers felt they were replaceable. In September, WestJet call center employees unionized against outsourcing, and the UK decided to hold employers liable for customer harassment of staff. Protecting the health and jobs of agents who remain after automation moved beyond recommendations to become a matter of regulation."
+    },
+    {
+      "title": "BPO: results diverge and hubs move to new regions",
+      "body": "In July, TP's first-half revenue fell; in August, TTEC's revenue dropped 11% and it lowered its outlook; and in September, Concentrix posted a loss on a large goodwill impairment. Meanwhile, Cape Town, Egypt and Kenya expanded as hubs, and the Philippines' IBPAP formed an investment alliance to reduce reliance on the U.S. After France's telemarketing rules, small call centers in Morocco closed, showing regulation also redrawing the hub map."
+    }
+  ],
+  "industrySummary": {
+    "common": "Rising use of outside AI and demands for human access, higher AI investment with falling customer satisfaction, and service staff cuts continued all quarter.",
+    "finance": "AI service in banking grew, including KT's AICC for NH NongHyup Bank, while the Financial Supervisory Service weighed call center inspections and banks agreed with subcontractor unions on emotional labor councils.",
+    "telecom": "LG Uplus unveiled a next-generation AICC with a goal of zero wait time by 2030, and Telstra automated compensation refunds with AI agents.",
+    "public": "Public call centers such as the 1357 SME Integrated Call Center demanded bargaining with principal contractors, and concerns continued over merging them into the government's 110 main hotline.",
+    "travel": "WestJet's Calgary call center employees unionized against outsourcing."
+  },
+  "regionSummary": {
+    "apac": "Kearney warned of AI risks for Philippine BPO, and IBPAP responded with AI reskilling and an alliance to attract investment from outside the U.S.",
+    "americas": "TTEC's revenue decline and Concentrix's large loss extended the slump among major Americas BPOs.",
+    "europe": "TP's first-half revenue fell, and France banned telemarketing calls made without consent.",
+    "mea": "Cape Town, Egypt and Kenya expanded as hubs, while small call centers in Morocco closed due to French regulation."
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "_source": "e4416db8c934",
+  "id": "2026-q1-review",
+  "headline": "Q1: Pressure to adopt AI grew, but companies rechecked costs and customer preferences, shifting weight from layoffs toward role redesign",
+  "pmNote": "Boss, looking back on Q1, it was three months in which, despite pressure to rush AI, companies rechecked AI's costs and customers' preference for humans, and the trend shifted from cutting agents toward changing their roles. In the news Sarah Jensen on our Global BPO desk brought in, Philippine BPO posted record revenue, while listed BPOs stayed under profit pressure.",
+  "themes": [
+    {
+      "title": "From AI pressure to rechecking cost and preference",
+      "body": "In January, Gartner projected that generative AI's cost per resolution will exceed $3 by 2030. In February, a survey found that while 91% of service leaders face executive pressure to adopt AI, 84.7% of consumers want human support. In March, Gartner forecast that more than half of organizations will raise technology spending without cutting staff. Questioning the assumption that AI is cheap and good enough continued throughout the quarter."
+    },
+    {
+      "title": "From layoffs to rehiring and role redesign",
+      "body": "February saw Workday layoffs and a Philippine Senate review of jobs, but that same month Gartner predicted half of companies that cut staff due to AI will rehire. In March, a survey found the share of companies citing AI for layoffs fell to 17.4%, and about 1 in 3 companies that cut staff had rehired for customer-facing roles. By quarter-end, changing roles rather than cutting them had become the dominant approach."
+    },
+    {
+      "title": "Service AI grows into a platform race",
+      "body": "In January, Google and ServiceNow-OpenAI tied service AI into commerce and work platforms, and in February personal AI agents that contact companies on customers' behalf drew attention. March brought Salesforce's contact center launch and Zendesk's acquisition of Forethought. Service AI moved from standalone tools to a component of large platforms."
+    },
+    {
+      "title": "Korean agents speak up on AI adoption and working conditions",
+      "body": "In January, a Federation of Korean Trade Unions survey found 79.2% of agents had received no explanation or training on AI adoption. In February, a hunger strike over terms for converting National Health Insurance Service call center staff to permanent employees ended through mediation. In March, after the Yellow Envelope Act (expanding subcontracted workers' bargaining rights) took effect, subcontractor unions at public-sector call centers demanded bargaining with the principal contractors, and the NHIS AI service project was disrupted when the union refused to provide data."
+    },
+    {
+      "title": "BPO: volume and profits diverge",
+      "body": "In January, the Philippine IT-BPM industry topped $40 billion in 2025 revenue, while Concentrix posted a loss on a goodwill impairment. In February, ISG data showed BPO contract value down 14% and TP issued a low growth outlook. In March, Capita's contact center revenue fell 17.5% and Concentrix's net income dropped 69%. Meanwhile, new hubs expanded, such as Kenya's BPO alliance and TTEC's Cairo hiring."
+    }
+  ],
+  "industrySummary": {
+    "common": "Pressure to adopt AI, rechecking of costs and customer preferences, and a shift from layoffs to role redesign continued all quarter.",
+    "ecommerce": "Google launched a product that combines shopping and customer support in a single agent.",
+    "saas": "Workday layoffs, the ServiceNow-OpenAI partnership and Zendesk's acquisition of Forethought.",
+    "finance": "K Bank cut handling time with an AI assistant for agents, while financial services BPO contracts declined.",
+    "public": "Key issues were the NHIS call center's conversion to permanent staff and its AI service project, and subcontractor bargaining at public call centers after the Yellow Envelope Act took effect.",
+    "telecom": "KT and others showcased agentic AI contact center cases."
+  },
+  "regionSummary": {
+    "apac": "Philippine IT-BPM posted record revenue, but reviews of working conditions and AI's job impact continued, and in March the industry asked to ease work-from-home rules amid rising fuel costs.",
+    "americas": "Concentrix followed its January goodwill impairment loss with a drop in net income in March, while TaskUs grew.",
+    "europe": "TP's low growth outlook was followed by a revenue decline in Capita's contact center unit.",
+    "mea": "Hubs expanded with the formation of a Kenyan BPO alliance and TTEC's added hiring in Cairo."
+  }
+}

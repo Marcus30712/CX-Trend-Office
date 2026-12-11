@@ -1,0 +1,28 @@
+{
+  "_source": "d470a6f4df9e",
+  "items": [
+    {
+      "id": "2026-12-10-ai-01",
+      "title": "California requires a response within 15 minutes when customers ask for a human during a chatbot conversation",
+      "summary": "California's AB 1609 requires companies with annual revenue over $500 million to respond within 15 minutes, or schedule a call within one business day, when a customer asks for a human during a chatbot conversation. Violations carry fines of up to $5,000 each, and $10,000 for repeat violations. The article noted that Korea also already enforces rules requiring large platforms to provide real-time responses and connections to human agents.",
+      "source": "Tech42"
+    },
+    {
+      "id": "2026-12-10-korea-01",
+      "title": "AI assistant service requests jump 8.8x in a month; banks restrict them over identity verification",
+      "summary": "Cases of AI assistants contacting banks on customers' behalf are rising fast: at Woori Bank, AI assistant requests jumped from 38 in October to 335 the following month, and at NongHyup Bank from 1 to 253. Banks are restricting these requests, saying it is hard to confirm whether customers actually authorized the AI and that they pose risks of data leaks and voice phishing. In the first half of this year, AI handled 58.9% of customer service at 13 Korean banks.",
+      "source": "Seoul Shinmun"
+    },
+    {
+      "id": "2026-12-10-people-01",
+      "title": "200 call center and office staff at UK's Age UK strike over pay on Dec 9",
+      "summary": "200 call center and office workers at UK charity Age UK went on strike on Dec 9, and their union Unite said it will escalate the action if the dispute isn't resolved. The union says real wages have fallen 15.3% since 2021 and that some staff received a 2% raise, below the 4.1% inflation rate."
+    },
+    {
+      "id": "2026-12-10-people-02",
+      "title": "BPO firm Hunect holds leadership training and a labor town hall for managers",
+      "summary": "Korean BPO firm Hunect gathered its frontline managers for an HR and labor town hall with a labor relations expert and contact center-specific leadership training. Its CEO stressed that as AI changes the way work gets done, managers' leadership is what sets a company apart.",
+      "source": "Outsourcing Times"
+    }
+  ]
+}
