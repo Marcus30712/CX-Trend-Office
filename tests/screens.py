@@ -147,6 +147,11 @@ with sync_playwright() as p:
     check('share-offsite' in (page.get_attribute('.lipost a.li-open', 'href') or ''), 'linkedin: 공유 창 링크가 이상함')
     check('recovery-lab/?lang=en' in page.inner_text('.lipost'), 'linkedin: CX 2회차 한 줄이 없음')
     page.screenshot(path=os.path.join(OUT, 'ideas-linkedin.png'), full_page=True)
+    # 첫 번째 누름은 복사만: 이 화면에 머물고 버튼이 '한 번 더 누르면' 상태가 된다
+    before = page.url; n_pages = len(page.context.pages)
+    page.click('.lipost a.li-open'); page.wait_for_timeout(400)
+    check(page.url == before and len(page.context.pages) == n_pages, 'linkedin: 첫 누름에 다른 창이 열림')
+    check(page.get_attribute('.lipost a.li-open', 'data-copied') == '1', 'linkedin: 첫 누름 뒤 복사 상태가 아님')
     other = _js.loads(_sp.run(['node', '--input-type=module', '-e', "import('./lib/seal.js').then(async m=>console.log(JSON.stringify(await m.makeKeyPair())))"],
                               cwd=ROOT, check=True, capture_output=True, text=True).stdout)
     page.evaluate("k => localStorage.setItem('cxto.postsKey', JSON.stringify(k))", other['privateKey'])

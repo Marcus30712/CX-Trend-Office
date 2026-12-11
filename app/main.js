@@ -16,7 +16,7 @@ import { checkForUpdate, shortVersion, shouldAutoCheck } from '../lib/update.js'
 import { reportMarkdown } from './markdown.js';
 import { COPY, DETAIL, SETTINGS, setLang, getLang } from './copy.js';
 import { pickLang, langParam } from '../lib/lang.js';
-import { overlay, hasHangul } from '../lib/i18n.js';
+import { overlay } from '../lib/i18n.js';
 import { localizeConfig } from '../lib/config-lang.js';
 import { dataBase } from './params.js';
 
@@ -270,9 +270,13 @@ async function withEnTitles(list) {
   const files = (state.index?.itemFiles ?? []).map((f) => `items/${f}`).filter((p) => en.has(p));
   const titles = new Map();
   for (const f of await Promise.all(files.map((p) => getJson(`${DATA}/en/${p}`)))) {
-    for (const x of f?.items ?? []) if (x?.id && typeof x.title === 'string' && !hasHangul(x.title)) titles.set(x.id, x.title);
+    for (const x of f?.items ?? []) if (x?.id && typeof x.title === 'string') titles.set(x.id, x.title);
   }
-  return list.map((it) => (titles.has(it.id) ? { ...it, enTitle: titles.get(it.id) } : it));
+  // overlay와 같은 검사(한글 없음, 숫자 일치)를 거친 영어 제목만 쓴다
+  return list.map((it) => {
+    const en = titles.has(it.id) ? overlay(it.title, titles.get(it.id)) : it.title;
+    return en !== it.title ? { ...it, enTitle: en } : it;
+  });
 }
 
 // X 글 탭: 이 휴대폰에 저장된 열쇠로 잠긴 초안을 연다 (열쇠가 없으면 내려받지도 않는다)
@@ -341,16 +345,19 @@ document.addEventListener('click', (e) => {
   if (e.target.closest('#tour-replay')) { state.tourStep = 0; showTour(0); return; }
   const upd = e.target.closest('#check-update');
   if (upd) { onCheckUpdate(upd); return; }
-  // LinkedIn: 글을 복사하고(링크는 그대로 새 창으로 열린다) 붙여 넣으라고 알려 준다
+  // LinkedIn: 첫 번째 누름은 복사만(이 화면에 머물러 실패도 보인다), 두 번째 누름에 LinkedIn이 열린다
   const liOpen = e.target.closest('.li-open');
-  if (liOpen) {
+  if (liOpen && !liOpen.dataset.copied) {
+    e.preventDefault();
     const text = liOpen.dataset.liText;
-    const label = liOpen.textContent;
-    const done = () => { liOpen.textContent = DETAIL.liCopied; setTimeout(() => { liOpen.textContent = label; }, 4000); };
-    if (navigator.clipboard?.writeText) navigator.clipboard.writeText(text).then(done, () => { state.copyText = text; showCopyFallback(); });
-    else { state.copyText = text; showCopyFallback(); }
+    liOpen.dataset.copied = '1';
+    const done = () => { liOpen.textContent = DETAIL.liCopied; };
+    const fallback = () => { state.copyText = text; showCopyFallback(); document.getElementById('copy-out')?.scrollIntoView({ block: 'center' }); done(); };
+    if (navigator.clipboard?.writeText) navigator.clipboard.writeText(text).then(done, fallback);
+    else fallback();
     return;
   }
+  if (liOpen) return; // 복사한 뒤에는 링크 그대로 열기
   const xCopy = e.target.closest('[data-copy]');
   if (xCopy) { copyText(xCopy, xCopy.dataset.copy); return; }
   if (e.target.closest('#posts-key-save')) {

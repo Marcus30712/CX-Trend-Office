@@ -126,3 +126,20 @@ test('checkLinkedinDrafts: CX 2회차 연결은 insight에만, 목록에 있는 
   const c = good(); delete c[0].replay;
   assert.deepEqual(check(c), []);
 });
+
+test('검토 1: 글자에 붙은 수·24/7·1:1·서수·연도는 근거 숫자 검사에서 뺀다', () => {
+  const ko = '상담사 31%가 6개월 안에';
+  for (const en of ['31% within 6 months, 24/7 support', '1:1 coaching for 31%', 'Q4 plans for 31%', 'the 1st step for 31%', 'GPT-4 and B2B teams, 31%', 'in 2026, 31%'])
+    assert.equal(numbersFoundIn(en, ko), true, en);
+  assert.equal(numbersFoundIn('top 3 lessons, 40%', ko), false, '진짜 숫자는 여전히 검사');
+});
+
+test('검토 2·4·5·6: 둥근 따옴표, 낱말 경계, 이모지 세기, 물음표 문장', () => {
+  const mod = (f, i = 0) => { const d = good(); d[i].text = f(d[i].text); return check(d); };
+  assert.ok(mod((t) => t.replace('That number', 'In today’s fast-paced world, that number')).some((e) => e.includes('상투어')));
+  assert.ok(mod((t) => t.replace(`${LI_PLACEHOLDER} `, 'I’ve seen this before. ')).some((e) => e.includes('경험')));
+  assert.ok(!mod((t) => t.replace('That number', 'Our agents unlocked options and navigate their queues; that number')).some((e) => e.includes('상투어')));
+  assert.ok(!mod((t) => t.replace('That number', 'Agentforce™ 👍 that number')).some((e) => e.includes('이모지')));
+  assert.ok(!mod((t) => t.replace('That number', '👨‍💻 that number')).some((e) => e.includes('이모지')));
+  assert.ok(mod((t) => t.replace('What would you measure first?', 'Is "what?" the right word.').replace('agents?', 'agents.'), 1).some((e) => e.includes('물음표')));
+});

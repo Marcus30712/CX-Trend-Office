@@ -462,7 +462,7 @@ export function renderLinkedin({ hasKey, groups = [], error = false, itemsById =
     const shown = escapeHtml(full).replaceAll(escapeHtml(LI_PLACEHOLDER), `<mark>${escapeHtml(LI_PLACEHOLDER)}</mark>`);
     const fill = p.text.includes(LI_PLACEHOLDER) ? `<p class="muted">${DETAIL.liFill}</p>` : '';
     const src = it ? `<p class="src">${DETAIL.xSource}: <a href="${escapeHtml(it.url)}" target="_blank" rel="noopener">${escapeHtml(it.title)}</a></p>` : '';
-    return `<li class="xpost lipost"><p class="xmeta"><span class="tag">${DETAIL.liKinds[p.kind] ?? p.kind}</span> <span class="lilen">${DETAIL.liWords(wordCount(p.text))}</span></p>`
+    return `<li class="xpost lipost"><p class="xmeta"><span class="tag">${escapeHtml(DETAIL.liKinds[p.kind] ?? p.kind)}</span> <span class="lilen">${DETAIL.liWords(wordCount(p.text))}</span></p>`
       + `<p class="xtext litext">${shown}</p>${fill}${src}`
       + `<div class="xbtns"><a class="btn primary li-open" href="${escapeHtml(liShareUrl(p.url))}" target="_blank" rel="noopener" data-li-text="${escapeHtml(full)}">${DETAIL.liOpen}</a></div></li>`;
   };

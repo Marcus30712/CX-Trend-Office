@@ -59,3 +59,8 @@ test('영어 화면: LinkedIn 탭 글자도 영어', () => {
   assert.match(html, />Copy and open LinkedIn<\/a>/);
   assert.match(renderLinkedin({ hasKey: false, config }), /Only the office owner can see this\./);
 });
+
+test('검토 7: kind는 화면에 그대로 넣지 않는다', () => {
+  const g = [{ ...groups[0], posts: [{ ...groups[0].posts[1], kind: '<img src=x onerror=alert(1)>' }] }];
+  assert.doesNotMatch(renderLinkedin({ hasKey: true, groups: g, config, itemsById }), /<img src=x/);
+});
