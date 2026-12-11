@@ -56,6 +56,15 @@ with sync_playwright() as p:
         check(page.get_attribute(f'[data-industry="{ind}"]', 'aria-pressed') == 'true', f'home: {ind} 칩이 눌린 상태가 아님')
         if expected == 0 and has_reports:
             check('이 산업의 보고서는 아직 없어요' in page.inner_text('#app'), f'home: {ind} 빈 안내 없음')
+    # 뒤쪽 칩을 눌러도 고른 칩이 화면 안에 보여야 한다 (칩 줄이 맨 앞으로 돌아가지 않는다)
+    IN_VIEW = "(()=>{const c=document.querySelector('.chips [aria-pressed=\"true\"]').getBoundingClientRect();return c.left>=0&&c.right<=innerWidth})()"
+    last = page.evaluate("[...document.querySelectorAll('.chips [data-industry]')].pop().dataset.industry")
+    page.evaluate("document.querySelector('.chips').scrollLeft = 9999")
+    page.click(f'[data-industry="{last}"]'); page.wait_for_timeout(200)
+    check(page.evaluate(IN_VIEW), 'home: 고른 칩이 화면 밖으로 밀림')
+    page.evaluate("location.hash = '#/settings'"); page.wait_for_function("!document.querySelector('.chips')")
+    page.evaluate("location.hash = '#/'"); page.wait_for_selector('.chips'); page.wait_for_timeout(200)
+    check(page.evaluate(IN_VIEW), 'home: 돌아왔을 때 고른 칩이 화면 밖')
     page.click('[data-industry="telecom"]')
     page.screenshot(path=os.path.join(OUT, 'home-telecom.png'))
 
