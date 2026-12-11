@@ -6,7 +6,12 @@
       "person": "이소라",
       "face": "assets/team/ai.jpg",
       "icon": "🤖",
-      "topics": "AI 상담, 챗봇, 보이스봇, 상담사 보조 AI, 자동 QA, 고객의 AI 비서, AI 규제"
+      "topics": "AI 상담, 챗봇, 보이스봇, 상담사 보조 AI, 자동 QA, 고객의 AI 비서, AI 규제",
+      "en": {
+        "name": "AI & Automation",
+        "person": "Lee Sora",
+        "topics": "AI service, chatbots, voicebots, agent-assist AI, automated QA, customers’ AI assistants, AI regulation"
+      }
     },
     {
       "id": "ops",
@@ -14,7 +19,12 @@
       "person": "김지윤",
       "face": "assets/team/ops.jpg",
       "icon": "📊",
-      "topics": "인력 산정, 슈링키지, 퇴사율, 품질관리(QA), 고객 경험 지표(CSAT, NPS, FCR), 채널 운영, 아웃소싱/BPO 시장"
+      "topics": "인력 산정, 슈링키지, 퇴사율, 품질관리(QA), 고객 경험 지표(CSAT, NPS, FCR), 채널 운영, 아웃소싱/BPO 시장",
+      "en": {
+        "name": "Operations & WFM",
+        "person": "Kim Jiyoon",
+        "topics": "Staffing, shrinkage, attrition, quality assurance (QA), CX metrics (CSAT, NPS, FCR), channel operations, outsourcing and the BPO market"
+      }
     },
     {
       "id": "people",
@@ -22,7 +32,12 @@
       "person": "박민지",
       "face": "assets/team/people.jpg",
       "icon": "🧑‍🏫",
-      "topics": "교육, 코칭, 채용과 온보딩, 근무 형태(재택, 유연근무), 리더십, 상담사 경험·번아웃, 커리어"
+      "topics": "교육, 코칭, 채용과 온보딩, 근무 형태(재택, 유연근무), 리더십, 상담사 경험·번아웃, 커리어",
+      "en": {
+        "name": "People & Coaching",
+        "person": "Park Minji",
+        "topics": "Training, coaching, hiring and onboarding, work arrangements (remote, flexible), leadership, agent experience and burnout, careers"
+      }
     },
     {
       "id": "korea",
@@ -30,7 +45,12 @@
       "person": "최은진",
       "face": "assets/team/korea.jpg",
       "icon": "🇰🇷",
-      "topics": "국내 고객센터 뉴스, 감정노동 관련 법·제도, 공공 고객센터와 정책, 국내 BPO 기업, 국내 기업 사례"
+      "topics": "국내 고객센터 뉴스, 감정노동 관련 법·제도, 공공 고객센터와 정책, 국내 BPO 기업, 국내 기업 사례",
+      "en": {
+        "name": "Korean Market",
+        "person": "Choi Eunjin",
+        "topics": "Korean contact center news, emotional labor laws and policy, public contact centers, Korean BPO companies, Korean company cases"
+      }
     },
     {
       "id": "global",
@@ -38,65 +58,110 @@
       "person": "사라 젠슨",
       "face": "assets/team/global.jpg",
       "icon": "🌏",
-      "topics": "대륙별 BPO 시장(아시아·태평양, 미주, 유럽, 중동·아프리카): 거점 확장과 철수, 인력과 임금, 규제, 대형 BPO 기업"
+      "topics": "대륙별 BPO 시장(아시아·태평양, 미주, 유럽, 중동·아프리카): 거점 확장과 철수, 인력과 임금, 규제, 대형 BPO 기업",
+      "en": {
+        "name": "Global BPO",
+        "person": "Sarah Jensen",
+        "topics": "BPO markets by region (APAC, Americas, Europe, Middle East & Africa): site expansions and exits, workforce and wages, regulation, major BPO companies"
+      }
     },
     {
       "id": "editor",
       "name": "민소민 PM",
       "icon": "📝",
-      "topics": "조사팀 보고를 모아 사장님께 통합 보고"
+      "topics": "조사팀 보고를 모아 사장님께 통합 보고",
+      "en": {
+        "name": "PM Min Somin",
+        "topics": "Combines the research team’s findings into one report for the Boss"
+      }
     }
   ],
   "industries": [
     {
       "id": "ecommerce",
-      "name": "이커머스·패션"
+      "name": "이커머스·패션",
+      "en": {
+        "name": "E-commerce & Fashion"
+      }
     },
     {
       "id": "travel",
-      "name": "여행·OTA"
+      "name": "여행·OTA",
+      "en": {
+        "name": "Travel & OTA"
+      }
     },
     {
       "id": "finance",
-      "name": "금융·핀테크"
+      "name": "금융·핀테크",
+      "en": {
+        "name": "Finance & Fintech"
+      }
     },
     {
       "id": "telecom",
-      "name": "통신"
+      "name": "통신",
+      "en": {
+        "name": "Telecom"
+      }
     },
     {
       "id": "gaming",
-      "name": "게임"
+      "name": "게임",
+      "en": {
+        "name": "Gaming"
+      }
     },
     {
       "id": "saas",
-      "name": "IT·SaaS(기술 지원)"
+      "name": "IT·SaaS(기술 지원)",
+      "en": {
+        "name": "IT & SaaS (tech support)"
+      }
     },
     {
       "id": "public",
-      "name": "공공·의료"
+      "name": "공공·의료",
+      "en": {
+        "name": "Public sector & Healthcare"
+      }
     },
     {
       "id": "common",
-      "name": "공통"
+      "name": "공통",
+      "en": {
+        "name": "All industries"
+      }
     }
   ],
   "regions": [
     {
       "id": "apac",
-      "name": "아시아·태평양"
+      "name": "아시아·태평양",
+      "en": {
+        "name": "Asia-Pacific"
+      }
     },
     {
       "id": "americas",
-      "name": "미주"
+      "name": "미주",
+      "en": {
+        "name": "Americas"
+      }
     },
     {
       "id": "europe",
-      "name": "유럽"
+      "name": "유럽",
+      "en": {
+        "name": "Europe"
+      }
     },
     {
       "id": "mea",
-      "name": "중동·아프리카"
+      "name": "중동·아프리카",
+      "en": {
+        "name": "Middle East & Africa"
+      }
     }
   ],
   "schedule": {
@@ -160,21 +225,36 @@
       "name": "순욱",
       "title": "기획조정실장",
       "face": "assets/team/xunyu.jpg",
-      "covers": "이번 주 흐름이 센터 운영 전반에 주는 뜻과 직급별 이번 주 할 일"
+      "covers": "이번 주 흐름이 센터 운영 전반에 주는 뜻과 직급별 이번 주 할 일",
+      "en": {
+        "name": "Xun Yu",
+        "title": "Chief of Planning",
+        "covers": "What this week’s trends mean for contact center operations, and this week’s to-dos by role"
+      }
     },
     {
       "id": "guojia",
       "name": "곽가",
       "title": "전략기획팀장",
       "face": "assets/team/guojia.jpg",
-      "covers": "지금 움직일 것과 지켜볼 것, 직급별 면접 한 수"
+      "covers": "지금 움직일 것과 지켜볼 것, 직급별 면접 한 수",
+      "en": {
+        "name": "Guo Jia",
+        "title": "Head of Strategy",
+        "covers": "What to act on now and what to watch, plus an interview tip for each role"
+      }
     },
     {
       "id": "jiaxu",
       "name": "가후",
       "title": "위기관리팀장",
       "face": "assets/team/jiaxu.jpg",
-      "covers": "놓치면 사고가 나는 것과 대비책"
+      "covers": "놓치면 사고가 나는 것과 대비책",
+      "en": {
+        "name": "Jia Xu",
+        "title": "Head of Risk",
+        "covers": "What could go wrong if missed, and how to prepare"
+      }
     }
   ]
 }
