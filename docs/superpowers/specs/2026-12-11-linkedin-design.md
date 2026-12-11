@@ -44,6 +44,12 @@
 - 본문의 숫자는 근거 소식(제목·요약, 한국어 원문 또는 영어 번역)에 있는 값이어야 한다 (만·억 바꿈 인정, `lib/i18n.js`의 숫자 규칙 재사용).
 - 본문에 주소를 쓰지 않는다. 주소는 `url` 칸 (복사할 때 끝에 붙인다). `itemId`는 그 주간 보고가 인용한 소식.
 
+### CX 2회차 연결 (사장님 추가 요청)
+- `config/office.json`의 `replay`에 CX 2회차 운영 페이지 12곳 목록(id, 경로, 영어 이름, 종류 `lab`|`guide`, 주제 낱말).
+- insight 초안에만, 그 주 흐름과 맞을 때만 `"replay": "<id>"`를 붙인다 (억지로 붙이지 않음, 주에 많아야 1개). 복사할 때 해시태그 앞에 한 줄: lab → `I built a small practice lab for this: <주소>`, guide → `I wrote a short step-by-step guide on this: <주소>`.
+- 주소는 `https://marcus30712.github.io/Contact-Center-Management/<경로>/?lang=en`. CX 2회차는 `?lang=en`이면 영어로 열고 저장하도록 같이 고친다(그 저장소 LOG 127).
+- 검사: `replay`는 목록에 있는 id, insight에만, 초안 2개 중 많아야 1개.
+
 ### 화면
 - `#/ideas/linkedin` 탭. 열쇠가 없으면 X 글과 같은 잠금 안내.
 - 초안 카드: 본문(빈칸 강조), 단어 수 `N words`, 근거 소식 링크, 버튼 `복사하고 LinkedIn 열기`(`<a href=share-offsite target=_blank data-li-text>` — 누르면 복사, 링크드인 새 창). 복사가 막힌 브라우저는 X 글처럼 글 상자를 보여 준다.
