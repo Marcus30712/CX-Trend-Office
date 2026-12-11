@@ -64,3 +64,16 @@ test('검토 7: kind는 화면에 그대로 넣지 않는다', () => {
   const g = [{ ...groups[0], posts: [{ ...groups[0].posts[1], kind: '<img src=x onerror=alert(1)>' }] }];
   assert.doesNotMatch(renderLinkedin({ hasKey: true, groups: g, config, itemsById }), /<img src=x/);
 });
+
+test('해외+한국 2건: 두 근거가 화면에 보이고 복사 글에 한국 주소가 든다', async () => {
+  const { renderLinkedin } = await import('../app/views.js');
+  const itemsById = new Map([
+    ['g', { id: 'g', title: '해외 소식', url: 'https://example.com/g' }],
+    ['k', { id: 'k', bot: 'korea', title: '한국 소식', url: 'https://example.kr/k' }],
+  ]);
+  const html = renderLinkedin({ hasKey: true, itemsById, config: {}, groups: [{ label: '주간', date: '2026-12-05', reportId: 'r', posts: [
+    { text: 'Hello there.\n\n#A', url: 'https://example.com/g', itemId: 'g', krItemId: 'k', krUrl: 'https://example.kr/k', kind: 'insight' },
+  ] }] });
+  assert.ok(html.includes('해외 소식') && html.includes('한국 소식'));
+  assert.ok(html.includes('https://example.kr/k (Korean)'));
+});

@@ -143,3 +143,53 @@ test('검토 2·4·5·6: 둥근 따옴표, 낱말 경계, 이모지 세기, 물�
   assert.ok(!mod((t) => t.replace('That number', '👨‍💻 that number')).some((e) => e.includes('이모지')));
   assert.ok(mod((t) => t.replace('What would you measure first?', 'Is "what?" the right word.').replace('agents?', 'agents.'), 1).some((e) => e.includes('물음표')));
 });
+
+// 해외 + 한국 근거 2건 (LOG 31)
+const items2 = new Map([...items,
+  ['k1', { id: 'k1', bot: 'korea', title: '상담사에게 넘기는 기준을 정한 기업은 8%', summary: 'AI 운영 기업 중 인력을 줄인 곳은 18%였다.', url: 'https://example.kr/k' }],
+]);
+const report2 = { ...report, itemIds: ['i1', 'i2', 'k1'] };
+const pair = [
+  '31% of agents say they may leave within 6 months, and in Korea only 8% of companies have a rule for when AI hands over to a person.',
+  '',
+  "Those two numbers belong together. The first comes from a survey of agents abroad, and the top complaints were unrealistic targets and rigid schedules. The second comes from Korean companies already running AI in support, where 18% cut staff and most did not.",
+  '',
+  `${LI_PLACEHOLDER} When the easy contacts go to a bot, what reaches people is harder, and a clear handoff rule is one of the few things that makes that load fair.`,
+  '',
+  '#CustomerExperience #ContactCenter',
+].join('\n');
+const good2 = () => [
+  { text: pair, url: 'https://example.com/a', itemId: 'i1', krItemId: 'k1', krUrl: 'https://example.kr/k', kind: 'insight' },
+  { text: question, url: 'https://example.com/b', itemId: 'i2', kind: 'question' },
+];
+const check2 = (drafts) => checkLinkedinDrafts(drafts, report2, items2, config);
+
+test('해외+한국 2건: 두 소식의 숫자를 함께 쓸 수 있고 80~140단어', () => {
+  assert.deepEqual(check2(good2()), []);
+  const short = good2(); short[0].text = insight; // 60~120 규칙에 맞는 짧은 글은 2건짜리로는 짧다
+  assert.ok(check2(short).some((e) => e.includes('80~140')));
+});
+
+test('해외+한국 2건: krItemId는 한국 소식, itemId는 해외 소식이어야 한다', () => {
+  const a = good2(); a[0].krItemId = 'i2';
+  assert.ok(check2(a).some((e) => e.includes('한국 소식이 아닙니다')));
+  const b = good2(); b[0].itemId = 'k1';
+  assert.ok(check2(b).some((e) => e.includes('해외 소식')));
+  const c = good2(); c[0].krItemId = 'nope';
+  assert.ok(check2(c).some((e) => e.includes('krItemId')));
+  const d = good2(); d[0].krUrl = 'http://example.kr/k';
+  assert.ok(check2(d).some((e) => e.includes('krUrl')));
+  const e = good2(); delete e[0].krUrl;
+  assert.ok(check2(e).some((x) => x.includes('krUrl')));
+});
+
+test('해외+한국 2건: 두 소식 어디에도 없는 숫자는 막는다', () => {
+  const a = good2(); a[0].text = pair.replace('18%', '77%');
+  assert.ok(check2(a).some((e) => e.includes('근거 소식에 없는 숫자')));
+});
+
+test('복사할 글: 해외 주소 다음에 한국 주소가 (Korean) 표시와 함께 붙는다', () => {
+  const out = liCopyText('Body.\n\n#A', 'https://example.com/a', null, 'https://example.kr/k');
+  assert.equal(out, 'Body.\n\nhttps://example.com/a\nhttps://example.kr/k (Korean)\n\n#A');
+  assert.equal(liCopyText('Body.\n\n#A', 'https://example.com/a', null), 'Body.\n\nhttps://example.com/a\n\n#A');
+});
