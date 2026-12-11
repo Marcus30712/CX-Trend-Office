@@ -1,0 +1,76 @@
+{
+  "collectedAt": "2026-12-12T06:43:39+09:00",
+  "items": [
+    {
+      "id": "2026-12-12-ai-01",
+      "title": "영국 소비자 84%, AI보다 사람 상담 선호…결제 정보는 AI에 맡기겠다는 사람 9%뿐",
+      "summary": "TCN이 영국 성인 1,000명을 조사한 결과 84%가 사람 상담원을, 8%만 AI를 더 원했다. 챗봇을 만나면 곧장 사람을 찾는다는 응답이 33%였고, AI가 맞는 부서로 안내하는 것은 35%가 받아들였지만 결제 정보 수집까지 맡기겠다는 사람은 9%에 그쳤다. 53%는 개인정보를 AI 에이전트에 주는 것을 믿지 못한다고 답했다.",
+      "source": "Fish 4 News",
+      "url": "https://fish4news.co.uk/uk-consumers-human-ai-customer-service-survey-2026/",
+      "published": "2026-11-05",
+      "bot": "ai",
+      "industries": ["common", "finance"],
+      "collected": "2026-12-12",
+      "regions": ["europe"]
+    },
+    {
+      "id": "2026-12-12-ops-01",
+      "title": "미국 소비자 58%, 나쁜 상담 두 번이면 떠난다…참을성 3.2회에서 2.8회로 줄어",
+      "summary": "메트리지의 3분기 소비자 CX 지수(미국 소비자 1,000명)에 따르면 58%가 나쁜 서비스 경험 두 번 이하로 브랜드를 떠난다. 떠나기 전 견디는 나쁜 경험 수는 1분기 3.2회에서 2.8회로 줄었다. 다섯 명 중 두 명은 문의 난이도에 따라 AI와 사람이 자동으로 넘겨받는 방식을 원했고, 71%는 도구보다 응대하는 사람이 좋은 경험에 더 중요하다고 답했다.",
+      "source": "CX Dive",
+      "url": "https://www.customerexperiencedive.com/news/customer-patience-for-bad-service-is-wearing-thin/833256/",
+      "published": "2026-10-19",
+      "bot": "ops",
+      "industries": ["common"],
+      "collected": "2026-12-12",
+      "regions": ["americas"]
+    },
+    {
+      "id": "2026-12-12-people-01",
+      "title": "AI 피드백 대시보드, 상담사가 스스로 볼 때만 효과…동료 비교를 붙이면 효과 줄어",
+      "summary": "미국 소프트웨어 회사의 지원 상담사를 대상으로 한 현장 실험 논문이 국제 마케팅 연구 학술지에 실렸다. 통화 기록으로 고객 만족 점수를 예측해 매일 대시보드로 보여 줬더니, 전체 효과는 제한적이었지만 직접 찾아본 상담사의 성과는 올랐고 팀 평균 비교를 함께 보여 주면 개선 폭이 작아졌다. 성과는 실제 고객 평가가 아니라 모델 예측치 기준이라는 한계도 있다.",
+      "source": "Market Business News",
+      "url": "https://marketbusinessnews.com/ai-feedback-helped-some-customer-service-agents-in-a-workplace-study/455602/",
+      "published": "2026-11-11",
+      "bot": "people",
+      "industries": ["saas"],
+      "collected": "2026-12-12",
+      "regions": ["americas"]
+    },
+    {
+      "id": "2026-12-12-korea-01",
+      "title": "CU 고객센터 상담 시스템 외부 침입…개인정보 497건 유출",
+      "summary": "BGF리테일이 운영하는 CU의 고객 상담 시스템에 외부 접근이 있어 고객 정보 497건이 빠져나갔다. 이름 330건, 이메일 156건, 전화번호 44건이 노출됐고, 316건은 이름만 남아 개별 통지가 어렵다. 4일 침입을 처음 파악해 KISA에 신고했으며, 회사는 멤버십 정보와는 분리된 시스템이라고 설명했다.",
+      "source": "알파경제",
+      "url": "https://alphabiz.co.kr/news/articleView.html?idxno=203208",
+      "published": "2026-12-11",
+      "bot": "korea",
+      "industries": ["ecommerce"],
+      "collected": "2026-12-12"
+    },
+    {
+      "id": "2026-12-12-global-01",
+      "title": "아르헨티나 BPO 스카이텔, 우루과이 고객센터 메트로콜 인수",
+      "summary": "아르헨티나의 BPO·기술 서비스 그룹 스카이텔이 2009년 세워진 우루과이 고객센터 메트로콜을 사들였다. 메트로콜은 우루과이와 파라과이 거점에서 약 360명이 고객 응대, 판매, 채권 추심 등을 맡고 있다. 스카이텔의 우루과이 두 번째 큰 투자로, 현지 인력은 700명을 넘게 된다.",
+      "source": "Nearshore Americas",
+      "url": "https://nearshoreamericas.com/skytel-acquires-uruguayan-contact-center-firm-metrocall/",
+      "published": "2026-11-10",
+      "bot": "global",
+      "industries": ["common"],
+      "collected": "2026-12-12",
+      "regions": ["americas"]
+    },
+    {
+      "id": "2026-12-12-global-02",
+      "title": "아메리칸항공, 도미니카공화국 고객센터 닫고 지역 본부로 통합",
+      "summary": "아메리칸항공이 산토도밍고의 고객서비스 센터를 닫아 약 130명이 영향을 받는다. 현지 일간지 보도를 인용하면 기능을 지역 본사로 모으기 위한 결정이며, 일반 문의는 해외 지원팀으로 넘긴다.",
+      "source": "Nearshore Americas",
+      "url": "https://nearshoreamericas.com/american-airlines-reshapes-its-dominican-operations/",
+      "published": "2026-11-19",
+      "bot": "global",
+      "industries": ["travel"],
+      "collected": "2026-12-12",
+      "regions": ["americas"]
+    }
+  ]
+}
