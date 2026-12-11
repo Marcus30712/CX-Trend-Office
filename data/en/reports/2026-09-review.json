@@ -1,0 +1,39 @@
+{
+ "_source": "b594f4ad43ef",
+ "headline": "September: a failed first chatbot experience is hard to undo and customers want human service enough to pay more, while frontlines move to protect jobs and emotional labor through unions and law",
+ "pmNote": "Boss, looking back, September was a month when the more AI service spread, the more customers valued a path to a person. In the news Lee Sora brought us, only 27% of customers let down once by a chatbot would try it again, and 43% said they would pay more for guaranteed human service.",
+ "themes": [
+  {
+   "title": "The chatbot's first impression and the path to a person decide customer trust",
+   "body": "In a Gartner survey, only 27% of customers who had a bad chatbot experience would try it again, and in an Alchemer survey 44% said AI made it harder to reach a person while 43% would pay more for guaranteed human service. In Korea, complaints about delays reaching an agent through banks' AI service grew, and the Financial Supervisory Service was reported to be considering a review of contact center operations. It is a signal to polish first-contact quality and the handoff path to people before expanding AI."
+  },
+  {
+   "title": "AI agents move into handling real work",
+   "body": "Genesys announced cloud annual recurring revenue of about $2.9 billion and AI revenue topping $400 million, and launched an AI agent orchestration tool, while Telstra automated outage compensation refunds with Salesforce AI agents. LG Uplus said it cut the wait to reach an agent from 47 seconds to 5 and set a goal of 0 wait time by 2030, and Matrix Cloud solved response latency with ElevenLabs voice AI. Uses that carry defined tasks through to completion, beyond pilots, are growing."
+  },
+  {
+   "title": "Moves to protect jobs and emotional labor through unions and law",
+   "body": "750 WestJet call center employees in Calgary formed a union with 89% in favor to resist outsourcing, and Michigan lawmakers and the CWA called for a vote on a bill requiring advance notice before moving call centers overseas. From October 30, UK employers are liable for harassment of staff by customers, and in Korea, Hana Bank and KB Kookmin Bank agreed with subcontracted call center unions to set up emotional labor protection councils. Agent protection is moving beyond recommendations to a matter of liability and bargaining."
+  },
+  {
+   "title": "The remaining work gets harder, and leaders' roles grow",
+   "body": "A UK CCMA report found that as simple inquiries are automated, agents are left with long and emotionally demanding contacts, and named psychological safety and frontline capability as leadership priorities. In Arizona, reports said 90,000 call center workers face job insecurity caught between offshoring and AI. How to prepare and protect the agents who remain after automation has become central to operations."
+  },
+  {
+   "title": "BPO market expands sites and markets amid weak results",
+   "body": "Concentrix's Q3 revenue fell 1.2% and it posted a large loss on a $1.05 billion goodwill impairment, and estimates said AI could cut up to 30,000 jobs this year at India's GCCs. Meanwhile, the Philippines' IBPAP formed an investment coalition to reduce reliance on the US, and Kenya decided to expand BPO hubs to regional cities. In Morocco, small call centers closed after the French regulation while large firms moved staff to customer service, and BPO M&A rose while contact center deals fell."
+  }
+ ],
+ "industrySummary": {
+  "common": "Demand for a path to people stood out, with 27% willing to retry a chatbot and 43% willing to pay more for human service, followed by news of UK employer liability for customer harassment and a Concentrix loss.",
+  "telecom": "Telstra automated outage compensation refunds with AI agents, and LG Uplus set a goal of an AI-native contact center with 0 wait time by 2030.",
+  "finance": "Complaints about bank AI service led the Financial Supervisory Service to consider a contact center review, and Hana Bank and KB Kookmin Bank agreed with subcontracted call center unions on emotional labor protection councils.",
+  "travel": "750 WestJet call center employees in Calgary formed a union to resist outsourcing.",
+  "saas": "Matrix Cloud cut the time and cost of building AI contact centers with ElevenLabs voice AI."
+ },
+ "regionSummary": {
+  "apac": "The Philippines' IBPAP formed a coalition to attract investment beyond the US, and AI was said to put up to 30,000 jobs at India's GCCs at risk.",
+  "americas": "Concentrix posted a loss on a 1.2% Q3 revenue decline and a large goodwill impairment.",
+  "mea": "Kenya decided to expand BPO hubs to regional cities, and in Morocco small call center closures after the French regulation contrasted with hiring at large firms."
+ }
+}

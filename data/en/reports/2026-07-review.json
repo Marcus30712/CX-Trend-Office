@@ -1,0 +1,42 @@
+{
+ "_source": "44f70e7a61db",
+ "headline": "July: as customers turn first to outside AI and companies cut service staff, Korean contact centers stop work to demand bargaining with prime contractors",
+ "pmNote": "Boss, looking back, July was a month of news that AI has actually started cutting service staff. In the news Lee Sora brought us, Microsoft, Uber and others reduced their service teams, and customers were using outside generative AI 3 times more than company chatbots.",
+ "themes": [
+  {
+   "title": "Service staff cuts attributed to AI show up in real numbers",
+   "body": "Microsoft's customer support workforce shrank from about 50,000 to 40,000, and Uber cut 10% of its customer service roles. In the UK, Centrica said call volume fell 20% and decided to cut 1,300 jobs including at its customer centers, while OpenAI launched a service agent platform it says resolves 75% of its own phone inquiries without a person. As workforce reductions move from forecasts to confirmed cases at large companies, the scope of remaining service work and the criteria for keeping a phone channel have become frontline issues."
+  },
+  {
+   "title": "Customers want fast resolution from AI or people, and company chatbots fall behind",
+   "body": "In a Gartner survey, customers were about 3 times more likely to use outside generative AI than a company chatbot, and company chatbot use has been flat since 2022. In a Genesys survey, 76% said they don't mind AI or a person as long as the issue is resolved, but would give a virtual agent 3 chances or fewer, and 48% of companies could not pass information between AI and people. The UK Customer Satisfaction Index rose for the 4th year in a row, but the gain shrank to 0.1 points."
+  },
+  {
+   "title": "Korean contact centers stop work to demand prime-contractor bargaining and AI job security",
+   "body": "On July 15, contact center workers joined the KCTU general strike with a one-day work stoppage rally, demanding real bargaining with prime contractors and job security measures for AI adoption. At the 1357 SME integrated call center, the labor commission had recognized the Ministry of SMEs and Startups as the employer, yet no bargaining had taken place, and a subcontracting structure in which an agent with 23 years of experience still earns the same base pay was also raised. Meanwhile, LG Uplus unveiled a next-generation AICC that bundles in automated quality analysis."
+  },
+  {
+   "title": "BPO: revenue stalls as sites and contracts move to new regions",
+   "body": "TP's first-half revenue fell 1.7%, but its AI-combined services grew by double digits; in the ISG index, BPO contracts rose 47%, falling in the Americas but rising in EMEA and Asia-Pacific. Cape Town's BPO sector created a record 11,496 jobs in a year, and Germany's Gevekom signed an agreement to enter Kenya. By contrast, Kearney advised the Philippines to reduce its reliance on BPO because of the AI threat."
+  },
+  {
+   "title": "Agent mental health and reskilling become labor and industry issues",
+   "body": "Unions in the Middle East and North Africa called on governments to recognize psychosocial risks for BPO agents as occupational diseases. The Philippines' IBPAP teamed up with a telecom company to build AI skills in the BPO workforce, and Cape Town launched a program to develop team leaders into managers. Amid the AI shift, protecting agents' health and training them for new roles are becoming industry-wide tasks."
+  }
+ ],
+ "industrySummary": {
+  "common": "Gartner and Genesys surveys confirmed a preference for outside AI and a focus on resolution, while service staff cuts and stalled BPO revenue continued.",
+  "saas": "Microsoft reduced its customer support workforce from about 50,000 to 40,000.",
+  "finance": "Banks became the No. 1 sector in the UK Customer Satisfaction Index for the first time, and Australia's CBA cut several hundred chat service staff.",
+  "travel": "Uber cut 10% of its customer service roles.",
+  "telecom": "LG Uplus unveiled a next-generation AICC that bundles in automated quality analysis.",
+  "ecommerce": "Retail lost the No. 1 spot in the UK Customer Satisfaction Index to banks for the first time since 2008.",
+  "public": "Agents at the 1357 SME integrated call center went on strike to demand bargaining with the Ministry of SMEs and Startups as prime contractor."
+ },
+ "regionSummary": {
+  "apac": "Kearney advised the Philippines to reduce its reliance on BPO and diversify its economy because of the AI threat.",
+  "americas": "In June news, iQor announced expansions in Charlotte and Mississippi in the US.",
+  "europe": "TP's first-half revenue fell 1.7%, but its AI-combined services grew by double digits.",
+  "mea": "Germany's Gevekom signed an agreement to enter Kenya, and iQor announced a 5,000-person site in Egypt."
+ }
+}

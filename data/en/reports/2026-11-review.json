@@ -1,0 +1,43 @@
+{
+  "_source": "76241641483b",
+  "id": "2026-11-review",
+  "headline": "November: AI layoffs at 1 in 5 companies, while strikes and union drives spread on the front lines",
+  "pmNote": "Boss, looking back at November, only a minority of companies cut staff because of AI, yet tension on the front lines actually grew! The stories Park Minji on our People desk found show that a national call center strike in Italy and a union launch by Coupang Eats remote agents both happened in the same month.",
+  "themes": [
+    {
+      "title": "AI layoffs are the minority; redeployment and hiring freezes are the norm",
+      "body": "In a Gartner survey, 21% of organizations cut agent headcount because of AI, while more moved agents into other roles (71%) or froze hiring (45%). In Korea, an analysis found that AI use cases grew more than 400% but only 1 in 5 delivered returns, along with a recommendation to write resolution standards and repeat contacts into outsourcing contracts. Tying AI results to contracts and metrics has emerged as a key task."
+    },
+    {
+      "title": "Strikes and union drives bring pay and conditions disputes to the surface",
+      "body": "Italy held a national strike at outsourced call centers on November 11, and unions warned that about 13,000 jobs are at risk from AI and automation. The union at Seoul's 120 Dasan Call Center Foundation went on full strike after wage talks collapsed, and Coupang Eats remote agents formed a union in response to allowance cuts. Job security, allowances and evaluation systems are at the center of bargaining."
+    },
+    {
+      "title": "Platform openness and outage readiness: the homework for contact center tech",
+      "body": "Webex Contact Center added features to plug external voice AI into live calls and send audio out separately, letting customers keep using AI they have already bought. Meanwhile, a Microsoft outage halted Dynamics 365 Contact Center for nearly 8 hours, exposing the risk of relying on a single cloud platform. A survey also found first-call resolution reaches only 25% during the holiday peak, underscoring the importance of peak-season preparation."
+    },
+    {
+      "title": "BPO earnings: AI services make the difference",
+      "body": "TaskUs posted record Q3 revenue as AI services grew 27.7%, and raised its full-year outlook. TTEC's revenue fell 5.2%, but it improved margins and kept its outlook. India's Vertex Group expanded into North America with its 5th acquisition in 15 months."
+    },
+    {
+      "title": "Site operations: cost cutting and language diversification",
+      "body": "Philippine BPO companies are seeking move-in-ready flexible offices to cut upfront costs, lifting demand by 48%. In India, domestic BPO hiring rose 12% and regional language demand surged 81%, while English requirements fell 32%. In Egypt, iQor officially opened its New Cairo center and said it will grow to 5,000 staff within 5 years."
+    }
+  ],
+  "industrySummary": {
+    "common": "In a Gartner survey, 21% of companies made AI-driven layoffs, and news continued from BPO hubs in India, the Philippines and Egypt.",
+    "ecommerce": "Coupang Eats remote agents formed a union, and first-call resolution in the holiday shopping season was only 25%.",
+    "travel": "A survey found 64% of customers spend over 30 minutes on phone service for holiday needs such as flight changes.",
+    "saas": "A Microsoft outage halted Dynamics 365 Contact Center, and Webex expanded connections to external voice AI.",
+    "gaming": "TaskUs posted record Q3 revenue, with AI services growing 27.7%.",
+    "telecom": "Call center unions under Italy's telecom collective agreement held a national strike.",
+    "finance": "Vertex Group acquired IMMERGIX, which serves finance and telecom clients in North America.",
+    "public": "The 120 Dasan Call Center Foundation union went on full strike, and Changwon held a wellness program for its civil complaint call center agents."
+  },
+  "regionSummary": {
+    "apac": "Flexible office demand among Philippine BPOs rose 48%, regional language service demand in India rose 81%, and Vertex Group continued its acquisitions.",
+    "americas": "Vertex Group expanded into North America by acquiring IMMERGIX.",
+    "mea": "iQor officially opened its New Cairo center in Egypt and announced plans to grow to 5,000 staff."
+  }
+}

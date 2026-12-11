@@ -264,3 +264,9 @@ h2, h2.team { font-size: 14px; font-weight: 700; letter-spacing: -0.01em; color:
 :root[data-theme="dark"] { --art-chip: #D8D2C8; }
 :root[data-theme="dark"] .pm-art, :root[data-theme="dark"] .pm-think, :root[data-theme="dark"] .settings-art { border-radius: 18px; box-shadow: 0 0 0 1px rgba(255,255,255,.06); }
 :root[data-theme="dark"] .adv-face { border-color: #3A4350; filter: brightness(.93); }
+
+/* ---- 영어 버전 (LOG 26) ---- */
+.home-head { display: flex; align-items: flex-start; justify-content: space-between; gap: 12px; }
+.lang-btn { flex: none; margin-top: 4px; padding: 6px 12px; border-radius: 999px; border: 1px solid var(--line); background: var(--panel, transparent); color: var(--ink); font: inherit; font-size: 13px; font-weight: 700; cursor: pointer; }
+.lang-btn:focus-visible { outline: 2px solid var(--live); outline-offset: 2px; }
+.pending-en { display: inline-block; margin: 0 0 6px; padding: 2px 9px; border-radius: 999px; font-size: 13px; font-weight: 600; color: var(--muted); border: 1px dashed var(--line); }

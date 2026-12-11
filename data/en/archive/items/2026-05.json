@@ -1,0 +1,83 @@
+{
+  "_source": "c859904d32a7",
+  "items": [
+    {
+      "id": "2026-05-arc-ai-01",
+      "title": "EU provisionally agrees to delay AI Act high-risk rules to December 2027",
+      "summary": "The European Parliament and the Council of the EU reached a provisional agreement on the AI Act simplification package on May 7. High-risk AI obligations covering employment, education and biometrics will apply from Dec 2, 2027, and the watermarking requirement for AI-generated content was pushed to Dec 2, 2026. The SME exemption will extend to small mid-cap companies, and the two bodies plan formal adoption before Aug 2, 2026."
+    },
+    {
+      "id": "2026-05-arc-ai-02",
+      "title": "Google Search expands AI agent that calls businesses for customers",
+      "summary": "At I/O 2026, Google announced it will expand an agentic feature in Search that calls businesses on users' behalf. It covers select categories such as home repair, beauty and pet care, and will be available to all US users this summer. Business contact centers are likely to get more calls from customers' AI assistants rather than from people."
+    },
+    {
+      "id": "2026-05-arc-ai-03",
+      "title": "Talkdesk launches proactive outbound AI agents that contact customers first",
+      "summary": "Talkdesk launched AI agents for retail and financial services that do not just take inbound inquiries but reach out to customers first by phone or digital message. In retail they handle abandoned cart recovery, recall notices and returns and exchanges; in finance, loan prequalification, account opening and early-stage collections. The article noted it has not been disclosed how the agents' regulatory compliance is verified."
+    },
+    {
+      "id": "2026-05-arc-ops-01",
+      "title": "US customer satisfaction at 76.7, same as 2013; direct complaints hit a record 17.5%",
+      "summary": "The ACSI's US customer satisfaction index for Q1 2026 was 76.7, unchanged from 2013. Although US companies have spent over $100 billion a year on CX since 2013, the share of customers who complained directly to a company rose from 15.1% a year earlier to 17.5%, a record high. The ACSI cited poor data analysis and mismanaged metrics as the main causes."
+    },
+    {
+      "id": "2026-05-arc-ops-02",
+      "title": "Verint survey: 61% of consumers prefer human agents over AI; one good experience keeps 80% of customers",
+      "summary": "In a Verint survey of 5,000 US consumers, 80% said one good experience would keep them with a company, and 79% said one bad experience would make them leave. 61% preferred human agents over AI, up 5 percentage points from 1 year earlier, but about 70% of them said they would use AI as long as their issue gets resolved. 95% of respondents used 2 or more channels."
+    },
+    {
+      "id": "2026-05-arc-ops-03",
+      "title": "CMP Research benchmarking: top customer contact priorities are customer analytics, self-service and agentic AI",
+      "summary": "In CMP Research's 2026-2027 customer contact executive benchmarking, the top priority for the next 2 years was advancing customer analytics, followed by expanding self-service and building agentic AI capabilities. CSAT remained the most important loyalty metric, with FCR and self-service resolution rate close behind. Change management to shift to a workforce that works alongside AI was named the hardest challenge."
+    },
+    {
+      "id": "2026-05-arc-people-01",
+      "title": "AI takes the easy inquiries, leaving agents overloaded and at higher risk of burnout and turnover",
+      "summary": "CX Dive reported that as automation removed simple inquiries, agents were handling complex, emotionally draining cases back to back. In a Gartner survey, 60% of employees did not want more complex work, and turnover intent was higher where there was plenty of information but little context. Experts proposed breaks, rebalanced workloads and routing that assigns an easy call after a hard one."
+    },
+    {
+      "id": "2026-05-arc-people-02",
+      "title": "71% of frontline workers consider quitting over shift issues; only 42% say leadership understands",
+      "summary": "In a Dayforce survey of more than 5,600 managers, executives and frontline workers, 42% of frontline workers said leadership understands their problems, down sharply from 62% in 2024. 89% said shift-level problems hurt their well-being, and 71% said they had considered quitting because of them. The findings are also relevant to managing agents who work in shifts."
+    },
+    {
+      "id": "2026-05-arc-korea-01",
+      "title": "Toss Bank chatbot satisfaction at 36%, half its call center; Korean financial AI service moves to LLMs",
+      "summary": "After introducing an AI chatbot in September 2024, Toss Bank had AI handle 70% of inquiries, but chatbot satisfaction in February 2026 was 36%, half that of its existing call center (72%). Complaints at KB Kookmin Bank rose from 261 in 2020 to 890 in 2025. The industry blames lost context when customers switch channels and is moving to LLM-based AICC trained on service manuals.",
+      "source": "Money Today"
+    },
+    {
+      "id": "2026-05-arc-korea-02",
+      "title": "88% of bank call center agents indirectly employed; remaining calls grow more complex",
+      "summary": "Financial Supervisory Service data show that in the first half of 2025, 88% of call center agents at 19 Korean banks were indirectly employed. Bank branches fell from 7,281 in 2015 to 5,514 in 2025, and as apps and AI voicebots took over simple inquiries, complex questions about app use, authentication and account closure have piled up at call centers. Agents said service gets harder as more of it goes digital.",
+      "source": "Newstapa"
+    },
+    {
+      "id": "2026-05-arc-korea-03",
+      "title": "2026 KSQI call center survey: empathy index rebounds for 2nd straight year; 122 centers rated excellent",
+      "summary": "Korea Management Association Consulting (KMAC) surveyed call centers at 346 companies and institutions across 50 industries and found a service quality index of 88.4 and an empathy index of 63.6, up 2.2 points. The empathy index fell from 62.3 to 59.6 in 2023-2024 as AI automation spread, then rebounded from 2025. 122 call centers were rated excellent, and KMAC advised evaluating AI performance by resolution rate rather than cost savings.",
+      "source": "The Korea Economic Daily"
+    },
+    {
+      "id": "2026-05-arc-global-01",
+      "title": "Call center and customer service still No. 1 in Philippine job postings at 13.9%",
+      "summary": "In JobStreet's Q1 2026 data, call center and customer service (BPO) roles kept the No. 1 spot at 13.9% of all job postings in the Philippines, followed by accounting (12.5%) and information and communications technology (12.4%). Part-time jobs rose 35% from a year earlier, and demand is growing for remote and hybrid work and specialist roles such as AI engineers."
+    },
+    {
+      "id": "2026-05-arc-global-02",
+      "title": "Majorel moves to lay off 769 workers across Spain, 347 in Barcelona alone",
+      "summary": "Customer service company Majorel notified employees of collective layoff proceedings affecting 769 workers across Spain. Of these, 347 are in Barcelona, and according to the USOC union the remaining 422 are concentrated at its Zaragoza site."
+    },
+    {
+      "id": "2026-05-arc-global-03",
+      "title": "TTEC Q1 revenue down 7.1%; offshore share of revenue rises to 38%",
+      "summary": "TTEC's Q1 2026 revenue was $496 million, down 7.1% from a year earlier. Revenue retention at Engage, its outsourced CX segment, rose from 88% to 94%, and the offshore share of revenue grew from 34% to 38%, with a goal of topping 40% by year-end. Management said it has not yet felt volume declines from AI."
+    },
+    {
+      "id": "2026-05-arc-global-04",
+      "title": "South Africa, Nigeria and Kenya named Africa's top outsourcing hubs",
+      "summary": "In a global ranking by US consultancy Ataraxis, South Africa placed 5th and first in Africa, Nigeria 6th, and Kenya 11th out of 193 countries, with the Philippines at No. 1. The piece also noted that the US FCC is considering rules requiring offshore agents to have American English proficiency, which could favor English-speaking African countries."
+    }
+  ]
+}

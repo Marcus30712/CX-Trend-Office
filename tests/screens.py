@@ -253,7 +253,7 @@ with sync_playwright() as p:
     live = os.path.join(ROOT, 'tests/screens/data')
     shutil.rmtree(live, ignore_errors=True)
     shutil.copytree(os.path.join(ROOT, DATA), live)
-    c3 = browser.new_context(viewport={'width': 390, 'height': 844}, service_workers='allow')
+    c3 = browser.new_context(viewport={'width': 390, 'height': 844}, service_workers='allow', locale='ko-KR')
     c3.add_init_script("try { localStorage.setItem('cxto.tourDone', 'true'); } catch (e) {}")
     p3 = c3.new_page()
     url = f'{BASE}/index.html?data=tests/screens/data#/'
@@ -283,6 +283,51 @@ with sync_playwright() as p:
         _json.dump(idx, open(idx_path, 'w', encoding='utf-8'), ensure_ascii=False)
         p3.goto(url); p3.reload(); p3.wait_for_selector('.feed .row')
         check('새로 바뀐 헤드라인' in p3.inner_text('.feed'), 'offline: 온라인인데 새 데이터가 안 보임 (저장본에 갇힘)')
+
+    # ---- 영어 화면 (설계 docs/superpowers/specs/2026-12-11-english-design.md) ----
+    # 기본 시험 데이터에는 가짜 영어를 만들어 붙이고, 실제 data/ 를 넣으면 그 번역 그대로 본다.
+    import shutil as _sh2, subprocess as _sp
+    if len(sys.argv) > 1:
+        en_data = DATA
+    else:
+        en_data = 'tests/screens/en-data'
+        _sh2.rmtree(os.path.join(ROOT, en_data), ignore_errors=True)
+        _sh2.copytree(os.path.join(ROOT, DATA), os.path.join(ROOT, en_data))
+        _sp.run(['node', 'tests/fake-en.mjs', en_data], cwd=ROOT, check=True)
+        _sp.run(['node', 'tools/build-index.mjs', en_data], cwd=ROOT, check=True, capture_output=True)
+    ce = browser.new_context(viewport={'width': 390, 'height': 844}, device_scale_factor=2, locale='en-US')
+    ce.add_init_script("try { localStorage.setItem('cxto.tourDone', 'true'); } catch (e) {}")
+    pe = ce.new_page()
+    pe.on('console', lambda m: m.type == 'error' and errors.append(m.text))
+    HANGUL_LEFT = """() => { const c = document.body.cloneNode(true);
+      c.querySelectorAll('[lang="ko"], .is-pending, #tour, script, style').forEach((n) => n.remove());
+      const m = c.innerText.match(/.{0,25}[\u3131-\u318E\uAC00-\uD7A3].{0,25}/); return m ? m[0] : ''; }"""
+    en_index = _json.load(open(os.path.join(ROOT, en_data, 'index.json'), encoding='utf-8'))
+    en_routes = ['#/', '#/reports', '#/drawers', '#/drawers/ecommerce', '#/bots/ai', '#/bots/editor', '#/ideas', '#/ideas/x', '#/advice', '#/advice/me', '#/settings']
+    en_routes += [f"#/reports/{r['id']}" for r in en_index['reports'][:3]]
+    for i, path in enumerate(en_routes):
+        pe.goto(f'{BASE}/index.html?data={en_data}{path}'); pe.reload(); pe.wait_for_selector('#app > *'); pe.wait_for_timeout(150)
+        check(pe.evaluate('document.documentElement.lang') == 'en', f'en {path}: html lang')
+        left = pe.evaluate(HANGUL_LEFT)
+        check(not left, f'en {path}: 한글이 보임: {left}')
+        pe.screenshot(path=os.path.join(OUT, f"en-{i:02d}.png"))
+    # ?lang=en 링크로 들어온 뒤 다른 화면으로 가도 영어 유지 (휴대폰 언어가 한국어여도)
+    ck = browser.new_context(viewport={'width': 390, 'height': 844}, locale='ko-KR')
+    ck.add_init_script("try { localStorage.setItem('cxto.tourDone', 'true'); } catch (e) {}")
+    pk = ck.new_page()
+    pk.goto(f'{BASE}/index.html?data={en_data}&lang=en#/'); pk.wait_for_selector('.lang-btn')
+    pk.goto(f'{BASE}/index.html?data={en_data}#/reports'); pk.reload(); pk.wait_for_selector('#nav a')
+    check('Reports' in pk.inner_text('#nav'), 'lang: ?lang=en 뒤 다른 화면에서 한국어로 돌아감')
+    pk.goto(f'{BASE}/index.html?data={en_data}#/'); pk.wait_for_selector('.lang-btn'); pk.click('.lang-btn'); pk.wait_for_timeout(200)
+    check('홈' in pk.inner_text('#nav'), 'lang: 한국어 버튼을 눌러도 바뀌지 않음')
+    check(pk.evaluate('document.documentElement.lang') == 'ko', 'lang: html lang이 ko로 안 바뀜')
+    # ?lang=en 링크로 들어와 한국어를 고른 뒤 새로고침해도 한국어 (주소의 lang=은 처음 한 번만 쓴다)
+    pk.goto(f'{BASE}/index.html?data={en_data}&lang=en#/'); pk.wait_for_selector('.lang-btn')
+    check('lang=' not in pk.url, f'lang: 주소에 lang=이 남음 {pk.url}')
+    check(pk.evaluate("document.querySelector('meta[name=description]').content").startswith('Bots'), 'lang: 영어 화면의 설명 메타가 한국어')
+    pk.click('.lang-btn'); pk.wait_for_timeout(200); pk.reload(); pk.wait_for_selector('#nav a')
+    check('홈' in pk.inner_text('#nav'), 'lang: 한국어를 고른 뒤 새로고침하면 다시 영어')
+    ce.close(); ck.close()
 
     real_errors = [e for e in errors if '404' not in e and 'Failed to load resource' not in e]
     check(not real_errors, f'console errors: {real_errors}')

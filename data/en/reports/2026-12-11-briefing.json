@@ -1,0 +1,16 @@
+{
+  "_source": "4e8685ff847c",
+  "id": "2026-12-11-briefing",
+  "headline": "AI budgets are up, but results and people issues are still homework",
+  "pmNote": "Good morning, Boss! A survey Lee Sora on our AI desk found shows nearly nine in ten leaders increased AI spending, yet 53% said repetitive work fell only somewhat, and 31% of agents are thinking of leaving within six months. AI alone won't lighten the load on the floor, so I recommend starting with the burnout story on call distribution, scheduling, and evaluation.",
+  "ideas": [
+    {
+      "title": "Easy calls taken by AI: a daily call distribution checklist",
+      "description": "A one-page tool for noting each agent's share of difficult calls and recovery time after AI takes the easy ones, so agents and team leads can discuss fair distribution together."
+    },
+    {
+      "title": "Risk-level sorting cards for suspicious AI agent contacts",
+      "description": "Practice cards for agents to choose between handling, extra verification, or a human handoff based on the risk level of the task when a customer's personal AI agent gets in touch."
+    }
+  ]
+}

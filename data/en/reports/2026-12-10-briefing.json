@@ -1,0 +1,16 @@
+{
+  "_source": "6d7027830ed5",
+  "id": "2026-12-10-briefing",
+  "headline": "The more AI takes the front line, the more human handoffs and frontline people matter again",
+  "pmNote": "Good morning, Boss! Lee Sora on our AI desk found that California now has a law requiring companies to respond within 15 minutes when a customer asks for a human during a chatbot conversation, while Korean banks are blocking AI assistants that contact them on customers' behalf because identity can't be verified. As AI grows, human handoffs and verification steps are becoming core frontline work, so I recommend reading these two stories first.",
+  "ideas": [
+    {
+      "title": "15-minute human handoff response simulator",
+      "description": "A practice game for agents and managers to handle queues and callback bookings within 15 minutes when customers asking for a human flood in from the chatbot."
+    },
+    {
+      "title": "Labor and leadership question cards for new managers",
+      "description": "A learning tool that bundles labor questions frontline managers often face, such as pay and scheduling conflicts, into cards to work through together in team meetings."
+    }
+  ]
+}

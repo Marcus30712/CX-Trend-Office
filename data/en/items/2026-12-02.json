@@ -1,0 +1,26 @@
+{
+  "_source": "d87fce98ee96",
+  "items": [
+    {
+      "id": "2026-12-02-ai-01",
+      "title": "Contact center vendor earnings put AI's real share at 12-15% of revenue",
+      "summary": "Earnings released through October 28 show AI accounting for about 12-15% of contact center vendors' revenue, depending on how it is calculated. Five9's AI revenue was 15% of subscription revenue, up from 9% 1 year earlier, and NiCE's AI annual recurring revenue grew 52%. Many customers started AI on narrow tasks such as missed calls, password resets and call analytics, then expanded."
+    },
+    {
+      "id": "2026-12-02-ops-01",
+      "title": "Global call center workforce is 5.3% below its peak after 8 straight quarters of decline",
+      "summary": "According to Revelio Labs data, the global call center workforce is 5.3% smaller than its December 2023 peak and has declined year over year for 8 consecutive quarters. The drop came mainly from slower hiring, with the hiring rate across 12 middle-income countries falling from 25.1 to 17.2 per 100 workers. The article noted that this data alone cannot prove AI is the cause."
+    },
+    {
+      "id": "2026-12-02-korea-01",
+      "title": "KT expands its AI voicebot to troubleshooting and repair dispatch requests",
+      "summary": "KT expanded its generative AI contact center from simple inquiries to troubleshooting and repair dispatch requests, handling them on weekends and at night as well. The AI voicebot handles about 1.2 million conversations a month on average, its first-contact resolution rate rose from 77% to 81%, and average handling time fell 11%. KT expects about 200,000 customers a year will no longer need to call back about after-sales service.",
+      "source": "Financial News"
+    },
+    {
+      "id": "2026-12-02-korea-02",
+      "title": "Only 18% of companies using AI have cut contact center staff",
+      "summary": "According to Remember & Company's AI customer experience report, 36% of companies not using AI expected staff cuts, but only 18% of companies actually running AI had reduced headcount. In fact, 29% added staff and 45% redeployed people without cuts. Top performers were more likely to have set criteria for handing off to agents, but only 8% of companies had formalized them."
+    }
+  ]
+}

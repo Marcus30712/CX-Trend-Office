@@ -20,7 +20,7 @@ export function reportMarkdown(report, itemsById, config) {
   const review = report.type === 'review';
   const periodic = report.type === 'monthly' || report.type === 'quarterly' || review;
   const out = [`# ${reportKind(report)} — ${oneLine(report.headline)}`, ''];
-  out.push(periodic ? `기간: ${report.period.from} ~ ${report.period.to}` : `날짜: ${report.date}`, '');
+  out.push(periodic ? DETAIL.md.period(report.period.from, report.period.to) : DETAIL.md.date(report.date), '');
   const item = (id) => itemsById.get(id);
   const itemLine = (it) => `- **${oneLine(it.title)}** — ${oneLine(it.summary)}`;
 
@@ -64,6 +64,6 @@ export function reportMarkdown(report, itemsById, config) {
   ];
   const sources = [...new Set(ids)].map(item).filter(Boolean)
     .map((it) => `- [${linkText(it.title)}](${linkUrl(it.url)}) — ${oneLine(it.source)}, ${it.published}`);
-  out.push(...list('출처', sources));
+  out.push(...list(DETAIL.md.sources, sources));
   return `${out.join('\n').replace(/\n{3,}/g, '\n\n').trim()}\n`;
 }

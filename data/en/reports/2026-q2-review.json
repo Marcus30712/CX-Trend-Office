@@ -1,0 +1,41 @@
+{
+ "_source": "a23f95c3c91a",
+ "headline": "Q2: contrary to hopes that AI would lighten the load, the burden on remaining agents and demand for human service grew, as job-cut forecasts and BPO restructuring collided",
+ "pmNote": "Boss, looking back, Q2 was three months in which AI service grew fast, yet customers still looked for people and the load on remaining agents grew heavier. Following the news Park Minji brought us, from agents' intent to quit in April to the forecast of 49% job losses in June, people issues stayed at the center all quarter.",
+ "themes": [
+  {
+   "title": "The load left on agents after AI, and bargaining",
+   "body": "In an April Verint survey, 31% of agents said they might leave within six months, and in May came reports that easy inquiries were disappearing and only hard calls were left, and that 88% of bank call center staff are indirectly employed. In a June Korean survey, 60.8% of agents at workplaces with AICC said working conditions had worsened. Even after the first Yellow Envelope Act ruling in April recognized the National Tax Service as an employer, real bargaining with prime contractors had not happened by June, and conflict grew."
+  },
+  {
+   "title": "Customers still look for human service",
+   "body": "In April, phone inquiries held steady even as use of the Ministry of Employment and Labor's chatbot fell, and in May 61% of US consumers preferred human service while Toss Bank's chatbot satisfaction was only half that of its call center. In a June Seoul city review, too, consumers preferred the phone at 46.5% versus AI chatbots at 4.1%. All quarter, the challenge for AI service was resolution and reaching a person, more than throughput."
+  },
+  {
+   "title": "Cuts or redeployment: mixed signals",
+   "body": "In an April Gartner survey, 85% of leaders were actually widening agent roles, but in June Forrester predicted 49% of customer service jobs would disappear by 2030, and Verizon's CEO also spoke of replacement. That same month, a Valoir survey found 59% of contact centers had no plans to cut staff. Forecasts turned more pessimistic toward quarter end, but frontline plans mixed redeployment with cuts."
+  },
+  {
+   "title": "AI agents scale up with voice, customer proxies and big acquisitions",
+   "body": "In April, Microsoft made real-time voice agents generally available and ASAPP released pre-launch testing tools. In May, Google expanded AI that calls businesses on customers' behalf, and in June Salesforce agreed to buy Fin for about $3.6 billion, while CCW 2026 showed cases of AI agents going live in a few weeks. At the same time, a June survey found 43% of AI projects delayed or halted, so testing and data integration remained ongoing challenges."
+  },
+  {
+   "title": "BPO: revenue pressure and offshore expansion at the same time",
+   "body": "In April, ISG data showed contact center service contracts down nearly 30%, and TP's Q1 revenue fell 6.9%. In May, TTEC's revenue declined but it raised its offshore share to 38%, and in June Concentrix shares fell more than 21% after it cut its outlook. Meanwhile, the Philippine workforce grew to 1.68 million and Egypt gained 11,000 jobs, continuing a quarter-long trend of shrinking in high-cost regions and growing in low-cost hubs."
+  }
+ ],
+ "industrySummary": {
+  "common": "Agent attrition and overload, a preference for human service, forecasts of service job losses and competition in AI agents ran all quarter.",
+  "finance": "Kookmin Bank's staff cuts, Toss Bank chatbot satisfaction of 36% and 20% satisfaction with AI service in finance exposed the limits of AI service in banking.",
+  "public": "The first Yellow Envelope Act ruling recognized the National Tax Service as an employer, but there was no real bargaining with public contact center prime contractors by June.",
+  "telecom": "Verizon's CEO spoke of AI replacement, and KT handles about 40% of weekday service with AI.",
+  "saas": "Salesforce agreed to acquire AI service company Fin for about $3.6 billion.",
+  "ecommerce": "Proactive outbound AI agents arrived, and 4 in 10 subscription services had no phone customer center."
+ },
+ "regionSummary": {
+  "apac": "The Philippines widened remote work in economic zones, and the contact center and BPM workforce grew to 1.68 million.",
+  "americas": "The Startek-CCI Global merger, a TTEC revenue decline and a plunge in Concentrix shares followed one another.",
+  "europe": "TP's revenue fell, and Majorel moved to lay off 769 people in Spain.",
+  "mea": "Hubs grew as South Africa added jobs and Concentrix decided to add 11,000 jobs in Egypt."
+ }
+}

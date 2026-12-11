@@ -17,5 +17,6 @@ test('지난 기록 안내서: 달 단위와 분기 단위 절차', () => {
 
 test('운영 안내와 README에 지난 기록', () => {
   assert.match(read('docs/operations.md'), /지난 기록/);
-  assert.match(read('README.md'), /지난 기록/);
+  assert.match(read('README.ko.md'), /지난 기록/);
+  assert.match(read('README.md'), /archive/);
 });

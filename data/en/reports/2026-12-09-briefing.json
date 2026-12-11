@@ -1,0 +1,16 @@
+{
+  "_source": "de78a4873534",
+  "id": "2026-12-09-briefing",
+  "headline": "AI service scales up in the numbers, with checks and human handoffs close behind",
+  "pmNote": "Good morning, Boss! Bithumb and HP are posting real numbers showing AI agents taking load off their support teams, while a new survey finds 66% of customers want a human right away when AI gets stuck. As Lee Sora on our AI desk found, tools that separately check AI quality and safety are emerging too, so please start with the transcosmos survey and the Bithumb case.",
+  "ideas": [
+    {
+      "title": "Practice scoring AI conversations together",
+      "description": "A learning set where the team scores AI agent conversations against the same rubric and compares where AI quality evaluation scores and human judgment diverge."
+    },
+    {
+      "title": "Practice cards for taking over when AI gets stuck",
+      "description": "A tool that turns handoffs of conversations the AI got wrong or couldn't resolve into cards, so agents can practice opening the call without asking the customer to repeat themselves."
+    }
+  ]
+}

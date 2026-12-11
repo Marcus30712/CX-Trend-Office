@@ -1,25 +1,28 @@
-# CX 트렌드 오피스
+# CX Trend Office
 
-**👉 [서비스 바로가기](https://marcus30712.github.io/CX-Trend-Office/)**
+🇰🇷 [한국어](README.ko.md)
 
-<p align="center"><img src="docs/img/card-ko-01.png" alt="카드 1: 고객센터 업계 소식, 봇들이 매일 모아 옵니다. 조사팀이 찾아오고 민소민 PM이 보고하고 책사 세 명이 매주 자문합니다. 홈 화면과 민소민 PM. 무료, 가입 없음, 휴대폰에서 바로" width="100%"></p>
-<p align="center"><img src="docs/img/card-ko-02.png" alt="카드 2: 오피스 사람들. 조사팀 이소라(AI·자동화), 김지윤(운영·WFM), 박민지(사람·코칭), 최은진(한국 시장), 사라 젠슨(글로벌 BPO), 편집장 민소민 PM, 자문단 순욱(기획조정실장), 곽가(전략기획팀장), 가후(위기관리팀장)" width="49%"> <img src="docs/img/card-ko-03.png" alt="카드 3: 매일 모으고, 정해진 날 보고합니다. 매일 06:43 수집, 월요일~금요일 브리핑, 토요일 주간 트렌드와 책사 자문, 월간과 분기 보고" width="49%"></p>
-<p align="center"><img src="docs/img/card-ko-04.png" alt="카드 4: 소식이 아이디어가 되고, 아이디어가 시안이 됩니다. 아이디어 화면과 여기서 나온 실험실 넷: 회복 시간, AI 대리인 응대, AI 인계, 어려운 콜" width="49%"> <img src="docs/img/card-ko-05.png" alt="카드 5: 세 책사가 매주 자문합니다. 순욱, 곽가, 가후가 운영 전략과 직급별 할 일, 면접 한 수를 내는 자문실 화면과 주인만 열리는 잠긴 내 면접 화면" width="49%"></p>
+**👉 [Open the office](https://marcus30712.github.io/CX-Trend-Office/?lang=en)**
 
-고객서비스와 고객센터(CS/CX) 업계 소식을 AI 봇들이 매일 조사해 산업별로 쌓고, 정해진 날에 보고하는 작은 웹 오피스입니다. 주소를 아는 사람은 누구나 휴대폰으로 읽을 수 있습니다.
+<p align="center"><img src="docs/img/card-en-01.png" alt="Card 1: Contact center industry news, brought in by bots every day. The research team finds it, PM Min Somin reports it, and three strategists advise every week. The home screen and PM Min Somin. Free, no sign-up, works on your phone" width="100%"></p>
+<p align="center"><img src="docs/img/card-en-02.png" alt="Card 2: The people in the office. Research team Lee Sora (AI and automation), Kim Jiyoon (operations and WFM), Park Minji (people and coaching), Choi Eunjin (Korean market), Sarah Jensen (global BPO), editor PM Min Somin, and advisors Xun Yu (Chief of Planning), Guo Jia (Head of Strategy), Jia Xu (Head of Risk)" width="49%"> <img src="docs/img/card-en-03.png" alt="Card 3: Collected daily, reported on schedule. Collection every day at 06:43, briefings Monday to Friday, weekly trends and strategist advice on Saturday, plus monthly and quarterly reports" width="49%"></p>
+<p align="center"><img src="docs/img/card-en-04.png" alt="Card 4: News becomes ideas, and ideas become prototypes. The ideas screen and the four labs built from it: recovery time, AI proxy calls, AI handoff and hard calls" width="49%"> <img src="docs/img/card-en-05.png" alt="Card 5: Three strategists advise every week. The advisors screen where Xun Yu, Guo Jia and Jia Xu give operations strategy, to-dos by role and an interview tip, and the locked My interviews screen only the owner can open" width="49%"></p>
 
-- **조사팀 다섯 명**이 AI·자동화, 운영·WFM, 사람·코칭, 한국 시장, 대륙별 글로벌 BPO 소식을 찾아옵니다.
-- **민소민 PM**이 월요일~금요일 브리핑, 토요일 주간 트렌드, 월간·분기 보고로 정리합니다.
-- **자문단(조조 진영 책사 3인방)**: 순욱 · 곽가 · 가후가 매주 토요일 주간 보고를 읽고 **자문실**에 운영 전략, 매니저 · 부매니저 · 팀장의 할 일, 면접 한 수를 냅니다.
-- 2026년 1월~11월은 **지난 기록**으로 달마다 돌아보기를 채워, 한 해의 흐름을 볼 수 있습니다.
-- 보고서마다 고객센터에서 일하는 사람에게 쓸모 있을 **아이디어**가 붙습니다. 그중 넷은 [CX 2회차](https://marcus30712.github.io/Contact-Center-Management/)의 회복 시간 실험실, AI 대리인 응대 실험실, AI 인계 실험실, 어려운 콜 실험실로 만들었습니다.
+A small web office where AI bots research customer service and contact center (CS/CX) industry news every day, file it by industry, and report on a fixed schedule. Anyone with the link can read it on their phone, in English or Korean.
 
-## 더 보기
+- **A five-person research team** covers AI and automation, operations and WFM, people and coaching, the Korean market, and global BPO by region.
+- **PM Min Somin** turns it into weekday briefings, Saturday weekly trends, and monthly and quarterly reports.
+- **The advisory board**: Xun Yu, Guo Jia and Jia Xu read the weekly report every Saturday and post operations strategy, to-dos for managers, assistant managers and team leads, and an interview tip in **Advisors**.
+- January to November 2026 is filled in as an **archive** of monthly reviews, so you can follow the whole year.
+- Every report comes with **ideas** useful to people working in contact centers. Four of them became the recovery time, AI proxy call, AI handoff and hard call labs in [CX Replay](https://marcus30712.github.io/Contact-Center-Management/) (Korean).
+- **English version**: a translator bot translates every report and story three times a day; switch languages with the button at the top of Home or in Settings.
 
-- [운영 안내](docs/operations.md): 예약 작업 시각, 고장 확인, 주제와 산업 늘리기, 설정과 오프라인, 개발 명령
-- [업데이트 내역](LOG.md)
-- 설계 문서와 계획: [`docs/superpowers/`](docs/superpowers/)
+## More
 
-## 라이선스
+- [Operations guide](docs/operations.md) (Korean): schedule, troubleshooting, adding topics and industries, settings and offline, dev commands
+- [Changelog](LOG.md) (Korean)
+- Design docs and plans: [`docs/superpowers/`](docs/superpowers/)
+
+## License
 
 Copyright (c) 2026 Marcus30712. All rights reserved.

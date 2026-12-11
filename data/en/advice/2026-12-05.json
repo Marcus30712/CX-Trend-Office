@@ -1,0 +1,94 @@
+{
+  "_source": "a180ae6d6c96",
+  "id": "2026-12-05-advice",
+  "headline": "AI plugs in fast but rarely delivers: time to redraw the work of people",
+  "xunyu": {
+    "view": "The big picture this week is clear. AI agents can be plugged in within days without switching platforms, yet only 4% of organizations achieved the results they expected. What makes the difference is operations, not technology. What AI handles, the criteria for handing off to people, and the safeguards for agents who take the hard calls must be designed together. The current direction is to redistribute roles rather than cut staff.",
+    "roles": {
+      "manager": [
+        {
+          "text": "Build a one-page set of metrics that judges AI results not by volume handled but by first-contact resolution rate and repeat contacts after handoff."
+        },
+        {
+          "text": "Draft your workforce plan first as a redeployment plan, not a reduction plan. 45% of companies running AI redeployed staff without cuts."
+        }
+      ],
+      "submanager": [
+        {
+          "text": "Check team by team whether calls moving from AI to agents arrive with the conversation history, and count how many times customers had to repeat themselves."
+        }
+      ],
+      "teamlead": [
+        {
+          "text": "Give agents who handled tough calls this week a short recovery break, and check who took them back to back."
+        },
+        {
+          "text": "Align on a response sequence for calls placed by AI assistants at one team meeting."
+        }
+      ]
+    }
+  },
+  "guojia": {
+    "now": [
+      {
+        "text": "Set your standard for handling AI assistant calls first. The 3 major carriers and Naver have already restricted connections, and the launch is this month."
+      },
+      {
+        "text": "Add AI simulated calls to new-hire training. One case cut time to proficiency by 56%, and the payoff comes fast for the cost."
+      }
+    ],
+    "watch": [
+      {
+        "text": "Watch how standalone AI agents are priced (per token, per case). Sign now and your cost structure gets locked in."
+      },
+      {
+        "text": "Watch the forecasts of shrinking BPO volume. TP's sell rating and the Philippine workers' group's moves will hit client negotiations directly."
+      }
+    ],
+    "interview": {
+      "manager": {
+        "question": "If you rolled out AI customer service and see no results, what would you look at first as a manager?",
+        "plot": [
+          "Conclusion: Look at operational design before technology (scope, handoff criteria, metrics)",
+          "Evidence: Frame the problem with the survey showing only 4% of organizations achieved expected returns",
+          "Experience: [one line from my experience]",
+          "Commitment: State three metrics, in numbers, to track in the first 90 days"
+        ]
+      },
+      "submanager": {
+        "question": "After AI took the easy inquiries, tough calls are piling up on every team. How would you distribute them?",
+        "plot": [
+          "Situation: When easy calls disappear, the emotional load per person rises",
+          "Criteria: Build consecutive tough calls and recovery time into assignment rules",
+          "Execution: [one line from my experience]",
+          "Check: Review attrition signals (absences, spikes in handling time) weekly"
+        ]
+      },
+      "teamlead": {
+        "question": "If a customer says \"the AI told me\" and demands a different answer, how would you coach the agent?",
+        "plot": [
+          "Acknowledge: Have the agent first acknowledge the effort the customer put into researching",
+          "Verify: Give them a set sequence for rechecking against company policy",
+          "Example: [one line from my experience]",
+          "Wrap-up: Keep a shared team note of common AI answers and the actual policy"
+        ]
+      }
+    }
+  },
+  "jiaxu": {
+    "risks": [
+      {
+        "risk": "Mistaking an AI assistant call for the customer and giving out account information is a data privacy incident.",
+        "prepare": "Announce a one-line rule today: no account information until the customer's own consent is confirmed."
+      },
+      {
+        "risk": "Agents left with only tough calls will leave within 6 months. 31% said they might.",
+        "prepare": "Document recovery time and the criteria for blocking abusive complaints, and count every week whether they were actually used."
+      },
+      {
+        "risk": "55% of customers say they are less likely to buy when AI answers the phone. If the path to a person is hidden, they leave.",
+        "prepare": "Add to the greeting message a way to reach an agent at any point during the AI interaction."
+      }
+    ]
+  }
+}

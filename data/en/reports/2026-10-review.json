@@ -1,0 +1,40 @@
+{
+  "_source": "0be9480d245a",
+  "id": "2026-10-review",
+  "headline": "October: Laws guaranteeing human service spread across the Americas, and customer-side AI agents emerge as the contact center's new counterpart",
+  "pmNote": "Boss, looking back, October was the month when moves to guarantee human service by law grew alongside customers reaching out through their own AI. In the news Lee Sora on our AI desk found, California made the right to reach a human agent law, and 35% of US consumers have already contacted customer service through a personal AI agent!",
+  "themes": [
+    {
+      "title": "Human service guarantees move from guidance to law",
+      "body": "California's AB 1609 requires companies with annual revenue of $500 million or more to make efforts to connect customers to a human agent within 15 minutes and to disclose chatbot use. Brazil, from November 2, requires human service daily from 8 a.m. to 8 p.m. and 80% of calls answered within 20 seconds. Even as AI handles more contacts, more regions now require human connection time and response speed to be managed as metrics."
+    },
+    {
+      "title": "Customer-side AI agents, the contact center's new counterpart",
+      "body": "Zendesk's CEO's personal AI agent contacted companies 37 times over four days and saved $3,150 on telecom bills, and in a Capacity survey 35% of US consumers said they had made customer inquiries through a personal AI agent. Meanwhile, major US banks have begun blocking external AI agents that log in with customer credentials or limiting them to read-only access. Contact centers now need policies on how to verify and respond to inquiries placed by machines."
+    },
+    {
+      "title": "Korea's public and private sectors expand AI service and agent protection together",
+      "body": "The National Health Insurance Service will spend about 10.7 billion won to add 200 AI voicebot channels with handoff to agents when needed, and UBASE filed 2 patents for AI service engine technology responding within 0.8 seconds. Seoul's 120 Dasan Call Foundation introduced automatic call termination at 20 minutes to protect agents from long abusive calls. AI expansion and agent protections are being designed side by side."
+    },
+    {
+      "title": "European call center workers take collective action over pay and jobs",
+      "body": "Italy's 3 major union federations declared a national CRM and BPO industry strike for November 11, saying about 1,500 workers face closures due to AI and offshoring. In the UK, about 200 Age UK call center and office staff began a strike ballot over falling real wages. As automation pressure grows, conflicts over working conditions and job security are coming to the surface."
+    },
+    {
+      "title": "BPO market: more contracts, mixed fortunes across locations",
+      "body": "In the ISG Q3 index, BPO annual contract value rose 12%, marking 4 consecutive quarters of double-digit growth, and September global contact center job announcements totaled 5,600, led by the Philippines and Egypt. TP Philippines began hiring 6,000 people in Cebu and elsewhere, and Foundever named a new CEO. In contrast, Jamaica's BPO employment fell from a peak of 60,000 to 40,000-50,000, and US federal government service satisfaction dropped to 68.6 amid staff cuts."
+    }
+  ],
+  "industrySummary": {
+    "common": "The focus was on human service guarantees in California and Brazil, the spread of personal AI agents, and a 12% rise in BPO contracts in the ISG Q3 index.",
+    "finance": "Major US banks blocked external AI agents accessing customer accounts or limited them to read-only access.",
+    "telecom": "Zendesk's CEO's AI agent renegotiated telecom bills, and Italian call center unions declared a national strike.",
+    "public": "The National Health Insurance Service added 200 AI voicebot channels, 120 Dasan Call introduced 20-minute automatic call termination, and US federal government service satisfaction declined."
+  },
+  "regionSummary": {
+    "apac": "TP Philippines began hiring 6,000 people in Cebu and Cagayan de Oro, and the Philippines also led September's new contact center jobs.",
+    "americas": "Jamaica's BPO employment fell from a peak of 60,000 to 40,000-50,000.",
+    "europe": "Foundever named former IDEMIA CEO Pierre Barrial as its new chief executive.",
+    "mea": "An announcement of 2,000 contact center jobs in Cairo, Egypt, helped lead September's new job count."
+  }
+}

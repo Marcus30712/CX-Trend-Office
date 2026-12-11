@@ -1,4 +1,6 @@
-export const COPY = {
+import { shortDate, MONTHS_EN } from '../lib/dates.js';
+
+const COPY_KO = {
   title: 'CX 트렌드 오피스',
   tagline: '고객센터 업계 소식을 봇들이 매일 모아 옵니다',
   all: '전체',
@@ -21,21 +23,25 @@ export const COPY = {
   pmAlt: '민소민 PM',
   industriesLabel: '산업 고르기',
   newMark: '새 소식',
+  reportLink: (date) => `${date} 보고서`,
+  pending: '번역 준비 중',
+  langBtn: { to: 'en', label: 'EN', aria: 'English로 보기' },
 };
 
 const WEEKDAYS = ['일요일', '월요일', '화요일', '수요일', '목요일', '금요일', '토요일'];
+const WEEKDAYS_EN = ['Sunday', 'Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday'];
 
 export function weekdayOf(date) {
   const [y, m, d] = date.split('-').map(Number);
-  return WEEKDAYS[new Date(Date.UTC(y, m - 1, d)).getUTCDay()];
+  return (lang === 'en' ? WEEKDAYS_EN : WEEKDAYS)[new Date(Date.UTC(y, m - 1, d)).getUTCDay()];
 }
 
+// 이름은 그대로 두지만 지금 고른 언어로 짧은 날짜를 낸다 ('12월 9일' / 'Dec 9')
 export function koDate(date) {
-  const [, m, d] = date.split('-').map(Number);
-  return `${m}월 ${d}일`;
+  return shortDate(date, lang);
 }
 
-export const DETAIL = {
+const DETAIL_KO = {
   back: '홈으로',
   notFound: '보고서를 찾을 수 없어요. 홈에서 다른 보고서를 골라 주세요.',
   noItems: '이번에는 새 소식이 거의 없었어요. 다음 보고에서 이어서 살펴볼게요.',
@@ -87,10 +93,11 @@ export const DETAIL = {
   copyButton: '문서용 복사',
   copied: '복사했어요',
   copyFallback: '자동 복사가 안 되는 환경이에요. 아래 글을 길게 눌러 복사해 주세요.',
+  md: { period: (from, to) => `기간: ${from} ~ ${to}`, date: (d) => `날짜: ${d}`, sources: '출처' },
 };
 
 // 자문실: 조조 진영 책사 3인방 (설계 docs/superpowers/specs/2026-12-08-advisors-design.md)
-export const ADVICE = {
+const ADVICE_KO = {
   title: '자문실',
   lead: '세 책사가 매주 운영 전략과 직급별 팁, 면접 한 수를 자문해요.',
   meLead: '지원 회사에 맞춘 면접 자문. 주인 휴대폰에서만 열려요.',
@@ -128,7 +135,7 @@ export const ADVICE = {
 
 export const VERSION = 'v1.0';
 
-export const SETTINGS = {
+const SETTINGS_KO = {
   title: '설정',
   lead: '이 휴대폰에만 저장돼요.',
   nameLabel: '부를 이름',
@@ -139,6 +146,8 @@ export const SETTINGS = {
   roleNone: '고르지 않음',
   themeLabel: '화면',
   themes: [['system', '시스템 따라가기'], ['light', '밝게'], ['dark', '어둡게']],
+  langLabel: '언어',
+  langs: [['ko', '한국어'], ['en', 'English']],
   statusLabel: '오피스 현황',
   lastCollect: '마지막 수집',
   noCollect: '아직 수집 전',
@@ -184,10 +193,218 @@ export const SETTINGS = {
   credits: `CX 트렌드 오피스 · 그림: 사용자 제공 · 글꼴: Pretendard (SIL OFL)`,
 };
 
-export const TOUR = [
+const TOUR_KO = [
   { pose: 'brief', title: '반가워요, 민소민 PM이에요', body: '사장님, 반가워요! 저는 조사팀의 보고를 모아 사장님께 통합 보고를 드리는 민소민 PM이에요.' },
   { pose: 'ideas', title: '조사팀을 소개할게요', body: 'AI·자동화, 운영·WFM, 사람·코칭, 한국 시장, 글로벌 BPO, 다섯 명의 봇이 고객센터 업계 소식을 매일 찾아와요.' },
   { pose: 'waiting', title: '보고 일정이에요', body: '매일 아침 6시 40분쯤 조사하고, 월요일부터 금요일까지 아침 9시 전에 브리핑, 토요일 아침에 한 주 트렌드를 드려요.' },
   { pose: 'weekly', title: '이렇게 써 보세요', body: '산업 서랍에서 관심 산업 소식만 모아 보고, 아이디어 칸에서 새로 만들어 볼 거리를 확인해 보세요. 사장님, 그럼 시작해 볼까요?' },
 ];
-export const TOUR_UI = { next: '다음', start: '시작하기', close: '닫기', step: (i, n) => `${i} / ${n}` };
+const TOUR_UI_KO = { next: '다음', start: '시작하기', close: '닫기', step: (i, n) => `${i} / ${n}` };
+
+// ---- English (설계 docs/superpowers/specs/2026-12-11-english-design.md) ----
+const qOf = (from) => Math.floor((Number(from.slice(5, 7)) - 1) / 3) + 1;
+const COPY_EN = {
+  title: 'CX Trend Office',
+  tagline: 'Bots bring in contact center industry news every day',
+  all: 'All',
+  weekly: 'Weekly trends',
+  periodicCounts: (n) => `Flow changes · ${n} sources`,
+  review: (scope, from) => (scope === 'quarter' ? `Q${qOf(from)} in review` : `${MONTHS_EN[Number(from.slice(5, 7)) - 1]} in review`),
+  reviewCounts: (n) => `${n} stories reviewed`,
+  archiveBadge: 'Archive',
+  periodic: (type, label) => (type === 'quarterly' ? `${label} report` : `${label} monthly report`),
+  briefing: (weekday) => `${weekday} briefing`,
+  counts: (items, ideas) => `${items} new · ${ideas} ideas`,
+  stale: (date) => `No recent collection (last: ${date})`,
+  empty: 'No reports yet. The bots start researching around 6:40 every morning.',
+  emptyIndustry: 'No reports for this industry yet. Tap All to see other reports.',
+  nav: { home: 'Home', reports: 'Reports', drawers: 'Industries', ideas: 'Ideas', advice: 'Advisors', settings: 'Settings' },
+  botsLabel: 'Bot team',
+  teamLabel: 'Research team',
+  roleSuffix: 'desk',
+  pmOpen: 'Open report ›',
+  pmAlt: 'PM Min Somin',
+  industriesLabel: 'Choose an industry',
+  newMark: 'New',
+  reportLink: (date) => `${date} report`,
+  pending: 'Translation coming soon',
+  langBtn: { to: 'ko', label: '한국어', aria: 'View in Korean' },
+};
+
+const DETAIL_EN = {
+  back: 'Home',
+  notFound: "We couldn't find that report. Pick another one from Home.",
+  noItems: "There wasn't much news this time. We'll pick it up in the next report.",
+  items: 'Key news',
+  trends: "This week's trends",
+  ideas: 'Things to build',
+  industrySummary: 'By industry',
+  regionSummary: 'By region',
+  reviewThemes: (scope) => (scope === 'quarter' ? 'Trends this quarter' : 'Trends this month'),
+  reviewItems: 'Top stories',
+  reviewSources: 'Monthly reviews in this quarter',
+  archiveNote: 'Archive: a report put together later from news earlier this year. Dates are the original publication dates.',
+  evidence: 'Source',
+  reportsTitle: 'Reports',
+  drawersTitle: 'Industries',
+  drawersLead: 'News the bots collected, sorted by industry.',
+  count: (n) => `${n}`,
+  drawerEmpty: 'Nothing here yet. It fills up as the bots find news.',
+  botNotFound: "We couldn't find that bot.",
+  botItems: 'Recently collected',
+  botReports: 'Recent reports',
+  botEmpty: 'Nothing collected yet.',
+  ideasTitle: 'Ideas',
+  ideasLead: 'Things to build for contact centers, drawn from the trends.',
+  ideasEmpty: 'No ideas yet. They gather here once the first report is out.',
+  ideasTabs: { make: 'Build', x: 'X posts' },
+  ideasTabsLabel: 'Idea type',
+  xLead: 'Short X post drafts from the trends. Edit them and post them yourself.',
+  xLocked: 'Only the office owner can see this.',
+  xBadKey: "The key doesn't match. Enter the X post key again in Settings.",
+  xEmpty: 'No X post drafts yet. They start with the next briefing.',
+  xWrite: 'Write on X',
+  xCopy: 'Copy',
+  xCopied: 'Copied',
+  xSource: 'Source',
+  xFill: 'Fill in the blank before posting.',
+  fromReport: (kind, date) => `${kind} · ${date}`,
+  published: (date) => `Published ${date}`,
+  flowGroups: { rising: 'Rising ▲', steady: 'Steady ●', cooling: 'Cooling ▼' },
+  flowsAll: (type) => (type === 'quarterly' ? 'Trends this quarter' : 'Trends this month'),
+  noCompare: (type) => (type === 'quarterly' ? 'No comparison with last quarter: this is the first quarterly report, so only the weeks each trend appeared are shown.' : 'No comparison with last month: this is the first monthly report, so only the weeks each trend appeared are shown.'),
+  weeksOf: (w, t) => `${w} of ${t} weeks`,
+  prevWeeksOf: (type, w, t) => `${type === 'quarterly' ? 'Last quarter' : 'Last month'}: ${w} of ${t} weeks`,
+  noFlows: "There were no weekly reports in this period, so trends couldn't be counted.",
+  industryChanges: 'Changes by industry',
+  cases: 'Cases for training',
+  sourceReports: 'Weekly reports in this report',
+  copyButton: 'Copy for docs',
+  copied: 'Copied',
+  copyFallback: "Automatic copy isn't available here. Press and hold the text below to copy it.",
+  md: { period: (from, to) => `Period: ${from} to ${to}`, date: (d) => `Date: ${d}`, sources: 'Sources' },
+};
+
+const ADVICE_EN = {
+  title: 'Advisors',
+  lead: 'Three strategists advise weekly on ops, roles and interviews.',
+  meLead: 'Interview advice for a target company. Opens only on the owner’s phone.',
+  tabsLabel: 'Advisor tabs',
+  tabs: { week: 'This week', me: 'My interviews' },
+  homeLabel: 'Advisory board',
+  empty: 'The first advice arrives after the Saturday weekly report.',
+  weekOf: (date) => `Advice for ${date}`,
+  missing: (date) => `There's no advice for ${date}. Showing the latest instead.`,
+  view: 'Operations overview',
+  rolesTitle: 'This week by role',
+  roles: { manager: 'Manager', submanager: 'Assistant manager', teamlead: 'Team lead' },
+  now: 'Act now',
+  watch: 'Watch',
+  interviewTitle: 'Interview tip',
+  plot: 'Answer outline',
+  risks: 'Risks and safeguards',
+  prepare: 'Prepare',
+  basis: 'Source',
+  past: 'Past advice',
+  weekly: 'Weekly report read',
+  locked: 'Only the office owner can see this.',
+  badKey: "The key doesn't match. Enter the X post key again in Settings.",
+  meEmpty: 'Tell us the company, role and interview date in chat, and the three strategists will write interview advice and lock it here.',
+  ivMeta: (roleLabel, date) => `${roleLabel}${date ? ` · interview ${date}` : ''}`,
+  intro: '1-minute self-introduction outline',
+  questions: 'Likely questions',
+  askThem: 'Questions to ask them',
+  traps: 'Traps to avoid',
+  instead: 'Instead',
+  ivBasis: 'Reports used',
+  pastInterviews: (n) => `${n} past interviews`,
+  noUpcoming: 'No upcoming interviews. Past ones are below.',
+};
+
+const SETTINGS_EN = {
+  title: 'Settings',
+  lead: 'Saved on this phone only.',
+  nameLabel: 'Your name',
+  nameHelp: 'What PM Min Somin calls you. Leave it blank for "Boss".',
+  namePlaceholder: 'e.g. Alex',
+  roleLabel: 'My role',
+  roleHelp: 'Advisors opens this role’s to-dos and interview tip first. Saved on this phone only.',
+  roleNone: 'None',
+  themeLabel: 'Display',
+  themes: [['system', 'Match system'], ['light', 'Light'], ['dark', 'Dark']],
+  langLabel: 'Language',
+  langs: [['ko', '한국어'], ['en', 'English']],
+  statusLabel: 'Office status',
+  lastCollect: 'Last collection',
+  noCollect: 'Not collected yet',
+  staleMark: 'Stopped',
+  nextCollect: 'Next collection',
+  nextBriefing: 'Next briefing',
+  nextWeekly: 'Next weekly report',
+  nextMonthly: 'Next monthly report',
+  nextQuarterly: 'Next quarterly report',
+  items: (n) => `${n} stories`,
+  reports: (b, w, mo = 0, q = 0) => `Reports: ${b} briefings · ${w} weekly · ${mo} monthly · ${q} quarterly`,
+  count: (n) => `${n}`,
+  tourLabel: 'See the guide again',
+  tourHelp: 'Replay the four intro cards from PM Min Somin.',
+  tourButton: 'View',
+  offlineLabel: 'Offline',
+  updateLabel: 'Updates',
+  updateHelp: 'Reports and news refresh each time you open the app. Check here when new features or screens arrive.',
+  appVersion: 'App version',
+  updateButton: 'Check for updates',
+  update: {
+    checking: 'Checking…',
+    latest: "You're up to date.",
+    updating: 'Downloading the new version. The screen will refresh once it’s done.',
+    offline: 'Tap again once you’re online.',
+    none: "This browser can't check. Close the app completely and open it again.",
+  },
+  offline: {
+    ready: 'Works offline. The last 30 days of reports and news are saved on this phone.',
+    wait: 'Getting ready for offline… check again in a moment.',
+    none: "This browser doesn't support offline use.",
+  },
+  postsKeyLabel: 'X post key',
+  postsKeyHelp: 'For the office owner only. Paste your key to open the X posts tab on this phone. It is never sent anywhere.',
+  postsKeySave: 'Save',
+  postsKeyClear: 'Clear',
+  postsKeySaved: 'A key is saved on this phone.',
+  installLabel: 'Add to Home Screen',
+  installHelp: 'Add it to your Home Screen to open it like an app.',
+  installed: "You're already using it from your Home Screen.",
+  iphone: 'iPhone: in Safari, tap Share at the bottom → "Add to Home Screen"',
+  android: 'Android: in Chrome, tap ⋮ at the top right → "Add to Home screen" or "Install app"',
+  credits: 'CX Trend Office · Art: provided by the owner · Font: Pretendard (SIL OFL)',
+};
+
+const TOUR_EN = [
+  { pose: 'brief', title: "Hi, I'm PM Min Somin", body: "Nice to meet you, Boss! I'm PM Min Somin. I gather the research team's findings into one report for you." },
+  { pose: 'ideas', title: 'Meet the research team', body: 'Five bots cover AI & Automation, Operations & WFM, People & Coaching, the Korean market and Global BPO, and bring in contact center news every day.' },
+  { pose: 'waiting', title: 'The report schedule', body: 'They research around 6:40 every morning, brief you before 9 a.m. Monday to Friday, and send the week’s trends on Saturday morning.' },
+  { pose: 'weekly', title: 'How to use it', body: 'Use Industries to see news for the sectors you care about, and check Ideas for things to build. Shall we get started, Boss?' },
+];
+const TOUR_UI_EN = { next: 'Next', start: 'Get started', close: 'Close', step: (i, n) => `${i} / ${n}` };
+
+// ---- 지금 고른 언어 (main.js가 setLang으로 정한다). 아래 export는 바뀌면 가져간 쪽에서도 바로 바뀐다. ----
+const BY_LANG = {
+  ko: { COPY: COPY_KO, DETAIL: DETAIL_KO, ADVICE: ADVICE_KO, SETTINGS: SETTINGS_KO, TOUR: TOUR_KO, TOUR_UI: TOUR_UI_KO },
+  en: { COPY: COPY_EN, DETAIL: DETAIL_EN, ADVICE: ADVICE_EN, SETTINGS: SETTINGS_EN, TOUR: TOUR_EN, TOUR_UI: TOUR_UI_EN },
+};
+let lang = 'ko';
+export let COPY = COPY_KO;
+export let DETAIL = DETAIL_KO;
+export let ADVICE = ADVICE_KO;
+export let SETTINGS = SETTINGS_KO;
+export let TOUR = TOUR_KO;
+export let TOUR_UI = TOUR_UI_KO;
+
+export function getLang() {
+  return lang;
+}
+
+export function setLang(next) {
+  lang = next === 'en' ? 'en' : 'ko';
+  ({ COPY, DETAIL, ADVICE, SETTINGS, TOUR, TOUR_UI } = BY_LANG[lang]);
+}

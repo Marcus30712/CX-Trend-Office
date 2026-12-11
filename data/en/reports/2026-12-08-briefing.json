@@ -1,0 +1,16 @@
+{
+  "_source": "0eb839280189",
+  "id": "2026-12-08-briefing",
+  "headline": "Screen AI assistant calls, protect access to a human agent",
+  "pmNote": "Good morning, Boss! This week brought both moves to screen calls placed by AI assistants and handle them separately, and regulation to guarantee customers can easily reach a human agent. As in the story Lee Sora on our AI desk found, a model is emerging where AI calls go to a callbot and human customers go to agents, and that makes it all the more important that the path to a human is short and clear. Please start with the Labor Ministry's interim guideline and the New York City bill!",
+  "ideas": [
+    {
+      "title": "How many steps to a human agent? Connection path checklist",
+      "description": "A review tool for the team to walk through and record the steps and wait times a customer goes through from automated service to requesting a human agent, and mark where to cut them."
+    },
+    {
+      "title": "Short coaching slot finder planner",
+      "description": "A team lead's schedule that picks slow call periods to book short coaching and training sessions for each agent in advance, and shows how much overdue training has piled up."
+    }
+  ]
+}

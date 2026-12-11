@@ -1,0 +1,16 @@
+{
+  "_source": "3f30e8697bd2",
+  "id": "2026-12-02-briefing",
+  "headline": "With AI handling easy calls, the skill of taking over from AI now matters for people",
+  "pmNote": "Good morning, Boss! This time, several stories pointed to the same trend: AI takes simple inquiries while human agents get the harder, more emotionally draining calls. Only 18% of companies using AI have cut staff, yet just 8% have formalized when to hand off to an agent, so designing the moment a customer moves from AI to a person is the real task on the floor. Please start with the KT and KTis case and the agent burnout story.",
+  "ideas": [
+    {
+      "title": "AI-to-agent handoff note practice pad",
+      "description": "A mini training tool for agents to practice reading voicebot and chatbot transcripts and taking a short summary of the key points, so customers don't have to repeat themselves."
+    },
+    {
+      "title": "Recovery timer after tough calls",
+      "description": "A burnout prevention tool for agents that suggests a short recovery break after an emotionally draining call and alerts the team lead to back-to-back difficult calls."
+    }
+  ]
+}

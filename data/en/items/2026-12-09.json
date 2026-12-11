@@ -1,0 +1,41 @@
+{
+  "_source": "62fb4b6169b4",
+  "items": [
+    {
+      "id": "2026-12-09-ai-01",
+      "title": "HP's AI support agent Sage nears 3 million conversations 1 and a half years after launch",
+      "summary": "Sage, the AI agent HP built with Sierra, has handled close to 3 million support conversations in 12 languages since launching in mid-2025. It answers 24 hours a day by voice and chat, tailors explanations to each customer's technical level, and routes complex issues to specialists with full context. Customers rate it 4.5 out of 5 on average."
+    },
+    {
+      "id": "2026-12-09-ai-02",
+      "title": "Dynamics 365 Contact Center to show performance metrics for its AI quality evaluation agent",
+      "summary": "Microsoft is adding performance metrics to the quality evaluation (QA) agent in Dynamics 365 Contact Center. Managers can see how many conversations the agent evaluated, the average quality score, and a list of conversations that fell below standard. General availability is slated for December 2026 on the roadmap."
+    },
+    {
+      "id": "2026-12-09-ai-03",
+      "title": "Salesforce develops A2X Guard to check conversations between AI agents",
+      "summary": "Salesforce AI Research built A2X Guard, a gate that checks every turn of agent-to-agent conversations against the full transcript and company policy. It was prompted by a test in which one agent revealed another person's bank balance in the middle of an unrelated conversation. In tests on 391 conversations, it cut false positives to 1/14 of a general-purpose model's, with each check taking 43-68 milliseconds."
+    },
+    {
+      "id": "2026-12-09-ai-04",
+      "title": "UK Financial Conduct Authority says existing rules apply to AI agents as they are",
+      "summary": "In November, the UK FCA set out its approach to agentic AI, saying it will apply existing rules and consumer duties rather than new ones. Firms need to work out how to verify whether they are dealing with an AI agent, what consent is in place, and where customers can get help if something goes wrong. Customer service chatbots and complaint-handling agents were named as in scope."
+    },
+    {
+      "id": "2026-12-09-ops-01",
+      "title": "transcosmos survey: phone use as a customer service channel drops 19 points to 54%",
+      "summary": "A transcosmos survey of 4,000 consumers found that the share using the phone for customer inquiries fell 19 percentage points to 54%, while the share using AI apps to find answers rose 24 percentage points to 34%. Still, 66% said they want to be passed to a human right away when AI is wrong or can't resolve the issue, and more than half said they want a human from the start for complex or important inquiries."
+    },
+    {
+      "id": "2026-12-09-korea-01",
+      "title": "Bithumb cuts follow-up calls by 51.7% after deploying AI agents in customer service",
+      "summary": "After crypto exchange Bithumb brought AI agents into its customer center in July, follow-up information calls fell 51.7%. The number of conversations each agent handles per day rose about 10%. Bithumb plans to build a real-time knowledge management system by 2027.",
+      "source": "News1"
+    },
+    {
+      "id": "2026-12-09-global-01",
+      "title": "Store and contact center workers at Portuguese energy company EDP stage 24-hour strike",
+      "summary": "Store and contact center workers at Portugal's EDP group went on a 24-hour strike on Dec 7. The union federation demanded higher wages, a bigger meal allowance, and an end to long-standing precarious employment, pushing back against pressure from unrealistic sales and performance targets. The union also criticized EDP for expanding outsourcing to cut costs and responsibility."
+    }
+  ]
+}

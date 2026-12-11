@@ -1,0 +1,100 @@
+{
+ "_source": "338889b24b3b",
+ "items": [
+  {
+   "id": "2026-07-arc-ai-01",
+   "title": "Gartner: customers use outside generative AI 3 times more than company chatbots",
+   "summary": "A Gartner survey of 3,566 customers in February-March 2026 found customers were about 3 times more likely to use outside generative AI such as ChatGPT than a company-provided chatbot to solve service problems. Use of outside generative AI nearly doubled in 1 year, while company chatbot use has been flat since 2022. 58% of generative AI users (74% in B2B) said they have had AI carry out a task for them."
+  },
+  {
+   "id": "2026-07-arc-ai-02",
+   "title": "OpenAI unveils Presence, an enterprise platform for voice and chat service agents",
+   "summary": "OpenAI launched Presence, an enterprise service for building voice and chat agents that handle customer and employee requests, through a limited availability program. OpenAI said that on its own English phone support it resolves 75% of inbound inquiries without human involvement, and BBVA, SoftBank and IAG are testing or evaluating it. Analysts expect the early workforce impact to show up more as slower hiring than as layoffs.",
+   "source": "CIO Korea"
+  },
+  {
+   "id": "2026-07-arc-ai-03",
+   "title": "Genesys survey: over half of consumers avoid contacting customer service, and 76% don't mind AI or a person as long as it's resolved",
+   "summary": "A Genesys survey of 5,811 consumers and 1,560 CX leaders in some 20 countries found more than half of consumers would rather do something else than contact customer service, and 85% had spent less or stopped doing business because of bad service. 76% said they don't mind AI or a person if the issue is resolved quickly and fully, but 84% would give a virtual agent 3 chances or fewer. 48% of companies could not automatically pass information between virtual and human agents."
+  },
+  {
+   "id": "2026-07-arc-ai-04",
+   "title": "Microsoft, Uber and CBA cut customer service staff as AI expands",
+   "summary": "According to Bloomberg, Microsoft's customer support workforce (employees and contractors) fell from about 50,000 to 40,000, and the company said AI saves about $750 million a year in support costs. Uber cut 10% of its customer service roles, and Australia's Commonwealth Bank let go several hundred chat service staff, most employed by a South African outsourcer. At Brinks Home, AI cut call volume by about 2/3, and service staff fell from about 800 to 400."
+  },
+  {
+   "id": "2026-07-arc-ops-01",
+   "title": "UK Customer Satisfaction Index at 78.3, up for a 4th year but slowing; banks become the No. 1 sector for the first time",
+   "summary": "The Institute of Customer Service's July UKCSI rose 1.0 point from a year earlier to 78.3, its 4th straight annual rise, but was up only 0.1 point from 6 months before. For the first time since the index began in 2008, banks and building societies overtook retail as the top sector, with Nationwide 1st at 87.3. Repurchase intent among customers who gave 9-10 points was 97.0%, far above 65.8% for those who gave 8."
+  },
+  {
+   "id": "2026-07-arc-ops-02",
+   "title": "British Gas parent Centrica to cut 1,300 jobs including at customer centers as call volume falls 20%",
+   "summary": "Centrica will cut 1,300 jobs over 2 years as it expands digital and AI tools, about 14% of the affected workforce. The CEO said changing customer behavior, more than AI, is the main reason, explaining that 90% of customers now make first contact through digital channels and call volume fell 20% from a year earlier. Unions and groups for older people warned that reducing phone support could hurt service quality and older customers."
+  },
+  {
+   "id": "2026-07-arc-ops-03",
+   "title": "ISG first-half index: BPO contracts up 47% within managed services, while managed services overall grew 2.7%",
+   "summary": "In ISG's 2026 first-half index, technology services annual contract value rose 35%, but managed services grew only 2.7%. Within managed services, BPO rose 47% while ITO fell 6%; by region, the Americas fell 6% while EMEA rose 13% and Asia-Pacific 10%. ISG said providers are pricing on the assumption of AI cost savings and that verifying AI output needs specialists, so work may increase at first."
+  },
+  {
+   "id": "2026-07-arc-people-01",
+   "title": "MENA unions demand that BPO agent burnout be recognized as an occupational disease",
+   "summary": "At a seminar in Casablanca, Morocco, the global union UNI Global Union urged governments across the Middle East and North Africa to classify psychosocial risks in BPO work as occupational diseases. Participants also called for ratification of the ILO convention on decent work in the platform economy. Local federations including Morocco's UMT and Tunisia's UGTT attended, raising agent mental health protection as a labor rights issue."
+  },
+  {
+   "id": "2026-07-arc-people-02",
+   "title": "Cape Town BPO creates a record 11,496 jobs in a year and launches a team leader development program",
+   "summary": "Cape Town's BPO industry in South Africa created 11,496 jobs in FY2025/26, beating 10,427 the year before. The industry contributes R24 billion a year to the Western Cape economy, and new foreign direct investment in the previous fiscal year was R3.6 billion. The City of Cape Town and industry body CapeBPO jointly launched a leadership excellence program to develop team leaders into managers."
+  },
+  {
+   "id": "2026-07-arc-people-03",
+   "title": "Philippines' IBPAP teams up with telecom company Converge to build AI skills in the BPO workforce",
+   "summary": "The IT and Business Process Association of the Philippines (IBPAP) welcomed telecom company Converge ICT as a platinum member to work together on upskilling the BPO workforce as AI spreads. IBPAP has more than 400 member companies, and the industry employs about 1.9 million people, earns about $40 billion in export revenue and accounts for more than 8% of GDP. It shows growing industry-wide demand for reskilling as AI changes service work."
+  },
+  {
+   "id": "2026-07-arc-korea-01",
+   "title": "Contact center workers stage a one-day work stoppage, demanding real bargaining with prime contractors and AI job security",
+   "summary": "On July 15, contact center workers held a one-day work stoppage rally in front of the Seoul Regional Employment and Labor Office and joined the KCTU general strike. They said the prime contractors that actually set working conditions must bargain directly, and demanded emotional labor protection and job security measures for AI adoption. 4 months after the amended Trade Union Act took effect, bargaining with prime contractors is still not happening properly, and the union at the 1357 SME integrated call center claimed the Ministry of SMEs and Startups hired a large law firm to refuse to bargain.",
+   "source": "Maeil Labor News"
+  },
+  {
+   "id": "2026-07-arc-korea-02",
+   "title": "Even after a caller threatened to come with a knife, the only advice was to lock the door: 1357 call center agents demand prime-contractor bargaining",
+   "summary": "According to an op-ed by an agent at the 1357 SME integrated call center, a caller made dozens of abusive and threatening calls a day for several days and then threatened to come with a knife, yet the ministry's only response was to lock the door. On June 18, the South Chungcheong Regional Labor Relations Commission ruled that the Ministry of SMEs and Startups is an employer with real influence over outsourced agents' working conditions, the first time a government ministry was recognized as an employer since the amended Trade Union Act took effect. The union went on strike on July 15 to demand bargaining with the prime contractor.",
+   "source": "OhmyNews"
+  },
+  {
+   "id": "2026-07-arc-korea-03",
+   "title": "Base pay unchanged after 23 years: the contact center subcontracting structure blocks wage growth",
+   "summary": "In an op-ed, an agent with 23 years at the Lina Life contact center said base pay is the same whether you have 5 years or 20 years of experience, and wages rise only about as much as the minimum wage. She pointed out that prime contractors often choose the cheapest subcontractor at renewal, so agents' raises go back to zero. Noting that some companies cut service staff because of AI and then rehired, she announced she would join the July 15 strike demanding bargaining with prime contractors.",
+   "source": "OhmyNews"
+  },
+  {
+   "id": "2026-07-arc-korea-04",
+   "title": "LG Uplus unveils a next-generation AI contact center that bundles service with automated quality management",
+   "summary": "At AXIS 2026 at COEX on July 14-16, LG Uplus showcased an AICC built on an orchestration engine that identifies customer intent and connects the right AI agent. It also presented features for building service scenarios from natural-language requirements, an evaluation tool to check service quality before deployment, real-time agent assist, and automated quality analysis (Auto QA). The article projects the Korean AICC market will grow from about 58.1 billion won in 2020 to 484 billion won in 2030.",
+   "source": "Seoul Economic TV"
+  },
+  {
+   "id": "2026-07-arc-global-01",
+   "title": "TP (Teleperformance) first-half revenue down 1.7% to €4.88 billion, while AI-based services grow by double digits",
+   "summary": "TP's first-half 2026 revenue was €4,883 million, down 1.7% like for like and 4.5% including currency, and the Q2 decline eased to 1.2% from Q1. Excluding content moderation (trust and safety), revenue rose 1.7%, and AI-combined solutions in its core services grew by double digits. The company kept its annual targets and expanded an efficiency plan aiming for €150-170 million in annual savings."
+  },
+  {
+   "id": "2026-07-arc-global-02",
+   "title": "German BPO Gevekom signs an agreement with Germany's development agency to enter Kenya",
+   "summary": "Gevekom, a BPO and contact center company from Dresden, Germany, signed a memorandum of understanding with GIZ Kenya to support growth in the local business services industry. It was 1 of 10 agreements signed at the Kenya-Germany Business Day in Germany, and a 3-year cooperation package of about $60 million for 2026-2028 named BPO as an investment sector. It reflects Kenya's growing appeal as an English-speaking outsourcing hub for European companies."
+  },
+  {
+   "id": "2026-07-arc-global-03",
+   "title": "Kearney: AI threatens Philippine BPO; country urged to diversify its economy",
+   "summary": "Consulting firm Kearney advised that now that the Philippines has become an upper-middle-income country, it should grow other engines such as manufacturing and tourism instead of relying only on BPO, which AI threatens. According to the article, the Philippine BPO industry recorded $38 billion in revenue and 1.82 million jobs in 2024, and in 2023 Kearney had forecast that AI could eliminate up to 100,000 jobs. Kearney stressed that infrastructure investment is more urgent for diversification."
+  },
+  {
+   "id": "2026-07-arc-global-04",
+   "title": "June global contact center trends: 9,000-plus new and expansion jobs; iQor expands in the US and opens a 5,000-person site in Egypt",
+   "summary": "In Site Selection Group's tally of global contact center activity for June 2026, more than 9,075 jobs were announced through new sites and expansions, with 4 closures or downsizings. In the US, iQor announced expansions of 1,000 in Charlotte and 300 in Mississippi, while JPMorgan cut 244 in Plano, Texas, and AT&T moved two sites to remote work. iQor announced a new 5,000-person site in New Cairo, Egypt, and Australia's NAB announced 500-person expansions each in India and Ho Chi Minh City, Vietnam."
+  }
+ ]
+}

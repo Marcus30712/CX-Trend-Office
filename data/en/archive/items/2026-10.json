@@ -1,0 +1,87 @@
+{
+ "_source": "7d1723ff1c4b",
+ "items": [
+  {
+   "id": "2026-10-arc-ai-01",
+   "title": "California makes reaching a human instead of AI service a legal right, with an effort to connect within 15 minutes",
+   "summary": "AB 1609, signed by California Governor Newsom on September 28, requires companies with annual revenue over $500 million to make an effort to connect customers with a human agent within 15 minutes of a request. If that isn't possible, they must offer a callback or appointment within 1 business day, and must disclose when customers are talking to a chatbot. Chatbots themselves are not banned."
+  },
+  {
+   "id": "2026-10-arc-ai-02",
+   "title": "Zendesk CEO's personal AI agent contacted providers 37 times over four days and saved $3,150 on telecom bills",
+   "summary": "Zendesk CEO Tom Eggemeier had his personal AI agent renegotiate his cable, internet and mobile bills, and the agent contacted providers 37 times over four days, saving $3,150. He predicts that as customer-side AI contacts providers every month, the number of service contacts companies receive will rise sharply."
+  },
+  {
+   "id": "2026-10-arc-ai-03",
+   "title": "Major US banks move to block outside AI agents that log into customer accounts",
+   "summary": "Morgan Stanley blocked outside AI agents from accessing its platform, and JPMorgan Chase, Bank of America and Citi are also restricting access. The concern is that, using login details handed over by customers, AI could view financial information, contact call centers and even make transactions. Banks are shifting toward read-only connections that allow viewing only."
+  },
+  {
+   "id": "2026-10-arc-ai-04",
+   "title": "35% of consumers have contacted customer service through a personal AI agent; 44% say the AI contradicted the agent",
+   "summary": "A Capacity survey of 1,000 US consumers found 35% had made customer inquiries through a personal AI agent, rising to 49% among Millennials and Gen Z. 44% said the AI gave an answer that differed from the company agent or company policy, and 34% said AI led them to ask more specific questions. Agents will likely need to explain the basis for policies more often."
+  },
+  {
+   "id": "2026-10-arc-ops-01",
+   "title": "ISG Q3 index: BPO contracts up 12%, the 4th straight quarter of double-digit growth",
+   "summary": "In ISG's Q3 index, BPO annual contract value rose 12% to $2.1 billion, extending double-digit growth to 4 straight quarters. Industry-specific services and bundled back-office contracts led the growth, and managed services overall rose 2.1% to $11.3 billion. The total market including cloud grew 63% to a record $52.5 billion."
+  },
+  {
+   "id": "2026-10-arc-ops-02",
+   "title": "Brazil requires 12 hours of human customer service daily, with 80% of calls answered within 20 seconds",
+   "summary": "Brazil's government issued new customer service rules on October 13 requiring human service by phone, chat and apps from 8 a.m. to 8 p.m. every day starting November 2. More than 80% of calls must reach an agent within 20 seconds, and menus may not exceed 5 levels. An industry association said jobs could grow in the sector, which employs about 1.4 million people."
+  },
+  {
+   "id": "2026-10-arc-ops-03",
+   "title": "US federal government service satisfaction falls to 68.6, dropping most at agencies that cut staff",
+   "summary": "In an ACSI survey released October 20, satisfaction with US federal government services fell 2.6% to 68.6, the first decline since 2021. The Small Business Administration, whose staff shrank 43%, fell 9%, the steepest drop, and satisfaction with getting help by phone and online also declined."
+  },
+  {
+   "id": "2026-10-arc-people-01",
+   "title": "200 call center and office staff at UK's Age UK vote on strike action over pay",
+   "summary": "UK union Unite said it is launching a strike ballot for about 200 call center and office staff at Age UK, a charity supporting older people. The union said real pay has fallen 15.3% since 2021, yet the charity imposed a 2% raise unilaterally. Those balloted include staff on the advice line and Silver Line emotional support service, and voting runs from October 14 to November 18."
+  },
+  {
+   "id": "2026-10-arc-people-02",
+   "title": "Italian call center unions call a national strike on November 11 over AI and offshoring",
+   "summary": "Italy's 3 largest union confederations called a full one-day strike on November 11 for all workers in the CRM and BPO sector. Mediation by the labor ministry ended without agreement, about 1,500 jobs at Konecta and Comdata and others face closure, and up to 5,000 more layoffs are feared by year end. The unions blamed lower volumes from automation and AI, plus offshoring, and called for a cross-ministry task force."
+  },
+  {
+   "id": "2026-10-arc-korea-01",
+   "title": "120 Dasan Call introduces automatic 20-minute call cutoff to reduce agents' emotional labor",
+   "summary": "From October 20, Seoul's 120 Dasan Call Foundation runs a system that automatically ends calls 20 minutes after they start. A pre-connection message announces the time limit, and at 15 minutes callers hear that the call will end in 5 minutes. The measure aims to reduce the burden on agents from long calls such as abusive ones and to cut wait times for other citizens.",
+   "source": "Seoul in My Hand"
+  },
+  {
+   "id": "2026-10-arc-korea-02",
+   "title": "National Health Insurance Service pursues an AI upgrade adding 200 AI voicebot channels",
+   "summary": "The National Health Insurance Service will spend about 10.69 billion won to upgrade customer service and internal work with AI. For customer service, it will add 200 AI voicebot channels that identify the caller's intent, answer, and hand off to an agent when needed. Existing rule-based chatbots will be merged into a new AI chatbot to handle simple, repetitive inquiries around the clock.",
+   "source": "Dailymedi"
+  },
+  {
+   "id": "2026-10-arc-korea-03",
+   "title": "Ubase files 2 patents on core AI service engine technology",
+   "summary": "Ubase Group developed 2 conversation technologies for its AI service engine and filed patents. One has multiple AI agents work together to cut response time to under 0.8 seconds and keep context despite Korean's dropped subjects or interrupted speech. The other analyzes service records and product documents to automatically create and update AICC workflows."
+  },
+  {
+   "id": "2026-10-arc-global-01",
+   "title": "5,600 new global contact center jobs in September, led by the Philippines and Egypt",
+   "summary": "According to Site Selection Group, September saw 9 new or expansion announcements totaling 5,600 jobs, more than double August, all from BPO companies. The Philippines led with 2,600 jobs and Cairo, Egypt, with 2,000. Over the first 9 months of the year, 52,153 jobs were announced and 7,584 were lost to closures or downsizing."
+  },
+  {
+   "id": "2026-10-arc-global-02",
+   "title": "TP Philippines hires 6,000 in Cebu and Cagayan de Oro despite AI worries",
+   "summary": "TP (Teleperformance) Philippines is recruiting for about 6,000 jobs in Cebu and Cagayan de Oro. The roles are customer experience and business support positions in telecom, healthcare, finance and retail, and new graduates and career changers can apply. It is a large hiring push marking the company's 30 years in the country, even as AI automation spreads."
+  },
+  {
+   "id": "2026-10-arc-global-03",
+   "title": "Foundever names former IDEMIA CEO Pierre Barrial as chief executive",
+   "summary": "Global BPO Foundever appointed Pierre Barrial, who led identity and security technology company IDEMIA for 5 years, as CEO. Interim CEO Benoît Leclercq moves to chairman of the board. Foundever has about 130,000 staff in more than 45 countries supporting 800-plus brands."
+  },
+  {
+   "id": "2026-10-arc-global-04",
+   "title": "Jamaica's BPO employment falls from a peak of 60,000 to 40,000-50,000",
+   "summary": "Employment in Jamaica's BPO industry has fallen from a peak of 60,000 to about 40,000 by industry estimates, or 50,000 by government figures. The industry blamed high electricity costs, operational inefficiency and weak overseas promotion more than AI. Revenue last year was $780 million, and the goal is to recover to $1 billion a year."
+  }
+ ]
+}

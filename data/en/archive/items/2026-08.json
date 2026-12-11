@@ -1,0 +1,104 @@
+{
+ "_source": "3e7353c70624",
+ "items": [
+  {
+   "id": "2026-08-arc-ai-01",
+   "title": "EU AI Act chatbot transparency duty takes effect August 2: AI service must disclose it is AI before the conversation starts",
+   "summary": "Article 50 of the EU AI Act applies from August 2, 2026, so customer service chatbots must tell users they are talking to AI before the conversation begins. The Digital Omnibus amendment in May pushed rules for high-risk AI such as hiring and credit scoring to 2027-2028, but the transparency duty was not delayed. Only machine-readable labeling for existing generative AI is deferred until December 2, and companies serving European customers are covered wherever they are based."
+  },
+  {
+   "id": "2026-08-arc-ai-02",
+   "title": "Gartner: 87% of customers say companies using generative AI for service must guarantee a route to a human",
+   "summary": "A Gartner survey of 3,566 B2B and B2C customers found 87% said companies that use generative AI for service must always keep a path to a human open. 50% said generative AI makes interactions easier, and in recent service interactions customers used outside AI tools about 3 times more than company chatbots. Gartner advised against making AI a mandatory first step for every inquiry and recommended letting AI resolve issues only when confidence is high."
+  },
+  {
+   "id": "2026-08-arc-ai-03",
+   "title": "Twilio survey: 78% of consumers try to skip AI service and reach a person",
+   "summary": "Twilio said 78% of consumers have bypassed AI service to reach a human agent, and while 63% want to be able to switch easily at any time, only 47% of companies offer that. 76% said AI should identify itself at the start, but only 22% of consumers felt it actually did, a wide gap from companies' own view (81%). A failed AI interaction wastes an average of 81 seconds before reaching a person."
+  },
+  {
+   "id": "2026-08-arc-ai-04",
+   "title": "Verizon expands its AI partnership with Google Cloud; Gemini handles most inbound contacts in some channels",
+   "summary": "Verizon signed a strategic partnership with Google Cloud to scale AI across the company. In some channels, a Gemini-based system already handles most inbound consumer calls and chats, diagnosing problems and guiding resolution before passing complex cases to human agents. Next, AI agents will also act as agent assistants, surfacing relevant information and next steps during conversations; contract terms were not disclosed."
+  },
+  {
+   "id": "2026-08-arc-ops-01",
+   "title": "Gartner: customer service AI spending jumps 38%, while overall service budgets rise only 2%",
+   "summary": "A Gartner survey of 199 customer service and support leaders found AI-related spending by customer service leaders rose 38%, but overall service and support budgets grew only 2%. The survey was conducted in April-May 2026. In other words, only AI investment rose sharply while total budgets stayed almost flat."
+  },
+  {
+   "id": "2026-08-arc-ops-02",
+   "title": "US customer satisfaction drops to 76.1, its biggest fall since COVID, as complaints hit a record",
+   "summary": "The American Customer Satisfaction Index (ACSI) fell to 76.1 in Q2 2026 from 76.7 in Q1, its steepest drop since COVID-19. Customer complaints have nearly doubled over the past 10 years to a record high, but have not yet translated into much intent to switch. ACSI blamed record corporate profits alongside rising prices and weaker service, and warned that mass defections could follow once alternatives appear."
+  },
+  {
+   "id": "2026-08-arc-ops-03",
+   "title": "Measure service by combined human-and-AI resolution, not just AI containment",
+   "summary": "An analysis argues that AI is redistributing customer service work rather than eliminating jobs, leaving human agents with exceptions, judgment calls and escalations. 74% of customers are frustrated by repeating their story to multiple agents, and 50% named lack of empathy as their top complaint, yet only 23% of executives see it as a key issue. The article suggests measuring first-contact resolution, repeat contact rate, escalation quality and error recovery across the whole human-and-AI team instead of AI containment rate."
+  },
+  {
+   "id": "2026-08-arc-people-01",
+   "title": "Make agent training time a required operating line, not something done with leftover time",
+   "summary": "Contact Center Pipeline's August issue noted that coaching and training pull agents out of the queue and hit cost and service levels immediately, while their benefits are indirect, so they keep getting pushed back. As self-service takes the easy inquiries, the conversations left for agents are more complex, and remote and hybrid work plus tight schedules leave even less room for training. WFM consultant Dan Smitley advised treating training as a required item, defining development goals tied to performance, and accepting that results show up over weeks to months."
+  },
+  {
+   "id": "2026-08-arc-people-02",
+   "title": "Will AI eliminate entry-level service jobs? Roles need to be redesigned from hiring onward",
+   "summary": "Contact Center Pipeline's August issue cited research that customer service is among the roles most exposed to AI replacement and that automation is replacing entry-level work. In Canada, early-career job postings fell nearly 40% last year. The author proposes a blended model in which AI takes repetitive work and people handle complex or emotional conversations, and recommends assessing soft skills such as empathy alongside AI skills when hiring new agents."
+  },
+  {
+   "id": "2026-08-arc-people-03",
+   "title": "69% of frontline workers feel replaceable; the biggest stress is last-minute schedule changes",
+   "summary": "A survey of 1,014 US frontline workers by hiring platform Fountain found 77% take pride in their work and 63% feel respected by the customers they serve. But 69% felt they are somewhat replaceable, and their biggest daily frustrations were last-minute schedule changes (41%), unclear promotion paths (31%) and little say in how they work (30%). 45% said technology has already made their job easier, and scheduling was the task they most wanted to hand to AI."
+  },
+  {
+   "id": "2026-08-arc-korea-01",
+   "title": "KT and NH NongHyup Bank build a 40 billion won next-generation AICC, with tasks AI handles alone up 4 times",
+   "summary": "KT finished building a 40 billion won next-generation AI contact center that moves NH NongHyup Bank's and Nonghyup Mutual Finance's service systems onto AI. With the AI callbot linked to core banking systems so it can handle account transfers and remittances directly, tasks completed without an agent grew from 45 to 180. Speech recognition accuracy rose from 90% to 97%, customer wait and handling times fell about 20%, and generative AI supports staff with call summaries and suggested answers.",
+   "source": "Byline Network"
+  },
+  {
+   "id": "2026-08-arc-korea-02",
+   "title": "KT starts rebuilding Woori Bank's AI chatbot and voicebot, lifting task coverage from 30% to 60%",
+   "summary": "KT was selected to rebuild Woori Bank's AI chatbot and voicebot and has begun building an agentic AI contact center. Unlike the old approach of handling steps one by one along a script, the goal is to handle multiple tasks the way a human agent does, raising overall task coverage from 30% today to 60%. It cut token costs with an on-premises setup that installs the LLM on the bank's own servers and model routing by difficulty, and KT has built or is building AICC projects at about 24 financial institutions.",
+   "source": "Business Watch"
+  },
+  {
+   "id": "2026-08-arc-korea-03",
+   "title": "Ubase commercializes AI agents that handle 30% of inbound inquiries and cut after-call work 80%",
+   "summary": "Contact center outsourcer Ubase said it has commercialized AI agents that handle service and back-office tasks directly. It said AI handles about 30% of average daily inbound inquiries on its own, cutting talk time by about 20% and after-call work by about 80%, and lowering operating costs by about 20%. The AI classifies inquiry types, detects sensitive calls, decides when to transfer to an agent and summarizes earlier conversations, and it uses open-source small language models to keep costs down.",
+   "source": "Byline Network"
+  },
+  {
+   "id": "2026-08-arc-korea-04",
+   "title": "Government's 110 hotline consolidation goes into full swing in September as agents worry about unverified AI integration",
+   "summary": "The government is consolidating the main numbers of some 600 public institutions into the 110 national call line with AI for non-emergency inquiries, and after a 15-agency pilot ends in late August, full consolidation begins in September. A Kyunghyang Shinmun column noted that the AI system to assist agents is not due until 2028, so until then agents mainly serve to fill AI training data. Frontline staff say unwanted transfers between agencies have increased complaints and the burden of handling other ministries' inquiries, and the union called for a body to verify public-sector AI.",
+   "source": "Kyunghyang Shinmun"
+  },
+  {
+   "id": "2026-08-arc-global-01",
+   "title": "TaskUs Q2 revenue up 5% as AI services grow 26%",
+   "summary": "TaskUs's Q2 2026 service revenue was $308.9 million, up 5.0% year on year. Its AI services segment grew 25.8%, its fastest-growing business for 6 quarters in a row, and digital customer experience growth picked up to 6.4%. The company raised the low end of its annual revenue outlook by $10 million to $1,220-1,240 million, and had about 63,200 staff at quarter end."
+  },
+  {
+   "id": "2026-08-arc-global-02",
+   "title": "TTEC Q2 revenue down 11%; annual outlook cut and digital unit sale under review",
+   "summary": "TTEC's Q2 2026 revenue was $455.5 million, down 11.3% from a year earlier. Revenue at Engage, its service outsourcing segment, fell 12.1%, and the company adjusted Engage's annual revenue outlook to $1,520-1,550 million, citing weakness at some clients and delays in new contracts. The board is reviewing strategic alternatives for its TTEC Digital unit, with no set deadline."
+  },
+  {
+   "id": "2026-08-arc-global-03",
+   "title": "France's telemarketing ban takes effect August 11, putting up to 50,000 Moroccan call center jobs at risk",
+   "summary": "France began enforcing a law on August 11 that fully bans telemarketing calls to consumers without prior consent or an existing contract. In Morocco, where about 80% of call center work depends on the French market, the minister for economic inclusion estimated 40,000-50,000 jobs at risk, mostly at small and mid-sized firms that make up more than 60% of the industry. Morocco's outsourcing federation, however, said sales calls are less than 15% of revenue and expects a smaller impact, while AI automation is also cutting low-skilled jobs."
+  },
+  {
+   "id": "2026-08-arc-global-04",
+   "title": "Egypt's offshoring exports reach $5.2 billion as TP and Concentrix plan large hiring",
+   "summary": "Egypt's offshoring service exports reached $5.2 billion in 2025, with 252 companies running 282 global delivery centers and 177 multinationals employing more than 195,000 people. Teleperformance has about 26,800 staff in Egypt and plans to hire 18,000 more over 3 years, and Concentrix plans to grow from 24,500 staff at 13 centers to 35,000 by 2028. The industry is shifting from back-office work toward specialized digital services and generative AI."
+  },
+  {
+   "id": "2026-08-arc-global-05",
+   "title": "Over 2/3 of Philippine BPO member firms are piloting AI as the government plans to reskill 300,000 workers",
+   "summary": "The Philippine outsourcing industry employs about 1.9 million people and earns about $40 billion a year, but is under pressure from generative AI. The International Labour Organization estimates about 12.7 million Filipino workers are in jobs vulnerable to generative AI, more than 1/4 of the employed and the highest share in Southeast Asia. Industry group IBPAP said more than 2/3 of its members are running AI pilots, and the government plans to support upskilling for more than 300,000 outsourcing workers."
+  }
+ ]
+}

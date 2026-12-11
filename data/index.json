@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-10T23:48:47.396Z",
+ "generatedAt": "2026-12-11T08:50:53.290Z",
  "lastCollectedAt": "2026-12-11T06:45:30+09:00",
  "itemFiles": [
   "2026-12-11.json",
@@ -23,6 +23,50 @@
   "2026-12-05.json"
  ],
  "interviewFiles": [],
+ "en": [
+  "advice/2026-12-05.json",
+  "archive/items/2026-01.json",
+  "archive/items/2026-02.json",
+  "archive/items/2026-03.json",
+  "archive/items/2026-04.json",
+  "archive/items/2026-05.json",
+  "archive/items/2026-06.json",
+  "archive/items/2026-07.json",
+  "archive/items/2026-08.json",
+  "archive/items/2026-09.json",
+  "archive/items/2026-10.json",
+  "archive/items/2026-11.json",
+  "items/2026-12-01.json",
+  "items/2026-12-02.json",
+  "items/2026-12-05.json",
+  "items/2026-12-06.json",
+  "items/2026-12-07.json",
+  "items/2026-12-08.json",
+  "items/2026-12-09.json",
+  "items/2026-12-10.json",
+  "items/2026-12-11.json",
+  "reports/2026-01-review.json",
+  "reports/2026-02-review.json",
+  "reports/2026-03-review.json",
+  "reports/2026-04-review.json",
+  "reports/2026-05-review.json",
+  "reports/2026-06-review.json",
+  "reports/2026-07-review.json",
+  "reports/2026-08-review.json",
+  "reports/2026-09-review.json",
+  "reports/2026-10-review.json",
+  "reports/2026-11-review.json",
+  "reports/2026-12-02-briefing.json",
+  "reports/2026-12-05-weekly.json",
+  "reports/2026-12-07-briefing.json",
+  "reports/2026-12-08-briefing.json",
+  "reports/2026-12-09-briefing.json",
+  "reports/2026-12-10-briefing.json",
+  "reports/2026-12-11-briefing.json",
+  "reports/2026-q1-review.json",
+  "reports/2026-q2-review.json",
+  "reports/2026-q3-review.json"
+ ],
  "archiveFiles": [
   "2026-01.json",
   "2026-02.json",
@@ -47,7 +91,8 @@
    "industries": [
     "common",
     "telecom"
-   ]
+   ],
+   "enHeadline": "AI budgets are up, but results and people issues are still homework"
   },
   {
    "id": "2026-12-10-briefing",
@@ -60,7 +105,8 @@
     "common",
     "finance",
     "public"
-   ]
+   ],
+   "enHeadline": "The more AI takes the front line, the more human handoffs and frontline people matter again"
   },
   {
    "id": "2026-12-09-briefing",
@@ -74,7 +120,8 @@
     "finance",
     "saas",
     "ecommerce"
-   ]
+   ],
+   "enHeadline": "AI service scales up in the numbers, with checks and human handoffs close behind"
   },
   {
    "id": "2026-12-08-briefing",
@@ -86,7 +133,8 @@
    "industries": [
     "public",
     "common"
-   ]
+   ],
+   "enHeadline": "Screen AI assistant calls, protect access to a human agent"
   },
   {
    "id": "2026-12-07-briefing",
@@ -100,7 +148,8 @@
     "telecom",
     "saas",
     "common"
-   ]
+   ],
+   "enHeadline": "AI assistant calls pour in, and staffing shifts to hiring freezes before layoffs"
   },
   {
    "id": "2026-12-05-weekly",
@@ -113,7 +162,8 @@
     "common",
     "telecom",
     "saas"
-   ]
+   ],
+   "enHeadline": "This week: AI agents are plugging in fast, but results, human handoff and agent protection are still open tasks"
   },
   {
    "id": "2026-12-02-briefing",
@@ -125,7 +175,8 @@
    "industries": [
     "common",
     "telecom"
-   ]
+   ],
+   "enHeadline": "With AI handling easy calls, the skill of taking over from AI now matters for people"
   },
   {
    "id": "2026-11-review",
@@ -144,6 +195,7 @@
     "public",
     "finance"
    ],
+   "enHeadline": "November: AI layoffs at 1 in 5 companies, while strikes and union drives spread on the front lines",
    "archive": true,
    "scope": "month",
    "period": {
@@ -167,6 +219,7 @@
     "telecom",
     "public"
    ],
+   "enHeadline": "October: Laws guaranteeing human service spread across the Americas, and customer-side AI agents emerge as the contact center's new counterpart",
    "archive": true,
    "scope": "month",
    "period": {
@@ -192,6 +245,7 @@
     "public",
     "telecom"
    ],
+   "enHeadline": "Q3: As AI began actually cutting service staff, customers pushed harder for human access, and agent protection became a matter of bargaining and law",
    "archive": true,
    "scope": "quarter",
    "period": {
@@ -218,6 +272,7 @@
     "finance",
     "saas"
    ],
+   "enHeadline": "September: a failed first chatbot experience is hard to undo and customers want human service enough to pay more, while frontlines move to protect jobs and emotional labor through unions and law",
    "archive": true,
    "scope": "month",
    "period": {
@@ -241,6 +296,7 @@
     "finance",
     "public"
    ],
+   "enHeadline": "August: EU AI Act transparency duties kick in and customers demand a human, while AI investment and Korean financial AICCs grow fast",
    "archive": true,
    "scope": "month",
    "period": {
@@ -267,6 +323,7 @@
     "public",
     "telecom"
    ],
+   "enHeadline": "July: as customers turn first to outside AI and companies cut service staff, Korean contact centers stop work to demand bargaining with prime contractors",
    "archive": true,
    "scope": "month",
    "period": {
@@ -292,6 +349,7 @@
     "telecom",
     "ecommerce"
    ],
+   "enHeadline": "Q2: contrary to hopes that AI would lighten the load, the burden on remaining agents and demand for human service grew, as job-cut forecasts and BPO restructuring collided",
    "archive": true,
    "scope": "quarter",
    "period": {
@@ -319,6 +377,7 @@
     "public",
     "finance"
    ],
+   "enHeadline": "June: amid forecasts that half of service jobs will vanish and big AI acquisitions, BPO stocks wobble and frontlines try to keep human service",
    "archive": true,
    "scope": "month",
    "period": {
@@ -342,6 +401,7 @@
     "telecom",
     "ecommerce"
    ],
+   "enHeadline": "May: Customers still want human agents, only the hard calls are left on the floor, and AI starts calling businesses on customers' behalf",
    "archive": true,
    "scope": "month",
    "period": {
@@ -364,6 +424,7 @@
     "public",
     "finance"
    ],
+   "enHeadline": "April: In AI-enabled call centers, the load on remaining agents grows, as the first Yellow Envelope Act ruling and BPO restructuring follow",
    "archive": true,
    "scope": "month",
    "period": {
@@ -388,6 +449,7 @@
     "public",
     "ecommerce"
    ],
+   "enHeadline": "Q1: Pressure to adopt AI grew, but companies rechecked costs and customer preferences, shifting weight from layoffs toward role redesign",
    "archive": true,
    "scope": "quarter",
    "period": {
@@ -413,6 +475,7 @@
     "public",
     "telecom"
    ],
+   "enHeadline": "March: As major vendors race to launch AI contact center platforms, role redesign wins out over layoffs, and in Korea the Yellow Envelope Act takes effect as subcontracted agents begin bargaining",
    "archive": true,
    "scope": "month",
    "period": {
@@ -436,6 +499,7 @@
     "public",
     "saas"
    ],
+   "enHeadline": "February: Caught between executive pressure for AI and customers who want a human, jobs and the BPO market catch their breath",
    "archive": true,
    "scope": "month",
    "period": {
@@ -459,6 +523,7 @@
     "saas",
     "public"
    ],
+   "enHeadline": "January: The industry starts rechecking the cost and quality of AI service, while Philippine BPO posts record revenue amid a debate over worker conditions",
    "archive": true,
    "scope": "month",
    "period": {

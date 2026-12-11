@@ -1,0 +1,40 @@
+{
+  "_source": "a33b876d8ce4",
+  "id": "2026-03-review",
+  "headline": "March: As major vendors race to launch AI contact center platforms, role redesign wins out over layoffs, and in Korea the Yellow Envelope Act takes effect as subcontracted agents begin bargaining",
+  "pmNote": "Boss, looking back on March, AI contact center platform announcements poured in, but the weight shifted toward changing roles rather than cutting people! According to the news Choi Eunjin on our Korea desk brought in, subcontracted call center unions demanded bargaining with prime contractors after the Yellow Envelope Act took effect, and the National Health Insurance Service's AI contact center project stalled amid union pushback.",
+  "themes": [
+    {
+      "title": "Major vendors launch AI contact center platforms all at once",
+      "body": "Salesforce launched a contact center that brings voice, digital, CRM and AI agents together, and Zendesk acquired Forethought, which handled more than 1 billion interactions a month. AWS released 5 AI agents for healthcare contact centers, and Talkdesk unveiled an operations tool for supervising human and AI agents together. The buying criterion is shifting from the number of features to whether people and AI can be managed together."
+    },
+    {
+      "title": "Role redesign and rehiring over layoffs",
+      "body": "Gartner found that only 20% of organizations had cut agents because of AI, and expects about 80% to move agents into new roles. In a Metrigy survey, the share of companies citing AI for layoffs fell to 17.4%, and about 1 in 3 companies that cut staff due to AI rehired the customer-facing roles they had eliminated. It signals that redesigning roles from the start beats paying to cut and then rehire."
+    },
+    {
+      "title": "Where AI has arrived, calls are fewer but longer",
+      "body": "One Korean agent said daily calls fell from around 200 to 120-130 after AI was introduced, but calls became 2-3 times longer. Talkdesk also noted that when AI takes the easy inquiries, human handle times rise, which workforce planning tools can misread. In a UK survey, first-call resolution stayed at 40.9%. Metrics and staffing models need to be rethought around the harder interactions that remain."
+    },
+    {
+      "title": "Yellow Envelope Act takes effect; subcontracted agents face the prime contractor",
+      "body": "When the Yellow Envelope Act (the amended Trade Union Act extending bargaining duties to prime contractors) took effect on March 10, subcontractor unions at public-sector call centers, including the National Tax Service and KAMCO, demanded bargaining with the prime contractors. The National Health Insurance Service's 4.4 billion won AI contact center project hit setbacks when the union, demanding job guarantees, refused to provide data. Meanwhile, an industry event showcased AI contact center cases that create customer value beyond cost savings."
+    },
+    {
+      "title": "BPOs adjust locations and work arrangements under profit pressure",
+      "body": "UK-based Capita saw contact center revenue fall 17.5%, sending its shares down 15%, while Concentrix grew revenue 5.4% but net income fell 69%. The Philippines' IBPAP asked to temporarily lift the 50% work-from-home cap as Middle East tensions drove up fuel costs, and TTEC will hire more than 330 additional staff at its Cairo, Egypt site."
+    }
+  ],
+  "industrySummary": {
+    "common": "Coverage centered on AI contact center platform launches and research showing role redesign over layoffs.",
+    "saas": "Zendesk acquired AI customer service startup Forethought.",
+    "public": "After the Yellow Envelope Act took effect, subcontractor unions at public-sector call centers demanded bargaining, and AWS launched AI agents for healthcare contact centers.",
+    "telecom": "KT and others presented agentic AI contact center cases at an industry event."
+  },
+  "regionSummary": {
+    "apac": "The Philippines' IBPAP asked to ease the 50% work-from-home cap amid rising fuel costs.",
+    "americas": "Concentrix's net income fell 69% despite 5.4% revenue growth.",
+    "europe": "UK-based Capita's contact center revenue fell 17.5%.",
+    "mea": "TTEC is hiring more than 330 additional staff at its Cairo, Egypt site."
+  }
+}

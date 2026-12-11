@@ -1,0 +1,90 @@
+{
+ "_source": "c084b29ea487",
+ "items": [
+  {
+   "id": "2026-04-arc-ai-01",
+   "title": "Microsoft makes real-time voice agents generally available in Dynamics 365",
+   "summary": "Microsoft made Copilot Studio's real-time voice agents generally available, extending traditional IVR with generative AI and carrying conversation context over when self-service hands off to an agent. Dynamics 365 Contact Center's agent-assist and quality assurance (QA) agents also reached general availability, and a service operations agent arrived in public preview. Citing Metrigy data, the article says 82% of customer interactions use voice, either from the start or during escalation."
+  },
+  {
+   "id": "2026-04-arc-ai-02",
+   "title": "Sprinklr spring release adds tools that explain and verify AI service agents' decisions",
+   "summary": "Sprinklr released its spring update (26.4) across contact center, voice of the customer (VoC), marketing and platform governance, leading with features that explain the basis for AI agent responses and verify their performance. Its agent copilot now makes suggestions proactively. The company's generative AI annual recurring revenue grew 50% in 1 year, and FY2026 revenue rose 8% to $857.2 million."
+  },
+  {
+   "id": "2026-04-arc-ai-03",
+   "title": "ASAPP adds 5 agents covering the full contact center AI rollout, including simulated-call testing",
+   "summary": "ASAPP added five AI agents to its customer experience platform: discovery, development, simulation, insights and optimization. Together they aim to automate the whole lifecycle of an AI service rollout, from finding the work to automate through simulated-call testing to post-launch improvement. The company cited faster deployment and better first-call resolution but did not share specific figures."
+  },
+  {
+   "id": "2026-04-arc-ops-01",
+   "title": "Gartner: 85% of customer service leaders are widening agent roles in the AI era",
+   "summary": "A Gartner survey of 321 customer service leaders found that 85% are expanding agents' scope of work as AI reduces contact volume. 31% have already cut frontline staff because of AI or plan to by Q1 2027, while 63% are shrinking headcount gradually through attrition and moving freed-up capacity to higher-value work. 75% said they are moving agents into new roles inside the organization."
+  },
+  {
+   "id": "2026-04-arc-ops-02",
+   "title": "ISG Q1 index: BPO contracts jump 62%, but contact center services fall nearly 30%",
+   "summary": "BPO annual contract value tracked by ISG reached $2.5 billion in Q1 2026, up 62% from a weak prior-year quarter and the biggest increase in 4 years. Growth was led by industry-specific services, facilities management and HR services, while contact center service contracts fell nearly 30%. Managed services overall grew 3% to $11.2 billion."
+  },
+  {
+   "id": "2026-04-arc-people-01",
+   "title": "31% of agents may quit within 6 months, citing work environments short on AI",
+   "summary": "In Verint's agent experience report, 31% of agents said they are likely to leave within 6 months, while only 8% worry about losing their jobs to AI. On 45% of calls it takes nearly 3 minutes to find an answer, and 67% of interactions are repetitive tasks like refunds or record updates. Replacing one agent costs about $20,000 on average, and 9 in 10 said schedule flexibility matters when choosing a job."
+  },
+  {
+   "id": "2026-04-arc-people-02",
+   "title": "Every agent uses AI daily, but 0% say it is essential to their work",
+   "summary": "In a UJET survey, every agent touches AI daily, yet 93% said they could work without it and not one said AI is critical to their success. 93% double-check AI-provided information before using it with customers, and 81% juggle more than 4 tools at once. 71% of agents said AI-related job insecurity will lead them to look for a new job within 12 months."
+  },
+  {
+   "id": "2026-04-arc-people-03",
+   "title": "Agents moved to new roles after AI rollout leave in large numbers, and those who stay compete on sales",
+   "summary": "At a Hyundai Marine & Fire Insurance subsidiary contact center, outbound agents were moved to inbound after AI was introduced: all 7 moved in 2024 quit, and half of the 14 moved in 2025 left. Because transfers were decided by performance ranking, competition among the remaining 24 intensified, with agents calling customers repeatedly to hit targets. In a union survey, 88.7% of agents at the National Health Insurance Service, 88.2% at Hyundai Marine & Fire and 70.9% at KB Kookmin Bank said collective action may be needed if harm from AI grows.",
+   "source": "Herald Business"
+  },
+  {
+   "id": "2026-04-arc-korea-01",
+   "title": "First ruling under the Yellow Envelope Act recognizes the National Tax Service as the employer for HomeTax agents' emotional labor talks",
+   "summary": "In its first ruling on prime-contractor employer status since the amended Trade Union Act took effect, the Ministry of Employment and Labor's decision support committee recognized the National Tax Service as the employer on agenda items covering emotional labor protection and working conditions for HomeTax contact center agents. The basis was that the agency provides facilities and equipment and directly manages core systems such as consultation and phone networks. Of the 5 agenda items the agents submitted, 4, including direct employment and job security when AI is introduced, were deferred for lack of evidence.",
+   "source": "Kyunghyang Shinmun"
+  },
+  {
+   "id": "2026-04-arc-korea-02",
+   "title": "AI-adopting contact centers cut staff while remaining agents handle more work for lower pay",
+   "summary": "Kyunghyang Shinmun reported that AI is becoming a justification for dismissing subcontracted agents, as KB Kookmin Bank ended contracts with 2 of its 6 subcontractors, citing fewer inquiries after AI adoption. The bank's service staff fell from 1,133 to 869, and the remaining agents' daily volume rose from about 70 calls to 100-120. One study estimated average monthly pay at 2.22 million won in contact centers with heavy AI adoption, lower than the 2.36 million won elsewhere.",
+   "source": "Kyunghyang Shinmun"
+  },
+  {
+   "id": "2026-04-arc-korea-03",
+   "title": "Ministry of Employment and Labor AI chatbot use down 31% in 2 years, while phone inquiries hold steady",
+   "summary": "Cumulative AI chatbot consultations at the Ministry of Employment and Labor's call center fell 31.3%, from 819,902 in 2023 to 563,143 in 2025, while average daily inbound calls stayed around 12,000. Many users ask to be connected to staff on topics such as unemployment benefits, and the ministry acknowledged the chatbot's limits. The article also cited a Federation of Korean Trade Unions survey of 706 AI service users, in which 54.2% were dissatisfied and 87.5% still preferred human agents.",
+   "source": "Segye Ilbo"
+  },
+  {
+   "id": "2026-04-arc-korea-04",
+   "title": "120 Dasan Call Foundation holds an emotional labor protection seminar for public contact centers and shares a response manual",
+   "summary": "Seoul's 120 Dasan Call Foundation held a seminar on practical strategies for emotional labor protection on April 17, attended by about 60 people from public-sector contact centers nationwide. It covered abusive caller cases and response procedures, plus legal and administrative issues such as recognizing mental illness from emotional labor as an occupational injury, and handed out a protection manual summarizing types of harm and response steps. Experts agreed that emotional labor protection should be strengthened from a recommendation into a social responsibility.",
+   "source": "Kyunghyang Shinmun"
+  },
+  {
+   "id": "2026-04-arc-global-01",
+   "title": "Teleperformance (TP) Q1 revenue down 6.9%, with a goal to restore growth by 2028",
+   "summary": "Teleperformance's Q1 2026 revenue was €2.43 billion, down 6.9% from 1 year earlier and down 2.2% like for like, excluding currency effects. The company guided to 0-2% like-for-like revenue growth this year and a recurring EBITA margin of about 14.6%. It set targets of 4-6% annual growth and a margin of about 15.5% by 2028, and announced it is hiring AI specialists."
+  },
+  {
+   "id": "2026-04-arc-global-02",
+   "title": "South Africa adds 8,180 offshore contact center jobs in 3 months",
+   "summary": "According to a report by BPESA, South Africa's BPO association, 8,180 new contact center jobs serving overseas clients were created from April to June 2025. The Western Cape added the most at 4,119, followed by KwaZulu-Natal with 2,434, and the Eastern Cape added a record 900. Most of the work comes from US and UK companies, and hiring is concentrated among young people aged 18-34."
+  },
+  {
+   "id": "2026-04-arc-global-03",
+   "title": "Philippines lets IT-BPM firms in economic zones run up to 90% of staff remotely",
+   "summary": "In an April 10 resolution, the Philippines' Fiscal Incentives Review Board temporarily allowed companies registered in economic zones to have up to 90% of their workforce work from home. Investment promotion agencies can set a lower cap, at no less than 50%, depending on the nature of the business. The measure was requested by the IT and Business Process Association of the Philippines (IBPAP) to ease commuting burdens from rising transport costs, and the association welcomed the decision."
+  },
+  {
+   "id": "2026-04-arc-global-04",
+   "title": "Startek and CCI Global complete merger, creating a 50,000-person BPO across 22 countries",
+   "summary": "US BPO Startek and CCI Global, which has supported English-speaking clients in the UK, US and Australia, completed their merger. The combined company runs more than 50,000 staff across 55 sites in 22 countries, spanning the Americas, Europe, Africa and Asia-Pacific. The two companies are promoting services that combine agentic AI with human agents, targeting finance, retail, healthcare, e-commerce and telecom."
+  }
+ ]
+}

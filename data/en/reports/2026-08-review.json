@@ -1,0 +1,40 @@
+{
+  "_source": "00f903baf2ab",
+  "id": "2026-08-review",
+  "headline": "August: EU AI Act transparency duties kick in and customers demand a human, while AI investment and Korean financial AICCs grow fast",
+  "pmNote": "Boss, looking back, August was a month when AI service kept growing but customers pushed harder for a way to reach a human. In the stories Lee Sora on our AI desk found, the EU began requiring chatbots to disclose up front that they are AI, and 87% of customers said companies must guarantee a connection to a human agent!",
+  "themes": [
+    {
+      "title": "Even with AI service, human handoff and AI disclosure become baseline requirements",
+      "body": "From August 2, the EU AI Act's transparency obligations apply, so chatbots serving European customers must disclose that they are AI before the conversation. In a Gartner survey, 87% of customers said companies should guarantee a connection to a human agent, and in a Twilio survey 78% had bypassed AI to reach a human, while only 47% of companies offered an easy handoff. Even when AI leads, disclosure and human escalation design are becoming baseline conditions for customer trust."
+    },
+    {
+      "title": "AI investment rises as customer satisfaction falls",
+      "body": "In a Gartner survey, customer service leaders' AI spending rose 38%, but overall service budgets grew only 2%. Over the same period, the American Customer Satisfaction Index fell to 76.1, its biggest drop since COVID-19, and customer complaints hit a record high. Some proposed measuring performance by combined human-plus-AI resolution rate and repeat contact rate instead of AI containment rate, leaving open whether customer experience keeps pace with investment."
+    },
+    {
+      "title": "Korean finance and outsourcing move to AI fully resolving inquiries",
+      "body": "KT built a 40 billion won AICC for NH NongHyup Bank, expanding AI-only tasks from 45 to 180, and plans to widen task coverage from 30% to 60% by rebuilding Woori Bank's service bot. Outsourcing company Ubase also said AI handles about 30% of inbound inquiries directly. On the other hand, over the consolidation of the government's 110 main hotline, concerns arose that delayed agent-assist AI is only adding to the burden on the floor."
+    },
+    {
+      "title": "BPO: results split by AI services, plus regulatory and site shifts",
+      "body": "TaskUs grew Q2 revenue 5% as its AI services rose 26%, while TTEC's revenue fell 11%, leading it to lower guidance and consider selling its digital business. France's telemarketing ban took effect, with estimates putting up to 50,000 Moroccan call center jobs at risk, while in Egypt TP and Concentrix planned large-scale hiring. In the Philippines, more than 2/3 of member companies were piloting AI, and a push was underway to reskill 300,000 workers."
+    },
+    {
+      "title": "Time to redesign agent training and entry-level jobs",
+      "body": "With self-service taking the easy inquiries, the conversations left for agents have grown harder, yet training time is always pushed back, prompting advice to treat it as a required operating item. As AI replaces entry-level work, there were also suggestions to assess both empathy and AI skills in hiring. 69% of US frontline workers felt replaceable, and their biggest complaint was sudden schedule changes."
+    }
+  ],
+  "industrySummary": {
+    "common": "Key themes were the start of EU AI Act transparency duties, surveys showing demand for human connection, a 38% rise in AI spending and a drop in the American Customer Satisfaction Index.",
+    "telecom": "Verizon expanded its partnership with Google Cloud, and Gemini now handles most inbound service on some channels.",
+    "finance": "AI service in Korean finance grew as KT built NH NongHyup Bank's AICC and began rebuilding Woori Bank's service bot.",
+    "public": "Ahead of the full rollout of the consolidated government 110 main hotline in September, agents raised concerns about AI integration."
+  },
+  "regionSummary": {
+    "apac": "More than 2/3 of Philippine BPO member companies piloted AI, and the government pushed to reskill 300,000 workers.",
+    "americas": "TaskUs grew revenue on AI services, while TTEC's revenue fell 11% and it lowered guidance.",
+    "europe": "France enforced a law banning telemarketing calls without consent from August 11.",
+    "mea": "French regulation threatened Moroccan call center jobs, while in Egypt TP and Concentrix announced large-scale hiring plans."
+  }
+}

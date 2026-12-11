@@ -6,7 +6,8 @@ import { loadConfig, loadData } from './data-io.mjs';
 import { flowTable, periodFor, weeklyIn } from '../lib/periods.js';
 import { seoulDate } from '../lib/dates.js';
 import { validateAdvice } from '../lib/advice.js';
-import { readdirSync, statSync } from 'node:fs';
+import { existsSync, readdirSync, statSync } from 'node:fs';
+import { overlayState, sourceFiles } from './i18n-node.mjs';
 import { join, relative } from 'node:path';
 
 function walk(dir, out = [], base = dir) {
@@ -21,6 +22,8 @@ function walk(dir, out = [], base = dir) {
 const args = process.argv.slice(2);
 const di = args.indexOf('--date');
 const today = di >= 0 ? args[di + 1] : seoulDate(new Date());
+const strictEn = args.includes('--strict-en');
+const warnings = [];
 const dataDir = args.filter((a, i) => !a.startsWith('--') && (di < 0 || i !== di + 1))[0] ?? 'data';
 const config = loadConfig();
 const errors = [];
@@ -88,7 +91,8 @@ for (const p of data.posts) {
 }
 
 // data 안에는 알려진 폴더의 .json만 둔다. 다른 파일(예: 잠그기 전 면접 초안)이 섞이면 공개 기록에 남는다.
-const ALLOWED = [/^index\.json$/, /^(items|reports|posts|advice|interview)\/[^/]+\.json$/, /^archive\/items\/[^/]+\.json$/];
+const ALLOWED = [/^index\.json$/, /^(items|reports|posts|advice|interview)\/[^/]+\.json$/, /^archive\/items\/[^/]+\.json$/,
+  /^en\/(items|reports|advice)\/[^/]+\.json$/, /^en\/archive\/items\/[^/]+\.json$/];
 for (const rel of walk(dataDir)) if (!ALLOWED.some((re) => re.test(rel))) errors.push(`${rel}: data 안에 둘 수 없는 파일입니다`);
 
 // 책사 자문: 매일 소식을 근거로, 그날 주간 보고를 읽고 쓴다
@@ -106,6 +110,20 @@ for (const f of data.interviews) {
   if (name !== `${file.id}.json` || !/^\d{4}-\d{2}-\d{2}-\d+$/.test(file.id ?? '') || !String(file.id).startsWith(file.date ?? '-')) errors.push(`${at}: 파일 이름과 id가 다릅니다 (YYYY-MM-DD-N)`);
 }
 
+// 영어 덧씌우기: 원본이 있고, 한글 자리만 영어로, 숫자는 그대로. --strict-en이면 묵음·빠짐·번역 없는 원본도 오류.
+for (const [rel, en] of data.en) {
+  const at = `en/${rel}`;
+  if (!existsSync(join(dataDir, rel))) { (strictEn ? errors : warnings).push(`${at}: 원본 파일이 없습니다`); continue; }
+  const st = overlayState(dataDir, rel, en);
+  // 원본이 바뀐 번역의 내용 오류는 번역 봇이 다시 고칠 일이라 경고만 (한국어 봇의 검사를 막지 않는다)
+  if (st.stale && !strictEn) warnings.push(...st.errors.map((e) => `${at}: ${e}`));
+  else errors.push(...st.errors.map((e) => `${at}: ${e}`));
+  if (strictEn && st.stale) errors.push(`${at}: 원본이 바뀌어 다시 번역해야 합니다`);
+  if (strictEn && st.missing.length) errors.push(`${at}: 번역이 빠졌습니다: ${st.missing.slice(0, 5).join(', ')}${st.missing.length > 5 ? ` 외 ${st.missing.length - 5}곳` : ''}`);
+}
+if (strictEn) for (const rel of sourceFiles(dataDir)) if (!data.en.has(rel)) errors.push(`번역이 없는 원본: ${rel}`);
+
+for (const w of warnings) console.log(`경고: ${w}`);
 if (errors.length) {
   for (const e of errors) console.log(e);
   process.exit(1);
