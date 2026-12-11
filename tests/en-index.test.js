@@ -41,3 +41,11 @@ test('dataKeepList: 남기는 파일의 영어 덧씌우기도 남긴다', () =>
   for (const p of ['data/en/items/2026-12-02.json', 'data/en/reports/2026-12-02-briefing.json', 'data/en/advice/2026-12-05.json']) assert.ok(keep.includes(p), p);
   assert.ok(!keep.includes('data/en/items/2020-01-01.json'), '원본을 안 남기면 영어도 안 남김');
 });
+
+test('buildIndex: 영어 제목도 숫자·한글 검사를 거친다 (검토 3)', () => {
+  const reports = [{ id: 'r', type: 'briefing', date: '2026-12-02', headline: '매출의 12~15%', itemIds: [] }];
+  const bad = buildIndex([], reports, config, now, [], [], [], [], new Map([['reports/r.json', { headline: 'about 12-16%' }]]));
+  assert.equal(bad.reports[0].enHeadline, undefined);
+  const good = buildIndex([], reports, config, now, [], [], [], [], new Map([['reports/r.json', { headline: '12-15% of revenue' }]]));
+  assert.equal(good.reports[0].enHeadline, '12-15% of revenue');
+});

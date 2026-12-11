@@ -42,11 +42,11 @@ test('validate: 영어에 한글이 남거나 구조를 새로 만들면 실패'
   assert.match(r.stdout, /en\/reports\/2026-12-02-briefing\.json: id: 원본 자리에 번역할 한글 문장이 없습니다/);
 });
 
-test('validate: 원본이 없는 영어 파일은 실패', () => {
+test("validate --strict-en: 원본이 없는 영어 파일은 실패", () => {
   const dir = copyFixtures();
   mkdirSync(join(dir, 'en', 'reports'), { recursive: true });
   writeFileSync(join(dir, 'en', 'reports', '1999-01-01-briefing.json'), '{"_source":"x"}');
-  const r = run(dir);
+  const r = run(dir, '--strict-en');
   assert.equal(r.status, 1);
   assert.match(r.stdout, /en\/reports\/1999-01-01-briefing\.json: 원본 파일이 없습니다/);
 });
@@ -82,4 +82,19 @@ test('validate: 원본이 바뀐(묵음) 영어의 내용 오류는 경고만 �
   assert.equal(r.status, 0, r.stdout);
   assert.match(r.stdout, /경고: en\/reports\/2026-12-02-briefing\.json: headline: 영어에 한글이 남아 있습니다/);
   assert.equal(run(dir, '--strict-en').status, 1);
+});
+
+test('validate: 원본이 사라진 영어 파일은 기본 검사에선 경고만 (검토 9)', () => {
+  const dir = copyFixtures();
+  mkdirSync(join(dir, 'en', 'reports'), { recursive: true });
+  writeFileSync(join(dir, 'en', 'reports', '1999-01-01-briefing.json'), '{"_source":"x"}');
+  const r = run(dir);
+  assert.equal(r.status, 0, r.stdout);
+  assert.match(r.stdout, /경고: en\/reports\/1999-01-01-briefing\.json: 원본 파일이 없습니다/);
+});
+
+test('translateTodo: 검사에 걸리는 번역도 다시 할 일에 (검토 11)', () => {
+  const dir = copyFixtures();
+  writeEn(dir, REL, (en) => ({ ...en, headline: '한글 남음' }));
+  assert.ok(translateTodo(dir).some((t) => t.path === REL && t.reason === 'invalid'));
 });

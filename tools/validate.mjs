@@ -113,7 +113,7 @@ for (const f of data.interviews) {
 // 영어 덧씌우기: 원본이 있고, 한글 자리만 영어로, 숫자는 그대로. --strict-en이면 묵음·빠짐·번역 없는 원본도 오류.
 for (const [rel, en] of data.en) {
   const at = `en/${rel}`;
-  if (!existsSync(join(dataDir, rel))) { errors.push(`${at}: 원본 파일이 없습니다`); continue; }
+  if (!existsSync(join(dataDir, rel))) { (strictEn ? errors : warnings).push(`${at}: 원본 파일이 없습니다`); continue; }
   const st = overlayState(dataDir, rel, en);
   // 원본이 바뀐 번역의 내용 오류는 번역 봇이 다시 고칠 일이라 경고만 (한국어 봇의 검사를 막지 않는다)
   if (st.stale && !strictEn) warnings.push(...st.errors.map((e) => `${at}: ${e}`));

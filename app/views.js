@@ -146,6 +146,8 @@ function sourceLink(it) {
 // 영어 화면인데 아직 번역이 없는 글: 한국어 그대로 보이고 작은 꼬리표를 붙인다
 const pendingEn = (...texts) => getLang() === 'en' && texts.some(hasHangul);
 const pendingTag = (...texts) => (pendingEn(...texts) ? `<span class="pending-en">${COPY.pending}</span>` : '');
+// 카드 하나(<li>)를 열 때: 번역이 아직이면 is-pending과 꼬리표
+const cardLi = (...texts) => (pendingEn(...texts) ? `<li class="is-pending">${pendingTag(...texts)}` : '<li>');
 
 export function renderItem(it, config, { share = false } = {}) {
   const regionName = (id) => config.regions?.find((r) => r.id === id)?.name ?? id;
@@ -166,7 +168,7 @@ function evidence(ids, itemsById) {
 
 function renderIdeaList(ideas, itemsById) {
   return `<ul class="ideas">${ideas.map((i) =>
-    `<li><h3>${escapeHtml(i.title)}</h3><p>${escapeHtml(i.description)}</p>${evidence(i.itemIds ?? [], itemsById)}</li>`,
+    `${cardLi(i.title, i.description)}<h3>${escapeHtml(i.title)}</h3><p>${escapeHtml(i.description)}</p>${evidence(i.itemIds ?? [], itemsById)}</li>`,
   ).join('')}</ul>`;
 }
 
@@ -176,7 +178,7 @@ const tagChip = (tag) => (tag ? ` <span class="flow-tag">${escapeHtml(tag)}</spa
 
 function renderFlow(f, type, itemsById) {
   const prev = f.status === null ? '' : ` · ${DETAIL.prevWeeksOf(type, f.prevWeeks, f.prevTotal)}`;
-  return `<li><h3>${escapeHtml(f.title)}${tagChip(f.tag)}</h3>`
+  return `${cardLi(f.title, f.body)}<h3>${escapeHtml(f.title)}${tagChip(f.tag)}</h3>`
     + `<p class="weeks">${DETAIL.weeksOf(f.weeks, f.total)}${prev}</p>`
     + `<p>${escapeHtml(f.body)}</p>${evidence(f.itemIds ?? [], itemsById)}</li>`;
 }
@@ -207,7 +209,7 @@ function renderPeriodicBody(report, itemsById, config) {
   const cases = report.cases ?? [];
   if (cases.length) {
     body += `<h2>${DETAIL.cases}</h2><ul class="ideas">${cases.map((c) =>
-      `<li><h3>${escapeHtml(c.title)}</h3><p>${escapeHtml(c.body)}</p>${evidence(c.itemIds ?? [], itemsById)}</li>`).join('')}</ul>`;
+      `${cardLi(c.title, c.body)}<h3>${escapeHtml(c.title)}</h3><p>${escapeHtml(c.body)}</p>${evidence(c.itemIds ?? [], itemsById)}</li>`).join('')}</ul>`;
   }
   const items = report.itemIds.map((id) => itemsById.get(id)).filter(Boolean);
   if (items.length) body += `<h2>${DETAIL.items}</h2><ul class="list">${items.map((it) => renderItem(it, config)).join('')}</ul>`;
@@ -224,7 +226,7 @@ function renderReviewBody(report, itemsById, config) {
   const themes = report.themes ?? [];
   if (themes.length) {
     body += `<h2>${DETAIL.reviewThemes(report.scope)}</h2><ul class="trends">${themes.map((t) =>
-      `<li><h3>${escapeHtml(t.title)}</h3>${paraHtml(t.body)}${evidence(t.itemIds ?? [], itemsById)}</li>`).join('')}</ul>`;
+      `${cardLi(t.title, t.body)}<h3>${escapeHtml(t.title)}</h3>${paraHtml(t.body)}${evidence(t.itemIds ?? [], itemsById)}</li>`).join('')}</ul>`;
   }
   const items = (report.itemIds ?? []).map((id) => itemsById.get(id)).filter(Boolean);
   if (items.length) body += `<h2>${DETAIL.reviewItems}</h2><ul class="list">${items.map((it) => renderItem(it, config)).join('')}</ul>`;
@@ -248,7 +250,7 @@ function renderDailyBody(report, itemsById, config) {
   let body = '';
   if (report.type === 'weekly') {
     body += `<h2>${DETAIL.trends}</h2><ul class="trends">${report.trends.map((t) =>
-      `<li><h3>${escapeHtml(t.title)}${tagChip(t.tag)}</h3>${paraHtml(t.body)}${evidence(t.itemIds ?? [], itemsById)}</li>`,
+      `${cardLi(t.title, t.body)}<h3>${escapeHtml(t.title)}${tagChip(t.tag)}</h3>${paraHtml(t.body)}${evidence(t.itemIds ?? [], itemsById)}</li>`,
     ).join('')}</ul>`;
   }
   body += `<h2>${DETAIL.items}</h2>`;
@@ -341,7 +343,8 @@ function sources(ids, itemsById) {
 }
 function advisorBlock(config, id, body) {
   const a = advisorOf(config, id);
-  return `<section class="panel adv-block" data-advisor="${id}"><h2 class="adv-head">`
+  const text = body.replace(/<[^>]+>/g, ' ');
+  return `<section class="panel adv-block${pendingEn(text) ? ' is-pending' : ''}" data-advisor="${id}">${pendingTag(text)}<h2 class="adv-head">`
     + `<img class="adv-face" src="${escapeHtml(a.face)}" alt="" onerror="this.remove()">`
     + `<span>${escapeHtml(a.name)} · ${escapeHtml(a.title)}</span></h2>${body}</section>`;
 }
@@ -436,7 +439,7 @@ export function renderIdeas(ideas) {
   const head = ideasHead('make');
   if (!ideas.length) return `${head}<p class="empty">${DETAIL.ideasEmpty}</p>`;
   return `${head}<ul class="ideas">${ideas.map(({ idea, reportId, date }) =>
-    `<li><h3>${escapeHtml(idea.title)}</h3><p>${escapeHtml(idea.description)}</p>`
+    `${cardLi(idea.title, idea.description)}<h3>${escapeHtml(idea.title)}</h3><p>${escapeHtml(idea.description)}</p>`
     + `<p class="src"><a href="#/reports/${encodeURIComponent(reportId)}">${COPY.reportLink(koDate(date))}</a></p></li>`,
   ).join('')}</ul>`;
 }

@@ -95,3 +95,12 @@ test('영어 홈 조사팀 줄: 아바타 밑에는 짧은 이름', () => {
   const names = [...h.matchAll(/<span class="name">([^<]+)<\/span>/g)].map((m) => m[1]);
   assert.deepEqual(names.slice(0, 5), ['AI', 'Ops &amp; WFM', 'People', 'Korea', 'Global BPO']);
 });
+
+test('영어 화면: 아이디어·흐름·자문 카드도 번역 전이면 꼬리표 (검토 5)', () => {
+  setLang('en');
+  const raw = data.reports.find((r) => r.type === 'weekly');
+  assert.match(renderIdeas(allIdeas([raw])), /<li class="is-pending"><span class="pending-en">Translation coming soon<\/span>/);
+  assert.match(renderReport(raw, new Map(), config, 'Boss'), /<li class="is-pending"><span class="pending-en">/);
+  assert.match(renderAdvice({ config, list: [advice()], current: advice(), itemsById: new Map(), role: '' }), /adv-block is-pending/);
+  assert.doesNotMatch(renderIdeas(allIdeas(reports)), /is-pending/);
+});

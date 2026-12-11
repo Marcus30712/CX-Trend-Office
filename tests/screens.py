@@ -321,6 +321,12 @@ with sync_playwright() as p:
     pk.goto(f'{BASE}/index.html?data={en_data}#/'); pk.wait_for_selector('.lang-btn'); pk.click('.lang-btn'); pk.wait_for_timeout(200)
     check('홈' in pk.inner_text('#nav'), 'lang: 한국어 버튼을 눌러도 바뀌지 않음')
     check(pk.evaluate('document.documentElement.lang') == 'ko', 'lang: html lang이 ko로 안 바뀜')
+    # ?lang=en 링크로 들어와 한국어를 고른 뒤 새로고침해도 한국어 (주소의 lang=은 처음 한 번만 쓴다)
+    pk.goto(f'{BASE}/index.html?data={en_data}&lang=en#/'); pk.wait_for_selector('.lang-btn')
+    check('lang=' not in pk.url, f'lang: 주소에 lang=이 남음 {pk.url}')
+    check(pk.evaluate("document.querySelector('meta[name=description]').content").startswith('Bots'), 'lang: 영어 화면의 설명 메타가 한국어')
+    pk.click('.lang-btn'); pk.wait_for_timeout(200); pk.reload(); pk.wait_for_selector('#nav a')
+    check('홈' in pk.inner_text('#nav'), 'lang: 한국어를 고른 뒤 새로고침하면 다시 영어')
     ce.close(); ck.close()
 
     real_errors = [e for e in errors if '404' not in e and 'Failed to load resource' not in e]

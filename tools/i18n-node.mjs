@@ -41,6 +41,7 @@ export function translateTodo(dataDir) {
     if (!en.has(rel)) { todo.push({ path: rel, reason: 'new' }); continue; }
     const st = overlayState(dataDir, rel, en.get(rel));
     if (st.stale) todo.push({ path: rel, reason: 'stale' });
+    else if (st.errors.length) todo.push({ path: rel, reason: 'invalid' });
     else if (st.missing.length) todo.push({ path: rel, reason: 'missing' });
   }
   return todo;

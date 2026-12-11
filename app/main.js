@@ -84,8 +84,11 @@ export async function loadItems(base, index, lang = 'ko') {
 }
 
 async function items() {
-  if (!state.items) state.items = await loadItems(DATA, state.index, getLang());
-  return state.items;
+  if (state.items) return state.items;
+  const gen = langGen;
+  const list = await loadItems(DATA, state.index, getLang());
+  if (gen === langGen) state.items = list;
+  return list;
 }
 
 // 지난 기록(돌아보기)이 쓰는 달의 지난 소식. 파일이 없거나 못 받으면 빈 목록.
@@ -95,8 +98,11 @@ async function archiveItems(months) {
 }
 
 async function report(id) {
-  if (!state.reports.has(id)) state.reports.set(id, await getData(DATA, state.index, `reports/${encodeURIComponent(id)}.json`, getLang()));
-  return state.reports.get(id);
+  if (state.reports.has(id)) return state.reports.get(id);
+  const gen = langGen;
+  const rep = await getData(DATA, state.index, `reports/${encodeURIComponent(id)}.json`, getLang());
+  if (gen === langGen) state.reports.set(id, rep);
+  return rep;
 }
 
 async function allReports() {
@@ -353,10 +359,14 @@ document.addEventListener('keydown', (e) => {
 });
 
 // 화면 언어를 바꾼다: 글자·이름·제목을 바꾸고, 받아 둔 글은 다시 받게 비운다
+let langGen = 0; // 언어를 바꿀 때마다 늘린다: 바꾸기 전에 시작한 받기는 저장본에 넣지 않는다
 function applyLang(lang) {
   setLang(lang);
   document.documentElement.lang = getLang();
   document.title = COPY.title;
+  document.querySelector('meta[name="description"]')?.setAttribute('content', COPY.tagline);
+  document.querySelector('meta[name="apple-mobile-web-app-title"]')?.setAttribute('content', COPY.title);
+  langGen += 1;
   state.config = localizeConfig(state.koConfig, getLang());
   state.index = localizeIndex(state.rawIndex, getLang());
   state.items = null;
@@ -369,7 +379,13 @@ async function start() {
   state.rawIndex = await loadIndex(DATA);
   // ?lang=en 링크로 들어오면 그 선택을 저장해 다른 화면으로 가도 유지한다
   const param = langParam(location.search);
-  if (param) store.set('cxto.lang', param);
+  if (param) {
+    store.set('cxto.lang', param);
+    // 저장했으니 주소에서는 지운다 (새로고침 때 사용자의 새 선택을 덮어쓰지 않게)
+    const url = new URL(location.href);
+    url.searchParams.delete('lang');
+    history.replaceState(null, '', url);
+  }
   applyLang(pickLang({ param, saved: store.get('cxto.lang', null), navLang: navigator.language }));
   if (!store.get('cxto.tourDone', false)) state.tourStep = 0;
   window.addEventListener('hashchange', route);
