@@ -1,0 +1,51 @@
+{
+  "_source": "75969777a2d3",
+  "id": "2026-12-12-weekly",
+  "headline": "This week: customers' AI assistants started calling contact centers, and access to a human agent is being written into law",
+  "pmNote": "Happy weekend morning, Boss! The biggest trend this week is service calls placed by AI assistants on customers' behalf. Looking at the news Choi Eunjin on our Korea desk brought in, AI assistant requests at banks grew 8.8 times in a month, and public contact centers have even issued guidelines limiting how they respond. Identity verification and agent protection standards are urgent, so I'd love for you to start with the \"AI assistant calls\" trend.",
+  "trends": [
+    {
+      "tag": "AI-assistant-calls",
+      "title": "AI assistants now call on customers' behalf, leaving the receiving side to sort out identity checks and scope of service",
+      "body": "Korean banks saw AI assistant service requests surge within a month, and 88.8% of agents at the National Health Insurance contact center said they receive such calls at least 1 a day. Banks are restricting these consultations because delegation is hard to verify, and the Ministry of Employment and Labor's customer contact center issued interim guidelines allowing agents to end the call. Abroad, 56% of companies have dealt with customers' personal AI agents, and the UK FCA holds firms responsible for checking whether the other party is an AI. Solutions that detect AI assistant calls and route them to voice bots have also appeared, so the first job on the floor is setting identity verification standards and the scope of service."
+    },
+    {
+      "tag": "human-handoff",
+      "title": "Reaching a human agent: now the law sets the clock",
+      "body": "A New York City bill and California's AB 1609 would require companies with more than $500 million in revenue to respond within 15 minutes of a request for a human agent or schedule a consultation within a day. Consumers agree: 66% want to be handed to a human right away when AI can't solve the issue, 84% in the UK said they prefer a human agent, and 58% of US consumers said they leave after 2 bad experiences. Even with AI in place, a path to a human and the context passed along with it now matter for both customer retention and regulatory compliance."
+    },
+    {
+      "tag": "AI-agent-operations",
+      "title": "AI budgets are up, but the real work is rolling back and fixing",
+      "body": "In a Sinch survey, 74% of organizations running AI agents had rolled one back at least once, and in a Verint survey most leaders who raised AI spending saw only a modest drop in repetitive work. Firstsource pointed out that only 17% document their exception-handling knowledge, leaving AI short of the context it needs. Meanwhile, Bithumb cut follow-up calls by 51.7%, and in the US the impact of AI is showing up first as hiring freezes rather than layoffs."
+    },
+    {
+      "tag": "BPO-restructuring",
+      "title": "The outsourcing map is being redrawn: lower targets, new hubs, acquisitions and consolidation",
+      "body": "The Philippines' IBPAP lowered its 2028 workforce and revenue targets and set a new target for AI-skilled talent, while the IMF warned that the Philippines is highly exposed if US demand for services falls. Kenya emerged as the cheapest English-speaking hub at about $9 an hour, and South Africa stressed its shift toward higher-value services. Moves that change hubs and operators kept coming, including contact center acquisitions by TP and Skytel, American Airlines' center consolidation, and a lower growth outlook for Paraguay."
+    }
+  ],
+  "ideas": [
+    {
+      "title": "AI agent rollback decision checklist",
+      "description": "A checklist that helps team leads and operations staff decide, through a few questions, whether to partially switch off, narrow the scope of, or fully withdraw an AI service agent when it gives a wrong answer or handles a customer riskily."
+    },
+    {
+      "title": "A self-review notebook with no peer comparison",
+      "description": "A notebook where agents, at the end of the day, look only at the scores and feedback for 1 or 2 of their own interactions and write down one thing to change next time. It fits into short coaching breaks without any team-average comparison."
+    },
+    {
+      "title": "30-second quiz on personal data you must not disclose",
+      "description": "A quick scenario-based quiz for agents and AI service designers to check which information (balances, contact details and so on) must not be shared before identity verification. Use it in new-hire training or before a shift starts."
+    }
+  ],
+  "industrySummary": {
+    "common": "AI assistant calls, mandatory access to human agents, the gap in AI agent results, and the reshaping of BPO hubs all moved together.",
+    "public": "The National Health Insurance and Ministry of Employment and Labor contact centers limited how they handle AI assistant calls, and Age UK's call center staff went on strike over pay.",
+    "finance": "Banks restricted the growing number of AI assistant consultations over identity verification concerns, and Bithumb reduced follow-up calls with an AI agent.",
+    "saas": "HP's AI agent handled nearly 3 million interactions, and an AI feedback dashboard worked when agents checked it on their own.",
+    "ecommerce": "An outside intrusion into CU's customer service system leaked 497 customer records.",
+    "telecom": "TP acquired 2 of Telefónica Germany's contact centers.",
+    "travel": "American Airlines is closing its Dominican Republic customer center and consolidating into a regional hub."
+  }
+}

@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-11T23:53:35.334Z",
+ "generatedAt": "2026-12-12T00:24:32.434Z",
  "lastCollectedAt": "2026-12-12T06:43:39+09:00",
  "itemFiles": [
   "2026-12-12.json",
@@ -51,6 +51,7 @@
   "items/2026-12-09.json",
   "items/2026-12-10.json",
   "items/2026-12-11.json",
+  "items/2026-12-12.json",
   "reports/2026-01-review.json",
   "reports/2026-02-review.json",
   "reports/2026-03-review.json",
@@ -69,6 +70,7 @@
   "reports/2026-12-09-briefing.json",
   "reports/2026-12-10-briefing.json",
   "reports/2026-12-11-briefing.json",
+  "reports/2026-12-12-weekly.json",
   "reports/2026-q1-review.json",
   "reports/2026-q2-review.json",
   "reports/2026-q3-review.json"
@@ -98,7 +100,8 @@
     "finance",
     "public",
     "common"
-   ]
+   ],
+   "enHeadline": "This week: customers' AI assistants started calling contact centers, and access to a human agent is being written into law"
   },
   {
    "id": "2026-12-11-briefing",

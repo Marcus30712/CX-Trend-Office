@@ -1,0 +1,36 @@
+{
+  "_source": "5f99739072f4",
+  "items": [
+    {
+      "id": "2026-12-12-ai-01",
+      "title": "84% of UK consumers prefer human agents to AI; only 9% would trust AI with payment details",
+      "summary": "A TCN survey of 1,000 UK adults found 84% prefer a human agent, while only 8% prefer AI. 33% said they go straight to a human when they meet a chatbot, and 35% accept AI routing them to the right department, but only 9% would let it collect payment details. 53% said they do not trust AI agents with their personal data."
+    },
+    {
+      "id": "2026-12-12-ops-01",
+      "title": "58% of US consumers leave after 2 bad service experiences; tolerance drops from 3.2 to 2.8",
+      "summary": "According to Metrigy's Q3 Consumer CX Index (1,000 US consumers), 58% abandon a brand after 2 or fewer bad service experiences. The number of bad experiences people tolerate before leaving fell from 3.2 in Q1 to 2.8. 2 in 5 want AI and humans to hand off automatically based on how complex the inquiry is, and 71% said the person serving them matters more to a good experience than the tools."
+    },
+    {
+      "id": "2026-12-12-people-01",
+      "title": "AI feedback dashboards help only when agents check them on their own; adding peer comparison weakens the effect",
+      "summary": "A field experiment with support agents at a US software company was published in an international marketing research journal. When customer satisfaction scores predicted from call transcripts were shown on a daily dashboard, the overall effect was limited, but agents who looked at it on their own improved, and showing the team average alongside shrank the gains. A limitation is that performance was measured by model predictions, not actual customer ratings."
+    },
+    {
+      "id": "2026-12-12-korea-01",
+      "title": "Outside intrusion into CU's customer center system exposes 497 personal records",
+      "summary": "An outside party accessed the customer service system of CU, the convenience store chain run by BGF Retail, and 497 customer records were leaked. 330 names, 156 email addresses and 44 phone numbers were exposed, and 316 records contain only a name, making individual notification difficult. The company first detected the intrusion on the 4th and reported it to KISA, and says the system is separate from membership data.",
+      "source": "Alpha Economy"
+    },
+    {
+      "id": "2026-12-12-global-01",
+      "title": "Argentine BPO Skytel acquires Uruguayan contact center Metrocall",
+      "summary": "Skytel, an Argentine BPO and technology services group, has bought Metrocall, a Uruguayan contact center founded in 2009. Metrocall has about 360 staff across sites in Uruguay and Paraguay handling customer service, sales and debt collection. It is Skytel's 2nd major investment in Uruguay and brings its local workforce to more than 700."
+    },
+    {
+      "id": "2026-12-12-global-02",
+      "title": "American Airlines closes its Dominican Republic customer center and consolidates into a regional hub",
+      "summary": "American Airlines is closing its customer service center in Santo Domingo, affecting about 130 people. Citing a local daily, the report says the move consolidates functions at regional headquarters, and general inquiries will shift to support teams abroad."
+    }
+  ]
+}
