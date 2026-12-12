@@ -156,8 +156,14 @@ const pendingTag = (...texts) => (pendingEn(...texts) ? `<span class="pending-en
 // 카드 하나(<li>)를 열 때: 번역이 아직이면 is-pending과 꼬리표
 const cardLi = (...texts) => (pendingEn(...texts) ? `<li class="is-pending">${pendingTag(...texts)}` : '<li>');
 
+// LinkedIn 기능 스위치: config/office.json 의 linkedin.enabled. 꺼 두면 소식 카드 버튼과 아이디어 탭을 그리지 않는다.
+let linkedinOn = true;
+export function setLinkedinEnabled(on) { linkedinOn = on !== false; }
+export function linkedinEnabled() { return linkedinOn; }
+
 // LinkedIn 버튼: 영어 제목이 있을 때만 (한국어 화면에서는 main.js가 붙여 준 enTitle)
 function liItemButton(it) {
+  if (!linkedinOn) return '';
   const title = it.enTitle ?? (hasHangul(it.title) ? null : it.title);
   if (!title) return '';
   return `<a class="btn li-open" href="${escapeHtml(liShareUrl(it.url))}" target="_blank" rel="noopener" data-li-text="${escapeHtml(itemLinkedinText(title, it.url))}">${DETAIL.liItem}</a>`;
@@ -427,7 +433,7 @@ function ideasHead(tab) {
   const link = (id, href) => `<a href="${href}"${tab === id ? ' aria-current="page"' : ''}>${DETAIL.ideasTabs[id]}</a>`;
   return `<header class="top ideas-head">${pmImg('ideas', COPY.pmAlt, 'pm-think')}<div><h1>${DETAIL.ideasTitle}</h1>`
     + `<p class="tagline">${tab === 'x' ? DETAIL.xLead : tab === 'linkedin' ? DETAIL.liLead : DETAIL.ideasLead}</p></div></header>`
-    + `<nav class="subtabs" aria-label="${DETAIL.ideasTabsLabel}">${link('make', '#/ideas')}${link('x', '#/ideas/x')}${link('linkedin', '#/ideas/linkedin')}</nav>`;
+    + `<nav class="subtabs" aria-label="${DETAIL.ideasTabsLabel}">${link('make', '#/ideas')}${link('x', '#/ideas/x')}${linkedinOn ? link('linkedin', '#/ideas/linkedin') : ''}</nav>`;
 }
 
 // X 글 탭: 열쇠로 연 초안(groups)을 보고서별로 보여 준다
