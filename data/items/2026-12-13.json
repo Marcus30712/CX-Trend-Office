@@ -1,0 +1,238 @@
+{
+  "collectedAt": "2026-12-13T06:56:00+09:00",
+  "items": [
+    {
+      "id": "2026-12-13-ai-01",
+      "title": "소셜 미디어 이용자 43%, 챗봇이 막히면 바로 사람에게 닿는 길을 원해",
+      "summary": "스프라우트 소셜이 미국·영국·호주의 소셜 미디어 이용자 2,287명을 조사했다. 고객지원 AI를 긍정적으로 보는 비율은 Z세대·밀레니얼 58%, 베이비붐 세대 42%로 세대 차가 컸고, 34%는 기업이 비용을 줄이려고 챗봇을 쓴다고 봤다. 챗봇이 해결하지 못할 때 쉽고 즉각적으로 사람에게 연결되기를 바라는 응답은 43%였다.",
+      "source": "Fast Company",
+      "url": "https://fastcompany.com/91654955/ai-customer-service-chatbots-survey-need-talk-to-humans",
+      "published": "2026-12-09",
+      "bot": "ai",
+      "industries": [
+        "common",
+        "ecommerce"
+      ],
+      "collected": "2026-12-13"
+    },
+    {
+      "id": "2026-12-13-ai-02",
+      "title": "고객 대신 연락하는 AI, 기업은 대부분 알아채지 못해…스스로 AI라고 밝힌 음성 AI는 9%",
+      "summary": "크레스타가 한 달 동안 상담 570만 건을 분석한 결과 고객의 개인 AI 에이전트가 건 상담은 1% 미만이었지만, 음성 AI 가운데 묻기 전에 AI임을 밝힌 경우는 9%(채팅 30%)에 그쳤다. 음성 AI 다섯 중 둘은 본인 확인 단계까지 갔고, 그중 다섯 중 넷 가까이가 확인을 통과했다. 기업 대부분은 보호자 같은 대리인 정책은 있어도 개인 AI 에이전트에 대한 정책은 없었다.",
+      "source": "Customer Experience Dive",
+      "url": "https://www.customerexperiencedive.com/news/companies-often-do-not-know-customers-using-personal-ai-agents/876733/",
+      "published": "2026-12-09",
+      "bot": "ai",
+      "industries": [
+        "common",
+        "finance"
+      ],
+      "collected": "2026-12-13"
+    },
+    {
+      "id": "2026-12-13-ai-03",
+      "title": "AI 상담 에이전트 기업 시에라, 기업가치 300억 달러로 17억 5천만 달러 유치",
+      "summary": "AI 고객 상담 에이전트를 만드는 시에라가 300억 달러 가치로 17억 5천만 달러 시리즈 F 투자를 받았다. 5월 150억 달러 이상 가치에서 반년 만에 두 배가 됐고, 회사는 연간 반복 매출이 4억 달러를 넘었으며 3분기에만 1억 5천만 달러 넘게 늘었다고 밝혔다. 수치는 회사가 밝힌 것이지만, AI 상담 시장으로 돈이 얼마나 몰리는지 보여 준다.",
+      "source": "CMSWire",
+      "url": "https://www.cmswire.com/contact-center/sierra-hits-30b-valuation-on-175b-series-f/",
+      "published": "2026-11-23",
+      "bot": "ai",
+      "industries": [
+        "common",
+        "ecommerce"
+      ],
+      "collected": "2026-12-13"
+    },
+    {
+      "id": "2026-12-13-ops-01",
+      "title": "iQor, 고객사 프로그램 종료로 미국 샬럿 콜센터 536명 감원",
+      "summary": "글로벌 아웃소싱 기업 iQor가 노스캐롤라이나 샬럿 센터 직원 536명을 내보낸다고 12월 10일 주 정부에 신고했다. 2월 8일에 상담사 400명을 포함한 441명, 2월 28일에 95명이 두 차례에 걸쳐 일자리를 잃는다. 회사는 이름을 밝히지 않은 고객사가 프로그램을 끝낸 것이 이유라고 설명했다.",
+      "source": "Charlotte Business Journal (Yahoo Finance)",
+      "url": "https://finance.yahoo.com/small-business/articles/global-outsourcing-company-cut-536-130950463.html",
+      "published": "2026-12-12",
+      "bot": "ops",
+      "industries": [
+        "common"
+      ],
+      "collected": "2026-12-13",
+      "regions": [
+        "americas"
+      ]
+    },
+    {
+      "id": "2026-12-13-ops-02",
+      "title": "평균 처리 시간(AHT), 북미 센터 평균 697초로 1년 새 18% 늘어",
+      "summary": "CMSWire가 여러 조사를 모아 2027년의 적정 평균 처리 시간을 짚었다. SQM 그룹 기준 북미 500여 센터의 평균은 697초(약 11.6분)로 전년보다 18% 늘었고, CMP 리서치 기준 업종 중앙값은 약 7분이지만 공공·비영리 5분, 기술 15분으로 업종 차가 컸다. 상담사 보조 AI를 쓴 기업의 64%가 처리 시간을 28% 줄였다는 메트리지 조사도 소개됐다.",
+      "source": "CMSWire",
+      "url": "https://www.cmswire.com/customer-experience/what-is-average-handle-time-aht-and-does-it-impact-customer-experience/",
+      "published": "2026-12-10",
+      "bot": "ops",
+      "industries": [
+        "common",
+        "public",
+        "saas"
+      ],
+      "collected": "2026-12-13"
+    },
+    {
+      "id": "2026-12-13-ops-03",
+      "title": "보이스봇 자동 해결률이 이탈을 가린다…72시간 안에 다시 찾으면 실패로 세자는 제안",
+      "summary": "보이스봇 도입 뒤 통화량과 처리 시간이 줄고 자동 해결률이 높아 보여도 몇 달 뒤 고객 이탈과 NPS 악화가 따라올 수 있다는 기고다. 필자는 봇이 끝낸 통화라도 72시간 안에 고객이 다른 채널로 다시 연락하거나 계정을 닫으면 실패로 다시 분류하고, 아낀 비용에서 이탈과 다른 채널 비용을 뺀 순 효과로 보자고 제안한다. 품질관리 역량의 30% 이상을 보이스봇을 일부러 흔들어 보는 시험에 돌리라고도 권했다.",
+      "source": "CMSWire",
+      "url": "https://www.cmswire.com/contact-center/the-deflection-fraud-when-voice-bot-containment-hides-customer-churn/",
+      "published": "2026-11-24",
+      "bot": "ops",
+      "industries": [
+        "common",
+        "telecom"
+      ],
+      "collected": "2026-12-13"
+    },
+    {
+      "id": "2026-12-13-people-01",
+      "title": "영국 고용권리법 시행, 고객의 괴롭힘도 회사 책임…2027년 1월부터 부당해고 보호 6개월로",
+      "summary": "영국 고용권리법이 단계적으로 시행되면서 2026년 10월 30일부터 고객 등 제3자의 괴롭힘에 대해서도 회사가 합리적 조치를 다하지 않으면 책임을 진다. 2027년 1월 1일부터 부당해고 보호를 받는 근속 기간이 2년에서 6개월로 줄고 보상 상한이 없어지며, 2027년 4월에는 첫날부터 사별 휴가가 생긴다. 유연근무 신청 거절의 합리성을 회사가 입증하는 규정은 2027년 10월쯤으로 예정돼 있다.",
+      "source": "Customer Experience Magazine",
+      "url": "https://cxm.world/employee-experience/employment-rights-act-2025-changes-contact-centres/",
+      "published": "2026-12-10",
+      "bot": "people",
+      "industries": [
+        "common"
+      ],
+      "collected": "2026-12-13",
+      "regions": [
+        "europe"
+      ]
+    },
+    {
+      "id": "2026-12-13-people-02",
+      "title": "AI 에이전트 관리할 사람이 없다…상담사 44%는 AI 감독 역량의 경력 경로가 안 보여",
+      "summary": "젠데스크가 10개국 기업 응답자 4,400여 명과 소비자 3,100여 명을 조사한 결과, 기업 리더의 81%가 AI 에이전트를 쓰고 있고 고객 응대 AI는 중앙값 10개에서 내년 15개로 늘 전망이다. 리더 다섯 중 넷 가까이가 AI 감독 전담 역할이 필요하다고 했고 75%가 상담 인력을 재교육 중이지만, 회사가 감독 역량을 키워 준다는 상담사는 3분의 1도 안 됐다. 44%는 이 역량의 경력 경로가 보이지 않는다고 답했다.",
+      "source": "Customer Experience Dive",
+      "url": "https://www.customerexperiencedive.com/news/ai-agents-proliferate-human-oversight-needed/875239/",
+      "published": "2026-11-20",
+      "bot": "people",
+      "industries": [
+        "common"
+      ],
+      "collected": "2026-12-13"
+    },
+    {
+      "id": "2026-12-13-people-03",
+      "title": "현장직 Z세대 58%, AI가 일을 더 나쁘게 만들어 그만둘 생각",
+      "summary": "UKG와 워크플레이스 인텔리전스가 현장 직원 7,400명과 경영진 1,770명을 조사했다. 경영진 91%는 AI가 현장 업무를 쉽게 만든다고 봤지만, 현장 직원 49%와 Z세대 63%는 AI 때문에 일이 늘고 지쳤다고 답했다. 59%는 회사가 AI의 영향을 한 번도 묻지 않았다고 했다. 고객센터만 다룬 조사는 아니지만 상담 현장의 AI 도입에도 시사점이 크다.",
+      "source": "HR Dive",
+      "url": "https://www.hrdive.com/news/more-than-half-of-gen-z-front-line-workers-say-they-plan-to-quit-over-ai-fr/876832/",
+      "published": "2026-12-09",
+      "bot": "people",
+      "industries": [
+        "common"
+      ],
+      "collected": "2026-12-13"
+    },
+    {
+      "id": "2026-12-13-korea-01",
+      "title": "JB금융, 전북·광주은행 AICC를 그룹 공동 클라우드로 구축",
+      "summary": "JB금융이 전북은행과 광주은행의 AI 컨택센터를 그룹 공동 클라우드 하나로 짓는 사업을 추진한다. 상담사는 전북 310명, 광주 77명이며 AI 어시스트는 전북 126명, 광주 120명에게 적용하고, 보이스봇은 은행별 50채널로 문의 완결률 90% 이상을 목표로 한다. 챗봇은 답변 정확도 93% 이상과 월 환각률 0.3% 이하를 요구하고, 다국어 상담은 10개 언어로 시작해 18개로 늘린다.",
+      "source": "디지털데일리",
+      "url": "https://ddaily.co.kr/page/view/2026121220021805260",
+      "published": "2026-12-12",
+      "bot": "korea",
+      "industries": [
+        "finance"
+      ],
+      "collected": "2026-12-13"
+    },
+    {
+      "id": "2026-12-13-korea-02",
+      "title": "한국소비자원, AI 비서가 건 민원 전화는 응대 제한하고 통화 종료",
+      "summary": "한국소비자원이 AI 비서 민원전화 대응 가이드라인을 만들었다. AI가 사건번호나 위임을 내세워도 접수 여부와 진행 상황, 상대방 자료를 알려 주지 않고, 합의 협상이나 민원 취하도 처리하지 않으며 공식 연락 방법을 안내한 뒤 통화를 끝낸다. 다만 장애나 언어 장벽으로 직접 통화가 어려운 사람은 AI 음성합성이나 통역을 쓸 수 있고, 본인 의사는 문자나 전자문서로 확인한다.",
+      "source": "헤럴드경제",
+      "url": "https://biz.heraldcorp.com/article/10961085",
+      "published": "2026-12-07",
+      "bot": "korea",
+      "industries": [
+        "public"
+      ],
+      "collected": "2026-12-13"
+    },
+    {
+      "id": "2026-12-13-korea-03",
+      "title": "120다산콜재단, 악성 민원 대응 위해 변호사 4명 법률고문 위촉",
+      "summary": "120다산콜재단이 변호사 4명을 법률고문으로 위촉해 폭언, 협박, 성희롱 등 유형별 법적 대응을 검토하고 절차를 정비한다. 재단은 2017년 출범 뒤 올해 9월 말까지 악성 민원인 47명에게 법적 조치를 했다. 상담사 보호를 법률 지원으로 뒷받침하려는 공공 고객센터의 움직임이다.",
+      "source": "뉴스1",
+      "url": "https://www.news1.kr/local/seoul/6349594",
+      "published": "2026-11-11",
+      "bot": "korea",
+      "industries": [
+        "public"
+      ],
+      "collected": "2026-12-13"
+    },
+    {
+      "id": "2026-12-13-global-01",
+      "title": "필리핀 BPO 노동자 단체 BIEN, 노조 조직과 파업 역량 키우기로…초임 3만 6천 페소 요구",
+      "summary": "필리핀 BPO 노동자 단체 BIEN이 12월 5~6일 총회를 열고 2027~2029년 활동 계획을 채택했다. 전국 BPO 초임을 3만 6천 페소(약 561달러)로 올리자는 운동을 벌이고, 업계에서 15년 일한 노동 조직가를 새 전국 대표로 뽑았다. 2012년 12명으로 시작한 단체는 회원이 6,000명을 넘었다고 밝혔다.",
+      "source": "Outsource Accelerator",
+      "url": "https://news.outsourceaccelerator.com/bien-bpo-workers-unionize-strike/",
+      "published": "2026-12-10",
+      "bot": "global",
+      "industries": [
+        "common"
+      ],
+      "collected": "2026-12-13",
+      "regions": [
+        "apac"
+      ]
+    },
+    {
+      "id": "2026-12-13-global-02",
+      "title": "일본 벨시스템24, 후지소프트 서비스뷰로 인수…공공 BPO 확대",
+      "summary": "일본 컨택센터 기업 벨시스템24가 약 67억 엔에 후지소프트 서비스뷰로의 의결권 75%를 먼저 얻고 이후 100%로 늘린다. 대상 회사의 2025년 매출은 162억 6,500만 엔으로 전년 133억 8,900만 엔보다 늘었다. 인력난으로 AI 도입이 빨라지는 공공 분야 BPO를 키우려는 것이 목적이며, 독점금지 심사를 거쳐 2027년 2월 거래를 마칠 계획이다.",
+      "source": "Outsource Accelerator",
+      "url": "https://news.outsourceaccelerator.com/bellsystem24-fujisoft-service-bureau/",
+      "published": "2026-12-01",
+      "bot": "global",
+      "industries": [
+        "public"
+      ],
+      "collected": "2026-12-13",
+      "regions": [
+        "apac"
+      ]
+    },
+    {
+      "id": "2026-12-13-global-03",
+      "title": "위프로, bp 재무 운영 인력 약 3,000명 넘겨받아…인도·말레이시아·헝가리",
+      "summary": "에너지 기업 bp가 인도, 헝가리, 말레이시아의 재무 운영 직원 약 3,000명을 위프로로 옮기는 전략 공급사 계약을 맺었다. 새 운영 방식은 2027년부터 적용되며, 통제 책임은 bp가 지고 PwC가 통제 감독을 맡는다. 계약 금액은 공개되지 않았다.",
+      "source": "Outsource Accelerator",
+      "url": "https://news.outsourceaccelerator.com/wipro-bp-finance-operations/",
+      "published": "2026-11-27",
+      "bot": "global",
+      "industries": [
+        "common"
+      ],
+      "collected": "2026-12-13",
+      "regions": [
+        "apac",
+        "europe"
+      ]
+    },
+    {
+      "id": "2026-12-13-global-04",
+      "title": "콘넥타, 2027년 리스본에 새 센터 열고 포르투갈에서 700명 채용",
+      "summary": "BPO 기업 콘넥타가 2027년 1분기 리스본에 글로벌 서비스 센터를 열고 그해 포르투갈에서 700명을 새로 뽑을 계획이다. 이미 리스본에서 1,300명이 일하고 있으며, 새 센터는 4,900㎡ 넘는 넓이에 680석 규모다. 회사는 두 달 안에 신규 상담사 300명까지 투입할 수 있다고 밝혔다.",
+      "source": "Demócrata",
+      "url": "https://www.democrata.es/en/economy/konecta-will-launch-a-new-center-in-lisbon-and-expects-700-new-jobs-in-portugal-in-2027/",
+      "published": "2026-11-12",
+      "bot": "global",
+      "industries": [
+        "common"
+      ],
+      "collected": "2026-12-13",
+      "regions": [
+        "europe"
+      ]
+    }
+  ]
+}
