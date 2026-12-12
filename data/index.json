@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-12T00:42:25.879Z",
+ "generatedAt": "2026-12-12T06:23:53.041Z",
  "lastCollectedAt": "2026-12-12T06:43:39+09:00",
  "itemFiles": [
   "2026-12-12.json",
@@ -32,6 +32,7 @@
  "interviewFiles": [],
  "en": [
   "advice/2026-12-05.json",
+  "advice/2026-12-12.json",
   "archive/items/2026-01.json",
   "archive/items/2026-02.json",
   "archive/items/2026-03.json",

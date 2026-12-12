@@ -1,0 +1,97 @@
+{
+  "_source": "16ca4fbd544d",
+  "id": "2026-12-12-advice",
+  "headline": "Answer AI assistant calls with delegation checks, and human handoff with a time commitment",
+  "xunyu": {
+    "view": "This week, AI reached the caller's side of the contact center. Banks and public centers are blocking service because they cannot verify delegation, and overseas lawmakers want to set the time it takes to reach a human agent by law. The central operating question has shifted from how much AI to add to how to confirm who is on the line and when to hand off to a person. Since rolling AI back is now a common experience, documenting handoff criteria and exception-handling knowledge must become the foundation of channel design.",
+    "roles": {
+      "manager": [
+        {
+          "text": "Sort AI assistant calls by task risk, and set in a one-page policy which tasks get information only and which are handled only after identity verification."
+        },
+        {
+          "text": "Measure the time it takes to reach a human agent now. The benchmark overseas regulators are asking about is 15 minutes."
+        }
+      ],
+      "submanager": [
+        {
+          "text": "Agree across teams in advance on when the AI agent must be switched off or narrowed in scope, and who makes that call."
+        },
+        {
+          "text": "Add a field where agents log same-day the cases they resolved through exceptions, and collect them as knowledge for AI and new hires."
+        }
+      ],
+      "teamlead": [
+        {
+          "text": "Show each agent only their own performance dashboard, without team-average comparisons, and encourage them to look it up themselves."
+        },
+        {
+          "text": "Share a one-line rule with your team on when agents may end a call placed by an AI assistant."
+        }
+      ]
+    }
+  },
+  "guojia": {
+    "now": [
+      {
+        "text": "Start by building a way to screen AI assistant calls. Bank requests multiplied within a month, and products that detect them and route them to a voicebot have already launched."
+      },
+      {
+        "text": "Cut the path to a human agent down to one step. Customers leave after 2 bad experiences, and they want a person right away when the AI gets stuck."
+      }
+    ],
+    "watch": [
+      {
+        "text": "Watch the progress of the New York City bill and California's AB 1609. Time-to-human rules could spill over into a domestic standard debate."
+      },
+      {
+        "text": "Watch the reshuffling of BPO hubs. Lowered Philippine targets, Kenyan rates, and acquisitions and consolidation will enter client pricing negotiations."
+      }
+    ],
+    "interview": {
+      "manager": {
+        "question": "If AI assistants start calling on behalf of customers, how would you set your center's policy?",
+        "plot": [
+          "Conclusion: Don't block them outright; set the allowed scope by task risk",
+          "Evidence: Cite banks restricting such calls over delegation verification, and the survey showing fraud attempts are being caught",
+          "Execution: [one line from my experience]",
+          "Review: Track AI assistant call volume and agent handoffs monthly"
+        ]
+      },
+      "submanager": {
+        "question": "Your AI agent has started giving wrong answers. How would you decide whether to switch it off or narrow its scope?",
+        "plot": [
+          "Situation: First check whether the impact of wrong answers is spreading to reputation and customer trust",
+          "Criteria: Switch off only high-risk tasks and keep the rest running with human review",
+          "Experience: [one line from my experience]",
+          "Wrap-up: Record why it was rolled back and use that in designing the next scope"
+        ]
+      },
+      "teamlead": {
+        "question": "Showing a dashboard to a low-performing agent tends to discourage them. How would you coach them?",
+        "plot": [
+          "Principle: Review just 1 or 2 of their own calls together, without peer comparison",
+          "Execution: Let the agent pick the one thing to change next time",
+          "Example: [one line from my experience]",
+          "Follow-up: Revisit only the same item 1 week later"
+        ]
+      }
+    }
+  },
+  "jiaxu": {
+    "risks": [
+      {
+        "risk": "If the contact center's service system is breached, even a single leaked name can make individual notification difficult.",
+        "prepare": "Audit access rights to the service system and external access logs this week, and designate a reporting contact."
+      },
+      {
+        "risk": "If agents disclose account information to fraud attempts posing as AI assistants, it becomes a channel for voice phishing.",
+        "prepare": "Do not disclose account or balance information on AI assistant calls, and have customers reconfirm through their own channel."
+      },
+      {
+        "risk": "If unrealistic targets and rigid schedules persist, agent attrition and strikes will follow one after another.",
+        "prepare": "Hear complaints about performance targets and work schedules directly within this month, and build recovery time into schedules."
+      }
+    ]
+  }
+}
