@@ -140,6 +140,16 @@ with sync_playwright() as p:
     check(page.locator('.xtext mark').count() == 1, 'x: 빈칸 표시가 없음')
     check('x.com/intent/post' in (page.get_attribute('.xpost a.btn.primary', 'href') or ''), 'x: X에서 쓰기 링크가 이상함')
     page.screenshot(path=os.path.join(OUT, 'ideas-x.png'), full_page=True)
+    # LinkedIn을 꺼 둔 동안(config linkedin.enabled=false)에는 탭이 없고 주소로 가도 만들거리 화면이 나온다
+    li_cfg = _js.load(open(os.path.join(ROOT, 'config/office.json'), encoding='utf-8'))
+    if li_cfg.get('linkedin', {}).get('enabled') is False:
+        check('#/ideas/linkedin' not in page.inner_html('.subtabs'), 'linkedin: 꺼 뒀는데 탭이 보임')
+        page.goto(f'{BASE}/index.html?data=tests/screens/x-data#/ideas/linkedin'); page.reload(); page.wait_for_selector('.subtabs')
+        check(page.locator('.lipost').count() == 0 and page.locator('.subtabs [aria-current="page"]').get_attribute('href') == '#/ideas', 'linkedin: 꺼 뒀는데 화면이 열림')
+    # 아래 LinkedIn 점검은 기능을 켠 설정으로 본다(꺼 둔 동안에도 기능이 망가지지 않게)
+    li_on = _js.dumps({**li_cfg, 'linkedin': {'enabled': True}}, ensure_ascii=False)
+    li_route = lambda route: route.fulfill(status=200, content_type='application/json', body=li_on)
+    page.context.route('**/config/office.json*', li_route)
     # ---- LinkedIn 탭: 주간 보고에 확인용 영어 초안 2개를 잠가 열어 본다 ----
     wk = next(r for r in _js.load(open(os.path.join(x_dir, 'index.json'), encoding='utf-8'))['reports'] if r['type'] == 'weekly')
     wk_item = _js.load(open(os.path.join(x_dir, 'reports', f"{wk['id']}.json"), encoding='utf-8'))['itemIds'][0]
@@ -164,6 +174,7 @@ with sync_playwright() as p:
     # 폰(터치 화면)에서는 공유 창을 띄운다: 다른 창을 열지 않고 글 전체를 넘긴다
     cm = browser.new_context(viewport={'width': 390, 'height': 844}, has_touch=True, is_mobile=True, locale='ko-KR')
     cm.add_init_script("try { localStorage.setItem('cxto.tourDone', 'true'); } catch (e) {}")
+    cm.route('**/config/office.json*', li_route)
     cm.add_init_script("window.__shared = []; navigator.share = (d) => { window.__shared.push(d); return Promise.resolve(); };")
     pm = cm.new_page()
     pm.goto(f'{BASE}/index.html?data=tests/screens/x-data#/ideas/linkedin')
@@ -175,10 +186,11 @@ with sync_playwright() as p:
     check(len(shared) == 2 and 'AI is changing which calls reach people.' in shared[0].get('text', '') and 'https://example.com/a' in shared[0].get('text', ''), 'linkedin: 폰에서 공유 창에 글이 안 넘어감')
     check(len(cm.pages) == 1 and 'linkedin.com' not in pm.url, 'linkedin: 폰에서 다른 창이 열림')
     cm.close()
+    page.context.unroute('**/config/office.json*', li_route)
     other = _js.loads(_sp.run(['node', '--input-type=module', '-e', "import('./lib/seal.js').then(async m=>console.log(JSON.stringify(await m.makeKeyPair())))"],
                               cwd=ROOT, check=True, capture_output=True, text=True).stdout)
     page.evaluate("k => localStorage.setItem('cxto.postsKey', JSON.stringify(k))", other['privateKey'])
-    page.reload(); page.wait_for_selector('.subtabs'); page.wait_for_timeout(400)
+    page.goto(f'{BASE}/index.html?data=tests/screens/x-data#/ideas/x'); page.reload(); page.wait_for_selector('.subtabs'); page.wait_for_timeout(400)
     check('열쇠가 맞지 않아요' in page.inner_text('#app'), 'x: 다른 열쇠인데 안내가 없음')
     page.evaluate("localStorage.removeItem('cxto.postsKey')")
     # ---- 자문실: 확인용 자문 한 편과 확인용 열쇠로 잠근 면접 자문 ----

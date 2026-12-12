@@ -1,5 +1,5 @@
 import {
-  renderHome, renderNav, renderReport, renderReports, renderDrawers, renderDrawer, renderBot, renderIdeas, renderXPosts, renderLinkedin, renderAdvice, renderInterviews,
+  renderHome, renderNav, renderReport, renderReports, renderDrawers, renderDrawer, renderBot, renderIdeas, renderXPosts, renderLinkedin, setLinkedinEnabled, linkedinEnabled, renderAdvice, renderInterviews,
   renderSettings, renderTour, reportKind,
 } from './views.js';
 import { allIdeas } from '../lib/feed.js';
@@ -138,7 +138,7 @@ async function route() {
     html = renderDrawers(state.config, await items());
   } else if (section === 'bots' && key) {
     const share = Boolean(store.get('cxto.postsKey', ''));
-    html = renderBot(key, share ? await withEnTitles(await items()) : await items(), await allReports(), state.config, { share });
+    html = renderBot(key, share && linkedinEnabled() ? await withEnTitles(await items()) : await items(), await allReports(), state.config, { share });
     markSeen(key, state.index?.bots?.[key]);
   } else if (section === 'settings') {
     tab = 'settings';
@@ -153,7 +153,7 @@ async function route() {
   } else if (section === 'advice') {
     tab = 'advice';
     html = await adviceView(key);
-  } else if (section === 'ideas' && key === 'linkedin') {
+  } else if (section === 'ideas' && key === 'linkedin' && linkedinEnabled()) {
     tab = 'ideas';
     html = await linkedinView();
   } else if (section === 'ideas' && key === 'x') {
@@ -454,6 +454,7 @@ function applyLang(lang) {
   document.querySelector('meta[name="apple-mobile-web-app-title"]')?.setAttribute('content', COPY.title);
   langGen += 1;
   state.config = localizeConfig(state.koConfig, getLang());
+  setLinkedinEnabled(state.koConfig.linkedin?.enabled !== false);
   state.index = localizeIndex(state.rawIndex, getLang());
   state.items = null;
   state.reports = new Map();

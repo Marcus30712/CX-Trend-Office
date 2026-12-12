@@ -77,3 +77,28 @@ test('해외+한국 2건: 두 근거가 화면에 보이고 복사 글에 한국
   assert.ok(html.includes('해외 소식') && html.includes('한국 소식'));
   assert.ok(html.includes('https://example.kr/k (Korean)'));
 });
+
+// LinkedIn 숨김 스위치 (LOG 33): config/office.json 의 linkedin.enabled
+test('LinkedIn을 꺼 두면 아이디어 탭과 소식 카드 버튼이 사라진다', async () => {
+  const v = await import('../app/views.js');
+  const it = { id: 'a', title: 'English title', summary: 's', url: 'https://example.com/a', source: 'S', published: '2026-12-01', industries: [], regions: [] };
+  const cfg = { industries: [], regions: [] };
+  try {
+    v.setLinkedinEnabled(false);
+    const x = v.renderXPosts({ hasKey: false });
+    assert.ok(!x.includes('#/ideas/linkedin'), '탭이 남아 있음');
+    assert.match(x, /<a href="#\/ideas">[^<]+<\/a><a href="#\/ideas\/x" aria-current="page">[^<]+<\/a><\/nav>/);
+    assert.ok(!v.renderItem(it, cfg, { share: true }).includes('li-open'), '버튼이 남아 있음');
+    assert.ok(v.renderItem(it, cfg, { share: true }).includes('x-share'), 'X 버튼은 그대로');
+  } finally { v.setLinkedinEnabled(true); }
+  assert.ok(v.renderItem(it, cfg, { share: true }).includes('li-open'));
+});
+
+test('스위치: 설정 파일에 linkedin.enabled가 있고, 주간 봇은 꺼져 있으면 초안을 쓰지 않는다', async () => {
+  const { readFileSync } = await import('node:fs');
+  const cfg = JSON.parse(readFileSync(new URL('../config/office.json', import.meta.url), 'utf8'));
+  assert.equal(typeof cfg.linkedin?.enabled, 'boolean');
+  const weekly = readFileSync(new URL('../bots/weekly.md', import.meta.url), 'utf8');
+  assert.match(weekly, /`linkedin\.enabled`가 `true`일 때만/);
+  assert.match(readFileSync(new URL('../docs/operations.md', import.meta.url), 'utf8'), /linkedin\.enabled/);
+});
