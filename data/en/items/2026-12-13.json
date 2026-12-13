@@ -1,0 +1,88 @@
+{
+  "_source": "9b9a7a8d22e0",
+  "items": [
+    {
+      "id": "2026-12-13-ai-01",
+      "title": "43% of social media users want a direct path to a human when a chatbot gets stuck",
+      "summary": "Sprout Social surveyed 2,287 social media users in the US, UK and Australia. Views of customer support AI split sharply by generation: 58% of Gen Z and millennials were positive versus 42% of baby boomers, and 34% believe companies use chatbots to cut costs. 43% said they want an easy, immediate handoff to a person when a chatbot cannot solve their problem."
+    },
+    {
+      "id": "2026-12-13-ai-02",
+      "title": "Most companies can't tell when AI contacts them on a customer's behalf; only 9% of voice AIs disclosed they were AI",
+      "summary": "Cresta analyzed 5.7 million conversations over 1 month and found that fewer than 1% were initiated by a customer's personal AI agent, yet only 9% of voice AIs disclosed they were AI before being asked (30% in chat). 2 in 5 voice AIs reached the identity verification step, and nearly 4 in 5 of those passed it. Most companies had policies for proxies such as guardians, but none for personal AI agents."
+    },
+    {
+      "id": "2026-12-13-ai-03",
+      "title": "AI customer service agent company Sierra raises $1.75 billion at a $30 billion valuation",
+      "summary": "Sierra, which builds AI customer service agents, closed a $1.75 billion Series F at a $30 billion valuation. That doubles the valuation of over $15 billion it reached in May, just half a year earlier, and the company said annual recurring revenue has passed $400 million, growing by more than $150 million in Q3 alone. The figures are the company's own, but they show how much money is flowing into AI customer service."
+    },
+    {
+      "id": "2026-12-13-ops-01",
+      "title": "iQor cuts 536 jobs at its Charlotte contact center after a client ends its program",
+      "summary": "Global outsourcing company iQor notified the state on Dec 10 that it will lay off 536 employees at its center in Charlotte, North Carolina. The cuts come in 2 rounds: 441 people, including 400 agents, on Feb 8, and 95 more on Feb 28. The company said the reason is that an unnamed client ended its program."
+    },
+    {
+      "id": "2026-12-13-ops-02",
+      "title": "Average handle time (AHT) at North American centers averages 697 seconds, up 18% in 1 year",
+      "summary": "CMSWire pulled together several studies to ask what the right average handle time looks like in 2027. Per SQM Group, the average across 500 or so North American centers is 697 seconds (about 11.6 minutes), up 18% from the prior year, and per CMP Research the cross-industry median is about 7 minutes, ranging widely from 5 minutes in government and nonprofits to 15 minutes in tech. A Metrigy study was also cited showing that 64% of companies using agent-assist AI cut handle time by 28%."
+    },
+    {
+      "id": "2026-12-13-ops-03",
+      "title": "Voicebot containment rates can hide churn; a proposal to count any repeat contact within 72 hours as a failure",
+      "summary": "This contributed article argues that after a voicebot rollout, call volume and handle time may drop and containment may look high, yet customer churn and worse NPS can follow months later. The author proposes reclassifying a bot-completed call as a failure if the customer contacts the company again on another channel or closes the account within 72 hours, and judging the net effect as cost savings minus churn and other-channel costs. The author also recommends shifting at least 30% of quality assurance capacity to deliberately stress-testing voicebots."
+    },
+    {
+      "id": "2026-12-13-people-01",
+      "title": "UK Employment Rights Act takes effect: companies liable for customer harassment, unfair dismissal protection after 6 months from January 2027",
+      "summary": "As the UK Employment Rights Act is phased in, from Oct 30, 2026 employers are liable for harassment by 3rd parties such as customers unless they have taken all reasonable steps to prevent it. From Jan 1, 2027 the qualifying period for unfair dismissal protection drops from 2 years to 6 months and the compensation cap is removed, and from April 2027 bereavement leave becomes a day-one right. A rule requiring employers to prove that refusing a flexible working request was reasonable is expected around October 2027."
+    },
+    {
+      "id": "2026-12-13-people-02",
+      "title": "No one to manage the AI agents: 44% of agents see no career path for AI oversight skills",
+      "summary": "A Zendesk survey of some 4,400 business respondents and 3,100 consumers in 10 countries found that 81% of business leaders use AI agents, and the median number of customer-facing AIs is expected to grow from 10 to 15 next year. Nearly 4 in 5 leaders said dedicated AI oversight roles are needed and 75% are reskilling their service staff, yet fewer than 1/3 of agents said their company is building their oversight skills. 44% said they see no career path for these skills."
+    },
+    {
+      "id": "2026-12-13-people-03",
+      "title": "58% of Gen Z frontline workers plan to quit because AI is making their jobs worse",
+      "summary": "UKG and Workplace Intelligence surveyed 7,400 frontline employees and 1,770 executives. 91% of executives believe AI makes frontline work easier, but 49% of frontline employees and 63% of Gen Z said AI has added to their workload and worn them out. 59% said their company has never asked about AI's impact on them. The survey is not specific to contact centers, but it carries clear lessons for rolling out AI on the service floor."
+    },
+    {
+      "id": "2026-12-13-korea-01",
+      "title": "JB Financial builds a shared group cloud AICC for Jeonbuk Bank and Kwangju Bank",
+      "summary": "JB Financial Group is pursuing a project to build the AI contact centers of Jeonbuk Bank and Kwangju Bank on a single shared group cloud. There are 310 agents at Jeonbuk and 77 at Kwangju; AI assist will cover 126 agents at Jeonbuk and 120 at Kwangju, and voicebots will run 50 channels per bank with a target resolution rate of 90% or higher. Chatbots must reach answer accuracy of at least 93% and a monthly hallucination rate of 0.3% or lower, and multilingual service will start with 10 languages and expand to 18.",
+      "source": "Digital Daily"
+    },
+    {
+      "id": "2026-12-13-korea-02",
+      "title": "Korea Consumer Agency limits service and ends calls when an AI assistant phones in a complaint",
+      "summary": "The Korea Consumer Agency has issued guidelines for handling complaint calls placed by AI assistants. Even if the AI cites a case number or a delegation of authority, staff will not disclose whether a case was filed, its status or the other party's materials, will not handle settlement negotiations or complaint withdrawals, and will end the call after pointing to official contact channels. However, people who have difficulty calling directly because of a disability or a language barrier may use AI speech synthesis or interpretation, with their own intent confirmed by text message or electronic document.",
+      "source": "The Herald Business"
+    },
+    {
+      "id": "2026-12-13-korea-03",
+      "title": "120 Dasan Call Foundation appoints 4 lawyers as legal advisors to tackle abusive callers",
+      "summary": "The 120 Dasan Call Foundation has appointed 4 lawyers as legal advisors to review legal responses by type of abuse, such as verbal abuse, threats and sexual harassment, and to tighten its procedures. Since its launch in 2017 through the end of September this year, the foundation has taken legal action against 47 abusive callers. It is a move by a public contact center to back agent protection with legal support.",
+      "source": "News1"
+    },
+    {
+      "id": "2026-12-13-global-01",
+      "title": "Philippine BPO workers' group BIEN to build union organizing and strike capacity, demands 36,000-peso starting pay",
+      "summary": "BIEN, a Philippine BPO workers' group, held its general assembly on Dec 5-6 and adopted an action plan for 2027-2029. It will campaign to raise the national BPO starting wage to 36,000 pesos (about $561) and elected a labor organizer with 15 years in the industry as its new national president. The group, which started with 12 members in 2012, said it now has more than 6,000 members."
+    },
+    {
+      "id": "2026-12-13-global-02",
+      "title": "Japan's BELLSYSTEM24 acquires Fujisoft Service Bureau to expand public sector BPO",
+      "summary": "Japanese contact center company BELLSYSTEM24 will first acquire 75% of the voting rights in Fujisoft Service Bureau for about 6.7 billion yen, later raising its stake to 100%. The target's 2025 revenue was 16.265 billion yen, up from 13.389 billion yen the year before. The goal is to grow its public sector BPO business, where labor shortages are speeding up AI adoption, and the deal is expected to close in February 2027 after antitrust review."
+    },
+    {
+      "id": "2026-12-13-global-03",
+      "title": "Wipro takes on about 3,000 bp finance operations staff in India, Malaysia and Hungary",
+      "summary": "Energy company bp signed a strategic supplier agreement to move about 3,000 finance operations employees in India, Hungary and Malaysia to Wipro. The new operating model takes effect from 2027, with bp retaining accountability for controls and PwC overseeing them. The value of the deal was not disclosed."
+    },
+    {
+      "id": "2026-12-13-global-04",
+      "title": "Konecta to open a new Lisbon center in 2027 and hire 700 in Portugal",
+      "summary": "BPO company Konecta plans to open a global service center in Lisbon in Q1 2027 and hire 700 new people in Portugal that year. It already employs 1,300 people in Lisbon, and the new center will cover more than 4,900 square meters with 680 seats. The company said it can deploy up to 300 new agents within 2 months."
+    }
+  ]
+}
