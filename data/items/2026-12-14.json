@@ -1,0 +1,62 @@
+{
+  "collectedAt": "2026-12-14T06:47:24+09:00",
+  "items": [
+    {
+      "id": "2026-12-14-ai-01",
+      "title": "세일즈포스, 보이스 AI 상담 기업 크레스타 인수 계약",
+      "summary": "세일즈포스가 음성 중심 고객 상담 AI 기업 크레스타를 인수하는 최종 계약을 맺었다. 세일즈포스는 금액을 밝히지 않았고, 디 인포메이션은 기업가치를 27억 달러로 보도했다. 거래는 2027년 2~4월(세일즈포스 2028 회계연도 1분기)에 마무리될 예정이며, 크레스타는 고객사가 지금 쓰는 컨택센터·전화 플랫폼 지원을 이어 간다.",
+      "source": "CMSWire",
+      "url": "https://www.cmswire.com/contact-center/salesforce-adds-cresta-to-the-cart-in-its-2026-cx-shopping-spree-01/",
+      "published": "2026-11-02",
+      "bot": "ai",
+      "industries": ["saas", "common"],
+      "collected": "2026-12-14"
+    },
+    {
+      "id": "2026-12-14-people-01",
+      "title": "관리자에게 제대로 코칭받는 직원 16%뿐…AI 활용을 도와줄 수 있다는 응답은 11%",
+      "summary": "어치버스 워크포스 인스티튜트가 정규직 3,400여 명을 조사한 결과, 관리자에게서 효과적인 코칭을 받는다는 응답은 16%로 1년 전 21%보다 줄었다. 관리자와 정기 일대일 면담을 한다는 사람은 다섯 명 중 한 명도 안 됐고, 관리자가 업무에 AI를 쓰는 법을 도와줄 준비가 됐다는 응답은 11%였다. 매주 인정을 받는 직원은 관리자가 AI 활용을 이끌 수 있다고 믿을 가능성이 7배 높았다.",
+      "source": "HR Dive",
+      "url": "https://www.hrdive.com/news/employees-report-little-support-for-learning-even-amid-ai-pressures/876676/",
+      "published": "2026-12-08",
+      "bot": "people",
+      "industries": ["common"],
+      "collected": "2026-12-14"
+    },
+    {
+      "id": "2026-12-14-korea-01",
+      "title": "대전시, 120콜센터 상담사 내년 중 직접고용 추진",
+      "summary": "허태정 대전시장이 12월 1일 간부회의에서 120콜센터 상담사를 내년 안에 직접 고용할 수 있도록 준비하라고 지시했다. 현재 위탁 기간은 이달 끝나며, 두 차례 입찰에는 기존 위탁사 KTCS만 응찰했다. 새 위탁 계약은 2027~2029년 3년이지만 시가 직접 고용하면 위탁은 끝난다.",
+      "source": "뉴스티앤티",
+      "url": "https://www.newstnt.com/news/articleView.html?idxno=731509",
+      "published": "2026-12-01",
+      "bot": "korea",
+      "industries": ["public"],
+      "collected": "2026-12-14"
+    },
+    {
+      "id": "2026-12-14-global-01",
+      "title": "아텐토, 과테말라에 새 센터 열고 니어쇼어 일자리 최대 800개",
+      "summary": "아텐토가 과테말라 비야누에바에 새 센터 '아텐토 토레 푸에고'를 열고 미국 시장 기업을 중심으로 직접 고용 일자리를 최대 800개 만든다. 아텐토는 17개국에서 9만 명 넘게 고용하고 400곳 넘는 고객사를 둔다고 밝혔다. 신규 채용자에게는 AI 도구 활용을 포함한 교육을 제공한다.",
+      "source": "Outsource Accelerator",
+      "url": "https://news.outsourceaccelerator.com/atento-guatemala-nearshore-center/",
+      "published": "2026-11-17",
+      "bot": "global",
+      "industries": ["common"],
+      "collected": "2026-12-14",
+      "regions": ["americas"]
+    },
+    {
+      "id": "2026-12-14-global-02",
+      "title": "남아공 고객센터 업계, 외교 갈등 속에서도 미국 시장 파고들어",
+      "summary": "남아공 BPO 협회(BPESA) 이사회 의장은 남아공 BPO 기업들이 미국 시장 진출에 성공했다고 밝혔다. 알파BPO는 남아공 BPO 산업 매출을 2024년 약 530억 랜드로 추정했다. 웨스턴케이프의 물량은 7년 전까지 영국이 90%였지만 지금은 미국 고객이 25%를 차지한다.",
+      "source": "Business Day",
+      "url": "https://www.businessday.co.za/business-times/2026-11-14-who-you-gonna-call-someone-in-south-africa/",
+      "published": "2026-11-14",
+      "bot": "global",
+      "industries": ["common"],
+      "collected": "2026-12-14",
+      "regions": ["mea"]
+    }
+  ]
+}
