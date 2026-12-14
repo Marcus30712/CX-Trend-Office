@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-14T21:47:18.057Z",
+ "generatedAt": "2026-12-14T23:48:44.036Z",
  "lastCollectedAt": "2026-12-15T06:43:37+09:00",
  "itemFiles": [
   "2026-12-15.json",
@@ -23,7 +23,8 @@
   "2026-12-10-briefing.json",
   "2026-12-11-briefing.json",
   "2026-12-12-weekly.json",
-  "2026-12-14-briefing.json"
+  "2026-12-14-briefing.json",
+  "2026-12-15-briefing.json"
  ],
  "linkedinFiles": [
   "2026-12-05-weekly.json",
@@ -98,6 +99,20 @@
   "2026-11.json"
  ],
  "reports": [
+  {
+   "id": "2026-12-15-briefing",
+   "type": "briefing",
+   "date": "2026-12-15",
+   "headline": "AI는 갈아엎기보다 지금 센터 위에 얹는 쪽으로",
+   "itemCount": 6,
+   "ideaCount": 2,
+   "industries": [
+    "saas",
+    "ecommerce",
+    "travel",
+    "common"
+   ]
+  },
   {
    "id": "2026-12-14-briefing",
    "type": "briefing",
@@ -604,7 +619,7 @@
    "newCount": 1
   },
   "editor": {
-   "lastRun": "2026-12-14T08:48:29+09:00",
+   "lastRun": "2026-12-15T08:48:27+09:00",
    "newCount": 1
   }
  }
