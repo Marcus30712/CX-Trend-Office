@@ -1,0 +1,86 @@
+{
+  "collectedAt": "2026-12-15T06:43:37+09:00",
+  "items": [
+    {
+      "id": "2026-12-15-ai-01",
+      "title": "태스크어스, 딥엘과 손잡고 상담에 실시간 음성 통역 AI 도입",
+      "summary": "BPO 기업 태스크어스가 딥엘의 실시간 음성 통역 기술을 상담 현장에 붙여, 상담사가 다른 언어를 쓰는 고객도 응대할 수 있게 한다. 유럽과 미국에서 배달·숙박 분야 고객사를 대상으로 영어, 독일어, 중국어 시범 운영이 진행 중이다. 태스크어스는 특정 환경에서 지원 비용을 최대 50%까지 줄일 수 있다고 추산했다.",
+      "source": "PR Newswire",
+      "url": "https://prnewswire.com/news-releases/taskus-partners-with-deepl-to-bring-real-time-voice-ai-translation-to-global-customer-service-302962711.html",
+      "published": "2026-12-10",
+      "bot": "ai",
+      "industries": ["ecommerce", "travel"],
+      "collected": "2026-12-15",
+      "regions": ["europe", "americas"]
+    },
+    {
+      "id": "2026-12-15-ai-02",
+      "title": "일본 기업 콜센터 65.1%가 AI를 쓰거나 쓸 생각…실사용은 23%",
+      "summary": "야노경제연구소가 일본 민간기업 콜센터 부서를 조사한 결과, AI 서비스를 이미 쓰는 곳은 23.0%, 아직 안 쓰지만 쓸 생각이 있는 곳은 42.1%였다. 이미 쓰는 곳에서는 상담사 지원 용도가 51.7%로 가장 많았고 고객 응대 업무가 48.3%로 뒤를 이었다. 새로 도입하려는 분야로는 고객 응대 업무가 36.6%로 가장 많았다.",
+      "source": "야노경제연구소(矢野経済研究所)",
+      "url": "https://www.yano.co.jp/press-release/show/press_id/4228",
+      "published": "2026-11-11",
+      "bot": "ai",
+      "industries": ["common"],
+      "collected": "2026-12-15",
+      "regions": ["apac"]
+    },
+    {
+      "id": "2026-12-15-ai-03",
+      "title": "파이브나인·시스코·어바이어, 기존 고객센터 위에 마이크로소프트 AI 얹는 길 열어",
+      "summary": "마이크로소프트가 파이브나인, 시스코, 어바이어와 손잡고 이들 고객센터 플랫폼 위에 자사 AI 기능을 덧붙이는 방식을 내놓았고, 제네시스도 비슷하게 이전 없이 쓰는 길을 제공한다. 분석가들은 음성 인프라를 통째로 바꾸는 것보다 예산을 따내기 쉽다고 보면서도, 지연 시간과 상담 이관의 안정성, 이관 뒤 책임 소재를 따져야 한다고 짚었다.",
+      "source": "CX Today",
+      "url": "https://cxtoday.com/why-ccaas-vendors-are-saying-yes-to-microsoft-cci",
+      "published": "2026-12-10",
+      "bot": "ai",
+      "industries": ["saas"],
+      "collected": "2026-12-15"
+    },
+    {
+      "id": "2026-12-15-ops-01",
+      "title": "고객센터 문제, 플랫폼 탓인지 운영 탓인지 먼저 진단하라",
+      "summary": "긴 대기열, 재문의, 늘어나는 처리 시간 같은 문제가 생기면 새 플랫폼을 사기 전에 원인부터 가려야 한다는 운영 해설이다. 고객 여정, 운영 지표, 상담사 활동, 기술, 고객 성과의 다섯 갈래에서 근거를 모으라고 권한다. 영국 심플리헬스 팀은 안내 문구를 고쳐 쓴 뒤 첫 주에 관련 문의가 15% 줄었다는 사례도 소개했다.",
+      "source": "CX Today",
+      "url": "https://cxtoday.com/platform-or-process-how-to-diagnose-contact-center-problems-before-yo",
+      "published": "2026-12-08",
+      "bot": "ops",
+      "industries": ["common"],
+      "collected": "2026-12-15"
+    },
+    {
+      "id": "2026-12-15-people-01",
+      "title": "영국 생크추어리 헐 콜센터 상담사 약 150명, 6% 임금 삭감 위기",
+      "summary": "노조 유나이트는 주거 단체 생크추어리의 헐 콜센터 상담사 150명 가까이가 연 1,700파운드가량, 6%의 임금 삭감을 앞두고 있다고 밝혔다. 노조는 계약상 수당을 신입 동료 지도 업무와 엮어 없애려 한다며, 삭감 뒤 생활임금 재단 기준보다 낮아질 수 있다고 주장했다. 회사는 해당 직원들과 직접 협의 중이라며 공개 언급을 피했다.",
+      "source": "Housing Digital",
+      "url": "https://housingdigital.co.uk/union-challenges-cruel-pay-cut-at-sanctuary-call-centre/",
+      "published": "2026-11-26",
+      "bot": "people",
+      "industries": ["common"],
+      "collected": "2026-12-15",
+      "regions": ["europe"]
+    },
+    {
+      "id": "2026-12-15-korea-01",
+      "title": "롯데글로벌로지스, AI 챗봇·보이스봇·24시간 AICC로 소비자중심경영 인증 유지",
+      "summary": "롯데글로벌로지스가 공정거래위원회와 한국소비자원이 3년마다 평가하는 소비자중심경영(CCM) 사업자로 다시 지정됐다. 회사는 AI 챗봇과 보이스봇, 24시간 AI 컨택센터 운영, AI 기반 사고 배상 심사 고도화를 주요 활동으로 내세웠다. 2023년에는 물류업계에서 유일하게 지정을 받은 바 있다.",
+      "source": "파이낸셜뉴스",
+      "url": "https://fnnews.com/news/202612140937357022",
+      "published": "2026-12-14",
+      "bot": "korea",
+      "industries": ["ecommerce"],
+      "collected": "2026-12-15"
+    },
+    {
+      "id": "2026-12-15-global-01",
+      "title": "음성 AI 기업 크리스프, 필리핀 지사장 선임하고 BPO 시장 공략",
+      "summary": "음성 AI 기업 크리스프가 마닐라에 필리핀 지사장을 두고 BPO, 글로벌 역량 센터(GCC), 중소기업을 대상으로 사업을 넓힌다. 새 지사장은 필리핀 BPO 업계에서 운영 조직을 키워 온 경력자다. 기사는 필리핀 고객센터·BPM 산업이 2026년 매출 357억 달러, 일자리 173만 개에 이를 것이라는 업계 단체 전망도 함께 전했다.",
+      "source": "Call Centre Helper",
+      "url": "https://www.callcentrehelper.com/krisp-managing-director-279403.htm",
+      "published": "2026-12-10",
+      "bot": "global",
+      "industries": ["common"],
+      "collected": "2026-12-15",
+      "regions": ["apac"]
+    }
+  ]
+}
