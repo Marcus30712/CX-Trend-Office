@@ -1,0 +1,16 @@
+{
+  "_source": "5288cab40cd9",
+  "id": "2026-12-14-briefing",
+  "headline": "As AI handles more contacts, a clear path to a human becomes a real strength",
+  "pmNote": "Good morning, Boss! Pulling together the weekend's news, customers want to reach a person right away when they get stuck and will leave after two bad experiences, and a column Kim Jiyoon on our operations desk found points out that voicebot resolution rates can hide this churn. What matters on the floor is watching repeat contacts and human handoffs alongside the bot numbers, so I recommend starting with that column.",
+  "ideas": [
+    {
+      "title": "72-hour repeat contact tracker for voicebots",
+      "description": "A simple log where agents flag customers who came back through another channel within 72 hours of a bot-closed conversation, so the team can recalculate the true resolution rate together every week."
+    },
+    {
+      "title": "AI oversight skills self-check card",
+      "description": "A career-prep card that lets agents assess their own AI oversight work, such as reviewing AI answers, judging handoffs, and reporting errors, and pick what to learn next."
+    }
+  ]
+}

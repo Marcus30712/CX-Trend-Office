@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-13T23:48:52.334Z",
+ "generatedAt": "2026-12-14T00:24:27.460Z",
  "lastCollectedAt": "2026-12-14T06:47:24+09:00",
  "itemFiles": [
   "2026-12-14.json",
@@ -58,6 +58,7 @@
   "items/2026-12-11.json",
   "items/2026-12-12.json",
   "items/2026-12-13.json",
+  "items/2026-12-14.json",
   "reports/2026-01-review.json",
   "reports/2026-02-review.json",
   "reports/2026-03-review.json",
@@ -77,6 +78,7 @@
   "reports/2026-12-10-briefing.json",
   "reports/2026-12-11-briefing.json",
   "reports/2026-12-12-weekly.json",
+  "reports/2026-12-14-briefing.json",
   "reports/2026-q1-review.json",
   "reports/2026-q2-review.json",
   "reports/2026-q3-review.json"
@@ -108,7 +110,8 @@
     "telecom",
     "finance",
     "public"
-   ]
+   ],
+   "enHeadline": "As AI handles more contacts, a clear path to a human becomes a real strength"
   },
   {
    "id": "2026-12-12-weekly",
