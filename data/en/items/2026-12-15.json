@@ -1,0 +1,42 @@
+{
+  "_source": "f3ab4241dbbe",
+  "items": [
+    {
+      "id": "2026-12-15-ai-01",
+      "title": "TaskUs partners with DeepL to bring real-time voice AI translation to customer service",
+      "summary": "BPO company TaskUs is adding DeepL's real-time voice interpretation technology to its support operations so agents can serve customers who speak other languages. Pilots in English, German, and Chinese are underway with delivery and hospitality clients in Europe and the US. TaskUs estimates the approach can cut support costs by up to 50% in certain settings."
+    },
+    {
+      "id": "2026-12-15-ai-02",
+      "title": "65.1% of Japanese corporate call centers use or plan to use AI, but only 23% actually use it",
+      "summary": "A Yano Research Institute survey of call center departments at private companies in Japan found that 23.0% already use AI services and 42.1% do not yet but intend to. Among current users, agent support was the most common use at 51.7%, followed by customer-facing work at 48.3%. Customer-facing work was also the top area for new adoption, at 36.6%.",
+      "source": "Yano Research Institute"
+    },
+    {
+      "id": "2026-12-15-ai-03",
+      "title": "Five9, Cisco, and Avaya open the way to layering Microsoft AI onto existing contact centers",
+      "summary": "Microsoft has partnered with Five9, Cisco, and Avaya to add its AI capabilities on top of their contact center platforms, and Genesys offers a similar path without migration. Analysts say this is easier to fund than replacing voice infrastructure wholesale, but note that buyers should scrutinize latency, handoff reliability, and accountability after a handoff."
+    },
+    {
+      "id": "2026-12-15-ops-01",
+      "title": "Diagnose whether contact center problems come from the platform or the process first",
+      "summary": "This operations column argues that when issues like long queues, repeat contacts, and rising handle times appear, teams should identify the root cause before buying a new platform. It recommends gathering evidence across 5 areas: customer journey, operational metrics, agent activity, technology, and customer outcomes. It also cites a Simplyhealth team in the UK that saw related inquiries fall 15% in the first week after rewriting its guidance messages."
+    },
+    {
+      "id": "2026-12-15-people-01",
+      "title": "About 150 call center agents at Sanctuary in Hull face a 6% pay cut",
+      "summary": "The union Unite said nearly 150 agents at housing association Sanctuary's Hull call center face a pay cut of roughly 1,700 pounds a year, or 6%. The union claims the company is trying to remove a contractual allowance by tying it to mentoring new colleagues, and that pay could fall below the Living Wage Foundation benchmark after the cut. The company said it is consulting directly with the affected staff and declined to comment publicly."
+    },
+    {
+      "id": "2026-12-15-korea-01",
+      "title": "Lotte Global Logistics keeps its Consumer Centered Management certification with AI chatbots, voicebots, and a 24-hour AICC",
+      "summary": "Lotte Global Logistics was re-designated under the Consumer Centered Management (CCM) program, which the Korea Fair Trade Commission and the Korea Consumer Agency assess every 3 years. The company highlighted its AI chatbot and voicebot, a 24-hour AI contact center, and enhanced AI-based review of damage compensation claims. In 2023 it was the only logistics company to receive the designation.",
+      "source": "Financial News"
+    },
+    {
+      "id": "2026-12-15-global-01",
+      "title": "Voice AI company Krisp appoints a Philippines managing director to target the BPO market",
+      "summary": "Voice AI company Krisp has placed a managing director for the Philippines in Manila to expand its business with BPOs, global capability centers (GCCs), and small and midsize businesses. The new managing director has a background building operations teams in the Philippine BPO industry. The article also cited an industry association forecast that the Philippine contact center and BPM industry will reach $35.7 billion in revenue and 1.73 million jobs in 2026."
+    }
+  ]
+}

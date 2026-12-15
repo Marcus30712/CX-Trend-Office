@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-14T23:48:44.036Z",
+ "generatedAt": "2026-12-15T00:24:09.560Z",
  "lastCollectedAt": "2026-12-15T06:43:37+09:00",
  "itemFiles": [
   "2026-12-15.json",
@@ -61,6 +61,7 @@
   "items/2026-12-12.json",
   "items/2026-12-13.json",
   "items/2026-12-14.json",
+  "items/2026-12-15.json",
   "reports/2026-01-review.json",
   "reports/2026-02-review.json",
   "reports/2026-03-review.json",
@@ -81,6 +82,7 @@
   "reports/2026-12-11-briefing.json",
   "reports/2026-12-12-weekly.json",
   "reports/2026-12-14-briefing.json",
+  "reports/2026-12-15-briefing.json",
   "reports/2026-q1-review.json",
   "reports/2026-q2-review.json",
   "reports/2026-q3-review.json"
@@ -111,7 +113,8 @@
     "ecommerce",
     "travel",
     "common"
-   ]
+   ],
+   "enHeadline": "AI is being layered onto existing contact centers rather than replacing them"
   },
   {
    "id": "2026-12-14-briefing",

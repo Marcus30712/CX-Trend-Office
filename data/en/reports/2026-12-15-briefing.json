@@ -1,0 +1,15 @@
+{
+  "_source": "85cdbf3c11c3",
+  "headline": "AI is being layered onto existing contact centers rather than replacing them",
+  "pmNote": "Good morning, Boss! The news Lee Sora on our AI desk found shows more teams adding AI on top of their current contact center platforms or placing it beside agents, as with real-time interpretation, while actual use in Japan is still only 23%. On the floor, pinning down the root cause of today's problems matters more than buying a new tool, so I recommend starting with the operations diagnosis column.",
+  "ideas": [
+    {
+      "title": "5-box root-cause checklist before buying a new tool",
+      "description": "A checklist the team works through together when long queues or repeat contacts rise, writing evidence in 5 boxes (customer journey, operational metrics, agent activity, technology, and customer outcomes) to tell whether the issue is the platform or the process."
+    },
+    {
+      "title": "Practice cards for foreign-language calls with AI interpretation",
+      "description": "Cards that let agents rehearse in advance for calls handled through real-time AI interpretation: speaking in short segments, confirming key points by asking back, and what to do when a mistranslation is suspected."
+    }
+  ]
+}
