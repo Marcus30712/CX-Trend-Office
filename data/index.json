@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-15T21:46:32.750Z",
+ "generatedAt": "2026-12-15T23:48:46.934Z",
  "lastCollectedAt": "2026-12-16T06:58:00+09:00",
  "itemFiles": [
   "2026-12-16.json",
@@ -25,7 +25,8 @@
   "2026-12-11-briefing.json",
   "2026-12-12-weekly.json",
   "2026-12-14-briefing.json",
-  "2026-12-15-briefing.json"
+  "2026-12-15-briefing.json",
+  "2026-12-16-briefing.json"
  ],
  "linkedinFiles": [
   "2026-12-05-weekly.json",
@@ -102,6 +103,18 @@
   "2026-11.json"
  ],
  "reports": [
+  {
+   "id": "2026-12-16-briefing",
+   "type": "briefing",
+   "date": "2026-12-16",
+   "headline": "AI가 전화를 대신 걸고, BPO는 일의 값을 다시 매긴다",
+   "itemCount": 3,
+   "ideaCount": 2,
+   "industries": [
+    "telecom",
+    "common"
+   ]
+  },
   {
    "id": "2026-12-15-briefing",
    "type": "briefing",
@@ -623,7 +636,7 @@
    "newCount": 2
   },
   "editor": {
-   "lastRun": "2026-12-15T08:48:27+09:00",
+   "lastRun": "2026-12-16T08:48:34+09:00",
    "newCount": 1
   }
  }
