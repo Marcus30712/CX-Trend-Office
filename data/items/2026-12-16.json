@@ -1,0 +1,41 @@
+{
+  "collectedAt": "2026-12-16T06:58:00+09:00",
+  "items": [
+    {
+      "id": "2026-12-16-ai-01",
+      "title": "과기정통부와 SKT·KT·카카오, 무료 한국어 AI '모두의 AI' 개시…전화 한 통으로 AI가 대신 연락",
+      "summary": "과학기술정보통신부와 SK텔레콤·KT·카카오 컨소시엄이 12월 15일 무료 한국어 AI 서비스 세 가지를 열었다. 전화·문자(SKT 에이닷올 1532-1000), 전화 100과 지니TV(KT 이음큐브), 카카오톡(카카오 톡톡박사)으로 쓸 수 있으며, 번호만 알면 AI가 대신 전화를 걸어 주는 일상 에이전트 시대가 열린다는 해설이다. 2027년 정부 예산은 2,500억 원이고 이 가운데 1,700억 원이 인프라 지원이다.",
+      "source": "아웃소싱타임스",
+      "url": "https://outsourcing.co.kr/news/articleView.html?idxno=204616",
+      "published": "2026-12-15",
+      "bot": "ai",
+      "industries": ["telecom", "common"],
+      "collected": "2026-12-16",
+      "regions": ["apac"]
+    },
+    {
+      "id": "2026-12-16-global-01",
+      "title": "ISG, TP가 노동 중심 BPO에서 AI 업무 운영사로 전환 시도한다고 분석",
+      "summary": "ISG 분석가들은 TP(텔레퍼포먼스)가 사람과 자동화를 함께 지휘하는 AI 기반 업무 운영사로 바꾸려 한다고 짚었다. TP는 업무를 하나하나 나눠 자동화 가능성을 점수로 매기고 결정 권한을 정한 뒤 사람과 AI의 몫을 가격으로 매기는 방식을 쓰며, 90일 안에 확대 여부를 정한다. 가격도 인원 기준에서 거래·성과 기준으로 옮겨 가려 한다.",
+      "source": "ISG",
+      "url": "https://isg-one.com/analyst-perspective/teleperformance-explores-an-ambitious-ai-pivot",
+      "published": "2026-12-15",
+      "bot": "global",
+      "industries": ["common"],
+      "collected": "2026-12-16",
+      "regions": ["europe"]
+    },
+    {
+      "id": "2026-12-16-global-02",
+      "title": "케냐 BPO 협회, 2030년까지 아웃소싱 일자리 10만 개 목표…약 3만 7천 개에서 170% 넘게 확대",
+      "summary": "케냐 BPO 협회(BPOAK)가 현재 약 3만 7천 개로 추정되는 아웃소싱 일자리를 2030년까지 10만 개로 늘리겠다는 목표를 밝혔다. 2027년 1월부터 2029년 12월까지의 3년 전략으로 해외 계약을 더 따내려 하며, 독일 등 유럽 쪽 기술직 수요를 알아보고 있다. 정부 측은 영어 외에 독일어·스페인어·중국어 역량을 키우라고 주문했다.",
+      "source": "Capital FM",
+      "url": "https://capitalfm.africa/kenya-seeks-more-outsourcing-contracts-to-create-63000-jobs-by-2030/",
+      "published": "2026-12-11",
+      "bot": "global",
+      "industries": ["common"],
+      "collected": "2026-12-16",
+      "regions": ["mea"]
+    }
+  ]
+}
