@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-15T23:48:46.934Z",
+ "generatedAt": "2026-12-16T00:23:52.915Z",
  "lastCollectedAt": "2026-12-16T06:58:00+09:00",
  "itemFiles": [
   "2026-12-16.json",
@@ -64,6 +64,7 @@
   "items/2026-12-13.json",
   "items/2026-12-14.json",
   "items/2026-12-15.json",
+  "items/2026-12-16.json",
   "reports/2026-01-review.json",
   "reports/2026-02-review.json",
   "reports/2026-03-review.json",
@@ -85,6 +86,7 @@
   "reports/2026-12-12-weekly.json",
   "reports/2026-12-14-briefing.json",
   "reports/2026-12-15-briefing.json",
+  "reports/2026-12-16-briefing.json",
   "reports/2026-q1-review.json",
   "reports/2026-q2-review.json",
   "reports/2026-q3-review.json"
@@ -113,7 +115,8 @@
    "industries": [
     "telecom",
     "common"
-   ]
+   ],
+   "enHeadline": "AI places calls on people's behalf, and BPOs are repricing the work"
   },
   {
    "id": "2026-12-15-briefing",

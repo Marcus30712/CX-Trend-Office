@@ -1,0 +1,15 @@
+{
+  "_source": "9dceef5bea95",
+  "headline": "AI places calls on people's behalf, and BPOs are repricing the work",
+  "pmNote": "Good morning, Boss! We have 3 stories today. In Korea, a free Korean-language AI service now places calls for you if you just know the number, and the news Sarah Jensen on our global BPO desk found shows TP also aiming to move from headcount pricing to transaction- and outcome-based pricing. The day agents start picking up calls placed by AI assistants is getting closer, so I recommend starting with the Modu's AI story.",
+  "ideas": [
+    {
+      "title": "First-10-seconds check script for AI proxy calls",
+      "description": "A script card agents agree on in advance for calls an AI places on a customer's behalf, covering what to ask in the first 10 seconds: who the AI is acting for, how identity is verified, and how far its decision-making authority goes."
+    },
+    {
+      "title": "Break down my work: practice splitting human and AI tasks",
+      "description": "A worksheet where the team breaks a day's work into small steps and marks together where automation is possible and where human judgment is essential."
+    }
+  ]
+}
