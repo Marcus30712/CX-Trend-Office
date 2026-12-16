@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-16T21:45:34.741Z",
+ "generatedAt": "2026-12-16T23:48:50.251Z",
  "lastCollectedAt": "2026-12-17T06:45:34+09:00",
  "itemFiles": [
   "2026-12-17.json",
@@ -27,7 +27,8 @@
   "2026-12-12-weekly.json",
   "2026-12-14-briefing.json",
   "2026-12-15-briefing.json",
-  "2026-12-16-briefing.json"
+  "2026-12-16-briefing.json",
+  "2026-12-17-briefing.json"
  ],
  "linkedinFiles": [
   "2026-12-05-weekly.json",
@@ -106,6 +107,18 @@
   "2026-11.json"
  ],
  "reports": [
+  {
+   "id": "2026-12-17-briefing",
+   "type": "briefing",
+   "date": "2026-12-17",
+   "headline": "AI 상담은 사람 기준으로 점검받고, 상담사 보호 요구는 커진다",
+   "itemCount": 5,
+   "ideaCount": 2,
+   "industries": [
+    "common",
+    "finance"
+   ]
+  },
   {
    "id": "2026-12-16-briefing",
    "type": "briefing",
@@ -640,7 +653,7 @@
    "newCount": 1
   },
   "editor": {
-   "lastRun": "2026-12-16T08:48:34+09:00",
+   "lastRun": "2026-12-17T08:48:35+09:00",
    "newCount": 1
   }
  }
