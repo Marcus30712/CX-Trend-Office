@@ -1,7 +1,8 @@
 {
- "generatedAt": "2026-12-16T00:23:52.915Z",
- "lastCollectedAt": "2026-12-16T06:58:00+09:00",
+ "generatedAt": "2026-12-16T21:45:34.741Z",
+ "lastCollectedAt": "2026-12-17T06:45:34+09:00",
  "itemFiles": [
+  "2026-12-17.json",
   "2026-12-16.json",
   "2026-12-15.json",
   "2026-12-14.json",
@@ -619,24 +620,24 @@
  ],
  "bots": {
   "ai": {
-   "lastRun": "2026-12-16T06:58:00+09:00",
+   "lastRun": "2026-12-17T06:45:34+09:00",
    "newCount": 1
   },
   "ops": {
-   "lastRun": "2026-12-16T06:58:00+09:00",
-   "newCount": 0
+   "lastRun": "2026-12-17T06:45:34+09:00",
+   "newCount": 1
   },
   "people": {
-   "lastRun": "2026-12-16T06:58:00+09:00",
-   "newCount": 0
+   "lastRun": "2026-12-17T06:45:34+09:00",
+   "newCount": 1
   },
   "korea": {
-   "lastRun": "2026-12-16T06:58:00+09:00",
-   "newCount": 0
+   "lastRun": "2026-12-17T06:45:34+09:00",
+   "newCount": 1
   },
   "global": {
-   "lastRun": "2026-12-16T06:58:00+09:00",
-   "newCount": 2
+   "lastRun": "2026-12-17T06:45:34+09:00",
+   "newCount": 1
   },
   "editor": {
    "lastRun": "2026-12-16T08:48:34+09:00",

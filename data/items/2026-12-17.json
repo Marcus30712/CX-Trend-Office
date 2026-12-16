@@ -1,0 +1,79 @@
+{
+  "collectedAt": "2026-12-17T06:45:34+09:00",
+  "items": [
+    {
+      "id": "2026-12-17-ai-01",
+      "title": "고객센터 AI, 시연에서 '감사 가능한 업무'로…제네시스는 토큰 대신 상담 난이도로 과금",
+      "summary": "CX Today는 제네시스, AWS, NICE, 링센트럴, 웹엑스의 최근 발표를 묶어 고객센터 AI가 실제로 배치하고 점검할 수 있는 업무 단위로 옮겨 가고 있다고 정리했다. 제네시스는 50개가 넘는 업무용 에이전트 키트를 내놓고 AI 토큰 대신 상담의 난이도(단순·보통·복잡)에 따라 매기는 '경험 단위' 과금으로 바꾸며, AWS는 환불·분쟁·사기·보험 청구에 AI 추론과 정해진 업무 절차를 묶고 모든 판단을 기록하는 기능을 내놨다.",
+      "source": "CX Today",
+      "url": "https://cxtoday.com/agentic-ai-enters-the-contact-center-operating-layer",
+      "published": "2026-11-29",
+      "bot": "ai",
+      "industries": [
+        "common"
+      ],
+      "collected": "2026-12-17"
+    },
+    {
+      "id": "2026-12-17-ops-01",
+      "title": "링센트럴, AI 상담원도 사람 상담원과 같은 기준으로 감독·품질 평가·인력 예측",
+      "summary": "링센트럴은 10월 28일 RingCX의 실시간 감독, 품질 점수, 고객 여정 분석, 인력 예측 기능을 AI 상담원에도 적용한다고 발표했다. 관리자는 AI 상담을 사람 상담과 같은 평가표로 채점할 수 있다. 다만 회사 CEO는 자사 망에서 AI가 처리하는 통화는 아직 아주 적은 비중이라고 밝혔다.",
+      "source": "CMSWire",
+      "url": "https://www.cmswire.com/contact-center/ringcentral-puts-ai-and-human-agents-on-one-contact-center-dashboard/",
+      "published": "2026-10-28",
+      "bot": "ops",
+      "industries": [
+        "common"
+      ],
+      "collected": "2026-12-17"
+    },
+    {
+      "id": "2026-12-17-people-01",
+      "title": "고객센터 인력난은 진정됐나…업계 퇴사율 여전히 연 40~45%, 아웃소싱은 50% 안팎",
+      "summary": "Contact Center Pipeline이 전문가 3명에게 상담 인력 상황이 안정되고 있는지 물었다. 하이어링브랜치 CEO는 업계 퇴사율이 연 40~45%, 아웃소싱 센터는 50%에 가깝다고 했고, 미국 노동통계국 전망으로는 이번 10년 상담원 일자리가 약 5% 줄지만 해마다 약 29만 개의 빈자리가 생긴다고 전했다. 한 고객사는 임금을 올리지 않고도 입사 90일 퇴사율을 약 10%로 낮췄다는 사례도 나왔다.",
+      "source": "Contact Center Pipeline",
+      "url": "https://www.contactcenterpipeline.com/Article/is-contact-center-staffing-stabilizing/",
+      "published": "2026-12-01",
+      "bot": "people",
+      "industries": [
+        "common"
+      ],
+      "collected": "2026-12-17",
+      "regions": [
+        "americas"
+      ]
+    },
+    {
+      "id": "2026-12-17-korea-01",
+      "title": "하나은행 콜센터 상담사, 11월부터 감정노동 휴가 연 5일·하루 1시간 휴식",
+      "summary": "하나은행이 원청·하청·노조가 함께하는 상생협의체에서 콜센터 상담사 전원에게 11월 1일부터 연 5일의 감정노동 휴가와 하루 1시간 휴식을 주기로 합의했다. KB국민은행은 지난해 11월부터 같은 제도를 하청 협약으로 운영해 왔다. 노조가 낸 안건 8개 가운데 감정노동 항목만 합의됐고, 원청은 사용자성 인정과 불법파견 문제를 우려해 직접 합의를 꺼린다고 기사는 전했다.",
+      "source": "뉴스프리존",
+      "url": "https://www.newsfreezone.co.kr/news/articleView.html?idxno=714715",
+      "published": "2026-10-19",
+      "bot": "korea",
+      "industries": [
+        "finance"
+      ],
+      "collected": "2026-12-17",
+      "regions": [
+        "apac"
+      ]
+    },
+    {
+      "id": "2026-12-17-global-01",
+      "title": "필리핀 언론 사설, BPO 노동자 단체의 집단 작업 중단 경고를 가볍게 보지 말라",
+      "summary": "필리핀 데일리 인콰이어러는 사설에서 BPO 노동자 단체 BES가 AI 도입 속 노동권 보호를 요구하며 집단 작업 중단 가능성을 경고한 일을 다뤘다. BES는 AI에 따른 감축으로 정규직 1,000명 넘게 구조조정을 겪었다고 밝혔고, IBPAP는 2028년 매출 목표를 590억 달러에서 433억~505억 달러로, 고용 목표를 250만 명에서 185만~214만 명으로 낮췄다. 회원사의 67%가 이미 AI 도구를 쓴다고 사설은 전했다.",
+      "source": "Philippine Daily Inquirer (Asia News Network)",
+      "url": "https://asianews.network/ai-threat-now-real-for-bpo-sector-philippine-daily-inquirer/",
+      "published": "2026-12-03",
+      "bot": "global",
+      "industries": [
+        "common"
+      ],
+      "collected": "2026-12-17",
+      "regions": [
+        "apac"
+      ]
+    }
+  ]
+}
