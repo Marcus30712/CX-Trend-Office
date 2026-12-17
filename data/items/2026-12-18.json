@@ -1,0 +1,74 @@
+{
+  "collectedAt": "2026-12-18T06:52:58+09:00",
+  "items": [
+    {
+      "id": "2026-12-18-ai-01",
+      "title": "AI 비서 피클, 시에라·메타의 에이전트 신원 확인 규약 'Poppy' 채택",
+      "summary": "월 이용자가 100만 명을 넘는 국내 개인 AI 비서 피클이 시에라와 메타가 공개 규격으로 내놓은 개인 에이전트 규약(Poppy)을 쓰기로 했다. 에이전트가 요청에 서명을 붙여 보내면 기업은 어떤 에이전트가 예약이나 주문을 하는지 따로 검증 장치를 만들지 않고도 확인할 수 있다. 근거는 시에라 블로그 발표이며 독립 검증은 없다.",
+      "source": "CX Today",
+      "url": "https://cxtoday.com/in-brief/korea-s-pickle-ai-adopts-sierra-and-meta-s-agent-protocol",
+      "published": "2026-12-17",
+      "bot": "ai",
+      "industries": ["common"],
+      "collected": "2026-12-18",
+      "regions": ["apac"]
+    },
+    {
+      "id": "2026-12-18-ai-02",
+      "title": "시에라, API 없는 옛 시스템에도 AI 상담 에이전트가 직접 들어가 처리하는 기능 출시",
+      "summary": "AI 상담 기업 시에라가 브라우저 작업(Browser Tasks) 기능을 내놓아, AI 에이전트가 고객이 기다리는 동안 사내 도구, 협력사 웹사이트, 오래된 요금 시스템에 로그인해 일을 끝낼 수 있게 했다. 작업마다 별도 클라우드 브라우저에서 돌고, 허용된 사이트와 동작으로만 제한되며 모든 단계가 기록된다. 성능 수치는 공개되지 않았다.",
+      "source": "CX Today",
+      "url": "https://cxtoday.com/in-brief/sierra-lets-its-ai-agents-work-in-systems-that-have-no-api",
+      "published": "2026-12-16",
+      "bot": "ai",
+      "industries": ["common"],
+      "collected": "2026-12-18"
+    },
+    {
+      "id": "2026-12-18-ops-01",
+      "title": "세일즈포스 연구진, 오차 대신 인력 비용을 줄이도록 콜량 예측 모델 재훈련…서비스 목표 미달 30.6%→14.6%",
+      "summary": "세일즈포스 AI 리서치와 싱가포르국립대가 예측 모델이 통계 오차가 아니라 실제 운영 비용을 줄이도록 추가 학습시키는 방법(DARL)을 공개했다. 미국 은행 고객센터 데이터에 적용했더니 15분 단위 서비스 목표를 놓친 비율이 30.6%에서 14.6%로 줄었다. 회사 자체 연구 결과이며 제품 출시 일정은 밝히지 않았다.",
+      "source": "CX Today",
+      "url": "https://cxtoday.com/in-brief/salesforce-research-trains-forecasts-to-cut-staffing-costs-not-just-errors",
+      "published": "2026-12-16",
+      "bot": "ops",
+      "industries": ["finance"],
+      "collected": "2026-12-18",
+      "regions": ["americas"]
+    },
+    {
+      "id": "2026-12-18-people-01",
+      "title": "마이크로소프트, 품질평가 AI에 코칭 기능 추가…가상 고객 연습과 효과 추적까지",
+      "summary": "마이크로소프트가 다이내믹스 365의 품질평가 에이전트에 코칭·역량 개발 기능을 공개 미리보기로 붙였다. AI가 만든 평가표, 지식 기반 교육, 가상 고객과의 연습 상담, 코칭 효과 추적이 들어가며 엔터프라이즈·프리미엄 요금제에 포함된다. CX Today는 코파일럿 크레딧 사용에 따른 비용 문제를 짚었다.",
+      "source": "CX Today",
+      "url": "https://cxtoday.com/microsoft-adds-ai-coaching-to-quality-evaluation-agent",
+      "published": "2026-12-15",
+      "bot": "people",
+      "industries": ["common"],
+      "collected": "2026-12-18"
+    },
+    {
+      "id": "2026-12-18-korea-01",
+      "title": "120다산콜재단, AI 비서가 건 민원 전화 응대 거부…장애인·고령층은 사전 신청 시 예외",
+      "summary": "서울 120다산콜재단이 법률 검토를 거쳐 피클, 뮤즈 같은 AI 비서 서비스가 건 민원 전화에 응대하지 않는 임시 방침을 12월 8일부터 시행 중이라고 17일 밝혔다. 미리 신청한 장애인과 고령층은 예외이며, 행정안전부 지침이 나오면 고칠 예정이다. 공무원 노조는 AI 비서가 같은 질문을 20~30분씩 반복하고 몇 분 간격으로 다시 걸어 회선을 묶는다고 지적했다.",
+      "source": "세계일보",
+      "url": "https://www.segye.com/newsView/20261217516478",
+      "published": "2026-12-17",
+      "bot": "korea",
+      "industries": ["public"],
+      "collected": "2026-12-18"
+    },
+    {
+      "id": "2026-12-18-global-01",
+      "title": "유럽 CX 아웃소서 유엄데이, 영국 리미틀리스 테크놀로지 그룹 인수",
+      "summary": "프리랜서 전문 상담 인력망으로 고객서비스를 운영하는 유엄데이가 런던에서 시작한 같은 방식의 아웃소서 리미틀리스 테크놀로지 그룹을 인수했다. 유럽 대륙 기반과 영국·미국 중심 사업을 합치고, 두 회사 모두 성과 기반 과금으로 옮긴다. 인수 금액은 공개되지 않았다.",
+      "source": "CX Today",
+      "url": "https://cxtoday.com/in-brief/yoummday-buys-cx-outsourcer-limitless-technology-group",
+      "published": "2026-12-16",
+      "bot": "global",
+      "industries": ["common"],
+      "collected": "2026-12-18",
+      "regions": ["europe", "americas"]
+    }
+  ]
+}
