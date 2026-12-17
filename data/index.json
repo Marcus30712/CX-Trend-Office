@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-17T21:53:03.140Z",
+ "generatedAt": "2026-12-17T23:48:41.805Z",
  "lastCollectedAt": "2026-12-18T06:52:58+09:00",
  "itemFiles": [
   "2026-12-18.json",
@@ -29,7 +29,8 @@
   "2026-12-14-briefing.json",
   "2026-12-15-briefing.json",
   "2026-12-16-briefing.json",
-  "2026-12-17-briefing.json"
+  "2026-12-17-briefing.json",
+  "2026-12-18-briefing.json"
  ],
  "linkedinFiles": [
   "2026-12-05-weekly.json",
@@ -110,6 +111,19 @@
   "2026-11.json"
  ],
  "reports": [
+  {
+   "id": "2026-12-18-briefing",
+   "type": "briefing",
+   "date": "2026-12-18",
+   "headline": "고객 쪽 AI 비서가 전화를 걸어 오고, 센터는 신원 확인과 규칙을 고민한다",
+   "itemCount": 6,
+   "ideaCount": 2,
+   "industries": [
+    "public",
+    "common",
+    "finance"
+   ]
+  },
   {
    "id": "2026-12-17-briefing",
    "type": "briefing",
@@ -657,7 +671,7 @@
    "newCount": 1
   },
   "editor": {
-   "lastRun": "2026-12-17T08:48:35+09:00",
+   "lastRun": "2026-12-18T08:48:25+09:00",
    "newCount": 1
   }
  }
