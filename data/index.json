@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-16T23:48:50.251Z",
+ "generatedAt": "2026-12-17T00:23:49.697Z",
  "lastCollectedAt": "2026-12-17T06:45:34+09:00",
  "itemFiles": [
   "2026-12-17.json",
@@ -67,6 +67,7 @@
   "items/2026-12-14.json",
   "items/2026-12-15.json",
   "items/2026-12-16.json",
+  "items/2026-12-17.json",
   "reports/2026-01-review.json",
   "reports/2026-02-review.json",
   "reports/2026-03-review.json",
@@ -89,6 +90,7 @@
   "reports/2026-12-14-briefing.json",
   "reports/2026-12-15-briefing.json",
   "reports/2026-12-16-briefing.json",
+  "reports/2026-12-17-briefing.json",
   "reports/2026-q1-review.json",
   "reports/2026-q2-review.json",
   "reports/2026-q3-review.json"
@@ -117,7 +119,8 @@
    "industries": [
     "common",
     "finance"
-   ]
+   ],
+   "enHeadline": "AI service is now checked against human standards, while calls to protect agents grow louder"
   },
   {
    "id": "2026-12-16-briefing",

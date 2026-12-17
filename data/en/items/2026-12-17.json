@@ -1,0 +1,31 @@
+{
+  "_source": "d5befd3a98a7",
+  "items": [
+    {
+      "id": "2026-12-17-ai-01",
+      "title": "Contact center AI moves from demos to auditable work, and Genesys prices by interaction complexity instead of tokens",
+      "summary": "CX Today pulled together recent announcements from Genesys, AWS, NICE, RingCentral, and Webex and concluded that contact center AI is shifting into units of work that can actually be deployed and audited. Genesys launched more than 50 task-specific agent kits and is moving to experience-based pricing set by interaction complexity (simple, moderate, complex) rather than AI tokens, while AWS released capabilities that combine AI reasoning with defined workflows for refunds, disputes, fraud, and insurance claims and log every decision."
+    },
+    {
+      "id": "2026-12-17-ops-01",
+      "title": "RingCentral supervises, quality-scores, and forecasts AI agents on the same standards as human agents",
+      "summary": "On October 28, RingCentral announced that RingCX's real-time supervision, quality scoring, customer journey analytics, and workforce forecasting now apply to AI agents as well. Managers can score AI interactions on the same scorecard used for human agents. Even so, the company's CEO said AI still handles only a very small share of calls on its network."
+    },
+    {
+      "id": "2026-12-17-people-01",
+      "title": "Has the contact center staffing crunch eased? Industry attrition is still 40-45% a year, and around 50% in outsourcing",
+      "summary": "Contact Center Pipeline asked 3 experts whether contact center staffing is stabilizing. The CEO of HiringBranch put industry attrition at 40-45% a year and close to 50% at outsourced centers, and noted that U.S. Bureau of Labor Statistics projections show agent jobs shrinking about 5% this decade while roughly 290,000 openings still appear each year. One client example cut 90-day attrition to about 10% without raising wages."
+    },
+    {
+      "id": "2026-12-17-korea-01",
+      "title": "Hana Bank call center agents get 5 days of emotional labor leave a year and a 1-hour daily break from November",
+      "summary": "Through a joint committee of the prime contractor, subcontractors, and the union, Hana Bank agreed to give all of its call center agents 5 days of emotional labor leave a year and a 1-hour daily break starting November 1. KB Kookmin Bank has run the same policy through subcontractor agreements since November last year. Of the 8 agenda items the union proposed, only the emotional labor item was agreed, and the article said the prime contractor avoids direct agreements over concerns about being recognized as the employer and about illegal dispatch issues.",
+      "source": "Newsfreezone"
+    },
+    {
+      "id": "2026-12-17-global-01",
+      "title": "Philippine newspaper editorial: don't take BPO workers' warning of a collective work stoppage lightly",
+      "summary": "In an editorial, the Philippine Daily Inquirer covered BES, a BPO workers' group, warning of a possible collective work stoppage as it demands labor protections amid AI adoption. BES said more than 1,000 regular employees have gone through restructuring due to AI-driven cuts, and IBPAP lowered its 2028 revenue target from $59 billion to $43.3-50.5 billion and its employment target from 2.5 million to 1.85-2.14 million. The editorial added that 67% of member companies already use AI tools."
+    }
+  ]
+}
