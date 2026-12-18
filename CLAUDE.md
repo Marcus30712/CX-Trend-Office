@@ -8,6 +8,7 @@ CS/CX 업계 소식을 봇들이 매일 모아 보고하는 웹 오피스. 정�
 - 전체: `npm test`
 - 휴대폰 폭 화면 확인: `python3 tests/screens.py [데이터 폴더]`
 - 데이터 검사·목차: `node tools/validate.mjs`, `node tools/build-index.mjs`
+- CI: `.github/workflows/test.yml`이 PR과 `main`(봇 데이터 포함)에서 `npm test`와 `validate.mjs`를 돌립니다(알림만, 합치기는 막지 않음). Claude가 파일을 바꾸면 끝내기 전에 `scripts/check.sh`(Stop 훅)가 같은 검사를 돌립니다.
 
 ## 꼭 지킬 것
 
