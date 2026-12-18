@@ -1,0 +1,36 @@
+{
+  "_source": "c4d250275fe6",
+  "items": [
+    {
+      "id": "2026-12-18-ai-01",
+      "title": "AI assistant Pickle adopts Poppy, the agent identity protocol from Sierra and Meta",
+      "summary": "Pickle, a Korean personal AI assistant with more than 1 million monthly users, will use Poppy, the personal agent protocol that Sierra and Meta released as an open standard. Because agents attach a signature to each request, businesses can confirm which agent is making a booking or order without building their own verification system. The source is a Sierra blog announcement, with no independent verification."
+    },
+    {
+      "id": "2026-12-18-ai-02",
+      "title": "Sierra launches a feature that lets AI service agents work directly in legacy systems with no API",
+      "summary": "AI customer service company Sierra released Browser Tasks, which lets AI agents log in to internal tools, partner websites, and legacy billing systems to finish the job while the customer waits. Each task runs in its own cloud browser, is limited to approved sites and actions, and has every step logged. No performance figures were disclosed."
+    },
+    {
+      "id": "2026-12-18-ops-01",
+      "title": "Salesforce researchers retrain call volume forecasts to cut staffing costs, not just errors, reducing missed service targets from 30.6% to 14.6%",
+      "summary": "Salesforce AI Research and the National University of Singapore published DARL, a method that further trains forecasting models to reduce actual operating costs rather than statistical error. Applied to data from a US bank's contact center, it cut the share of 15-minute intervals that missed the service target from 30.6% to 14.6%. This is the company's own research, and no product release date was given."
+    },
+    {
+      "id": "2026-12-18-people-01",
+      "title": "Microsoft adds coaching to its quality evaluation AI, including practice with simulated customers and impact tracking",
+      "summary": "Microsoft added coaching and skill development capabilities, in public preview, to the Quality Evaluation Agent in Dynamics 365. They include AI-generated scorecards, knowledge-based training, practice conversations with simulated customers, and coaching impact tracking, and are included in the Enterprise and Premium plans. CX Today flagged cost concerns tied to Copilot credit consumption."
+    },
+    {
+      "id": "2026-12-18-korea-01",
+      "title": "Seoul's 120 Dasan Call Foundation refuses complaint calls placed by AI assistants, with exceptions for pre-registered people with disabilities and older adults",
+      "summary": "On the 17th, Seoul's 120 Dasan Call Foundation said that after a legal review, it has been enforcing a temporary policy since December 8 of not answering complaint calls placed by AI assistant services such as Pickle and Muse. People with disabilities and older adults who register in advance are exempt, and the policy will be revised once the Ministry of the Interior and Safety issues guidelines. The public servants' union pointed out that AI assistants repeat the same question for 20-30 minutes and call back every few minutes, tying up lines.",
+      "source": "Segye Ilbo"
+    },
+    {
+      "id": "2026-12-18-global-01",
+      "title": "European CX outsourcer yoummday acquires UK-based Limitless Technology Group",
+      "summary": "yoummday, which runs customer service through a network of freelance expert agents, acquired Limitless Technology Group, a London-founded outsourcer with the same model. The deal combines yoummday's continental European base with Limitless's UK- and US-focused business, and both companies will move to outcome-based pricing. The purchase price was not disclosed."
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "_source": "0ff3cf2c75a7",
+  "headline": "Customers' AI assistants are now placing the calls, and contact centers are weighing identity checks and rules",
+  "pmNote": "Good morning, Boss! Today, as more AI assistants contact customer service on customers' behalf, the question of how to verify and handle those assistants came up alongside it. The 120 Dasan Call Foundation story Choi Eunjin on our Korea desk found shows a public call center halting service for calls placed by AI assistants, with exceptions only for people with disabilities and older adults, and I recommend reading it side by side with the identity verification protocol story.",
+  "ideas": [
+    {
+      "title": "Flowchart for checking exceptions on AI assistant calls",
+      "description": "A one-page flowchart for when a call placed by an AI assistant comes in: check whether it is from a pre-registered exception such as a person with a disability or an older adult, then route it to either service or guidance."
+    },
+    {
+      "title": "Practice spotting staffing shortfalls in 15-minute intervals",
+      "description": "A short exercise for managers and team leads: look at a daily call volume graph and pinpoint which 15-minute intervals will miss the service target."
+    }
+  ]
+}
