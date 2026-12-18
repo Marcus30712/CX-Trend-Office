@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-18T21:46:47.924Z",
+ "generatedAt": "2026-12-18T23:53:11.896Z",
  "lastCollectedAt": "2026-12-19T06:43:39+09:00",
  "itemFiles": [
   "2026-12-19.json",
@@ -114,6 +114,19 @@
   "2026-11.json"
  ],
  "reports": [
+  {
+   "id": "2026-12-19-weekly",
+   "type": "weekly",
+   "date": "2026-12-19",
+   "headline": "이번 주: 고객 대신 전화하는 AI가 현실로, 고객센터는 응대 방침과 AI 운영 기준을 서두른다",
+   "itemCount": 7,
+   "ideaCount": 3,
+   "industries": [
+    "common",
+    "public",
+    "finance"
+   ]
+  },
   {
    "id": "2026-12-18-briefing",
    "type": "briefing",
@@ -675,7 +688,7 @@
    "newCount": 2
   },
   "editor": {
-   "lastRun": "2026-12-18T08:48:25+09:00",
+   "lastRun": "2026-12-19T08:52:36+09:00",
    "newCount": 1
   }
  }
