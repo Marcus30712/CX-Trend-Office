@@ -130,8 +130,19 @@ with sync_playwright() as p:
     _sp.run(['node', 'tools/build-index.mjs', 'tests/screens/x-data'], cwd=ROOT, check=True, capture_output=True)
     v = _sp.run(['node', 'tools/validate.mjs', 'tests/screens/x-data'], cwd=ROOT, capture_output=True, text=True)
     check(v.returncode == 0, 'x: 확인용 데이터가 검사를 통과하지 못함 ' + v.stdout)
+    # X 글을 꺼 둔 동안(config xPosts.enabled=false)에는 탭이 없고 주소로 가도 만들거리 화면이 나온다
+    x_cfg = _js.load(open(os.path.join(ROOT, 'config/office.json'), encoding='utf-8'))
+    if x_cfg.get('xPosts', {}).get('enabled') is False:
+        page.goto(f'{BASE}/index.html?data=tests/screens/x-data#/ideas'); page.reload(); page.wait_for_selector('.subtabs')
+        check('#/ideas/x' not in page.inner_html('.subtabs'), 'x: 꺼 뒀는데 탭이 보임')
+        page.goto(f'{BASE}/index.html?data=tests/screens/x-data#/ideas/x'); page.reload(); page.wait_for_selector('.subtabs')
+        check(page.locator('.xpost').count() == 0 and page.locator('.subtabs [aria-current="page"]').get_attribute('href') == '#/ideas', 'x: 꺼 뒀는데 화면이 열림')
+    # 아래 X 글 점검은 기능을 켠 설정으로 본다(꺼 둔 동안에도 기능이 망가지지 않게)
+    x_on = _js.dumps({**x_cfg, 'xPosts': {'enabled': True}}, ensure_ascii=False)
+    x_route = lambda route: route.fulfill(status=200, content_type='application/json', body=x_on)
+    page.context.route('**/config/office.json*', x_route)
     xurl = f'{BASE}/index.html?data=tests/screens/x-data#/ideas/x'
-    page.goto(xurl); page.wait_for_selector('.subtabs')
+    page.goto(xurl); page.reload(); page.wait_for_selector('.subtabs')
     check('오피스 주인만' in page.inner_text('#app'), 'x: 열쇠 없이 잠금 안내가 안 보임')
     page.screenshot(path=os.path.join(OUT, 'ideas-x-locked.png'), full_page=True)
     page.evaluate("k => localStorage.setItem('cxto.postsKey', JSON.stringify(k))", keys['privateKey'])
@@ -193,6 +204,7 @@ with sync_playwright() as p:
     page.goto(f'{BASE}/index.html?data=tests/screens/x-data#/ideas/x'); page.reload(); page.wait_for_selector('.subtabs'); page.wait_for_timeout(400)
     check('열쇠가 맞지 않아요' in page.inner_text('#app'), 'x: 다른 열쇠인데 안내가 없음')
     page.evaluate("localStorage.removeItem('cxto.postsKey')")
+    page.context.unroute('**/config/office.json*', x_route)
     # ---- 자문실: 확인용 자문 한 편과 확인용 열쇠로 잠근 면접 자문 ----
     os.makedirs(os.path.join(x_dir, 'advice'), exist_ok=True)
     gen = _sp.run(['node', '--input-type=module', '-e',
