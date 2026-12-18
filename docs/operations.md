@@ -63,7 +63,7 @@ CX 트렌드 오피스를 운영하고 고칠 때 보는 문서입니다. 서비
 - 업데이트: 화면 버전은 화면 저장본 이름(`cxto-<해시>`)의 해시입니다. 화면 파일이 바뀌면 값도 바뀝니다. 버튼을 누르거나, 앱을 다시 띄울 때(30분에 한 번) 새 `sw.js`를 확인하고, 새것이 있으면 받은 뒤 한 번 새로고침합니다.
 - 오프라인: `sw.js`가 화면 파일을 미리 저장하고, 데이터는 인터넷을 먼저 시도한 뒤 안 되면 저장본(데이터가 있는 최근 30일치)을 보여 줍니다.
 - **화면 파일(app/, lib/, assets/, config/, index.html, manifest)을 바꾸면 `git add` 한 뒤 `python3 tools/sw_list.py`를 꼭 다시 실행**해 `sw.js`를 새로 만듭니다(직접 고칠 곳은 `sw.js.template`). `npm test`가 최신인지 검사합니다.
-- 앱 아이콘: `python3 tools/make_icons.py` (민소민 얼굴에서 생성).
+- 앱 아이콘: `python3 tools/make_icons.py` (로고 B `assets/logo/logo.svg`에서 생성, rsvg-convert 필요. 2026-12-18 전까지는 민소민 얼굴). 아이콘을 바꾼 뒤 폰에서는 홈 화면의 앱을 지우고 다시 추가해야 새 아이콘이 보입니다.
 - 민소민 PM 장면 그림: `python3 tools/crop_pm.py <스티커판.jpg> <대표 그림.jpg>`.
 - 조사팀 얼굴: `python3 tools/crop_team.py <캐릭터 카드 4명.jpg> [글로벌 담당 카드.jpg]` (사용자가 준 카드 그림에서 얼굴만 잘라 `assets/team/`에 저장, 원본은 올리지 않음).
 
