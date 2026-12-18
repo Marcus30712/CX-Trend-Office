@@ -11,6 +11,7 @@ import { pmState, latestCurrent } from '../lib/pm.js';
 import { PLACEHOLDER, X_LIMIT, xLength, intentUrl, shareText } from '../lib/posts.js';
 import { LI_PLACEHOLDER, wordCount, liCopyText, liShareUrl, itemLinkedinText, replayLine } from '../lib/linkedin.js';
 import { periodFor, periodLabel } from '../lib/periods.js';
+import { splitSummary } from '../lib/card.js';
 import { applyName, DEFAULT_CALL } from '../lib/prefs.js';
 
 export function escapeHtml(s) {
@@ -438,8 +439,8 @@ export function renderInterviews({ config, hasKey, error = false, cards = [], it
 function ideasHead(tab) {
   const link = (id, href) => `<a href="${href}"${tab === id ? ' aria-current="page"' : ''}>${DETAIL.ideasTabs[id]}</a>`;
   return `<header class="top ideas-head">${pmImg('ideas', COPY.pmAlt, 'pm-think')}<div><h1>${DETAIL.ideasTitle}</h1>`
-    + `<p class="tagline">${tab === 'x' ? DETAIL.xLead : tab === 'linkedin' ? DETAIL.liLead : DETAIL.ideasLead}</p></div></header>`
-    + `<nav class="subtabs" aria-label="${DETAIL.ideasTabsLabel}">${link('make', '#/ideas')}${xPostsOn ? link('x', '#/ideas/x') : ''}${linkedinOn ? link('linkedin', '#/ideas/linkedin') : ''}</nav>`;
+    + `<p class="tagline">${tab === 'x' ? DETAIL.xLead : tab === 'linkedin' ? DETAIL.liLead : tab === 'card' ? DETAIL.cardLead : DETAIL.ideasLead}</p></div></header>`
+    + `<nav class="subtabs" aria-label="${DETAIL.ideasTabsLabel}">${link('make', '#/ideas')}${link('card', '#/ideas/card')}${xPostsOn ? link('x', '#/ideas/x') : ''}${linkedinOn ? link('linkedin', '#/ideas/linkedin') : ''}</nav>`;
 }
 
 // X 글 탭: 열쇠로 연 초안(groups)을 보고서별로 보여 준다
@@ -480,6 +481,35 @@ export function renderLinkedin({ hasKey, groups = [], error = false, itemsById =
       + `<div class="xbtns"><a class="btn primary li-open" href="${escapeHtml(liShareUrl(p.url))}" target="_blank" rel="noopener" data-li-text="${escapeHtml(full)}">${DETAIL.liOpen}</a></div></li>`;
   };
   return head + '<div id="copy-out"></div>' + groups.map((g) => `<h2 class="xgroup">${escapeHtml(g.label)} · ${koDate(g.date)}</h2><ul class="xposts">${g.posts.map(post).join('')}</ul>`).join('');
+}
+
+// 카드뉴스 탭: 주인 휴대폰(X 글 열쇠)에서만 최근 소식 목록
+export function renderCardList({ hasKey, items = [] }) {
+  const head = ideasHead('card');
+  if (!hasKey) return `${head}<p class="empty">${DETAIL.xLocked}</p>`;
+  if (!items.length) return `${head}<p class="empty">${DETAIL.cardEmpty}</p>`;
+  return `${head}<ul class="cardlist">${items.map((it) =>
+    `<li><h3>${escapeHtml(it.title)}</h3><p class="muted">${escapeHtml(it.source ?? '')} · ${koDate(it.published)}</p>`
+    + `<a class="btn" href="#/ideas/card/${encodeURIComponent(it.id)}">${DETAIL.cardMake}</a></li>`).join('')}</ul>`;
+}
+
+// 카드 만들기: 미리 보기 캔버스와 고칠 칸 (그리기는 main.js → card-draw.js)
+export function renderCardMaker({ hasKey, item }) {
+  const head = ideasHead('card');
+  if (!hasKey) return `${head}<p class="empty">${DETAIL.xLocked}</p>`;
+  const back = `<p><a href="#/ideas/card">${DETAIL.cardBack}</a></p>`;
+  if (!item) return `${head}<p class="empty">${DETAIL.cardMissing}</p>${back}`;
+  const lines = splitSummary(item.summary);
+  const date = koDate(item.published);
+  const field = (i) => `<label class="label" for="card-line-${i}">${DETAIL.cardLineLabel(i + 1)}</label>`
+    + `<textarea class="card-line" data-line="${i}" id="card-line-${i}" rows="3">${escapeHtml(lines[i] ?? '')}</textarea>`;
+  return `${head}<section class="card-maker" data-item="${escapeHtml(item.id)}" data-source="${escapeHtml(item.source ?? '')}" data-date="${escapeHtml(date)}">`
+    + `<canvas id="card-canvas" width="1080" height="1350" role="img" aria-label="${DETAIL.cardPreview}"></canvas>`
+    + `<p id="card-warn" class="card-warn" role="status"></p>`
+    + `<label class="label" for="card-title">${DETAIL.cardTitleLabel}</label><input id="card-title" type="text" value="${escapeHtml(item.title)}">`
+    + [0, 1, 2].map(field).join('')
+    + `<p class="muted">${escapeHtml(DETAIL.cardSource(item.source ?? '', date))}</p>`
+    + `<div class="xbtns"><button type="button" class="btn primary" id="card-save">${DETAIL.cardSave}</button></div>${back}</section>`;
 }
 
 export function renderIdeas(ideas) {
