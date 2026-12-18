@@ -272,3 +272,12 @@
 - `tools/make_icons.py`가 `assets/logo/logo.svg`로 아이콘 4개(192·512, 일반·maskable)를 흰 바탕 위에 만듭니다(일반 72%, maskable 56%). 민소민 그림(`assets/pm/`)은 화면 안에서 그대로 씁니다.
 - 폰에서는 홈 화면의 앱을 지우고 다시 추가해야 새 아이콘이 보입니다(아이폰이 예전 아이콘을 기억함).
 - 시험: `tests/icons.test.js` 4개 — PNG를 풀어 모서리가 흰색인지, 남색 말풍선(20% 넘게)과 초록 선(1% 넘게)이 있는지 확인.
+
+### 38. 자동 검사(CI)와 Claude 안전 설정 — 2026-12-18 (브랜치 `claude/project-thread-dphpre`)
+- 사장님 요청: 두 레포에 자동 검사와 Claude 안전 설정을 갖춤. 검사가 실패해도 합치기는 막지 않고 알려만 주기로 고르심.
+- 설계 `docs/superpowers/specs/2026-12-18-ci-safety-design.md`, 계획 `docs/superpowers/plans/2026-12-18-ci-safety.md`.
+- `.github/workflows/test.yml`: PR이 열리거나 `main`이 바뀔 때마다 `npm test`와 `node tools/validate.mjs`. 봇이 `main`에 바로 올리는 데이터도 올라온 직후 검사되어, 잘못되면 빨간 X와 GitHub 메일로 알 수 있습니다.
+- `.claude/settings.json`: `.env` 읽기, 강제 푸시, `git reset --hard`를 막음(보통 쓰는 모양의 명령만 막는 실수 방지용).
+- `scripts/check.sh`: Claude가 끝내기 전에 부르는 훅. 바뀐 파일이 없으면 바로 끝나고, 바뀌었으면 시험과 데이터 검사를 돌려 실패하면 끝내지 못하게 함. 같은 차례에 두 번은 막지 않음. 예약 작업 봇이 데이터를 바꾼 경우에도 같은 검사를 거칩니다.
+- 하지 않은 것: 화면 점검(`tests/screens.py`)을 CI에 넣기, 실패한 PR 합치기 막기, 봇의 `main` 직접 올리기 바꾸기.
+- 확인: 바뀐 것이 없을 때 바로 끝남, 소식 파일을 일부러 깨면 데이터 검사로 막힘, `stop_hook_active`면 막지 않음.
