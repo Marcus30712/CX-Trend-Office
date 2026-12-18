@@ -1,5 +1,5 @@
 import {
-  renderHome, renderNav, renderReport, renderReports, renderDrawers, renderDrawer, renderBot, renderIdeas, renderXPosts, renderLinkedin, setLinkedinEnabled, linkedinEnabled, renderAdvice, renderInterviews,
+  renderHome, renderNav, renderReport, renderReports, renderDrawers, renderDrawer, renderBot, renderIdeas, renderXPosts, renderLinkedin, setLinkedinEnabled, linkedinEnabled, setXPostsEnabled, xPostsEnabled, renderAdvice, renderInterviews,
   renderSettings, renderTour, reportKind,
 } from './views.js';
 import { allIdeas } from '../lib/feed.js';
@@ -156,7 +156,7 @@ async function route() {
   } else if (section === 'ideas' && key === 'linkedin' && linkedinEnabled()) {
     tab = 'ideas';
     html = await linkedinView();
-  } else if (section === 'ideas' && key === 'x') {
+  } else if (section === 'ideas' && key === 'x' && xPostsEnabled()) {
     tab = 'ideas';
     html = await xPostsView();
   } else if (section === 'ideas') {
@@ -455,6 +455,7 @@ function applyLang(lang) {
   langGen += 1;
   state.config = localizeConfig(state.koConfig, getLang());
   setLinkedinEnabled(state.koConfig.linkedin?.enabled !== false);
+  setXPostsEnabled(state.koConfig.xPosts?.enabled !== false);
   state.index = localizeIndex(state.rawIndex, getLang());
   state.items = null;
   state.reports = new Map();

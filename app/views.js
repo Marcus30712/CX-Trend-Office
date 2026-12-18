@@ -161,6 +161,12 @@ let linkedinOn = true;
 export function setLinkedinEnabled(on) { linkedinOn = on !== false; }
 export function linkedinEnabled() { return linkedinOn; }
 
+// X 글 스위치: config/office.json 의 xPosts.enabled. 꺼 두면 아이디어 화면의 X 글 탭을 그리지 않는다.
+// 조사원 소식의 X에서 쓰기 버튼은 이 스위치와 상관없이 그대로 둔다.
+let xPostsOn = true;
+export function setXPostsEnabled(on) { xPostsOn = on !== false; }
+export function xPostsEnabled() { return xPostsOn; }
+
 // LinkedIn 버튼: 영어 제목이 있을 때만 (한국어 화면에서는 main.js가 붙여 준 enTitle)
 function liItemButton(it) {
   if (!linkedinOn) return '';
@@ -433,7 +439,7 @@ function ideasHead(tab) {
   const link = (id, href) => `<a href="${href}"${tab === id ? ' aria-current="page"' : ''}>${DETAIL.ideasTabs[id]}</a>`;
   return `<header class="top ideas-head">${pmImg('ideas', COPY.pmAlt, 'pm-think')}<div><h1>${DETAIL.ideasTitle}</h1>`
     + `<p class="tagline">${tab === 'x' ? DETAIL.xLead : tab === 'linkedin' ? DETAIL.liLead : DETAIL.ideasLead}</p></div></header>`
-    + `<nav class="subtabs" aria-label="${DETAIL.ideasTabsLabel}">${link('make', '#/ideas')}${link('x', '#/ideas/x')}${linkedinOn ? link('linkedin', '#/ideas/linkedin') : ''}</nav>`;
+    + `<nav class="subtabs" aria-label="${DETAIL.ideasTabsLabel}">${link('make', '#/ideas')}${xPostsOn ? link('x', '#/ideas/x') : ''}${linkedinOn ? link('linkedin', '#/ideas/linkedin') : ''}</nav>`;
 }
 
 // X 글 탭: 열쇠로 연 초안(groups)을 보고서별로 보여 준다

@@ -263,6 +263,7 @@
     }
   ],
   "linkedin": { "enabled": false },
+  "xPosts": { "enabled": false },
   "replay": {
     "base": "https://marcus30712.github.io/Contact-Center-Management/",
     "pages": [
