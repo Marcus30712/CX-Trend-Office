@@ -1,7 +1,9 @@
 import {
   renderHome, renderNav, renderReport, renderReports, renderDrawers, renderDrawer, renderBot, renderIdeas, renderXPosts, renderLinkedin, setLinkedinEnabled, linkedinEnabled, setXPostsEnabled, xPostsEnabled, renderAdvice, renderInterviews,
-  renderSettings, renderTour, reportKind,
+  renderSettings, renderTour, reportKind, renderCardList, renderCardMaker,
 } from './views.js';
+import { recentItems, layoutCard, cardFileName } from '../lib/card.js';
+import { drawCard, measurer, loadFonts, loadLogo, saveCard } from './card-draw.js';
 import { allIdeas } from '../lib/feed.js';
 import { seenStamp } from '../lib/status.js';
 import { store } from './store.js';
@@ -115,7 +117,7 @@ const byId = (list) => new Map(list.map((it) => [it.id, it]));
 async function route() {
   const app = document.getElementById('app');
   const nav = document.getElementById('nav');
-  const [, section, arg] = (location.hash.replace(/^#/, '') || '/').split('/');
+  const [, section, arg, sub] = (location.hash.replace(/^#/, '') || '/').split('/');
   const key = decodeURIComponent(arg ?? '');
   let html;
   let tab = 'home';
@@ -156,6 +158,13 @@ async function route() {
   } else if (section === 'ideas' && key === 'linkedin' && linkedinEnabled()) {
     tab = 'ideas';
     html = await linkedinView();
+  } else if (section === 'ideas' && key === 'card') {
+    tab = 'ideas';
+    // 카드뉴스: X 글 열쇠가 있는 주인 휴대폰에서만 목록·만들기
+    const hasKey = Boolean(store.get('cxto.postsKey', ''));
+    const recent = hasKey ? recentItems(await items(), new Date()) : [];
+    const id = decodeURIComponent(sub ?? '');
+    html = id ? renderCardMaker({ hasKey, item: recent.find((i) => i.id === id) ?? null }) : renderCardList({ hasKey, items: recent });
   } else if (section === 'ideas' && key === 'x' && xPostsEnabled()) {
     tab = 'ideas';
     html = await xPostsView();
@@ -173,9 +182,40 @@ async function route() {
   const chipsLeft = document.querySelector('.chips')?.scrollLeft;
   app.innerHTML = html;
   keepChipInView(chipsLeft);
+  if (document.getElementById('card-canvas')) setupCard();
   nav.innerHTML = renderNav(tab);
   if (state.tourStep !== null) showTour(state.tourStep);
   if (section) window.scrollTo(0, 0);
+}
+
+// 카드뉴스 만들기: 글꼴·로고를 받은 뒤 그리고, 칸을 고칠 때마다 다시 그린다
+async function setupCard() {
+  await loadFonts(document);
+  if (state.cardLogo === undefined) state.cardLogo = await loadLogo('assets/logo/logo.svg');
+  redrawCard();
+}
+
+function redrawCard() {
+  const canvas = document.getElementById('card-canvas');
+  const box = canvas?.closest('.card-maker');
+  if (!canvas || !box) return;
+  const ctx = canvas.getContext('2d');
+  const layout = layoutCard({
+    title: document.getElementById('card-title')?.value ?? '',
+    lines: [...document.querySelectorAll('.card-line')].map((t) => t.value),
+    source: DETAIL.cardSource(box.dataset.source ?? '', box.dataset.date ?? ''),
+  }, measurer(ctx));
+  drawCard(ctx, layout, { logo: state.cardLogo ?? null, brand: DETAIL.cardBrand });
+  const warn = document.getElementById('card-warn');
+  if (warn) warn.textContent = layout.ok ? '' : layout.reason === 'empty' ? DETAIL.cardNoTitle : DETAIL.cardTooLong;
+  const save = document.getElementById('card-save');
+  if (save) save.disabled = !layout.ok;
+}
+
+function onCardSave(btn) {
+  const canvas = document.getElementById('card-canvas');
+  if (!canvas || btn.disabled) return;
+  canvas.toBlob((blob) => { if (blob) saveCard(blob, cardFileName(new Date())); }, 'image/png');
 }
 
 // 화면을 새로 그려도 산업 칩 줄이 맨 앞으로 돌아가지 않게: 있던 자리로 되돌리고, 고른 칩이 가려져 있으면 보이게 민다
@@ -352,6 +392,8 @@ function copyReport(btn) {
 
 document.addEventListener('click', (e) => {
   if (e.target.closest('#tour-close')) { closeTour(); return; }
+  const cardSave = e.target.closest('#card-save');
+  if (cardSave) { onCardSave(cardSave); return; }
   const next = e.target.closest('#tour-next');
   if (next) {
     const step = Number(next.dataset.step) + 1;
@@ -438,6 +480,7 @@ document.addEventListener('change', (e) => {
 
 document.addEventListener('input', (e) => {
   if (e.target.id === 'call-name') store.set('cxto.name', e.target.value);
+  if (e.target.closest('#card-title, .card-line')) redrawCard();
 });
 
 document.addEventListener('keydown', (e) => {

@@ -87,7 +87,7 @@ test('LinkedIn을 꺼 두면 아이디어 탭과 소식 카드 버튼이 사라�
     v.setLinkedinEnabled(false);
     const x = v.renderXPosts({ hasKey: false });
     assert.ok(!x.includes('#/ideas/linkedin'), '탭이 남아 있음');
-    assert.match(x, /<a href="#\/ideas">[^<]+<\/a><a href="#\/ideas\/x" aria-current="page">[^<]+<\/a><\/nav>/);
+    assert.match(x, /<a href="#\/ideas">[^<]+<\/a><a href="#\/ideas\/card">[^<]+<\/a><a href="#\/ideas\/x" aria-current="page">[^<]+<\/a><\/nav>/);
     assert.ok(!v.renderItem(it, cfg, { share: true }).includes('li-open'), '버튼이 남아 있음');
     assert.ok(v.renderItem(it, cfg, { share: true }).includes('x-share'), 'X 버튼은 그대로');
   } finally { v.setLinkedinEnabled(true); }
