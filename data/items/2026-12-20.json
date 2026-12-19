@@ -1,0 +1,52 @@
+{
+  "collectedAt": "2026-12-20T06:43:41+09:00",
+  "items": [
+    {
+      "id": "2026-12-20-korea-01",
+      "title": "건보 고객센터 상담사, 정규직 전환 지연에 다시 이틀 파업…전환 후 기본급 214만 원 논란",
+      "summary": "국민건강보험 고객센터 노조가 9월 정규직 전환 합의 뒤에도 정원 1,633명 규모 소속기관 설립이 재정경제부 승인 지연으로 멈췄다며 12월 16~17일 파업했습니다. 공단이 제시한 전환 후 기본급 월 214만 원이 올해 최저임금 월 환산액 215만 6,880원에도 못 미친다는 점도 쟁점입니다. 노조는 공단이 인건비 재원을 직접 확보하고 명절상여금을 올려 달라고 요구했습니다.",
+      "source": "매일노동뉴스",
+      "url": "https://www.labortoday.co.kr/news/articleView.html?idxno=238293",
+      "published": "2026-12-17",
+      "bot": "korea",
+      "industries": ["public"],
+      "collected": "2026-12-20",
+      "regions": ["apac"]
+    },
+    {
+      "id": "2026-12-20-ai-01",
+      "title": "NiCE 코그니 COO, 고객의 개인 AI 에이전트가 이미 고객센터에 온다며 인증·감사·상담원 연결 다시 짜야",
+      "summary": "NiCE 코그니의 사샤 포게만 COO는 소비자를 대신해 연락하는 개인 AI 에이전트가 이미 대부분의 고객사 고객센터에 들어오고 있다고 말했습니다. 항공편 변경처럼 실제 처리가 필요한 업무로 넘어가기 전에 본인 인증, 기록 감사, 안전장치, 사람 상담원 연결 방식을 새로 정해야 한다는 주장입니다. 기업이 AI에 허용할 범위를 먼저 정하지 않으면 AI끼리의 상담이 관리되지 않는 채널이 될 수 있다고 경고했습니다.",
+      "source": "CX Today",
+      "url": "https://cxtoday.com/nice-cognigy-personal-ai-agents-raise-cx-risk-now",
+      "published": "2026-11-26",
+      "bot": "ai",
+      "industries": ["travel", "common"],
+      "collected": "2026-12-20"
+    },
+    {
+      "id": "2026-12-20-people-01",
+      "title": "상실을 겪은 고객을 위한 상담 설계…가족마다 전담 담당자 한 명이 끝까지 책임",
+      "summary": "영국 장례 서비스 기업 퓨어 크리메이션은 가족마다 처음부터 끝까지 책임지는 전담 상담 담당자를 한 명씩 두고, 가격을 투명하게 공개해 슬픔에 빠진 고객이 복잡한 판단을 덜 하게 한다고 소개했습니다. 슬픔이 기억력과 판단력을 떨어뜨린다는 점을 상담 설계의 출발점으로 삼았습니다. AI는 사람을 대신하기보다 사람 상담 주변의 번거로움을 줄이는 데 쓴다고 밝혔습니다.",
+      "source": "CX Today",
+      "url": "https://cxtoday.com/how-to-design-customer-service-for-vulnerable-customers",
+      "published": "2026-11-30",
+      "bot": "people",
+      "industries": ["common"],
+      "collected": "2026-12-20",
+      "regions": ["europe"]
+    },
+    {
+      "id": "2026-12-20-global-01",
+      "title": "필리핀 상담사 24만 5천 명이 AI 자동화 고위험군…지역별로는 수도권 늘고 지방 줄 전망",
+      "summary": "마닐라 타임스가 소개한 '솔로 호라이즌스' 보고서에 따르면 필리핀 IT-BPM 산업은 2025년 약 189만 명, 매출 403억 달러 규모입니다. 함께 인용된 리곳·스웜 추정은 상담사 24만 5천 명을 자동화 확률 67%의 고위험군으로 보고, 2030년까지 약 30만 6천 명이 밀려날 수 있다고 봤습니다. 수도권은 일자리가 약 6만 7천 개 순증하지만 지방은 8만 9천 개 순감할 수 있고, 업계 인력의 58%인 여성이 새 AI 직무에서 불리할 수 있다는 분석도 담겼습니다.",
+      "source": "The Manila Times",
+      "url": "https://www.manilatimes.net/2026/11/15/business/sunday-business-it/ai-puts-philippine-bpo-jobs-growth-under-pressure/2470025",
+      "published": "2026-11-15",
+      "bot": "global",
+      "industries": ["common"],
+      "collected": "2026-12-20",
+      "regions": ["apac"]
+    }
+  ]
+}
