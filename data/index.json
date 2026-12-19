@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-18T23:53:11.896Z",
+ "generatedAt": "2026-12-19T00:24:42.261Z",
  "lastCollectedAt": "2026-12-19T06:43:39+09:00",
  "itemFiles": [
   "2026-12-19.json",
@@ -72,6 +72,7 @@
   "items/2026-12-16.json",
   "items/2026-12-17.json",
   "items/2026-12-18.json",
+  "items/2026-12-19.json",
   "reports/2026-01-review.json",
   "reports/2026-02-review.json",
   "reports/2026-03-review.json",
@@ -96,6 +97,7 @@
   "reports/2026-12-16-briefing.json",
   "reports/2026-12-17-briefing.json",
   "reports/2026-12-18-briefing.json",
+  "reports/2026-12-19-weekly.json",
   "reports/2026-q1-review.json",
   "reports/2026-q2-review.json",
   "reports/2026-q3-review.json"
@@ -125,7 +127,8 @@
     "common",
     "public",
     "finance"
-   ]
+   ],
+   "enHeadline": "This week: AI that calls on customers' behalf became reality, and contact centers are rushing to set response policies and AI operating standards"
   },
   {
    "id": "2026-12-18-briefing",

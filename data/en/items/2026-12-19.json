@@ -1,0 +1,41 @@
+{
+  "_source": "87120f8dfbb4",
+  "items": [
+    {
+      "id": "2026-12-19-ai-01",
+      "title": "Google launches a free Gemini agent that calls businesses for customers and even books and pays",
+      "summary": "Google added a free agent to the Gemini app that calls businesses on a user's behalf to ask for quotes and availability, books services, and buys items with Google Pay. It is launching in the US, Canada, Australia, and Korea, but calling works only in the US, Canada, Australia, and New Zealand, and payments only in the US. The article advises contact centers to check whether they can recognize calls from AI agents and to apply the same refund and exception rules as for human customers."
+    },
+    {
+      "id": "2026-12-19-ai-02",
+      "title": "Gartner: by 2028, 25% of customers will file complaints through personal AI; up to 1/3 of UK ombudsman responses may be AI-written",
+      "summary": "Gartner predicts that by 2028, 25% of customers will use personal AI to raise issues they once dropped for lack of time or knowledge, and that by 2029, 80% of service leaders will struggle under mounting decision debt. The UK Financial Ombudsman Service said that in a small sample, up to 1/3 of responses to initial assessments appeared to be written or heavily assisted by AI. Complaint volume for 2027/28 is forecast at 273,100 cases."
+    },
+    {
+      "id": "2026-12-19-ai-03",
+      "title": "Cognizant and Google Cloud work to make industry-specific service AI more accurate, starting with healthcare",
+      "summary": "Cognizant partnered with Google Cloud to launch a service that improves the accuracy of Gemini-based customer service AI agents, targeting healthcare first. Small language models analyze and classify customer conversations, and more than 15,000 domain experts, including clinicians, validate the results to refine agent instructions, speech recognition, and knowledge content. The company plans to expand to finance, telecom, and retail next."
+    },
+    {
+      "id": "2026-12-19-ops-01",
+      "title": "Vonage adds RCS messaging and browser-based video to its agent workspace",
+      "summary": "Vonage added business-initiated and customer-initiated RCS messaging, plus browser-based live video support, to its contact center agent workspace. Customers can open an RCS conversation directly from a website link, QR code, or email, with a fallback to SMS when RCS is not supported, and conversations are routed to human agents or AI agents. Contact centers can use verified brand messaging and video support without separate tools."
+    },
+    {
+      "id": "2026-12-19-korea-01",
+      "title": "Bithumb's agent-assist AI after 3 months: follow-up outbound calls down 51.7%, volume handled by 1 agent up 10%",
+      "summary": "Crypto exchange Bithumb shared 3-month results from the agent-assist AI it introduced in its contact center in July. Follow-up outbound calls fell 51.7% and the daily volume handled by 1 agent rose about 10%; average call time grew 8.7%, but service quality improved in its internal QA evaluations. The top group of agents who used the AI most saw their total monthly calls rise 33.8%.",
+      "source": "Asia Economy"
+    },
+    {
+      "id": "2026-12-19-global-01",
+      "title": "15 Guatemalan BPOs offer more than 1,000 jobs at a job fair",
+      "summary": "Guatemala's export association AGEXPORT held a job fair for people seeking contact center jobs, where 15 BPO companies offered more than 1,000 openings. It is the association's 2nd hiring event tailored to the BPO industry. The association hopes the industry will spread beyond the capital, Guatemala City, to smaller cities."
+    },
+    {
+      "id": "2026-12-19-global-02",
+      "title": "TTEC to build an AI and CX technology engineering hub in Colombia",
+      "summary": "US CX technology and services company TTEC plans to set up a technology center of excellence in Colombia to build local technical capability. The center will assemble specialist engineering teams for its AI and customer experience technology business."
+    }
+  ]
+}

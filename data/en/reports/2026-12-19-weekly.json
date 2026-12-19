@@ -1,0 +1,51 @@
+{
+  "_source": "b73205056bbf",
+  "id": "2026-12-19-weekly",
+  "headline": "This week: AI that calls on customers' behalf became reality, and contact centers are rushing to set response policies and AI operating standards",
+  "pmNote": "Good morning, Boss! The biggest trend this week is AI assistants that call businesses on customers' behalf. As Google and government services roll out, the news Choi Eunjin on our Korea desk brought in shows the 120 Dasan Call Foundation starting an interim policy of declining calls from AI assistants. Every site needs to define identity checks and scope of service, so please start with the 1st trend.",
+  "trends": [
+    {
+      "tag": "AI-assistant-calls",
+      "title": "AI that calls on customers' behalf is flooding in, and institutions respond with service limits and identity protocols",
+      "body": "Google's Gemini agent and the government's free Korean-language AI launched features that call businesses on customers' behalf. The Korea Consumer Agency and the 120 Dasan Call Foundation limit or decline calls from AI assistants while making exceptions for people with disabilities, older adults, and others, and Pickle decided to adopt a protocol that attaches signatures to agent requests. In a Cresta analysis, voice AI disclosed that it was AI in only 9% of cases, so helping agents recognize AI calls and uphold identity verification standards has become a frontline task."
+    },
+    {
+      "tag": "AI-agent-operations",
+      "title": "Moving to a stage where AI agents are supervised, scored, and priced like people",
+      "body": "RingCentral applied the same quality scorecards and workforce forecasting to AI agents as to human agents, and Genesys introduced pricing based on interaction complexity instead of tokens. Sierra released a feature that lets AI log in directly to legacy systems with no API, and a path also opened to layer Microsoft AI on top of existing platforms. As the proposal to count a voicebot-resolved call as a failure if the customer comes back within 72 hours shows, the operational ability to check what AI delivers is becoming more important."
+    },
+    {
+      "tag": "BPO-reshuffle",
+      "title": "The outsourcing map is redrawn: layoffs, new hubs, acquisitions, and a shift to AI operators in a single week",
+      "body": "iQor is letting go of 536 people at its Charlotte center after a client program ended, while Konecta opened a new center in Lisbon and Atento one in Guatemala, and Kenya set a goal of 100,000 jobs by 2030. Bellsystem24 and Yoummday grew through acquisitions, and ISG analyzed TP as aiming to become an AI-driven operations provider that moves from headcount-based to outcome-based pricing. Now is the time to watch where contact center jobs are moving and under what contract models."
+    },
+    {
+      "tag": "agent-protection",
+      "title": "Amid abusive complaints and AI-driven cuts, more systems are emerging to protect agents",
+      "body": "The UK Employment Rights Act has begun holding employers liable for harassment by 3rd parties such as customers, and Hana Bank decided to give every contact center agent 5 days of emotional labor leave a year and a 1-hour break each day. The 120 Dasan Call Foundation appointed 4 lawyers as legal advisers to support its response to abusive complaints. In the Philippines, BPO worker groups are growing their organizations while demanding labor rights protections and wage increases amid AI adoption."
+    }
+  ],
+  "ideas": [
+    {
+      "title": "Comparison card of AI assistant call policies by institution",
+      "description": "A learning card that sets side by side how far the Korea Consumer Agency and the 120 Dasan Call Foundation will serve AI assistant calls and whom they exempt. Agents use it to get a feel from real cases before learning their own center's policy."
+    },
+    {
+      "title": "New BPO hub map quiz",
+      "description": "A short game where players locate this week's emerging outsourcing hubs, such as Lisbon, Guatemala, Kenya, and Colombia, on a map while learning their scale and language demand. BPO agents and managers use it to keep up with industry trends with ease."
+    },
+    {
+      "title": "Step-by-step sheet for requesting company support after an abusive call",
+      "description": "A blank form where an agent who has handled an abusive or threatening call fills in, in order, the center's procedure from documenting and reporting to requesting legal review. Team leads use it together when walking new hires through the protection process."
+    }
+  ],
+  "industrySummary": {
+    "common": "AI assistants that call on customers' behalf and new ways to supervise and price AI agents moved together.",
+    "public": "The 120 Dasan Call Foundation and the Korea Consumer Agency are limiting responses to AI assistant calls, and Daejeon is pushing to directly employ its 120 call center staff.",
+    "finance": "News came out on Hana Bank's emotional labor leave, results from Bithumb's agent-assist AI, and JB Financial Group's shared AICC.",
+    "ecommerce": "Consumers' wish to reach a human right away when a chatbot gets stuck and a logistics company's AICC operations stood out.",
+    "saas": "Salesforce's acquisition of Cresta and integrations that layer AI on top of existing platforms continued.",
+    "telecom": "There was a free Korean-language AI from a consortium of the 3 major carriers and a proposal to re-measure voicebot performance.",
+    "travel": "TaskUs is piloting real-time voice interpretation AI for a hospitality client's customer service."
+  }
+}
