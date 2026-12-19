@@ -1,0 +1,68 @@
+{
+  "_source": "0bf1138f599e",
+  "headline": "Screen AI assistant calls by signature, and score AI agents on the same scorecard as people",
+  "xunyu": {
+    "view": "Last week the question was whether to block AI assistant calls; this week both those blocking them and those accepting them began putting rules in place. Public centers issued handling policies that define exception cases, and a protocol emerged that lets agents attach a signature to disclose their identity. Internally, AI agents are being placed on the same scorecards and workforce forecasts as people, and pricing is shifting toward contact complexity and outcomes. In the end, the operating task is to rebuild the three pillars of quality, staffing, and contracts into one system that covers both people and AI.",
+    "roles": {
+      "manager": [
+        { "text": "In next year's budget proposal, compare the pros and cons of pricing AI agent and BPO contracts by contact complexity and outcomes rather than headcount." },
+        { "text": "Prepare for a rise in complaints arriving through personal AI by rechecking the handling capacity of each complaint intake channel." }
+      ],
+      "submanager": [
+        { "text": "Add a schedule to each team's QA plan for sample-scoring AI agent calls on the same quality scorecard used for people." },
+        { "text": "Identify agent candidates to take on AI supervision, and prepare a proposal that presents the role as a career step." }
+      ],
+      "teamlead": [
+        { "text": "In team meetings, practice with real cases what to ask when an AI assistant calls, and where to direct it if it falls under an exception." },
+        { "text": "Remind your team of the procedure so agents who take an abusive call can immediately log it, report it, and take a break." }
+      ]
+    }
+  },
+  "guojia": {
+    "now": [
+      { "text": "Recount voicebot resolutions against 72-hour repeat contacts. A high automated resolution rate may be hiding churn." },
+      { "text": "Start scoring AI agents on the human scorecard. Platforms that already do this have arrived." },
+      { "text": "Set your response to AI assistant calls in a one-page policy. Exception cases and the identity verification path are the core." }
+    ],
+    "watch": [
+      { "text": "Watch whether the agent signature protocol Poppy spreads. If it does, the cost of screening AI assistant calls will drop sharply." },
+      { "text": "Watch the work stoppage warning and lowered targets from Philippine BPO worker groups. They could affect offshore outsourcing schedules." }
+    ],
+    "interview": {
+      "manager": {
+        "question": "How would you report the impact of adopting AI agents to executives?",
+        "plot": [
+          "Conclusion: Report the net effect after subtracting repeat contacts and churn, not the automated resolution rate alone",
+          "Evidence: Cite the proposal to recount cases that return within 72 hours as failures",
+          "Execution: [one line from my experience]",
+          "Review: Score human and AI contacts on the same scorecard and compare them every quarter"
+        ]
+      },
+      "submanager": {
+        "question": "How would you select and develop the people who supervise AI agents?",
+        "plot": [
+          "Situation: Companies see a need for an AI supervision role, but agents feel they cannot see a career path",
+          "Criteria: Choose agents who excel at quality evaluation and exception handling as candidates",
+          "Experience: [one line from my experience]",
+          "Wrap-up: Document the supervision role as a job level and a training program"
+        ]
+      },
+      "teamlead": {
+        "question": "How would you care for an agent who has taken an abusive call?",
+        "plot": [
+          "Principle: First give them the authority to end the call and time to rest right away",
+          "Execution: Organize the log and report together, and connect them to company procedures such as legal support",
+          "Case: [one line from my experience]",
+          "Check: Ask about the agent's condition again a few days later and adjust their workload if needed"
+        ]
+      }
+    }
+  },
+  "jiaxu": {
+    "risks": [
+      { "risk": "Most AI voices do not disclose themselves, and many even pass identity verification.", "prepare": "Add a step to identity verification that AI finds hard to answer on someone's behalf, and reconfirm sensitive tasks through the customer's own channel." },
+      { "risk": "When a single client ends a program, hundreds of people at a center lose their jobs at once.", "prepare": "Review revenue share by client, and set the order of staff redeployment in advance for when a contract ends." },
+      { "risk": "Some countries now hold companies liable when they fail to stop customer harassment, and agent attrition grows as well.", "prepare": "Document your procedures for handling abusive complaints and your agent protection measures, and check local law at overseas sites." }
+    ]
+  }
+}
