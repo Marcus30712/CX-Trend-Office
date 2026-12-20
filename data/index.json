@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-20T21:47:13.077Z",
+ "generatedAt": "2026-12-20T23:48:39.439Z",
  "lastCollectedAt": "2026-12-21T06:47:09+09:00",
  "itemFiles": [
   "2026-12-21.json",
@@ -121,6 +121,19 @@
   "2026-11.json"
  ],
  "reports": [
+  {
+   "id": "2026-12-21-briefing",
+   "type": "briefing",
+   "date": "2026-12-21",
+   "headline": "고객의 AI 비서는 전화를 걸어 오고, 센터의 AI는 상담사를 돕는다",
+   "itemCount": 7,
+   "ideaCount": 2,
+   "industries": [
+    "common",
+    "finance",
+    "public"
+   ]
+  },
   {
    "id": "2026-12-19-weekly",
    "type": "weekly",
@@ -696,7 +709,7 @@
    "newCount": 2
   },
   "editor": {
-   "lastRun": "2026-12-19T08:52:36+09:00",
+   "lastRun": "2026-12-21T08:48:24+09:00",
    "newCount": 1
   }
  }
