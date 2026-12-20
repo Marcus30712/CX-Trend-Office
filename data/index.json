@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-19T21:51:41.888Z",
+ "generatedAt": "2026-12-20T00:23:44.609Z",
  "lastCollectedAt": "2026-12-20T06:43:41+09:00",
  "itemFiles": [
   "2026-12-20.json",
@@ -76,6 +76,7 @@
   "items/2026-12-17.json",
   "items/2026-12-18.json",
   "items/2026-12-19.json",
+  "items/2026-12-20.json",
   "reports/2026-01-review.json",
   "reports/2026-02-review.json",
   "reports/2026-03-review.json",

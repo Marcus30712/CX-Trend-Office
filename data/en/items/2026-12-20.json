@@ -1,0 +1,26 @@
+{
+  "_source": "35fc06b9e553",
+  "items": [
+    {
+      "id": "2026-12-20-korea-01",
+      "title": "National Health Insurance call center agents strike for 2 more days over delayed conversion to permanent staff; post-conversion base pay of 2.14 million won draws criticism",
+      "summary": "The National Health Insurance Service call center union struck on December 16-17, saying that even after the September agreement on conversion to permanent employment, the launch of an affiliated organization with 1,633 positions has stalled because the Ministry of Finance and Economy has not yet approved it. Another point of contention is that the post-conversion base pay of 2.14 million won a month offered by the agency falls short of this year's minimum wage on a monthly basis, 2,156,880 won. The union is asking the agency to secure the labor-cost funding itself and to raise holiday bonuses.",
+      "source": "Maeil Labor News"
+    },
+    {
+      "id": "2026-12-20-ai-01",
+      "title": "NiCE Cognigy COO: customers' personal AI agents are already reaching contact centers, so authentication, auditing, and handoff to human agents must be redesigned",
+      "summary": "Sascha Poggemann, COO of NiCE Cognigy, said personal AI agents that contact companies on consumers' behalf are already arriving at most of its clients' contact centers. He argued that before these agents move into tasks that require real transactions, such as changing a flight, companies need to redefine identity verification, record auditing, safeguards, and how conversations are handed off to human agents. He warned that unless companies first decide how much they will allow AI to do, AI-to-AI service could become an unmanaged channel."
+    },
+    {
+      "id": "2026-12-20-people-01",
+      "title": "Designing service for bereaved customers: 1 dedicated contact per family, responsible from start to finish",
+      "summary": "UK funeral services company Pure Cremation explained that it assigns each family 1 dedicated service contact who stays responsible from start to finish, and publishes its prices openly so grieving customers have fewer complex decisions to make. Its service design starts from the fact that grief impairs memory and judgment. The company said it uses AI not to replace people but to reduce the friction around human conversations."
+    },
+    {
+      "id": "2026-12-20-global-01",
+      "title": "245,000 Philippine agents at high risk of AI automation; jobs expected to grow in Metro Manila and shrink in the provinces",
+      "summary": "According to the Solo Horizons report cited by The Manila Times, the Philippine IT-BPM industry employed about 1.89 million people with revenue of $40.3 billion in 2025. Estimates from Ligot and Swarm, also cited, place 245,000 agents in a high-risk group with a 67% probability of automation and suggest that about 306,000 could be displaced by 2030. The analysis also finds that Metro Manila could see a net gain of about 67,000 jobs while the provinces lose a net 89,000, and that women, who make up 58% of the industry's workforce, may be at a disadvantage in new AI roles."
+    }
+  ]
+}
