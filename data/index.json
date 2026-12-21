@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-20T23:48:39.439Z",
+ "generatedAt": "2026-12-21T00:24:22.944Z",
  "lastCollectedAt": "2026-12-21T06:47:09+09:00",
  "itemFiles": [
   "2026-12-21.json",
@@ -78,6 +78,7 @@
   "items/2026-12-18.json",
   "items/2026-12-19.json",
   "items/2026-12-20.json",
+  "items/2026-12-21.json",
   "reports/2026-01-review.json",
   "reports/2026-02-review.json",
   "reports/2026-03-review.json",
@@ -103,6 +104,7 @@
   "reports/2026-12-17-briefing.json",
   "reports/2026-12-18-briefing.json",
   "reports/2026-12-19-weekly.json",
+  "reports/2026-12-21-briefing.json",
   "reports/2026-q1-review.json",
   "reports/2026-q2-review.json",
   "reports/2026-q3-review.json"
@@ -132,7 +134,8 @@
     "common",
     "finance",
     "public"
-   ]
+   ],
+   "enHeadline": "Customers' AI assistants are placing the calls, while contact centers' AI is helping agents"
   },
   {
    "id": "2026-12-19-weekly",

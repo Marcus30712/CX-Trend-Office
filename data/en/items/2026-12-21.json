@@ -1,0 +1,37 @@
+{
+  "_source": "b58906797b00",
+  "items": [
+    {
+      "id": "2026-12-21-ai-01",
+      "title": "Diquest unveils Work Center 2.0, an AI contact center platform that can even answer calls placed by personal AI assistants",
+      "summary": "Diquest has launched a SaaS AICC platform that handles customer service, bookings, and follow-up tasks with real-time voice and agentic AI. At the launch event, it demonstrated a personal AI assistant calling a company's customer service center, and explained that the system stops when a customer interrupts and can end the call according to the company's criteria if the same question keeps repeating. No performance figures were disclosed.",
+      "source": "Asia Today"
+    },
+    {
+      "id": "2026-12-21-ops-01",
+      "title": "Assembled expands automatic schedule generation to cover consecutive workday rules, fixed shift patterns, and scenario planning",
+      "summary": "Workforce management (WFM) vendor Assembled has expanded its automatic schedule generation so that rest periods spanning multiple weeks, consecutive workday rules, limits on consecutive Sunday shifts, and fixed shift patterns can all be applied at once. It also offers a score and coverage chart showing staffing surpluses and shortfalls, as well as scenario planning that assumes new hires, additional BPO staff, or peak seasons, and employee schedules do not change until the plan is published."
+    },
+    {
+      "id": "2026-12-21-people-01",
+      "title": "Heard at Customer Contact Expo London: when easy calls disappear, so does agents' time to catch their breath",
+      "summary": "In a panel discussion at Customer Contact Expo 2026 in London, AXA Health questioned the assumption that agents will welcome AI taking over the easy calls, because easy calls serve as a break between difficult ones; Sensée suggested an occupancy ceiling of about 85%. A keynote stressed that even if AI speeds up individual tasks, organizational productivity may not rise if reviewing the output takes time, and that frontline staff should be involved from the earliest stages of change."
+    },
+    {
+      "id": "2026-12-21-korea-01",
+      "title": "Survey of 13 public agencies and local governments: none of those that adopted AICC cut agent headcount",
+      "summary": "At a public-sector and local government AICC leaders' forum hosted by the Korea Contact Center Industry Association, a survey of 13 agencies found that 5 already operate AICC while the rest are reviewing or planning it, with maturity mostly at level 1-2 out of 5. None of the adopting agencies had reduced or planned to reduce agent headcount. The Korea Post customer center reported that its chatbot response success rate rose from 70% to 91.7% and its inbound call forecast error fell from 7.6% to 3.5%.",
+      "source": "Prime Economy"
+    },
+    {
+      "id": "2026-12-21-global-01",
+      "title": "BPO/ITES ranks No. 1 among non-IT sectors in India's white-collar hiring with 11% growth, strong for 2 years in a row",
+      "summary": "According to the year-end report from Indian job site Naukri, white-collar hiring from January to November this year rose 5% from last year, and among non-IT sectors BPO/ITES posted the highest growth at 11%. This marks 2 straight years of strength following roughly 10% growth last year, with especially strong demand for freshers and junior staff with 0-3 years of experience in the first half. Over the same period, overall IT hiring was flat, while AI/ML hiring rose 29%."
+    },
+    {
+      "id": "2026-12-21-global-02",
+      "title": "Nigeria's human rights commission launches a call center system for reporting abuses, with agents answering on an Abuja company's platform",
+      "summary": "Nigeria's National Human Rights Commission launched a human rights violation tracking system in Abuja on December 14, allowing citizens to report via the existing short code or VoIP calls within its app. The system is connected to a contact center platform built by Abuja-based Pixels Solutions, which verifies callers and displays relevant records on the agent's screen, and the commission's calls are answered by human agents. The platform was described as supporting AI-led, human-led, and hybrid operations."
+    }
+  ]
+}
