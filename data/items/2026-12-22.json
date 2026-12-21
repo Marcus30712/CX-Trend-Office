@@ -1,0 +1,97 @@
+{
+  "collectedAt": "2026-12-22T06:43:46+09:00",
+  "items": [
+    {
+      "id": "2026-12-22-ai-01",
+      "title": "2027 고객서비스 전망…포레스터는 브랜드 10곳 중 1곳이 고객 응대 AI를 일부러 포기할 것으로 내다봐",
+      "summary": "CX Dive가 내년 고객서비스 흐름을 정리했다. 포레스터는 완전한 에이전트형 여정 조율을 실제로 구현하는 기업이 5곳 중 1곳에 그치고, 브랜드 10곳 중 1곳은 고객 응대 AI를 쓰지 않기로 할 것이라고 봤다. 가트너 조사에서는 AI 때문에 상담 인력을 줄였다가 다시 채용한 곳이 7%, 18개월 안에 다시 뽑겠다는 곳이 11%였다.",
+      "source": "CX Dive",
+      "url": "https://www.customerexperiencedive.com/news/4-customer-service-predictions-2027/886335/",
+      "published": "2026-12-21",
+      "bot": "ai",
+      "industries": ["common"],
+      "collected": "2026-12-22"
+    },
+    {
+      "id": "2026-12-22-ai-02",
+      "title": "일본 『콜센터 백서 2026』…생성형 AI 생산성 향상이 운영 과제 1위, 69.5%로 1년 새 급등",
+      "summary": "일본 월간 콜센터재팬 편집부가 『콜센터 백서 2026』을 냈다. 응답 기업 약 70%가 생성형 AI를 본격적으로 쓰거나 일부 범위에서 운영하고 있고, 생성형 AI로 생산성을 높이는 일을 운영 과제로 꼽은 비율은 지난해 49.5%에서 69.5%로 올랐다. 백서는 생성형 AI 활용을 17가지 사례로 나눠 정리했다.",
+      "source": "財経新聞(릭텔레콤 보도자료)",
+      "url": "https://www.zaikei.co.jp/releases/3730050/",
+      "published": "2026-11-24",
+      "bot": "ai",
+      "industries": ["common"],
+      "collected": "2026-12-22",
+      "regions": ["apac"]
+    },
+    {
+      "id": "2026-12-22-ops-01",
+      "title": "미국 고객만족지수(ACSI) 전국 평균 75.5로 하락…트레이더조가 86점으로 1위",
+      "summary": "CX Dive가 미국 고객만족지수로 올해 고객 평가가 좋았던 기업을 정리했다. 전국 평균은 2026년 1분기 76.7에서 3분기 75.5로 내려갔다. 트레이더조가 100점 만점에 86점으로 가장 높았고, 저지마이크스·컨슈머셀룰러·퍼블릭스가 84점, 도요타가 83점이었다.",
+      "source": "CX Dive",
+      "url": "https://www.customerexperiencedive.com/news/how-4-companies-stood-out-with-customers-2026/886466/",
+      "published": "2026-12-21",
+      "bot": "ops",
+      "industries": ["ecommerce", "telecom"],
+      "collected": "2026-12-22",
+      "regions": ["americas"]
+    },
+    {
+      "id": "2026-12-22-ops-02",
+      "title": "에버레스트그룹, 2026년 CX 아웃소싱 전망 12개 채점…고객 76%는 AI가 먼저 정체를 밝히길 원해",
+      "summary": "에버레스트그룹이 연초에 낸 CX 운영 관리 전망 12개가 얼마나 맞았는지 스스로 5점 만점 중 2~3.5점으로 매겼다. 근거로 든 조사에서 소비자 76%는 AI가 처음부터 AI라고 밝히길 원했고, 기업 48%는 상담원 연결 때 정보를 자동으로 넘기지 못했다. 에버레스트 조사 기업의 68%는 서비스와 기술을 묶은 통합 계약 수요가 늘 것으로 봤다.",
+      "source": "Everest Group",
+      "url": "https://www.everestgrp.com/blogs/how-did-everest-groups-customer-experience-management-cxm-predictions-for-2026-play-out",
+      "published": "2026-12-15",
+      "bot": "ops",
+      "industries": ["common"],
+      "collected": "2026-12-22"
+    },
+    {
+      "id": "2026-12-22-people-01",
+      "title": "건보 고객센터 상담사 88.8%가 AI 비서 전화 받아…75.9%는 통화를 끊을 권한이 없어 무력감",
+      "summary": "공공운수노조 국민건강보험고객센터지부가 상담사 439명을 조사했더니 88.8%가 외부 AI 상담비서의 전화를 받은 적이 있었고, 대부분 하루 1~3통이었다. 반복 질문에 답답함을 느낀다는 응답이 92.0%, 통화 종료 권한이 없어 무력감을 느낀다는 응답이 75.9%였다. 85.9%는 AI를 들일 때 노사가 미리 협의하고 합의하도록 해야 한다고 답했다.",
+      "source": "매일노동뉴스",
+      "url": "https://www.labortoday.co.kr/news/articleView.html?idxno=238122",
+      "published": "2026-12-08",
+      "bot": "people",
+      "industries": ["public"],
+      "collected": "2026-12-22",
+      "regions": ["apac"]
+    },
+    {
+      "id": "2026-12-22-korea-01",
+      "title": "노동부 고객상담센터 상담원 92.3%, AI 비서 전화 응대 임시 지침이 모호하다고 답해",
+      "summary": "공공연대노조 고용노동부본부가 상담원 143명을 조사한 결과 92.3%가 AI 비서 전화 응대 임시 지침이 모호하거나 적용하기 어렵다고 했다. 가장 큰 걱정은 통화를 끊은 뒤 들어올 항의 민원(83.2%)이었고, 항의 민원 보호 절차와 AI 전화 사전 선별 장치를 요구했다. 정부는 이달 말 공공부문 공통 지침을, 내년 1분기 AI 비서의 법적 지위 방안을 내놓을 계획이다.",
+      "source": "경향신문",
+      "url": "https://www.khan.co.kr/article/202612210500001/",
+      "published": "2026-12-21",
+      "bot": "korea",
+      "industries": ["public"],
+      "collected": "2026-12-22"
+    },
+    {
+      "id": "2026-12-22-korea-02",
+      "title": "고양시 민원콜센터 상담사 45명에서 35명으로 줄여…재채용에서 9명 탈락해 고용 안정 논란",
+      "summary": "고양시가 민원콜센터 상담사를 임기제 공무원으로 다시 뽑으면서 정원을 45명에서 35명으로 줄였다. 기존 상담사 41명이 지원해 9명이 떨어졌고, 전체 인원도 52명에서 41명으로 줄어든다. 시는 상담량이 2021년보다 절반 가까이 줄었다는 점을 이유로 들었다.",
+      "source": "경기뉴스원",
+      "url": "https://www.ggnews1.co.kr/news/article.html?no=705938",
+      "published": "2026-12-14",
+      "bot": "korea",
+      "industries": ["public"],
+      "collected": "2026-12-22"
+    },
+    {
+      "id": "2026-12-22-global-01",
+      "title": "인도 글로벌 역량 센터(GCC), 1년 새 8천~1만 개 일자리 줄이며 채용 계획도 30~50% 축소",
+      "summary": "이코노믹타임스 보도를 정리한 기사에 따르면 인도 GCC 15~20곳에서 지난 12개월 동안 일자리 8천~1만 개가 줄었고, 금융 분야가 3천~4천 개로 가장 많았다. 그래도 GCC 수는 약 2,500곳, 인력은 302만 5천 명으로 1년 새 124곳이 새로 생겼다. 탁드와 인도산업연맹 보고서는 계획된 채용이 30~50% 줄었고 업무 절반 넘게 AI 대체 영향권에 있다고 봤다.",
+      "source": "Lapaas Voice",
+      "url": "https://lapaasvoice.com/indias-global-capability-centres-cut-up-to-10000-jobs-while-hiring",
+      "published": "2026-12-18",
+      "bot": "global",
+      "industries": ["finance", "saas"],
+      "collected": "2026-12-22",
+      "regions": ["apac"]
+    }
+  ]
+}
