@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-21T21:47:03.138Z",
+ "generatedAt": "2026-12-21T23:48:51.951Z",
  "lastCollectedAt": "2026-12-22T06:43:46+09:00",
  "itemFiles": [
   "2026-12-22.json",
@@ -124,6 +124,20 @@
   "2026-11.json"
  ],
  "reports": [
+  {
+   "id": "2026-12-22-briefing",
+   "type": "briefing",
+   "date": "2026-12-22",
+   "headline": "AI 확산 속 속도 조절, 현장은 AI 비서 전화 지침을 요구",
+   "itemCount": 6,
+   "ideaCount": 2,
+   "industries": [
+    "common",
+    "public",
+    "finance",
+    "saas"
+   ]
+  },
   {
    "id": "2026-12-21-briefing",
    "type": "briefing",
@@ -713,7 +727,7 @@
    "newCount": 1
   },
   "editor": {
-   "lastRun": "2026-12-21T08:48:24+09:00",
+   "lastRun": "2026-12-22T08:48:40+09:00",
    "newCount": 1
   }
  }
