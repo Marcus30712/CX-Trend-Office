@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-22T21:56:34.050Z",
+ "generatedAt": "2026-12-22T23:48:46.610Z",
  "lastCollectedAt": "2026-12-23T07:15:00+09:00",
  "itemFiles": [
   "2026-12-23.json",
@@ -129,6 +129,20 @@
   "2026-11.json"
  ],
  "reports": [
+  {
+   "id": "2026-12-23-briefing",
+   "type": "briefing",
+   "date": "2026-12-23",
+   "headline": "AI 상담은 커지는데 현장의 부담은 그대로예요",
+   "itemCount": 6,
+   "ideaCount": 2,
+   "industries": [
+    "common",
+    "public",
+    "saas",
+    "telecom"
+   ]
+  },
   {
    "id": "2026-12-22-briefing",
    "type": "briefing",
@@ -733,7 +747,7 @@
    "newCount": 0
   },
   "editor": {
-   "lastRun": "2026-12-22T08:48:40+09:00",
+   "lastRun": "2026-12-23T08:48:38+09:00",
    "newCount": 1
   }
  }
