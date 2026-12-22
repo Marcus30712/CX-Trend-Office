@@ -1,0 +1,88 @@
+{
+  "collectedAt": "2026-12-23T07:15:00+09:00",
+  "items": [
+    {
+      "id": "2026-12-23-ai-01",
+      "title": "세일즈포스, 에이전트포스 추론 엔진 셋을 하나로 합쳐 음성 상담 지연 줄이기",
+      "summary": "세일즈포스가 텍스트용과 음성용으로 나뉘어 있던 에이전트포스 추론 엔진 세 개를 파이썬 기반 그래프 엔진 하나로 바꿨습니다. 이제 AI 상담 에이전트를 한 번 만들면 음성, 웹, 문자, 왓츠앱에 함께 쓸 수 있고, 잡담을 따로 처리하는 추론기를 나란히 돌려 음성봇의 어색한 멈춤을 줄이려 합니다. 새 엔진의 주간 세션 수는 두 배 넘게 늘었다고 합니다.",
+      "source": "CX Today",
+      "url": "https://cxtoday.com/in-brief/salesforce-swaps-three-agentforce-reasoning-engines-for-one-to-tame-voice-lag",
+      "published": "2026-12-21",
+      "bot": "ai",
+      "industries": [
+        "saas"
+      ],
+      "collected": "2026-12-23"
+    },
+    {
+      "id": "2026-12-23-ai-02",
+      "title": "폴리AI, 영국 기업 통화 3건 중 1건이 지나는 감마 통신망에 음성 AI 상담원 직접 탑재",
+      "summary": "음성 AI 기업 폴리AI가 영국 통신사 감마와 손잡고 감마 통신망 위에서 바로 음성 AI 상담원을 돌리기로 했습니다. 감마 망은 영국 기업 통화의 약 3분의 1을 실어 나르며, 웹엑스·팀즈·아마존 커넥트·제네시스 같은 기존 고객센터 위에 회선 변경 없이 얹을 수 있습니다. 기업은 고객센터 시스템을 바꾸지 않고 기존 감마 계정으로 음성 AI를 더할 수 있게 됩니다.",
+      "source": "CX Today",
+      "url": "https://cxtoday.com/in-brief/polyai-embeds-voice-agents-directly-on-gamma-s-uk-network",
+      "published": "2026-12-21",
+      "bot": "ai",
+      "industries": [
+        "telecom"
+      ],
+      "collected": "2026-12-23",
+      "regions": [
+        "europe"
+      ]
+    },
+    {
+      "id": "2026-12-23-ai-03",
+      "title": "토크데스크, AI 제품군 연간 반복 매출 1억 달러 돌파…출시 12개월 만",
+      "summary": "토크데스크의 AI 제품군(CXA)이 정식 출시 약 12개월 만에 연간 반복 매출 1억 달러를 넘겼습니다. 회사 전체 매출 규모는 밝히지 않았지만 전체 반복 매출 성장률은 3년 만에 가장 높았다고 합니다. 사례로 오렌지는 AI 상담의 95%를 사람에게 넘기지 않고 끝냈고, 미국 대형 의료기관은 첫 운영일에 진료 예약 첫 응대 10건 중 7건을 AI가 혼자 처리했다고 소개했습니다.",
+      "source": "ARR Club",
+      "url": "https://www.arr.club/signal/talkdesk-ai-crossed-100m-arr",
+      "published": "2026-12-16",
+      "bot": "ai",
+      "industries": [
+        "saas",
+        "telecom",
+        "public"
+      ],
+      "collected": "2026-12-23"
+    },
+    {
+      "id": "2026-12-23-ops-01",
+      "title": "젠데스크, 인력관리(WFM) 데이터를 AI 분석 화면으로 옮겨…기존 WFM 보고 화면은 2027년 중반 종료",
+      "summary": "젠데스크가 인력관리 데이터를 AI 기반 분석 기능에서 쓰게 하는 비공개 시범 프로그램을 시작했습니다. 관리자는 근무 준수율, 점유율, 처리 시간, 휴가 같은 과거 기록을 티켓·AI 상담원 데이터와 따로 내보내지 않고 함께 볼 수 있습니다. 기존 WFM 보고·모니터링 화면은 2027년 중반에 없어질 예정이라 이를 쓰는 팀은 옮길 준비가 필요합니다.",
+      "source": "CX Today",
+      "url": "https://cxtoday.com/in-brief/zendesk-moves-wfm-data-to-agentic-analytics-ahead-of-mid-2027-retirement",
+      "published": "2026-12-21",
+      "bot": "ops",
+      "industries": [
+        "saas"
+      ],
+      "collected": "2026-12-23"
+    },
+    {
+      "id": "2026-12-23-people-01",
+      "title": "UKG 현장직 9,170명 조사…경영진 91%는 AI가 일을 쉽게 한다지만 현장 65%는 더 힘들어진 부분 있어",
+      "summary": "UKG가 10개국 현장 직원·관리자·경영진 9,170명을 조사했더니, 현장 직원들은 교육 추천(82%)이나 교대 공백을 메워 주는 AI(78%)를 가장 반겼습니다. 경영진 91%는 AI가 현장 일을 쉽게 만든다고 봤지만 현장 직원 65%는 AI 결과를 고치거나 더 빨리 일하라는 압박 등으로 적어도 한 가지는 더 힘들어졌다고 답했습니다. 59%는 회사가 AI가 자기 일에 주는 영향을 물어본 적이 없다고 했습니다.",
+      "source": "UKG",
+      "url": "https://www.ukg.com/blog/human-capital-management/what-frontline-needs-ai-2026-global-frontline-study",
+      "published": "2026-12-07",
+      "bot": "people",
+      "industries": [
+        "common"
+      ],
+      "collected": "2026-12-23"
+    },
+    {
+      "id": "2026-12-23-korea-01",
+      "title": "1366·1388·109 위기개입 상담원 87.1%가 소진 경험, 82.2%는 이직 고민…정규직은 26.7%뿐",
+      "summary": "한국여성민우회가 공공 위기상담 전화(1366, 1388, 109) 상담원 101명을 조사해 국회 토론회에서 발표했습니다. 지난 1년 사이 87.1%가 소진을 겪었고 82.2%가 퇴사나 이직을 생각했으며, 교대 근무자의 58.3%는 수면 장애를 호소했습니다. 정규직은 26.7%에 그쳤고, 전국 1366 센터 19곳 중 10곳이 정원에 못 미쳤습니다.",
+      "source": "여성신문",
+      "url": "https://www.womennews.co.kr/news/articleView.html?idxno=283913",
+      "published": "2026-10-29",
+      "bot": "korea",
+      "industries": [
+        "public"
+      ],
+      "collected": "2026-12-23"
+    }
+  ]
+}
