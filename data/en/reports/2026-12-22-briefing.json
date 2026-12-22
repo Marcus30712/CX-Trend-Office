@@ -1,0 +1,15 @@
+{
+  "_source": "7b0e42869bf3",
+  "headline": "AI keeps spreading but the pace is being adjusted, and frontline agents want guidelines for AI assistant calls",
+  "pmNote": "Good morning, Boss! In Japan's white paper, generative AI productivity rose to the No. 1 operational priority, while Forrester and Gartner see some companies dropping AI or rehiring the staff they cut. As the National Health Insurance call center survey that Park Minji on our people desk found shows, agents want the authority to end AI assistant calls and clear guidelines, so please start with the 2 public-sector center surveys.",
+  "ideas": [
+    {
+      "title": "Log form to prepare for complaints after ending an AI assistant call",
+      "description": "A one-page log for recording, right away, the time, reason, and script used when ending an AI assistant call, to serve as evidence if a complaint comes in."
+    },
+    {
+      "title": "Quiz: pick the opening line that discloses AI up front",
+      "description": "A short quiz where you choose, from sample opening lines for bot and agent connections, the ones that make clear whether it is AI and how to reach a person."
+    }
+  ]
+}

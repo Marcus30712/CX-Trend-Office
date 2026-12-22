@@ -1,0 +1,49 @@
+{
+  "_source": "3f38b51a12d5",
+  "items": [
+    {
+      "id": "2026-12-22-ai-01",
+      "title": "Customer service outlook for 2027: Forrester expects 1 in 10 brands to deliberately abandon customer-facing AI",
+      "summary": "CX Dive rounded up next year's customer service trends. Forrester expects only 1 in 5 companies to actually implement fully agentic journey orchestration, and 1 in 10 brands to decide against using customer-facing AI. In a Gartner survey, 7% of organizations had cut service staff because of AI and then rehired, and 11% said they plan to rehire within 18 months."
+    },
+    {
+      "id": "2026-12-22-ai-02",
+      "title": "Japan's Call Center White Paper 2026: boosting productivity with generative AI becomes the No. 1 operational priority, jumping to 69.5% in 1 year",
+      "summary": "The editorial team of the Japanese monthly Call Center Japan has published its Call Center White Paper 2026. About 70% of responding companies use generative AI in full production or run it in limited areas, and the share naming generative AI productivity gains as an operational priority rose from 49.5% last year to 69.5%. The white paper organizes generative AI use into 17 types of cases.",
+      "source": "Zaikei Shimbun (RIC Telecom press release)"
+    },
+    {
+      "id": "2026-12-22-ops-01",
+      "title": "U.S. American Customer Satisfaction Index (ACSI) national average falls to 75.5; Trader Joe's ranks No. 1 with 86",
+      "summary": "CX Dive used the American Customer Satisfaction Index to highlight the companies customers rated highly this year. The national average fell from 76.7 in Q1 2026 to 75.5 in Q3. Trader Joe's scored highest with 86 out of 100, followed by Jersey Mike's, Consumer Cellular, and Publix at 84 and Toyota at 83."
+    },
+    {
+      "id": "2026-12-22-ops-02",
+      "title": "Everest Group grades its 12 CX outsourcing predictions for 2026; 76% of customers want AI to identify itself up front",
+      "summary": "Everest Group scored how well the 12 CX management predictions it made early in the year held up, giving itself 2-3.5 out of 5. In research it cited, 76% of consumers wanted AI to disclose that it is AI from the start, and 48% of companies failed to pass information automatically when handing off to a live agent. Among companies Everest surveyed, 68% expected rising demand for integrated contracts that bundle services and technology."
+    },
+    {
+      "id": "2026-12-22-people-01",
+      "title": "88.8% of National Health Insurance call center agents have received calls from AI assistants; 75.9% feel powerless without authority to end the call",
+      "summary": "A survey of 439 agents by the National Health Insurance Customer Center branch of the Korean Public Service and Transport Workers' Union found that 88.8% had received calls from external AI assistants, mostly 1-3 a day. 92.0% said they felt frustrated by repetitive questions, and 75.9% felt powerless because they lacked authority to end the call. 85.9% said labor and management should be required to consult and agree in advance before AI is introduced.",
+      "source": "Maeil Labor News"
+    },
+    {
+      "id": "2026-12-22-korea-01",
+      "title": "92.3% of Ministry of Employment and Labor customer center agents say interim guidelines for handling AI assistant calls are unclear",
+      "summary": "A survey of 143 agents by the Ministry of Employment and Labor branch of the Korean Public Solidarity Union found that 92.3% considered the interim guidelines for handling AI assistant calls unclear or hard to apply. Their biggest worry was complaints filed after they end such a call (83.2%), and they called for complaint-protection procedures and a system to screen AI calls in advance. The government plans to issue common public-sector guidelines at the end of this month and a proposal on the legal status of AI assistants in Q1 next year.",
+      "source": "Kyunghyang Shinmun"
+    },
+    {
+      "id": "2026-12-22-korea-02",
+      "title": "Goyang City cuts its civil complaint call center agents from 45 to 35; 9 rejected in rehiring, sparking job-security concerns",
+      "summary": "Goyang City reduced the headcount of its civil complaint call center from 45 to 35 as it rehired agents as fixed-term public servants. Of 41 existing agents who applied, 9 were not selected, and total staffing will shrink from 52 to 41. The city cited call volume having fallen by nearly half compared with 2021.",
+      "source": "Gyeonggi News1"
+    },
+    {
+      "id": "2026-12-22-global-01",
+      "title": "India's global capability centers (GCCs) cut 8,000-10,000 jobs in 1 year and scale back hiring plans by 30-50%",
+      "summary": "According to an article summarizing Economic Times reporting, 15-20 GCCs in India shed 8,000-10,000 jobs over the past 12 months, with financial services hit hardest at 3,000-4,000. Even so, India now has about 2,500 GCCs employing 3.025 million people, with 124 new centers opening in 1 year. A joint report involving the Confederation of Indian Industry found planned hiring down 30-50% and more than half of the work exposed to AI replacement."
+    }
+  ]
+}

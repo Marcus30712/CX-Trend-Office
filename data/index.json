@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-21T23:48:51.951Z",
+ "generatedAt": "2026-12-22T00:24:34.053Z",
  "lastCollectedAt": "2026-12-22T06:43:46+09:00",
  "itemFiles": [
   "2026-12-22.json",
@@ -80,6 +80,7 @@
   "items/2026-12-19.json",
   "items/2026-12-20.json",
   "items/2026-12-21.json",
+  "items/2026-12-22.json",
   "reports/2026-01-review.json",
   "reports/2026-02-review.json",
   "reports/2026-03-review.json",
@@ -106,6 +107,7 @@
   "reports/2026-12-18-briefing.json",
   "reports/2026-12-19-weekly.json",
   "reports/2026-12-21-briefing.json",
+  "reports/2026-12-22-briefing.json",
   "reports/2026-q1-review.json",
   "reports/2026-q2-review.json",
   "reports/2026-q3-review.json"
@@ -136,7 +138,8 @@
     "public",
     "finance",
     "saas"
-   ]
+   ],
+   "enHeadline": "AI keeps spreading but the pace is being adjusted, and frontline agents want guidelines for AI assistant calls"
   },
   {
    "id": "2026-12-21-briefing",
