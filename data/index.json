@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-23T21:48:10.638Z",
+ "generatedAt": "2026-12-23T23:48:48.962Z",
  "lastCollectedAt": "2026-12-24T06:43:45+09:00",
  "itemFiles": [
   "2026-12-24.json",
@@ -132,6 +132,19 @@
   "2026-11.json"
  ],
  "reports": [
+  {
+   "id": "2026-12-24-briefing",
+   "type": "briefing",
+   "date": "2026-12-24",
+   "headline": "AI가 빨라져도 해결은 아직 사람 몫, 현장 보호와 권한이 숙제",
+   "itemCount": 5,
+   "ideaCount": 2,
+   "industries": [
+    "common",
+    "public",
+    "telecom"
+   ]
+  },
   {
    "id": "2026-12-23-briefing",
    "type": "briefing",
@@ -751,7 +764,7 @@
    "newCount": 1
   },
   "editor": {
-   "lastRun": "2026-12-23T08:48:38+09:00",
+   "lastRun": "2026-12-24T08:48:38+09:00",
    "newCount": 1
   }
  }
