@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-22T23:48:46.610Z",
+ "generatedAt": "2026-12-23T00:24:09.775Z",
  "lastCollectedAt": "2026-12-23T07:15:00+09:00",
  "itemFiles": [
   "2026-12-23.json",
@@ -84,6 +84,7 @@
   "items/2026-12-20.json",
   "items/2026-12-21.json",
   "items/2026-12-22.json",
+  "items/2026-12-23.json",
   "reports/2026-01-review.json",
   "reports/2026-02-review.json",
   "reports/2026-03-review.json",
@@ -111,6 +112,7 @@
   "reports/2026-12-19-weekly.json",
   "reports/2026-12-21-briefing.json",
   "reports/2026-12-22-briefing.json",
+  "reports/2026-12-23-briefing.json",
   "reports/2026-q1-review.json",
   "reports/2026-q2-review.json",
   "reports/2026-q3-review.json"
@@ -141,7 +143,8 @@
     "public",
     "saas",
     "telecom"
-   ]
+   ],
+   "enHeadline": "AI customer service keeps growing, but the frontline burden hasn't eased"
   },
   {
    "id": "2026-12-22-briefing",

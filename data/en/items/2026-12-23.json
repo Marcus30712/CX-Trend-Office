@@ -1,0 +1,36 @@
+{
+  "_source": "81de6446ed8a",
+  "items": [
+    {
+      "id": "2026-12-23-ai-01",
+      "title": "Salesforce merges 3 Agentforce reasoning engines into 1 to reduce voice lag",
+      "summary": "Salesforce replaced the 3 Agentforce reasoning engines, previously split between text and voice, with a single Python-based graph engine. AI service agents can now be built once and used across voice, web, SMS, and WhatsApp, and a separate reasoner that handles small talk runs in parallel to reduce awkward pauses in voice bots. Weekly sessions on the new engine have reportedly more than doubled."
+    },
+    {
+      "id": "2026-12-23-ai-02",
+      "title": "PolyAI embeds voice AI agents directly on Gamma's network, which carries 1 in 3 UK business calls",
+      "summary": "Voice AI company PolyAI has partnered with UK telecom provider Gamma to run voice AI agents directly on Gamma's network. Gamma's network carries about 1/3 of UK business calls, and the agents can sit on top of existing contact centers such as Webex, Teams, Amazon Connect, and Genesys without changing lines. Businesses will be able to add voice AI through their existing Gamma accounts without replacing their contact center systems."
+    },
+    {
+      "id": "2026-12-23-ai-03",
+      "title": "Talkdesk's AI product suite passes $100 million in annual recurring revenue, 12 months after launch",
+      "summary": "Talkdesk's AI product suite (CXA) passed $100 million in annual recurring revenue about 12 months after its general release. The company did not disclose its total revenue, but said overall recurring revenue growth was the highest in 3 years. As examples, Orange resolved 95% of AI conversations without handing them to a person, and a large US healthcare provider had AI handle 7 out of 10 first contacts for appointment scheduling on its 1st day of operation."
+    },
+    {
+      "id": "2026-12-23-ops-01",
+      "title": "Zendesk moves workforce management (WFM) data into AI analytics; legacy WFM reporting retires in mid-2027",
+      "summary": "Zendesk has launched a private pilot program that lets workforce management data be used in its AI-powered analytics. Managers can view historical records such as adherence, occupancy, handle time, and time off alongside ticket and AI agent data without exporting them separately. The existing WFM reporting and monitoring screens are scheduled to be retired in mid-2027, so teams that use them need to prepare to migrate."
+    },
+    {
+      "id": "2026-12-23-people-01",
+      "title": "UKG survey of 9,170 frontline workers: 91% of executives say AI makes work easier, but 65% of frontline staff say some part got harder",
+      "summary": "UKG surveyed 9,170 frontline employees, managers, and executives in 10 countries and found that frontline workers most welcomed AI for training recommendations (82%) and for filling shift gaps (78%). While 91% of executives believed AI makes frontline work easier, 65% of frontline employees said at least 1 thing had become harder, such as having to fix AI output or pressure to work faster. 59% said their company had never asked them how AI affects their work."
+    },
+    {
+      "id": "2026-12-23-korea-01",
+      "title": "87.1% of 1366, 1388, and 109 crisis counselors report burnout, 82.2% consider leaving; only 26.7% are permanent staff",
+      "summary": "Korea Womenlink surveyed 101 counselors on public crisis hotlines (1366, 1388, and 109) and presented the results at a National Assembly forum. In the past 1 year, 87.1% experienced burnout and 82.2% considered quitting or changing jobs, while 58.3% of shift workers reported sleep problems. Only 26.7% were permanent employees, and 10 of the 19 1366 centers nationwide were below their staffing quotas.",
+      "source": "Women's News"
+    }
+  ]
+}

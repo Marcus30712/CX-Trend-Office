@@ -1,0 +1,15 @@
+{
+  "_source": "e1fa2f22f724",
+  "headline": "AI customer service keeps growing, but the frontline burden hasn't eased",
+  "pmNote": "Good morning, Boss! AI customer service is growing fast: Talkdesk's AI revenue hit $100 million, and Salesforce and PolyAI are expanding voice AI. But in the UKG survey that Park Minji on our people desk found, 65% of frontline workers said AI has made some part of their work harder, and 87.1% of Korean crisis counselors have experienced burnout. Please look at the news about people before the news about tools.",
+  "ideas": [
+    {
+      "title": "Card for logging moments when AI made my job harder",
+      "description": "A weekly card for writing down, one line at a time, moments when you had to fix AI output or felt pressure to work faster, and sharing them with your manager."
+    },
+    {
+      "title": "Burnout self-check after crisis counseling shifts",
+      "description": "A checklist for reviewing burnout signs such as sleep, fatigue, and thoughts of quitting in 1 minute after a shift."
+    }
+  ]
+}
