@@ -1,0 +1,32 @@
+{
+  "_source": "68b8750e26b7",
+  "items": [
+    {
+      "id": "2026-12-24-ai-01",
+      "title": "As AI agents increasingly call on customers' behalf, a proposal for telecom contact centers to set up separate AI-only channels and numbers",
+      "summary": "In a talk for the SK Broadband newsroom, Professor Lee Seung-hoon of Gachon University said that handling AI agents that contact companies on customers' behalf is a challenge not just for the contact center but for product, marketing, and IT together. He proposed opening public information such as rate plans and outages to AI, while routing cancellation and early-termination-fee checks back to the subscriber through a callback or phone verification, and setting up dedicated AI numbers and queues. He also cited Klarna, which cut support staff after adopting AI, saw quality drop, and then rehired.",
+      "source": "ZDNet Korea"
+    },
+    {
+      "id": "2026-12-24-ops-01",
+      "title": "ContactBabel US study: AI leads on handle time, but humans win on first-call resolution, accuracy, and satisfaction",
+      "summary": "ContactBabel surveyed 175 US contact centers and 1,000 consumers. 66% of companies said AI does better on average handle time, but they rated humans better on first-call resolution (41% vs. 26%), information accuracy (49% vs. 28%), and customer satisfaction (62% vs. 12%). 61% of consumers who had used AI support said AI understands their problem less well than a person. 50% said their AI met cost-saving expectations, but only 25% said it met customer satisfaction expectations."
+    },
+    {
+      "id": "2026-12-24-people-01",
+      "title": "Analysis of 5,000 frontline workers: only 19% feel fully equipped and empowered to solve customer problems",
+      "summary": "An analysis of 5,000 frontline workers by The Josh Bersin Company with Workday found that only 19% feel they have enough tools and authority to meet customer service goals. Companies whose frontline workers can deliver real solutions were 82% likely to hit their business goals. In a separate survey, 77% of frontline managers said company systems do not give them the help they need to resolve issues."
+    },
+    {
+      "id": "2026-12-24-korea-01",
+      "title": "KCTU emergency survey of 708 call center workers: 88.9% of agents who took AI assistant calls report negative effects",
+      "summary": "A survey of 708 public- and private-sector agents on December 17-18 by the Korean Confederation of Trade Unions' joint council of call center workers found that 76.3% had received a support call placed by an AI assistant in the past 2 weeks, and 41.1% received 1 or more a day on average. 88.9% of those who had taken such calls experienced negative effects such as more emotional labor and mental stress, and 79.2% named the authority to refuse or end the call as the most urgent protection. The Ministry of the Interior and Safety said it would prepare interim guidelines on AI phone inquiries in the public sector with related ministries within the month.",
+      "source": "Kyunghyang Shinmun"
+    },
+    {
+      "id": "2026-12-24-global-01",
+      "title": "Argentina's knowledge service exports hit a record $10.493 billion over 1 year, up 10.2%",
+      "summary": "According to Argentine industry group Argencon, knowledge-based service exports, including business services and IT, reached $10.493 billion in the 12 months through June 2026, up 10.2% from 1 year earlier. That beat the previous high of $10.085 billion for the 12 months through March. The figures are based on data from Argentina's national statistics agency (INDEC)."
+    }
+  ]
+}

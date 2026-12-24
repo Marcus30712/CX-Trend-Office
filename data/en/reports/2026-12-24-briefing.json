@@ -1,0 +1,15 @@
+{
+  "_source": "0fc7f87eaf7d",
+  "headline": "AI is getting faster, but resolution is still a human job, and protecting and empowering frontline staff is the task ahead",
+  "pmNote": "Good morning, Boss! The survey Choi Eunjin on our Korea desk brought in shows that 88.9% of agents who took calls from AI assistants felt a negative impact, and a US study likewise found AI ahead only on handle time, while humans led on first-call resolution and satisfaction. Setting up a separate AI channel and giving agents the authority to end calls looks urgent, so please start with the call center worker survey and the ContactBabel numbers.",
+  "ideas": [
+    {
+      "title": "Practice cards for when to end an AI assistant call",
+      "description": "Short practice cards where learners decide, case by case, whether to keep handling a call placed by an AI assistant, route it to an identity-verification callback, or end it."
+    },
+    {
+      "title": "Quiz: spot the calls humans handle better",
+      "description": "A quiz on which inquiries are better handled by AI or by a person, judged by handle time, first-call resolution, and accuracy."
+    }
+  ]
+}
