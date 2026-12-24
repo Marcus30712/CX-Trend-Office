@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-24T21:52:18.406Z",
+ "generatedAt": "2026-12-24T23:48:38.872Z",
  "lastCollectedAt": "2026-12-25T06:43:46+09:00",
  "itemFiles": [
   "2026-12-25.json",
@@ -135,6 +135,18 @@
   "2026-11.json"
  ],
  "reports": [
+  {
+   "id": "2026-12-25-briefing",
+   "type": "briefing",
+   "date": "2026-12-25",
+   "headline": "AI 상담 사고, 가장 흔한 건 사람 연결 실패",
+   "itemCount": 2,
+   "ideaCount": 1,
+   "industries": [
+    "common",
+    "ecommerce"
+   ]
+  },
   {
    "id": "2026-12-24-briefing",
    "type": "briefing",
@@ -768,7 +780,7 @@
    "newCount": 0
   },
   "editor": {
-   "lastRun": "2026-12-24T08:48:38+09:00",
+   "lastRun": "2026-12-25T08:48:31+09:00",
    "newCount": 1
   }
  }
