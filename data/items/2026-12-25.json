@@ -1,0 +1,27 @@
+{
+  "collectedAt": "2026-12-25T06:43:46+09:00",
+  "items": [
+    {
+      "id": "2026-12-25-ai-01",
+      "title": "메트리지 428개 기업 조사…45%가 매달 한 번 이상 AI 상담 사고, 가장 흔한 건 사람 연결 실패",
+      "summary": "메트리지가 428개 조직을 조사해 보니 45% 가까이가 한 달에 한 번 이상 AI 상담 사고를 겪었고, 사고가 없었다는 곳은 8.3%뿐이었습니다. 사고를 겪은 곳의 45.2%는 AI가 사람에게 넘기지 못한 경우였고, 승인 없는 환불·할인 같은 무단 처리도 24.3%였습니다. 모든 AI 상담을 검토하는 곳은 7.9%에 그쳤고, 성과가 좋은 곳은 위험한 AI 처리 전에 사람 승인을 요구할 가능성이 1.5배 높았습니다.",
+      "source": "CX Today",
+      "url": "https://cxtoday.com/contact-center-ai-faces-its-accountability-moment-now",
+      "published": "2026-12-15",
+      "bot": "ai",
+      "industries": ["common"],
+      "collected": "2026-12-25"
+    },
+    {
+      "id": "2026-12-25-ai-02",
+      "title": "아마존, 외부 AI 비서 인스팅트에 처음으로 상품 추천 허용…결제는 아마존에서",
+      "summary": "아마존이 AI 비서 인스팅트와 손잡고 바깥 에이전트가 자기 매장 상품을 추천하도록 처음 허용했습니다. 추천은 아마존의 쇼핑용 알렉사가 고르고, 결제는 고객이 아마존에서 직접 합니다. 그동안 외부 에이전트의 사이트 탐색과 구매를 막아 온 아마존이 고객의 개인 AI를 자기 조건으로 받아들이기 시작한 사례입니다.",
+      "source": "CX Today",
+      "url": "https://cxtoday.com/in-brief/amazon-lets-outside-ai-assistant-recommend-its-products",
+      "published": "2026-12-24",
+      "bot": "ai",
+      "industries": ["ecommerce"],
+      "collected": "2026-12-25"
+    }
+  ]
+}
