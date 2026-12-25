@@ -1,7 +1,7 @@
 """휴대폰 폭으로 화면을 열어 확인하고 스크린샷을 남긴다.
 사용법: python3 tests/screens.py [데이터 폴더=tests/fixtures/data]
 """
-import functools, http.server, json, os, re, shutil, subprocess, sys, tempfile, threading, time
+import functools, glob, http.server, json, os, re, shutil, subprocess, sys, tempfile, threading, time
 from playwright.sync_api import sync_playwright
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -27,19 +27,156 @@ SEEN = f"try {{ localStorage.getItem('cxto.version') || localStorage.setItem('cx
 
 
 class Quiet(http.server.SimpleHTTPRequestHandler):
-    """조용한 확인용 서버. slow = (파일 이름 끝, 초)로 두면 그 파일만 늦게 준다"""
+    """조용한 확인용 서버. slow = (파일 이름 끝, 초)로 두면 그 파일만 늦게 주고, cut = 파일 이름 끝으로 두면 그 파일은 연결을 끊는다"""
     slow = None
+    cut = None
 
     def log_message(self, *a):
         pass
 
     def do_GET(self):
-        if self.slow and self.path.split('?')[0].endswith(self.slow[0]):
+        path = self.path.split('?')[0]
+        if self.cut and path.endswith(self.cut):
+            return
+        if self.slow and path.endswith(self.slow[0]):
             time.sleep(self.slow[1])
         try:
             super().do_GET()
         except (BrokenPipeError, ConnectionResetError):
             pass
+
+
+def serve(directory):
+    web = http.server.ThreadingHTTPServer(('127.0.0.1', 0), functools.partial(Quiet, directory=directory))
+    threading.Thread(target=web.serve_forever, daemon=True).start()
+    return web, f'http://127.0.0.1:{web.server_address[1]}/index.html'
+
+
+def phone(browser, used=True, seen=True, locale='ko-KR'):
+    """새 휴대폰 하나. used: 쓰던 휴대폰(사용법을 본 뒤), seen: 이번 판의 바뀐 점도 본 뒤"""
+    c = browser.new_context(viewport={'width': 390, 'height': 844}, device_scale_factor=2, locale=locale)
+    if used:
+        c.add_init_script("try { localStorage.setItem('cxto.tourDone', 'true'); } catch (e) {}")
+    if used and seen:
+        c.add_init_script(SEEN)
+    return c.new_page()
+
+
+def morning_checks(browser):
+    """어젯밤 켜 둔 앱을 아침에 다시 띄우면: 새 보고가 저절로 뜨고, 쓰던 글과 읽던 자리는 그대로다"""
+    data = 'tests/screens/morning'
+    dst = os.path.join(ROOT, data)
+    shutil.rmtree(dst, ignore_errors=True)
+    shutil.copytree(os.path.join(ROOT, 'tests/fixtures/data'), dst)
+    os.remove(os.path.join(dst, 'reports/2027-01-01-monthly.json'))
+    with open(os.path.join(dst, 'reports/2026-12-05-weekly.json'), encoding='utf-8') as f:
+        weekly = json.load(f)
+    story = {'id': '2026-12-05-ai-01', 'title': '오늘 아침에 들어온 소식', 'summary': '확인용 요약 문장입니다.', 'source': 'Example', 'url': 'https://example.com/morning',
+             'published': '2026-12-04', 'bot': 'ai', 'industries': ['ecommerce'], 'collected': '2026-12-05'}
+    weekly['itemIds'] = [story['id'], *weekly['itemIds']]
+    today = {'reports/2026-12-05-weekly.json': weekly, 'items/2026-12-05.json': {'collectedAt': '2026-12-05T06:45:00+09:00', 'items': [story]}}
+    web, base = serve(ROOT)
+    came = "document.querySelector('.feed')?.innerText.includes('검수자')"
+
+    def night(at='#/'):
+        for name in today:
+            if os.path.exists(os.path.join(dst, name)):
+                os.remove(os.path.join(dst, name))
+        subprocess.run(['node', 'tools/build-index.mjs', data], cwd=ROOT, check=True, capture_output=True)
+        page = phone(browser)
+        page.clock.set_fixed_time('2026-12-02T23:00:00+09:00')
+        page.goto(f'{base}?data={data}#/')
+        page.wait_for_function('navigator.serviceWorker.controller !== null')
+        page.wait_for_selector('.pm-card')
+        page.wait_for_timeout(500)   # 저장 장치가 홈의 소식을 받아 둘 때까지
+        page.evaluate('(h) => { location.hash = h; }', at)
+        page.wait_for_timeout(300)
+        return page
+
+    def publish(page):
+        for name, body in today.items():
+            with open(os.path.join(dst, name), 'w', encoding='utf-8') as f:
+                json.dump(body, f, ensure_ascii=False)
+        subprocess.run(['node', 'tools/build-index.mjs', data], cwd=ROOT, check=True, capture_output=True)
+        page.clock.set_fixed_time('2026-12-05T09:00:00+09:00')
+
+    def morning(page):
+        publish(page)
+        page.evaluate("document.dispatchEvent(new Event('visibilitychange'))")
+
+    def subway(page, how):
+        """홈만 본 뒤 인터넷이 끊겨도, 새 보고서의 소식까지 열린다"""
+        page.wait_for_timeout(1200)
+        page.context.set_offline(True)
+        page.evaluate("location.hash = '#/reports/2026-12-05-weekly'")
+        soon(page, "document.querySelector('h1')?.innerText.includes('검수자')", f'morning: {how} 오프라인에서 새 보고서가 안 열림')
+        check(story['title'] in page.inner_text('#app'), f'morning: {how} 오프라인에서 새 보고서의 소식이 비어 있음')
+        page.context.set_offline(False)
+
+    def soon(page, js, msg, ms=4000):
+        try:
+            page.wait_for_function(js, timeout=ms)
+        except Exception:
+            check(False, msg)
+
+    page = night()
+    check('검수자' not in page.inner_text('.feed'), 'morning: 확인용 데이터에 새 보고가 벌써 있음')
+    page.evaluate("document.body.style.minHeight = '3000px'; window.scrollTo(0, 500)")
+    morning(page)
+    soon(page, came, 'morning: 앱을 다시 띄웠는데 어제 화면에 머묾')
+    check('검수자' in page.inner_text('.feed .row') and page.evaluate('scrollY') == 0, 'morning: 새 보고가 왔는데 홈 맨 위가 안 보임')
+    page.screenshot(path=os.path.join(OUT, 'morning.png'))
+    subway(page, '다시 띄운 뒤')
+    page.context.close()
+
+    # 아침에 앱을 새로 열어 홈만 본 날도 마찬가지
+    page = night()
+    page.goto('about:blank')
+    publish(page)
+    page.goto(f'{base}?data={data}#/')
+    soon(page, came, 'morning: 새로 열었는데 새 보고가 안 보임')
+    subway(page, '새로 연 뒤')
+    page.context.close()
+
+    # 다시 띄운 순간에는 인터넷이 아직 안 될 때가 있다 (아이폰에서 흔하다)
+    page = night()
+    Quiet.cut = '/index.json'
+    morning(page)
+    page.wait_for_timeout(600)
+    check('검수자' not in page.inner_text('.feed') and page.locator('.feed .row').count() > 0, 'morning: 인터넷이 안 될 때 어제 화면마저 사라짐')
+    Quiet.cut = None
+    soon(page, came, 'morning: 다시 띄운 순간 인터넷이 안 됐다가 됐는데 어제 화면에 머묾')
+    page.context.close()
+
+    # 설정에서 쓰던 글은 지워지지 않고, 홈으로 가면 새 보고가 있다
+    page = night('#/settings')
+    page.fill('#posts-key', '붙여 넣던 글')
+    morning(page)
+    page.wait_for_timeout(900)
+    check(page.input_value('#posts-key') == '붙여 넣던 글', 'morning: 설정에서 쓰던 글이 지워짐')
+    page.click('#nav a[href="#/"]')
+    soon(page, came, 'morning: 설정에 있다가 홈으로 갔는데 어제 화면')
+    page.context.close()
+
+    # 읽던 보고서는 그 자리 그대로
+    page = night('#/reports/2026-12-02-briefing')
+    page.evaluate("document.body.style.minHeight = '3000px'; window.scrollTo(0, 300); document.querySelector('#app h1').dataset.old = '1'")
+    morning(page)
+    soon(page, "!document.querySelector('[data-old]')", 'morning: 보고서를 읽던 화면이 새 소식으로 바뀌지 않음')
+    check(page.evaluate('scrollY') == 300 and page.evaluate('location.hash') == '#/reports/2026-12-02-briefing', 'morning: 읽던 자리를 잃음')
+    page.context.close()
+
+    # 새 보고를 받는 사이 다른 화면으로 가면, 늦게 온 홈이 그 화면을 덮지 않는다
+    page = night()
+    Quiet.slow = ('2026-12-05-weekly.json', 1)
+    morning(page)
+    page.wait_for_timeout(300)
+    page.click('#nav a[href="#/reports"]')
+    page.wait_for_timeout(1500)
+    Quiet.slow = None
+    check(page.inner_text('h1') == '보고서' and page.get_attribute('#nav a[href="#/reports"]', 'aria-current') == 'page', f'morning: 늦게 온 홈이 다른 화면을 덮음 ({page.inner_text("h1")})')
+    page.context.close()
+    web.shutdown()
 
 
 def update_checks(browser):
@@ -50,19 +187,9 @@ def update_checks(browser):
     for n in filter(None, names):
         os.makedirs(os.path.dirname(os.path.join(site, n)), exist_ok=True)
         shutil.copy(os.path.join(ROOT, n), os.path.join(site, n))
-    web = http.server.ThreadingHTTPServer(('127.0.0.1', 0), functools.partial(Quiet, directory=site))
-    threading.Thread(target=web.serve_forever, daemon=True).start()
-    base = f'http://127.0.0.1:{web.server_address[1]}/index.html'
+    web, base = serve(site)
     with open(os.path.join(site, 'sw.js'), encoding='utf-8') as f:
         sw = f.read()
-
-    def phone(used=True, seen=True, locale='ko-KR'):
-        c = browser.new_context(viewport={'width': 390, 'height': 844}, device_scale_factor=2, locale=locale)
-        if used:
-            c.add_init_script("try { localStorage.setItem('cxto.tourDone', 'true'); } catch (e) {}")
-        if used and seen:
-            c.add_init_script(SEEN)
-        return c.new_page()
 
     def release(ver, build, note):
         with open(os.path.join(site, 'config/version.json'), 'w', encoding='utf-8') as f:
@@ -83,7 +210,7 @@ def update_checks(browser):
         page.wait_for_function("document.querySelector('#update img').complete")
         page.screenshot(path=os.path.join(OUT, f'{name}.png'))
 
-    page = phone()
+    page = phone(browser)
     page.goto(f'{base}#/settings')
     page.wait_for_function('navigator.serviceWorker.controller !== null')
     page.fill('#call-name', '민수')
@@ -149,13 +276,13 @@ def update_checks(browser):
     page.context.close()
 
     # 처음 온 사람에게는 사용법만 보인다
-    page = phone(used=False)
+    page = phone(browser, used=False)
     page.goto(f'{base}#/')
     page.wait_for_selector('.tour')
     check(page.locator('#tour').count() == 1 and page.locator('#update').count() == 0, 'update: 처음 온 사람에게 바뀐 점을 알림')
     page.context.close()
 
-    page = phone(seen=False, locale='en-US')
+    page = phone(browser, seen=False, locale='en-US')
     page.goto(f'{base}#/')
     page.wait_for_function('navigator.serviceWorker.controller !== null')
     page.wait_for_selector('#update-ok')
@@ -254,6 +381,11 @@ with sync_playwright() as p:
     arc_dir = os.path.join(ROOT, 'tests/screens/archive-data')
     _sh.rmtree(arc_dir, ignore_errors=True)
     _sh.copytree(os.path.join(ROOT, DATA), arc_dir)
+    # 실제 데이터로 돌릴 때: 진짜 지난 기록 위에 확인용 1월을 덮어쓰면 1분기 돌아보기 등이 없는 소식을 가리키게 된다. 사본에서는 먼저 비운다
+    for d in ['archive', 'en/archive']:
+        _sh.rmtree(os.path.join(arc_dir, d), ignore_errors=True)
+    for f in glob.glob(os.path.join(arc_dir, 'reports/*-review.json')) + glob.glob(os.path.join(arc_dir, 'en/reports/*-review.json')):
+        os.remove(f)
     os.makedirs(os.path.join(arc_dir, 'archive/items'), exist_ok=True)
     arc_items = [dict(id=f'2026-01-arc-{b}-01', archive=True, bot=b, title=f'1월 {n} 소식', summary='확인용 요약 문장입니다.', source='Example',
                       url=f'https://example.com/arc-{b}', published='2026-01-15', collected='2026-12-08', industries=['common'], **({'regions': ['apac']} if b == 'global' else {}))
@@ -545,9 +677,10 @@ with sync_playwright() as p:
         p3.goto(url); p3.reload(); p3.wait_for_selector('.feed .row')
         check('새로 바뀐 헤드라인' in p3.inner_text('.feed'), 'offline: 온라인인데 새 데이터가 안 보임 (저장본에 갇힘)')
 
-    # ---- 새 버전 창 ----
+    # ---- 새 버전 창, 아침에 다시 띄우기 ----
     if len(sys.argv) == 1:
         update_checks(browser)
+        morning_checks(browser)
 
     # ---- 영어 화면 (설계 docs/superpowers/specs/2026-12-11-english-design.md) ----
     # 기본 시험 데이터에는 가짜 영어를 만들어 붙이고, 실제 data/ 를 넣으면 그 번역 그대로 본다.

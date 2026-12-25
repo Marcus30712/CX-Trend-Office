@@ -1,11 +1,11 @@
 {
- "ver": "v1.1",
+ "ver": "v1.2",
  "note": [
-  "새 버전이 나오면 바뀐 점과 다시 시작하기 버튼이 있는 창이 떠요",
-  "설정의 업데이트 칸에서 바뀐 점을 언제든 다시 볼 수 있어요"
+  "앱을 밤새 켜 두어도 아침에 다시 보면 새 브리핑이 저절로 떠요",
+  "홈만 본 날에도 새 보고서를 저장해 둬서 인터넷이 끊겨도 열려요"
  ],
  "note_en": [
-  "When a new version is out, a window shows what changed and a Restart button",
-  "You can see what changed any time under Updates in Settings"
+  "Leave the app open overnight and the new briefing appears by itself in the morning",
+  "New reports are saved even if you only look at Home, so they open offline"
  ]
 }

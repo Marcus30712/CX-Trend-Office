@@ -2,7 +2,7 @@ import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
 import { execFileSync } from 'node:child_process';
-import { checkForUpdate, shortVersion, shouldAutoCheck, isNewer, notesOf, changedSince, isEditing } from '../lib/update.js';
+import { checkForUpdate, shortVersion, shouldAutoCheck, shouldRefresh, isNewer, notesOf, changedSince, isEditing } from '../lib/update.js';
 import { renderSettings, renderUpdate } from '../app/views.js';
 import { hasHangul } from '../lib/i18n.js';
 import { fileURLToPath } from 'node:url';
@@ -40,6 +40,14 @@ test('자동 확인은 30분에 한 번만', () => {
   assert.equal(shouldAutoCheck(0, t), true);
   assert.equal(shouldAutoCheck(t - 10 * 60e3, t), false);
   assert.equal(shouldAutoCheck(t - 31 * 60e3, t), true);
+});
+
+test('앱을 다시 띄웠을 때 새 보고를 묻는 간격: 오늘 보고가 있으면 10분, 아직 없으면 15초', () => {
+  const t = Date.parse('2026-12-07T09:00:00+09:00');
+  assert.equal(shouldRefresh(t, t + 5 * 60e3, true), false);
+  assert.equal(shouldRefresh(t, t + 10 * 60e3, true), true);
+  assert.equal(shouldRefresh(t, t + 5e3, false), false, '한꺼번에 여러 번 묻지 않게');
+  assert.equal(shouldRefresh(t, t + 15e3, false), true, '어젯밤 화면이면 10분을 기다리지 않는다');
 });
 
 test('설정: 업데이트 칸에 판 번호와 버튼 두 개', () => {
