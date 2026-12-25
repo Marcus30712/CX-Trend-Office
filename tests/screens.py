@@ -1,7 +1,7 @@
 """휴대폰 폭으로 화면을 열어 확인하고 스크린샷을 남긴다.
 사용법: python3 tests/screens.py [데이터 폴더=tests/fixtures/data]
 """
-import functools, http.server, os, sys, threading
+import functools, http.server, json, os, re, shutil, subprocess, sys, tempfile, threading, time
 from playwright.sync_api import sync_playwright
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -20,11 +20,176 @@ def check(cond, msg):
     if not cond:
         failures.append(msg)
 
+with open(os.path.join(ROOT, 'config/version.json'), encoding='utf-8') as f:
+    VER = json.load(f)['ver']
+# 이번 판의 바뀐 점은 이미 본 것으로 둔다 (새 버전 창은 update_checks 에서 따로 확인)
+SEEN = f"try {{ localStorage.getItem('cxto.version') || localStorage.setItem('cxto.version', '\"{VER}\"'); }} catch (e) {{}}"
+
+
+class Quiet(http.server.SimpleHTTPRequestHandler):
+    """조용한 확인용 서버. slow = (파일 이름 끝, 초)로 두면 그 파일만 늦게 준다"""
+    slow = None
+
+    def log_message(self, *a):
+        pass
+
+    def do_GET(self):
+        if self.slow and self.path.split('?')[0].endswith(self.slow[0]):
+            time.sleep(self.slow[1])
+        try:
+            super().do_GET()
+        except (BrokenPipeError, ConnectionResetError):
+            pass
+
+
+def update_checks(browser):
+    """새 버전 창: 진짜로 새 판을 올려 보고, 창이 뜨고 다시 시작하면 바뀌는지 본다"""
+    site = tempfile.mkdtemp()
+    names = subprocess.run(['git', 'ls-files', '-z', '--cached', '--others', '--exclude-standard', '--', 'app', 'lib', 'assets', 'config', 'data', 'index.html', 'manifest.webmanifest', 'sw.js'],
+                           cwd=ROOT, capture_output=True, text=True, check=True).stdout.split('\0')
+    for n in filter(None, names):
+        os.makedirs(os.path.dirname(os.path.join(site, n)), exist_ok=True)
+        shutil.copy(os.path.join(ROOT, n), os.path.join(site, n))
+    web = http.server.ThreadingHTTPServer(('127.0.0.1', 0), functools.partial(Quiet, directory=site))
+    threading.Thread(target=web.serve_forever, daemon=True).start()
+    base = f'http://127.0.0.1:{web.server_address[1]}/index.html'
+    with open(os.path.join(site, 'sw.js'), encoding='utf-8') as f:
+        sw = f.read()
+
+    def phone(used=True, seen=True, locale='ko-KR'):
+        c = browser.new_context(viewport={'width': 390, 'height': 844}, device_scale_factor=2, locale=locale)
+        if used:
+            c.add_init_script("try { localStorage.setItem('cxto.tourDone', 'true'); } catch (e) {}")
+        if used and seen:
+            c.add_init_script(SEEN)
+        return c.new_page()
+
+    def release(ver, build, note):
+        with open(os.path.join(site, 'config/version.json'), 'w', encoding='utf-8') as f:
+            json.dump({'ver': ver, 'note': note, 'note_en': ['Something new']}, f, ensure_ascii=False)
+        path = os.path.join(site, 'sw.js')
+        with open(path, 'w', encoding='utf-8') as f:
+            f.write(re.sub(r"const CACHE = 'cxto-[0-9a-f]{8}'", f"const CACHE = 'cxto-{build}'", sw))
+        at = time.time() + 60 * int(ver.split('.')[1]) + 60   # 확인용 서버는 초 단위로만 새것을 알아본다: 판마다 시각을 벌려 둔다
+        os.utime(path, (at, at))
+
+    def look_for_update(page):
+        page.evaluate('navigator.serviceWorker.getRegistration().then((r) => r.update()).then(() => true)')
+
+    def version(page):
+        return page.evaluate("fetch('config/version.json').then((r) => r.json()).then((j) => j.ver)")
+
+    def picture(page, name):
+        page.wait_for_function("document.querySelector('#update img').complete")
+        page.screenshot(path=os.path.join(OUT, f'{name}.png'))
+
+    page = phone()
+    page.goto(f'{base}#/settings')
+    page.wait_for_function('navigator.serviceWorker.controller !== null')
+    page.fill('#call-name', '민수')
+    page.click('#whats-new')
+    check(f'{VER}에서 바뀐 점' in page.inner_text('#update') and page.locator('#update li').count() >= 1, 'update: 설정에서 바뀐 점이 안 보임')
+    picture(page, 'update-whats-new')
+    page.click('#update-ok')
+    page.goto(f'{base}#/')
+    page.wait_for_selector('.pm-card')
+
+    release('v98.0', 'aaaaaaa1', ['첫째 바뀐 점이에요', '둘째는 <b>글자 그대로</b> 보여요'])
+    look_for_update(page)
+    page.wait_for_selector('#update-go', timeout=10000)
+    said = page.inner_text('#update')
+    check(all(x in said for x in ['새 버전이 나왔어요', f'{VER} → v98.0', '첫째 바뀐 점이에요', '<b>글자 그대로</b>', '다시 시작하기', '나중에', 'X 글 열쇠']), f'update: 창에 빠진 글이 있음 ({said})')
+    picture(page, 'update')
+    check(version(page) == VER, 'update: 누르기도 전에 새 화면으로 바뀜')
+
+    page.click('#update-later')
+    page.click('#nav a[href="#/reports"]')
+    page.wait_for_selector('.feed')
+    page.wait_for_timeout(200)
+    check(page.locator('#update').count() == 0, 'update: 나중에를 눌렀는데 또 뜸')
+    page.goto(f'{base}#/settings')
+    page.wait_for_selector('#check-update')
+    page.click('#check-update')
+    page.wait_for_selector('#update-go')
+    t = time.time()
+    with page.expect_navigation():
+        page.click('#update-go')
+    page.wait_for_selector('.toast')
+    check(time.time() - t < 4, f'update: 다시 시작하는 데 {time.time() - t:.1f}초 (첫 방문한 그 자리에서도 바로 바뀌어야 한다)')
+    check('v98.0로 바뀌었어요' in page.inner_text('.toast'), f'update: 바뀌었다는 알림이 없음 ({page.inner_text(".toast")})')
+    page.screenshot(path=os.path.join(OUT, 'update-done.png'))
+    check(page.locator('#update').count() == 0 and page.inner_text('#app-version') == 'v98.0' and page.input_value('#call-name') == '민수', 'update: 다시 시작한 뒤 판 번호나 설정이 이상함')
+    left = page.evaluate("caches.keys().then((k) => k.filter((x) => x.startsWith('cxto-') && x !== 'cxto-data'))")
+    check(left == ['cxto-aaaaaaa1'], f'update: 옛 화면 저장본이 남음 {left}')
+
+    # 설정을 고치는 중에는 기다렸다가, 다른 화면으로 가면 뜬다
+    release('v98.1', 'aaaaaaa2', ['셋째 바뀐 점'])
+    look_for_update(page)
+    page.wait_for_function("navigator.serviceWorker.getRegistration().then((r) => r.waiting !== null)")
+    page.wait_for_timeout(400)
+    check(page.locator('#update').count() == 0, 'update: 설정을 고치는 중에 창이 끼어듦')
+    page.click('#nav a[href="#/"]')
+    page.wait_for_selector('#update-go')
+    # 창이 떠 있는 사이 더 새것이 나오면 그 내용으로 바뀐다
+    release('v98.2', 'aaaaaaa3', ['넷째 바뀐 점'])
+    look_for_update(page)
+    page.wait_for_function("document.getElementById('update')?.innerText.includes('넷째 바뀐 점')", timeout=10000)
+    page.keyboard.press('Escape')
+    check(page.locator('#update').count() == 0, 'update: Esc로 닫히지 않음')
+    # 나중에를 눌렀어도 앱을 다시 열면 다시 알려 준다
+    page.reload()
+    page.wait_for_selector('#update-go', timeout=10000)
+
+    # 창 없이 새 버전으로 열렸으면(앱을 완전히 닫았다 연 경우) 바뀐 점을 한 번만
+    page.evaluate("localStorage.setItem('cxto.version', '\"v0.9\"')")
+    page.click('#update-later')
+    page.reload()
+    page.wait_for_selector('#update-ok')
+    check('v98.0에서 바뀐 점' in page.inner_text('#update'), 'update: 창 없이 바뀌었을 때 바뀐 점을 안 알려 줌')
+    page.context.close()
+
+    # 처음 온 사람에게는 사용법만 보인다
+    page = phone(used=False)
+    page.goto(f'{base}#/')
+    page.wait_for_selector('.tour')
+    check(page.locator('#tour').count() == 1 and page.locator('#update').count() == 0, 'update: 처음 온 사람에게 바뀐 점을 알림')
+    page.context.close()
+
+    page = phone(seen=False, locale='en-US')
+    page.goto(f'{base}#/')
+    page.wait_for_function('navigator.serviceWorker.controller !== null')
+    page.wait_for_selector('#update-ok')
+    check('What’s new in v98.2' in page.inner_text('#update'), 'update: 영어 화면의 바뀐 점 제목이 이상함')
+    # 바뀐 점을 읽는 사이에 더 새것이 나오면, 확인을 누른 다음에 이어서 뜬다
+    release('v98.3', 'aaaaaaa4', ['다섯째'])
+    look_for_update(page)
+    page.wait_for_function("navigator.serviceWorker.getRegistration().then((r) => r.waiting !== null)")
+    page.wait_for_timeout(400)
+    check(page.locator('#update-go').count() == 0, 'update: 읽던 바뀐 점 창이 갑자기 바뀜')
+    page.click('#update-ok')
+    page.wait_for_selector('#update-go', timeout=10000)
+    check('Something new' in page.inner_text('#update') and not re.search('[가-힣]', page.inner_text('#update')), 'update: 영어 화면의 창에 한국어가 섞임')
+    picture(page, 'en-update')
+    # 화면이 뜨기도 전에 새 버전이 기다리고 있어도, 창은 고른 언어와 지금 번호로 뜬다
+    page.click('#update-later')
+    Quiet.slow = ('index.json', 1)
+    page.reload()
+    page.wait_for_selector('#update-go', timeout=10000)
+    Quiet.slow = None
+    said = page.inner_text('#update')
+    check('v98.2 → v98.3' in said and not re.search('[가-힣]', said), f'update: 화면이 뜨기 전에 창이 먼저 떠서 언어나 번호가 틀림 ({said[:60]})')
+    page.context.close()
+    web.shutdown()
+    shutil.rmtree(site)
+
+
 with sync_playwright() as p:
     browser = p.chromium.launch(executable_path='/usr/bin/google-chrome')
-    ctx = browser.new_context(viewport={'width': 390, 'height': 844}, device_scale_factor=2, locale='ko-KR')
+    # 설정 파일을 바꿔치기하는 점검(X 글, LinkedIn)이 있어 저장 장치는 끈다. 저장 장치는 아래 오프라인과 새 버전 창에서 따로 본다
+    ctx = browser.new_context(viewport={'width': 390, 'height': 844}, device_scale_factor=2, locale='ko-KR', service_workers='block')
     # 기존 화면 확인은 첫 방문 사용법 카드를 이미 본 것으로 둔다 (사용법 카드는 아래에서 따로 확인)
     ctx.add_init_script("try { if (!sessionStorage.getItem('cxto.test.keepTour')) localStorage.setItem('cxto.tourDone', 'true'); } catch (e) {}")
+    ctx.add_init_script(SEEN)
     page = ctx.new_page()
     errors = []
     page.on('console', lambda m: m.type == 'error' and errors.append(m.text))
@@ -209,8 +374,9 @@ with sync_playwright() as p:
     check(page.url == before and len(page.context.pages) == n_pages, 'linkedin: 첫 누름에 다른 창이 열림')
     check(page.get_attribute('.lipost a.li-open', 'data-copied') == '1', 'linkedin: 첫 누름 뒤 복사 상태가 아님')
     # 폰(터치 화면)에서는 공유 창을 띄운다: 다른 창을 열지 않고 글 전체를 넘긴다
-    cm = browser.new_context(viewport={'width': 390, 'height': 844}, has_touch=True, is_mobile=True, locale='ko-KR')
+    cm = browser.new_context(viewport={'width': 390, 'height': 844}, has_touch=True, is_mobile=True, locale='ko-KR', service_workers='block')
     cm.add_init_script("try { localStorage.setItem('cxto.tourDone', 'true'); } catch (e) {}")
+    cm.add_init_script(SEEN)
     cm.route('**/config/office.json*', li_route)
     cm.add_init_script("window.__shared = []; navigator.share = (d) => { window.__shared.push(d); return Promise.resolve(); };")
     pm = cm.new_page()
@@ -349,6 +515,7 @@ with sync_playwright() as p:
     shutil.copytree(os.path.join(ROOT, DATA), live)
     c3 = browser.new_context(viewport={'width': 390, 'height': 844}, service_workers='allow', locale='ko-KR')
     c3.add_init_script("try { localStorage.setItem('cxto.tourDone', 'true'); } catch (e) {}")
+    c3.add_init_script(SEEN)
     p3 = c3.new_page()
     url = f'{BASE}/index.html?data=tests/screens/data#/'
     p3.goto(url); p3.wait_for_selector('#app > *')
@@ -365,7 +532,7 @@ with sync_playwright() as p:
     check('볼 수 있어요' in p3.inner_text('.offline'), f"offline: 설정의 오프라인 상태가 준비됨이 아님 ({p3.inner_text('.offline')})")
     p3.click('#check-update'); p3.wait_for_function("document.getElementById('update-status').textContent.includes('다시 눌러')")
     import re as _re
-    check(_re.fullmatch(r'[0-9a-f]{8}', p3.inner_text('#app-version') or '') is not None, f"update: 화면 버전이 이상함 ({p3.inner_text('#app-version')})")
+    check(p3.inner_text('#app-version') == VER and _re.fullmatch(r'[0-9a-f]{8}', p3.inner_text('#app-build') or '') is not None, f"update: 화면 버전이 이상함 ({p3.inner_text('#app-version')} {p3.inner_text('#app-build')})")
     c3.set_offline(False)
     p3.goto(f'{BASE}/index.html?data=tests/screens/data#/settings'); p3.wait_for_selector('#check-update')
     p3.click('#check-update'); p3.wait_for_function("document.getElementById('update-status').textContent.includes('최신')", timeout=10000)
@@ -377,6 +544,10 @@ with sync_playwright() as p:
         _json.dump(idx, open(idx_path, 'w', encoding='utf-8'), ensure_ascii=False)
         p3.goto(url); p3.reload(); p3.wait_for_selector('.feed .row')
         check('새로 바뀐 헤드라인' in p3.inner_text('.feed'), 'offline: 온라인인데 새 데이터가 안 보임 (저장본에 갇힘)')
+
+    # ---- 새 버전 창 ----
+    if len(sys.argv) == 1:
+        update_checks(browser)
 
     # ---- 영어 화면 (설계 docs/superpowers/specs/2026-12-11-english-design.md) ----
     # 기본 시험 데이터에는 가짜 영어를 만들어 붙이고, 실제 data/ 를 넣으면 그 번역 그대로 본다.
@@ -391,6 +562,7 @@ with sync_playwright() as p:
         _sp.run(['node', 'tools/build-index.mjs', en_data], cwd=ROOT, check=True, capture_output=True)
     ce = browser.new_context(viewport={'width': 390, 'height': 844}, device_scale_factor=2, locale='en-US')
     ce.add_init_script("try { localStorage.setItem('cxto.tourDone', 'true'); } catch (e) {}")
+    ce.add_init_script(SEEN)
     pe = ce.new_page()
     pe.on('console', lambda m: m.type == 'error' and errors.append(m.text))
     HANGUL_LEFT = """() => { const c = document.body.cloneNode(true);
@@ -408,6 +580,7 @@ with sync_playwright() as p:
     # ?lang=en 링크로 들어온 뒤 다른 화면으로 가도 영어 유지 (휴대폰 언어가 한국어여도)
     ck = browser.new_context(viewport={'width': 390, 'height': 844}, locale='ko-KR')
     ck.add_init_script("try { localStorage.setItem('cxto.tourDone', 'true'); } catch (e) {}")
+    ck.add_init_script(SEEN)
     pk = ck.new_page()
     pk.goto(f'{BASE}/index.html?data={en_data}&lang=en#/'); pk.wait_for_selector('#lang-select')
     pk.goto(f'{BASE}/index.html?data={en_data}#/reports'); pk.reload(); pk.wait_for_selector('#nav a')
