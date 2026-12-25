@@ -14,7 +14,7 @@ import { latestCurrent } from '../lib/pm.js';
 import { openPostFiles } from '../lib/posts.js';
 import { openSealedFiles } from '../lib/advice.js';
 import { seoulDate } from '../lib/dates.js';
-import { checkForUpdate, shortVersion, shouldAutoCheck, notesOf, changedSince, isEditing } from '../lib/update.js';
+import { checkForUpdate, shortVersion, shouldAutoCheck, shouldRefresh, notesOf, changedSince, isEditing } from '../lib/update.js';
 import { reportMarkdown } from './markdown.js';
 import { COPY, DETAIL, SETTINGS, UPDATE_UI, setLang, getLang } from './copy.js';
 import { pickLang, langParam } from '../lib/lang.js';
@@ -26,7 +26,7 @@ import { dataBase } from './params.js';
 const DATA = dataBase(location.search);
 const SEEN_KEY = 'cxto.lastSeen';
 
-const state = { about: null, koConfig: null, rawIndex: null, config: null, index: null, industry: 'all', items: null, reports: new Map(), tourStep: null };
+const state = { about: null, koConfig: null, rawIndex: null, indexAt: 0, config: null, index: null, industry: 'all', items: null, reports: new Map(), tourStep: null };
 
 export async function loadIndex(base) {
   try {
@@ -114,12 +114,17 @@ async function allReports() {
 
 const byId = (list) => new Map(list.map((it) => [it.id, it]));
 
-async function route() {
+let routeSeq = 0; // 받는 사이에 다른 화면으로 갔으면 늦게 온 화면은 버린다
+
+// keepPlace: 보던 화면을 새 소식으로 다시 그릴 때 읽던 자리를 지킨다. toTop: 새 보고가 왔으니 홈을 맨 위부터 보여 준다
+async function route({ keepPlace = false, toTop = false } = {}) {
+  const seq = ++routeSeq;
   const app = document.getElementById('app');
   const nav = document.getElementById('nav');
   const [, section, arg, sub] = (location.hash.replace(/^#/, '') || '/').split('/');
   const key = decodeURIComponent(arg ?? '');
   let html;
+  let copyText;
   let tab = 'home';
   if (section === 'reports' && key) {
     tab = 'reports';
@@ -128,7 +133,7 @@ async function route() {
     const map = byId(rep?.type === 'review' ? await archiveItems(entry?.months) : await items());
     html = renderReport(rep, map, state.config, callName());
     // 문서용 복사 버튼이 쓸 글을 미리 만들어 둔다 (클립보드 쓰기는 클릭 순간에 바로 해야 해서)
-    state.copyText = rep ? reportMarkdown(rep, map, state.config) : '';
+    copyText = rep ? reportMarkdown(rep, map, state.config) : '';
   } else if (section === 'reports') {
     tab = 'reports';
     html = renderReports(state.index);
@@ -179,14 +184,18 @@ async function route() {
       latestReport, callName: callName(),
     });
   }
+  if (seq !== routeSeq) return;
+  if (copyText !== undefined) state.copyText = copyText;
   const chipsLeft = document.querySelector('.chips')?.scrollLeft;
+  const y = window.scrollY;
   app.innerHTML = html;
   keepChipInView(chipsLeft);
   if (document.getElementById('card-canvas')) setupCard();
   nav.innerHTML = renderNav(tab);
   if (state.tourStep !== null) showTour(state.tourStep);
   offerUpdate(); // 글을 고치던 화면에서 미뤄 둔 새 버전 창
-  if (section) window.scrollTo(0, 0);
+  if (section ? !keepPlace : toTop) window.scrollTo(0, 0);
+  else if (keepPlace) window.scrollTo(0, y);
 }
 
 // 카드뉴스 만들기: 글꼴·로고를 받은 뒤 그리고, 칸을 고칠 때마다 다시 그린다
@@ -344,10 +353,37 @@ function toast(text) {
   setTimeout(() => el.remove(), 5000);
 }
 
-// 앱을 다시 띄울 때 조용히 새 화면 파일을 확인한다 (30분에 한 번)
+// ---- 어젯밤 켜 둔 앱을 아침에 다시 띄워도 새 보고가 보이게 ----
+const haveToday = () => latestCurrent(state.index)?.date === seoulDate(new Date());
+
+// 목차를 다시 받아, 더 새것이면 화면을 새로 그린다
+async function refreshData() {
+  state.indexAt = Date.now();
+  const raw = await loadIndex(DATA);
+  if (!raw || !(raw.generatedAt > (state.rawIndex?.generatedAt ?? ''))) return;
+  const before = latestCurrent(state.index)?.id;
+  state.rawIndex = raw;
+  applyLang(getLang()); // 받아 둔 글을 비우고 새 목차를 쓴다
+  // 글을 쓰던 화면은 다시 그리지 않는다(쓰던 글이 지워진다). 다음 화면부터 새 소식이 보인다
+  if (!isEditing(location.hash)) await route({ keepPlace: true, toTop: latestCurrent(state.index)?.id !== before });
+  keepOfflineCopies();
+}
+
+// 앱을 다시 띄웠거나 연결이 돌아왔을 때(now: 쉬는 시간 없이 바로 묻는다).
+// 그 순간에는 인터넷이 아직 안 되어 저장본을 받기도 하므로, 연결이 막 돌아왔거나 오늘 보고가 없으면 잠시 뒤 두 번 더 묻는다.
+function comeBack({ now = false } = {}) {
+  if (!state.config || !(now || shouldRefresh(state.indexAt, Date.now(), haveToday()))) return;
+  refreshData();
+  for (const ms of [2000, 8000]) setTimeout(() => { if (now || !haveToday()) refreshData(); }, ms);
+}
+window.addEventListener('online', () => comeBack({ now: true }));
+
+// 앱을 다시 띄울 때 조용히 새 보고를 묻고, 30분에 한 번은 새 화면 파일도 확인한다
 let lastAutoCheck = Date.now();
 document.addEventListener('visibilitychange', async () => {
-  if (document.visibilityState !== 'visible' || !shouldAutoCheck(lastAutoCheck, Date.now())) return;
+  if (document.visibilityState !== 'visible') return;
+  comeBack();
+  if (!shouldAutoCheck(lastAutoCheck, Date.now())) return;
   lastAutoCheck = Date.now();
   await checkForUpdate(await swRegistration(), navigator.onLine !== false);
 });
@@ -598,6 +634,7 @@ async function start() {
   applyTheme();
   [state.koConfig, state.about] = await Promise.all([fetch('config/office.json').then((r) => r.json()), getJson('config/version.json')]);
   state.rawIndex = await loadIndex(DATA);
+  state.indexAt = Date.now();
   // ?lang=en 링크로 들어오면 그 선택을 저장해 다른 화면으로 가도 유지한다
   const param = langParam(location.search);
   if (param) {
@@ -609,21 +646,23 @@ async function start() {
   }
   applyLang(pickLang({ param, saved: store.get('cxto.lang', null), navLang: navigator.language }));
   if (!store.get('cxto.tourDone', false)) state.tourStep = 0;
-  window.addEventListener('hashchange', route);
+  window.addEventListener('hashchange', () => route());
   greetVersion();
-  route();
+  await route();
+  keepOfflineCopies();
 }
 
-// 첫 방문에는 저장 장치가 페이지를 맡기 전에 데이터를 받아 와서 저장본이 비어 있다.
-// 저장 장치가 맡은 직후 한 번 더 받아 두어, 바로 오프라인이 되어도 홈과 최근 보고서가 보이게 한다.
-async function warmOfflineData() {
+// 최근 30일치를 휴대폰에 저장해 둔다 (설정 화면의 약속). 저장 장치가 남기는 목록 가운데 아직 없는 파일과,
+// 하루에 여러 번 바뀔 수 있는 오늘 파일만 받는다. 받은 파일은 저장 장치(sw.js)가 저장한다.
+async function keepOfflineCopies() {
+  const index = state.rawIndex;
+  if (!index || !globalThis.caches || !navigator.serviceWorker?.controller) return;
   try {
-    const index = await getJson(`${DATA}/index.json`);
-    if (!index) return;
-    // 저장 장치가 남기는 목록과 똑같이 받아 둔다 (data/index.json 은 이미 받음)
-    const files = dataKeepList(index).filter((p) => p !== 'data/index.json').map((p) => `${DATA}/${p.slice('data/'.length)}`);
-    await Promise.all(files.map((u) => fetch(u, { cache: 'no-store' }).catch(() => null)));
-  } catch { /* 실패해도 다음 방문 때 채워짐 */ }
+    const have = new Set((await (await caches.open('cxto-data')).keys()).map((r) => r.url));
+    const today = seoulDate(new Date());
+    const files = dataKeepList(index).map((p) => new URL(`${DATA}/${p.slice('data/'.length)}`, location.href).href);
+    await Promise.all(files.filter((u) => !have.has(u) || u.includes(today)).map((u) => fetch(u, { cache: 'no-store' }).catch(() => null)));
+  } catch { /* 실패해도 다음에 앱을 열 때 채워짐 */ }
 }
 
 function registerOffline() {
@@ -632,7 +671,8 @@ function registerOffline() {
   let reloaded = false;
   let first = !navigator.serviceWorker.controller;
   navigator.serviceWorker.addEventListener('controllerchange', () => {
-    if (first) { first = false; warmOfflineData(); return; }
+    // 첫 방문에는 저장 장치가 페이지를 맡기 전에 데이터를 받아 와서 저장본이 비어 있다
+    if (first) { first = false; keepOfflineCopies(); return; }
     if (reloaded) return;
     reloaded = true;
     location.reload();
