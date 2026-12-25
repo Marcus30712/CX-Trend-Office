@@ -1,0 +1,76 @@
+{
+  "collectedAt": "2026-12-26T06:52:29+09:00",
+  "items": [
+    {
+      "id": "2026-12-26-ai-01",
+      "title": "트윌리오, 고객의 AI 비서와 기업을 잇는 'Poppy' 규약에 합류",
+      "summary": "통신 플랫폼 트윌리오가 개인 AI 에이전트용 공개 규약 Poppy의 100곳 넘는 설계 파트너 중 하나로 들어가 실제 연결 통로를 만들고 있다. 기업은 한 번 연결한 뒤 고객의 AI가 할 수 있는 일을 정하고, 실행 전에 정확한 조건을 승인받게 할 수도 있다. AI 비서를 막거나 확인 없이 받아들이는 것 사이의 중간 길로 소개됐다.",
+      "source": "CX Today",
+      "url": "https://cxtoday.com/in-brief/twilio-joins-poppy-protocol-to-connect-consumer-ai-agents-with-businesses",
+      "published": "2026-12-22",
+      "bot": "ai",
+      "industries": [
+        "common"
+      ],
+      "collected": "2026-12-26"
+    },
+    {
+      "id": "2026-12-26-ops-01",
+      "title": "3분기 세계 클라우드 고객센터(CCaaS) 매출 26억 달러, 1년 새 21.3% 증가…NiCE가 근소한 1위",
+      "summary": "조사기관 메트리지는 2026년 3분기 세계 CCaaS 매출을 26억 달러로 집계했고, 전년 같은 분기보다 21.3% 늘었다. 점유율은 NiCE 21.7%, 제네시스 21.4%로 거의 붙어 있고 파이브나인이 11.9%다. 이름이 나온 업체 중에서는 점유율 2.7%의 시스코가 27.7%로 가장 빨리 컸다.",
+      "source": "CX Today",
+      "url": "https://cxtoday.com/in-brief/ccaas-revenue-hits-2-6bn-in-q3-as-nice-holds-narrow-lead",
+      "published": "2026-12-24",
+      "bot": "ops",
+      "industries": [
+        "saas"
+      ],
+      "collected": "2026-12-26"
+    },
+    {
+      "id": "2026-12-26-ops-02",
+      "title": "젠데스크, 컨택센터 추가 기능의 월 83달러 정가를 공개 가격표에서 내려",
+      "summary": "젠데스크가 12월 14일에서 21일 사이 상담원 1인당 월 83달러이던 컨택센터 추가 기능 가격을 공개 페이지에서 지우고 견적 문의로 바꿨다. 7월에 50달러에서 올린 지 약 반년 만이다. 이제 구매 담당자는 영업팀에 묻지 않고는 젠데스크 고객센터 비용을 다른 곳과 비교하기 어려워졌다.",
+      "source": "CX Today",
+      "url": "https://cxtoday.com/in-brief/zendesk-removes-83-contact-center-add-on-price-from-public-page",
+      "published": "2026-12-21",
+      "bot": "ops",
+      "industries": [
+        "saas"
+      ],
+      "collected": "2026-12-26"
+    },
+    {
+      "id": "2026-12-26-korea-01",
+      "title": "인터로이드, 기존 상담 조직은 두고 AI를 단계적으로 들이는 통합 AICC 플랫폼 출시",
+      "summary": "음성 AI 기업 인터로이드가 사람 상담원과 AI 콜봇·챗봇을 한 환경에서 함께 운영하는 AI 컨택센터 플랫폼을 내놨다. 전화와 채팅 모두 AI가 먼저 받고, 전화 고객이 원하면 상담원에게 넘긴다. 관리자는 한 화면에서 AI와 상담원 운영 상태를 함께 보며, 기존 운영 체계를 유지한 채 AI 효과를 검증하도록 설계했다는 설명이다.",
+      "source": "서울경제TV",
+      "url": "https://www.sentv.co.kr/article/view/sentv202612230075",
+      "published": "2026-12-23",
+      "bot": "korea",
+      "industries": [
+        "common"
+      ],
+      "regions": [
+        "apac"
+      ],
+      "collected": "2026-12-26"
+    },
+    {
+      "id": "2026-12-26-global-01",
+      "title": "남아공 BPO를 타운십 안으로…소웨토 자불라니·알렉산드라에 세 곳 운영 중인 Safe-Hub 모델",
+      "summary": "남아공 사회적기업 AMANDLA는 BPO 센터를 타운십 안에 여는 Safe-Hub 모델을 소개했다. 2023년 자불라니에 첫 센터를, 2024년 두 번째 센터를, 2025년 알렉산드라 센터를 열었고 운영 파트너는 BPO 기업 머천츠다. 첫 개소 뒤 지역 소요로 운영이 끊긴 적은 없었다고 밝혔다.",
+      "source": "BPESA",
+      "url": "https://www.bpesa.org.za/news/member-news/784-the-business-case-for-moving-bpo-into-townships3.html",
+      "published": "2026-12-02",
+      "bot": "global",
+      "industries": [
+        "common"
+      ],
+      "regions": [
+        "mea"
+      ],
+      "collected": "2026-12-26"
+    }
+  ]
+}
