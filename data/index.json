@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-25T21:52:29.756Z",
+ "generatedAt": "2026-12-25T23:53:28.564Z",
  "lastCollectedAt": "2026-12-26T06:52:29+09:00",
  "itemFiles": [
   "2026-12-26.json",
@@ -138,6 +138,20 @@
   "2026-11.json"
  ],
  "reports": [
+  {
+   "id": "2026-12-26-weekly",
+   "type": "weekly",
+   "date": "2026-12-26",
+   "headline": "이번 주: AI 비서 전화가 상담사 일상이 되자 응대 종료 권한 요구가 커지고, AI 성과를 다시 따져 보는 목소리가 늘었다",
+   "itemCount": 7,
+   "ideaCount": 3,
+   "industries": [
+    "common",
+    "public",
+    "finance",
+    "saas"
+   ]
+  },
   {
    "id": "2026-12-25-briefing",
    "type": "briefing",
@@ -784,7 +798,7 @@
    "newCount": 1
   },
   "editor": {
-   "lastRun": "2026-12-25T08:48:31+09:00",
+   "lastRun": "2026-12-26T08:52:44+09:00",
    "newCount": 1
   }
  }
