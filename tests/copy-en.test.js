@@ -16,10 +16,11 @@ function leaves(v, path = '', out = new Map()) {
   else out.set(path, v);
   return out;
 }
-const NAMES = ['COPY', 'DETAIL', 'ADVICE', 'SETTINGS', 'TOUR', 'TOUR_UI'];
+const NAMES = ['COPY', 'DETAIL', 'ADVICE', 'SETTINGS', 'TOUR', 'TOUR_UI', 'UPDATE_UI'];
 
 test('영어 화면 글자: 한국어와 같은 모양, 한글 없음', () => {
   const ko = Object.fromEntries(NAMES.map((n) => [n, copy[n]]));
+  for (const n of NAMES) assert.ok(ko[n], n);
   copy.setLang('en');
   const en = Object.fromEntries(NAMES.map((n) => [n, copy[n]]));
   assert.notEqual(en.COPY, ko.COPY);

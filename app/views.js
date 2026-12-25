@@ -1,7 +1,7 @@
 import { isStale, botHasNew } from '../lib/status.js';
 import { filterReports, itemsForIndustry, itemsForBot } from '../lib/feed.js';
 import { seoulDate } from '../lib/dates.js';
-import { COPY, DETAIL, SETTINGS, TOUR, TOUR_UI, ADVICE, koDate, weekdayOf, getLang } from './copy.js';
+import { COPY, DETAIL, SETTINGS, TOUR, TOUR_UI, UPDATE_UI, ADVICE, koDate, weekdayOf, getLang } from './copy.js';
 import { hasHangul } from '../lib/i18n.js';
 import { ROLES } from '../lib/advice.js';
 import { paragraphs } from '../lib/text.js';
@@ -523,7 +523,7 @@ export function renderIdeas(ideas) {
 
 const row = (label, value) => `<li class="kv"><span>${label}</span><span>${value}</span></li>`;
 
-export function renderSettings({ config, index, items, prefs, offline, standalone, now, appVersion = '' }) {
+export function renderSettings({ config, index, items, prefs, offline, standalone, now, ver = '', appVersion = '' }) {
   const st = officeStats(index, items, config, now);
   const lang = getLang();
   const formatSeoul = (d) => formatSeoulIn(d, lang);
@@ -559,8 +559,9 @@ export function renderSettings({ config, index, items, prefs, offline, standalon
     + `</ul><p class="muted">${SETTINGS.items(st.itemCount)} · ${SETTINGS.reports(st.briefingCount, st.weeklyCount, st.monthlyCount, st.quarterlyCount)}</p><ul class="kvs small">${industries}</ul></section>`
     + `<section class="panel"><h2 class="label">${SETTINGS.tourLabel}</h2><p class="muted">${SETTINGS.tourHelp}</p><button type="button" class="btn" id="tour-replay">${SETTINGS.tourButton}</button></section>`
     + `<section class="panel"><h2 class="label">${SETTINGS.updateLabel}</h2><p class="muted">${SETTINGS.updateHelp}</p>`
-    + `<p>${SETTINGS.appVersion} <b id="app-version">${escapeHtml(appVersion || '-')}</b></p>`
-    + `<button type="button" class="btn" id="check-update">${SETTINGS.updateButton}</button>`
+    + `<p>${SETTINGS.appVersion} <b id="app-version">${escapeHtml(ver || '-')}</b> <small id="app-build">${escapeHtml(appVersion)}</small></p>`
+    + `<div class="btn-row"><button type="button" class="btn" id="check-update">${SETTINGS.updateButton}</button>`
+    + `<button type="button" class="btn" id="whats-new">${SETTINGS.whatsNew}</button></div>`
     + `<p class="muted" id="update-status" role="status" aria-live="polite"></p></section>`
     + `<section class="panel"><h2 class="label">${SETTINGS.offlineLabel}</h2><p class="offline ${offline}" role="status">${off}</p></section>`
     + `<section class="panel"><label class="label" for="posts-key">${SETTINGS.postsKeyLabel}</label><p class="muted">${SETTINGS.postsKeyHelp}</p>`
@@ -583,5 +584,20 @@ export function renderTour(step, callName = DEFAULT_CALL) {
     + `<h2 id="tour-title">${escapeHtml(applyName(card.title, callName, getLang()))}</h2>`
     + `<p>${escapeHtml(applyName(card.body, callName, getLang()))}</p>`
     + `<button type="button" class="btn primary" id="tour-next" data-step="${i}">${last ? TOUR_UI.start : TOUR_UI.next}</button>`
+    + `</section></div>`;
+}
+
+// 새 버전 창. done: 이미 바뀐 뒤에 무엇이 바뀌었는지만 보여 줄 때
+export function renderUpdate({ from = '', to = '', notes = [], done = false }) {
+  const versions = from && to && from !== to ? `${from} → ${to}` : to;
+  return `<div class="tour-backdrop"><section class="tour update" role="dialog" aria-modal="true" aria-labelledby="update-title" tabindex="-1">`
+    + pmImg('brief', COPY.pmAlt, 'tour-art')
+    + `<h2 id="update-title">${escapeHtml(done ? UPDATE_UI.changed(to) : UPDATE_UI.title)}</h2>`
+    + (done || !versions ? '' : `<p class="tour-step">${escapeHtml(versions)}</p>`)
+    + (notes.length ? `<ul class="update-notes">${notes.map((n) => `<li>${escapeHtml(n)}</li>`).join('')}</ul>` : '')
+    + (done
+      ? `<button type="button" class="btn primary" id="update-ok">${UPDATE_UI.ok}</button>`
+      : `<p class="update-keep">${UPDATE_UI.keep}</p><button type="button" class="btn primary" id="update-go">${UPDATE_UI.go}</button>`
+        + `<button type="button" class="btn" id="update-later">${UPDATE_UI.later}</button>`)
     + `</section></div>`;
 }
