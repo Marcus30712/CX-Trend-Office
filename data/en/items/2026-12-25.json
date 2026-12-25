@@ -1,0 +1,15 @@
+{
+  "_source": "2ae7bc51b98f",
+  "items": [
+    {
+      "id": "2026-12-25-ai-01",
+      "title": "Metrigy survey of 428 companies: 45% have an AI support incident at least once a month, most often a failed handoff to a human",
+      "summary": "A Metrigy survey of 428 organizations found that close to 45% experienced an AI support incident at least once a month, and only 8.3% reported none. Among those with incidents, 45.2% involved AI failing to hand off to a human, and 24.3% involved unauthorized actions such as unapproved refunds or discounts. Only 7.9% review every AI interaction, and top performers were 1.5 times more likely to require human approval before risky AI actions."
+    },
+    {
+      "id": "2026-12-25-ai-02",
+      "title": "Amazon lets an outside AI assistant, Instinct, recommend its products for the first time, with checkout on Amazon",
+      "summary": "Amazon has partnered with the AI assistant Instinct, allowing an outside agent to recommend products from its store for the first time. The recommendations are chosen by Amazon's shopping Alexa, and customers complete checkout directly on Amazon. It marks a shift for Amazon, which had blocked outside agents from browsing and buying on its site, as it begins to accept customers' personal AI on its own terms."
+    }
+  ]
+}

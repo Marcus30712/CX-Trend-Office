@@ -1,0 +1,11 @@
+{
+  "_source": "725346a89a1e",
+  "headline": "The most common AI support incident is a failed handoff to a human",
+  "pmNote": "Merry Christmas, Boss! The Metrigy survey Lee Sora on our AI desk brought in shows that close to 45% of companies have an AI support incident every month, and the most common one is a failure to hand off to a human. Top performers get human approval before risky actions, so please start with this survey today.",
+  "ideas": [
+    {
+      "title": "A human-approval checklist to stop unauthorized AI actions",
+      "description": "A one-page checklist where the team picks the tasks that are risky for AI to handle alone, such as refunds and discounts, and agrees together on when human approval is required."
+    }
+  ]
+}
