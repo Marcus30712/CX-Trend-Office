@@ -23,7 +23,7 @@
    - `items`: 그 주간 보고가 근거로 단 소식. `recentItems`: 최근 60일 소식(근거 후보).
    - `prevAdvice`: 지난 자문(없으면 null). 같은 말을 되풀이하지 않는다.
 2. 아래 모양으로 `data/advice/TODAY.json`에 쓴다. 같은 날 파일이 있으면 덮어쓴다.
-3. `bots/common.md`의 "끝내기"를 따른다(검사 → 목록 만들기 → 커밋). 검사에 걸리면 고쳐서 다시 돌린다. 커밋 메시지는 `data: advice TODAY`.
+3. `bots/common.md`의 "끝내기"(영어판 → 검사 → 올리기)를 따른다. 검사에 걸리면 고쳐서 다시 돌린다. 커밋 메시지는 `data: advice TODAY`.
 
 ## 모양 (개수와 글자 수는 검사가 본다)
 ```json

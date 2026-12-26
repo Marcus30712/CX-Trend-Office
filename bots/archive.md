@@ -41,5 +41,5 @@
    - `itemIds` 5~12개: 그 분기 지난 소식 가운데 대표.
 
 ## 4. 끝내기
-`bots/common.md`의 "끝내기"를 따른다. 달마다 따로 커밋한다: 커밋 메시지 `data: archive YYYY-MM`, 분기는 `data: archive YYYY-qN`. `node tools/validate.mjs`가 "검사 통과"여야 하고, `node tools/build-index.mjs`로 목차를 다시 만든다.
+`bots/common.md`의 "끝내기"(영어판 → 검사 → 올리기)를 따른다. 달마다 따로 커밋한다: 커밋 메시지 `data: archive YYYY-MM`, 분기는 `data: archive YYYY-qN`. `node tools/validate.mjs`가 "검사 통과"여야 하고, `node tools/build-index.mjs`로 목차를 다시 만든다.
 마지막 답변에는 달마다 넣은 소식 수와 커밋 해시, 쓰지 못한 돌아보기와 이유를 다섯 줄 이내로 남긴다.

@@ -23,7 +23,7 @@
 9. `pmNote`: 민소민 PM이 사장님께 드리는 한마디 2~3문장(300자 이하). ① 이 분기 가장 큰 흐름 변화 ② 왜 의미 있는지 ③ 먼저 볼 곳. `bots/common.md`의 인물·말투를 따른다.
 10. **그 분기 주간 보고가 0개면**(`windowCount` 0): `flows: []`, `cases: []`, `itemIds: []`, `sourceReports: []`, `industryChanges: {}`, `headline`은 "○분기에는 주간 보고가 없었어요", `pmNote`는 그 사실을 상냥하게 알린다. 흐름을 지어내지 않는다.
 11. `data/reports/TODAY-quarterly.json`에 쓴다 (`id`는 `TODAY-quarterly`, `type`은 `quarterly`, `date`는 TODAY, `createdAt`은 NOW). 같은 날 파일이 있으면 덮어쓴다.
-12. `bots/common.md`의 "끝내기"를 따른다. 검사는 `node tools/validate.mjs --date TODAY`로 돌린다. 커밋 메시지는 `data: quarterly TODAY`.
+12. `bots/common.md`의 "끝내기"(영어판 → 검사 → 올리기)를 따른다. 검사는 `node tools/validate.mjs --date TODAY`로 돌린다. 커밋 메시지는 `data: quarterly TODAY`.
 
 모양:
 ```json
