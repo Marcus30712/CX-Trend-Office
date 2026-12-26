@@ -1,0 +1,51 @@
+{
+  "_source": "550b42c02069",
+  "id": "2026-12-26-weekly",
+  "headline": "This week: as AI assistant calls became part of agents' daily work, demand grew for the authority to end calls, and more voices questioned AI's results",
+  "pmNote": "Good morning, Boss! The biggest trend this week is that AI assistants calling on customers' behalf have become part of agents' everyday work. As the news Choi Eunjin on our Korea desk brought in shows, 76.3% of 708 agents received an AI assistant call within 2 weeks, and the protection they wanted most was the authority to end the call. Frontline guidelines are due soon, so please start with the 1st trend.",
+  "trends": [
+    {
+      "tag": "AI-assistant-calls",
+      "title": "AI assistant calls became part of agents' daily work, putting the authority to end calls and common guidelines at issue",
+      "body": "In a Korean Confederation of Trade Unions survey, 76.3% of agents had received an AI assistant call in the last 2 weeks; at the National Health Insurance Service customer center, 88.8% had taken one, but 75.9% felt helpless because they had no authority to end the call. 92.3% of Ministry of Employment and Labor counselors said the interim guidelines were unclear, and the government is preparing common guidelines for the public sector. Industry options are emerging side by side, including dedicated AI numbers and queues, the Poppy protocol that defines in advance what a customer's AI may do, and Amazon's approach of admitting outside AI on its own terms, so frontline teams need clear standards for scope of service and identity verification."
+    },
+    {
+      "tag": "AI-agent-operations",
+      "title": "Rethinking AI support results: incidents are frequent, and humans still lead on resolution and satisfaction",
+      "body": "In a Metrigy survey, nearly 45% of companies had an AI support incident every month, most commonly a failed handoff to a human. In a ContactBabel study, AI was better on handling time, but humans led on first-call resolution, accuracy, and satisfaction, and in a Gartner survey, 7% of organizations that cut staff because of AI later rehired. Meanwhile, Talkdesk's AI product line passed $100 million in recurring revenue within 1 year, so as AI adoption grows, operations in which people review the results are becoming more important."
+    },
+    {
+      "tag": "agent-protection",
+      "title": "Burnout, low pay, and job insecurity, plus frontline voices saying AI is actually making work harder",
+      "body": "87.1% of counselors on public crisis hotlines experienced burnout, and National Health Insurance Service customer center agents went on strike again, saying their base pay has fallen below the minimum wage since the transition. Goyang City cut its civil complaints call center headcount from 45 to 35. In a UKG survey, 65% of frontline workers said AI had made some part of their work harder, and at a London expo speakers noted that when easy calls disappear, so do the breathing spaces between them, adding to calls to protect agents' breaks and authority together."
+    },
+    {
+      "tag": "BPO-restructuring",
+      "title": "The outsourcing jobs map is shifting: automation risk in the Philippines, GCC cuts and rising BPO hiring in India",
+      "body": "In the Philippines, 245,000 agents were identified as being at high risk of automation, and India's GCCs lost 8,000-10,000 jobs in 1 year. Even so, BPO and ITES hiring in India rose 11%, Argentina's knowledge services exports hit a record high, and in South Africa a model for opening BPO centers inside townships was presented. Jobs are growing in some roles and regions and shrinking in others even within the same country, and the criteria for choosing delivery locations are changing."
+    }
+  ],
+  "ideas": [
+    {
+      "title": "A weekly side-by-side scorecard of our team's AI and human support",
+      "description": "A sheet where team leads record, each week, first-call resolution, repeat contacts, and failed handoffs to a human for conversations closed by AI and by people, side by side on one page. Use it as a check before deciding whether to expand or scale back AI."
+    },
+    {
+      "title": "A 3-question survey, 1 time a month, on how AI affects my work",
+      "description": "A short survey that managers send agents 1 time a month, asking what AI made easier, what it made harder, and what authority they need. Use it to collect frontline voices consistently before and after AI adoption."
+    },
+    {
+      "title": "Make a list of what I can resolve on the spot",
+      "description": "A worksheet where agents separate what they can do on the spot with their own authority from what needs approval. Use it in new-hire training or team meetings to find where authority falls short."
+    }
+  ],
+  "industrySummary": {
+    "public": "Calls for guidelines on handling AI assistant calls continued, alongside disputes over public-sector agents' pay, conditions, and headcount.",
+    "common": "AI support incidents and a re-examination of AI results surfaced together with frontline workers' authority and burnout.",
+    "telecom": "There were efforts to add voice AI to telecom networks and proposals to set up dedicated channels for AI.",
+    "saas": "CCaaS revenue grew 21.3%, and Salesforce and Zendesk changed their AI and WFM features and pricing.",
+    "ecommerce": "Amazon allowed an outside AI assistant to make product recommendations for the first time.",
+    "travel": "Some argued that authentication and human handoffs should be redesigned for customer AI coming in for tasks such as flight changes.",
+    "finance": "Finance lost the most jobs in India's GCC cuts."
+  }
+}

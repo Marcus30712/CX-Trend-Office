@@ -1,0 +1,31 @@
+{
+  "_source": "515f3091bec7",
+  "items": [
+    {
+      "id": "2026-12-26-ai-01",
+      "title": "Twilio joins the Poppy protocol connecting customers' AI assistants with businesses",
+      "summary": "Communications platform Twilio has joined the open Poppy protocol for personal AI agents as one of more than 100 design partners and is building the actual connection pathways. After connecting once, a business can define what a customer's AI is allowed to do and can also require approval of exact terms before an action is carried out. It was presented as a middle path between blocking AI assistants and accepting them without checks."
+    },
+    {
+      "id": "2026-12-26-ops-01",
+      "title": "Global cloud contact center (CCaaS) revenue hits $2.6 billion in the 3rd quarter, up 21.3% in 1 year, with NiCE narrowly in the lead",
+      "summary": "Research firm Metrigy put global CCaaS revenue for Q3 2026 at $2.6 billion, up 21.3% from the same quarter a year earlier. Market share is nearly tied, with NiCE at 21.7% and Genesys at 21.4%, followed by Five9 at 11.9%. Among the vendors named, Cisco, with a 2.7% share, grew fastest at 27.7%."
+    },
+    {
+      "id": "2026-12-26-ops-02",
+      "title": "Zendesk removes the $83 monthly list price for its contact center add-on from its public pricing page",
+      "summary": "Between December 14 and 21, Zendesk removed the contact center add-on price of $83 a month for 1 agent from its public page and replaced it with a request for a quote. This comes about half a year after it raised the price from $50 in July. Buyers now find it hard to compare Zendesk's customer service costs with alternatives without asking the sales team."
+    },
+    {
+      "id": "2026-12-26-korea-01",
+      "title": "Interroid launches an integrated AICC platform for phasing in AI while keeping existing support teams",
+      "source": "Seoul Economic TV",
+      "summary": "Voice AI company Interroid released an AI contact center platform that runs human agents and AI voicebots and chatbots together in one environment. AI answers first on both phone and chat, and phone customers are transferred to an agent if they ask. Managers see AI and agent operations on a single screen, and the company says the platform is designed to validate AI's impact while keeping existing operations in place."
+    },
+    {
+      "id": "2026-12-26-global-01",
+      "title": "Bringing South African BPO into the townships: the Safe-Hub model now running 3 sites in Soweto's Jabulani and Alexandra",
+      "summary": "South African social enterprise AMANDLA presented its Safe-Hub model, which opens BPO centers inside townships. It opened the first center in Jabulani in 2023, a 2nd in 2024, and a center in Alexandra in 2025, with BPO company Merchants as its operating partner. It said operations have never been interrupted by local unrest since the first opening."
+    }
+  ]
+}

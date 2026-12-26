@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-25T23:53:28.564Z",
+ "generatedAt": "2026-12-26T00:24:59.591Z",
  "lastCollectedAt": "2026-12-26T06:52:29+09:00",
  "itemFiles": [
   "2026-12-26.json",
@@ -90,6 +90,7 @@
   "items/2026-12-23.json",
   "items/2026-12-24.json",
   "items/2026-12-25.json",
+  "items/2026-12-26.json",
   "reports/2026-01-review.json",
   "reports/2026-02-review.json",
   "reports/2026-03-review.json",
@@ -120,6 +121,7 @@
   "reports/2026-12-23-briefing.json",
   "reports/2026-12-24-briefing.json",
   "reports/2026-12-25-briefing.json",
+  "reports/2026-12-26-weekly.json",
   "reports/2026-q1-review.json",
   "reports/2026-q2-review.json",
   "reports/2026-q3-review.json"
@@ -150,7 +152,8 @@
     "public",
     "finance",
     "saas"
-   ]
+   ],
+   "enHeadline": "This week: as AI assistant calls became part of agents' daily work, demand grew for the authority to end calls, and more voices questioned AI's results"
   },
   {
    "id": "2026-12-25-briefing",
