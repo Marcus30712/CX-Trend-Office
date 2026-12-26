@@ -13,4 +13,4 @@
 5. `ideas` 1~2개: 이 소식들에서 나온, **고객센터에서 일하는 사람들에게 쓸모 있는** 작은 서비스·학습 콘텐츠·도구·게임 아이디어. `description`은 한 줄, `itemIds`에 근거 소식. `pastIdeaTitles`와 같은 제목은 쓰지 않는다. 소식이 0개면 지난 흐름을 이어 받은 아이디어 1개.
 6. `windowCount`에 context 결과의 `windowCount`를 적고, `data/reports/TODAY-briefing.json`에 쓴다 (같은 날 파일이 있으면 덮어쓴다).
 7. `config/office.json`의 `xPosts.enabled`가 `true`일 때만, `bots/x-posts.md`대로 X 글 초안 2개를 잠가 둔다 (보고서 id `TODAY-briefing`). `false`이거나 없으면 이 단계를 건너뛴다(X 글 기능을 꺼 둔 동안에는 초안을 쓰지 않는다).
-8. `bots/common.md`의 "끝내기"를 따른다 (커밋 메시지 `data: briefing TODAY`).
+8. `bots/common.md`의 "끝내기"(영어판 → 검사 → 올리기)를 따른다 (커밋 메시지 `data: briefing TODAY`).

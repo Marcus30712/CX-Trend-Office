@@ -60,12 +60,13 @@
 - 개인 프로젝트(예: 특정 사람의 강의 서비스)에 맞춘 내용을 쓰지 않는다. 이 보고서는 누구나 읽는다.
 
 ## 끝내기 (반드시 이 순서)
-1. `node tools/validate.mjs` → "검사 통과"가 나와야 한다. 오류가 나오면 그 내용을 고친 뒤 다시 돌린다.
-2. `node tools/build-index.mjs`
-3. `git add data && git commit -m "data: <collect|briefing|weekly|monthly|quarterly> TODAY"`
-4. `git push origin main`. 거절되면 `git pull --rebase origin main` 후 1번부터 한 번 더. `data/index.json`이 충돌하면 원격 쪽을 받고(`git checkout --theirs data/index.json` 등) `node tools/build-index.mjs`로 다시 만든 뒤 이어 간다.
-5. X 글 초안은 `bots/x-posts.md`대로 잠근 `data/posts/` 파일만 올린다. 잠그기 전 글은 저장소에 두지 않는다. LinkedIn 초안도 같다(`bots/linkedin.md`, `data/linkedin/`).
-6. `data/` 밖의 파일은 절대 바꾸지 않는다. 커밋 전에 `git status`로 `data/` 밖 변경이 없는지 확인한다. 이 저장소 밖의 어떤 저장소도 건드리지 않는다.
+1. **영어판을 먼저 만든다.** 이번에 쓰거나 고친 소식, 보고서, 토요일 자문의 영어판을 `bots/translate.md`의 "함께 올리기"대로 쓴다(잠긴 글은 번역하지 않는다). 한국어만 올리면 영어 화면에 한국어가 그대로 보인다.
+2. `node tools/validate.mjs` → "검사 통과"가 나와야 한다. 오류가 나오면 그 내용을 고친 뒤 다시 돌린다.
+3. `node tools/build-index.mjs`
+4. `git add data && git commit -m "data: <collect|briefing|weekly|monthly|quarterly> TODAY"`
+5. `git push origin main`. 거절되면 `git pull --rebase origin main` 후 2번부터 한 번 더. `data/index.json`이 충돌하면 원격 쪽을 받고(`git checkout --theirs data/index.json` 등) `node tools/build-index.mjs`로 다시 만든 뒤 이어 간다.
+6. X 글 초안은 `bots/x-posts.md`대로 잠근 `data/posts/` 파일만 올린다. 잠그기 전 글은 저장소에 두지 않는다. LinkedIn 초안도 같다(`bots/linkedin.md`, `data/linkedin/`).
+7. `data/` 밖의 파일은 절대 바꾸지 않는다. 커밋 전에 `git status`로 `data/` 밖 변경이 없는지 확인한다. 이 저장소 밖의 어떤 저장소도 건드리지 않는다.
 
 ## 실패했을 때
 - 예전 보고서가 `pmNote`가 없다는 이유 하나로만 검사에 걸리면, 그 보고서를 지우지 말고 그 보고서의 `headline`과 소식만 근거로 민소민 PM 말투의 짧은 `pmNote`(2문장)를 채워 넣는다.
