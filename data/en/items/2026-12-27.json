@@ -1,0 +1,25 @@
+{
+  "_source": "04028214d245",
+  "items": [
+    {
+      "id": "2026-12-27-ai-01",
+      "title": "Microsoft to embed the Dynamics 365 Contact Center agent workspace inside Salesforce",
+      "summary": "Microsoft is developing a feature that lets agents use its contact center workspace directly inside Salesforce, and its roadmap targets general availability in December 2026. The Salesforce package was released on November 29, and each agent needs both a Salesforce and a Dynamics 365 Contact Center license. Agents will be able to add Microsoft's voice and AI features without leaving their customer management screen."
+    },
+    {
+      "id": "2026-12-27-ai-02",
+      "title": "Japan's MUFG Bank phases Amazon Connect into a 2,500-seat contact center, targeting a 90% cut in staff-handled tasks",
+      "summary": "Japan's MUFG Bank will roll out Amazon Connect in phases across a contact center with 2,500 seats. The bank says it aims to reduce 90% of the tasks handled by staff, but the outlet notes this is the company's target and has not been independently verified. The deployment was presented as an example of contact center AI shifting from an add-on layer to the operating model itself."
+    },
+    {
+      "id": "2026-12-27-ops-01",
+      "title": "Zoom Contact Center adds fallback routing when a preferred agent is unavailable and configurable wrap-up timer alerts",
+      "summary": "In its December 22 contact center update, Zoom lets admins set a fallback path for when a customer cannot reach their preferred agent. Admins can also choose when agents get the wrap-up timer alert, which defaults to 30 seconds. The outbound progressive dialer can now leave voicemail messages."
+    },
+    {
+      "id": "2026-12-27-global-01",
+      "title": "Philippine IT-BPM industry on track for $42.3 billion in revenue and 1.94 million workers this year",
+      "summary": "The IT and Business Process Association of the Philippines (IBPAP) expects industry revenue to grow from $40 billion in 2025 to $42.3 billion this year. Total headcount is projected to rise from 1.89 million 1 year earlier to 1.94 million, and the association's head said the 2026 headcount and revenue targets are within reach. Companies are opening new sites both in Metro Manila and in provincial hubs."
+    }
+  ]
+}

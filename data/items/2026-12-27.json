@@ -1,0 +1,51 @@
+{
+  "collectedAt": "2026-12-27T06:51:42+09:00",
+  "items": [
+    {
+      "id": "2026-12-27-ai-01",
+      "title": "마이크로소프트, 다이내믹스 365 컨택센터 상담 화면을 세일즈포스 안에 넣는다",
+      "summary": "마이크로소프트가 자사 컨택센터 상담 화면을 세일즈포스 안에서 바로 쓰게 하는 기능을 개발 중이며, 로드맵에는 2026년 12월 정식 출시가 목표로 올라 있다. 세일즈포스용 패키지는 11월 29일에 나왔고, 상담사 한 명마다 세일즈포스와 다이내믹스 365 컨택센터 라이선스가 모두 필요하다. 상담사는 고객 관리 화면을 바꾸지 않고 마이크로소프트의 전화·AI 기능을 붙여 쓰게 된다.",
+      "source": "Outsource Accelerator",
+      "url": "https://news.outsourceaccelerator.com/dynamics-365-contact-center-salesforce",
+      "published": "2026-12-19",
+      "bot": "ai",
+      "industries": ["saas", "common"],
+      "collected": "2026-12-27"
+    },
+    {
+      "id": "2026-12-27-ai-02",
+      "title": "일본 MUFG은행, 2,500석 고객센터에 아마존 커넥트 단계 도입…직원 처리 업무 90% 줄이기가 목표",
+      "summary": "일본 MUFG은행이 2,500석 규모 고객센터에 아마존 커넥트를 단계적으로 들이기로 했다. 은행은 직원이 처리하던 업무의 90%를 줄이겠다고 밝혔지만, 매체는 이것이 회사의 목표일 뿐 따로 검증된 수치는 아니라고 짚었다. 고객센터 AI가 기존 시스템 위에 얹는 도구에서 운영 방식 자체로 바뀌는 흐름의 사례로 소개됐다.",
+      "source": "CX Today",
+      "url": "https://cxtoday.com/contact-center-ai-moves-from-overlay-to-operating-model",
+      "published": "2026-12-14",
+      "bot": "ai",
+      "industries": ["finance"],
+      "collected": "2026-12-27",
+      "regions": ["apac"]
+    },
+    {
+      "id": "2026-12-27-ops-01",
+      "title": "줌 컨택센터, 담당 상담사 부재 시 대체 경로와 후처리 시간 알림 시점 설정 추가",
+      "summary": "줌이 12월 22일 컨택센터 업데이트에서 고객이 원래 담당 상담사와 연결되지 못할 때 쓸 대체 경로를 관리자가 정할 수 있게 했다. 상담 뒤 정리(후처리) 시간 알림을 언제 띄울지도 관리자가 고를 수 있으며 기본값은 30초다. 아웃바운드 자동 발신(프로그레시브 다이얼러)에는 음성 메시지를 남기는 기능이 들어갔다.",
+      "source": "CX Today",
+      "url": "https://cxtoday.com/in-brief/zoom-contact-center-updates-dialer-and-agent-routing",
+      "published": "2026-12-24",
+      "bot": "ops",
+      "industries": ["common"],
+      "collected": "2026-12-27"
+    },
+    {
+      "id": "2026-12-27-global-01",
+      "title": "필리핀 IT-BPM 업계, 올해 매출 423억 달러·인력 194만 명으로 목표 달성 궤도",
+      "summary": "필리핀 IT-BPM 협회(IBPAP)는 올해 업계 매출이 2025년 400억 달러에서 423억 달러로 늘 것으로 내다봤다. 전체 인력도 1년 전 189만 명에서 194만 명으로 늘어날 전망이며, 협회장은 2026년 인력·매출 목표를 맞출 수 있다고 말했다. 기업들은 마닐라 수도권과 지방 거점 양쪽에 새 사업장을 열고 있다.",
+      "source": "BusinessWorld",
+      "url": "https://bworldonline.com/top-stories/2026/12/01/797966/it-bpm-sector-on-track-to-reach-42-3-billion-in-revenues-this-year/",
+      "published": "2026-12-01",
+      "bot": "global",
+      "industries": ["common"],
+      "collected": "2026-12-27",
+      "regions": ["apac"]
+    }
+  ]
+}
