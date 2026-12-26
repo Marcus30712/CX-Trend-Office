@@ -1,0 +1,69 @@
+{
+  "_source": "f1da8817dd75",
+  "headline": "Give agents the authority to end AI assistant calls, and measure AI performance side by side with people again",
+  "xunyu": {
+    "view": "If last week was about setting rules to screen AI assistant calls, this week the situation of the agents who take those calls came to light in numbers. Most agents already take calls from AI assistants, and what they want most is the authority to end the conversation. At the same time, one survey after another found that AI service still falls short of people on resolution and satisfaction. The operating task is to redesign authority, breaks, and performance reviews together.",
+    "roles": {
+      "manager": [
+        { "text": "Build into next year's plan a framework that reports AI service performance side by side with people, using first contact resolution, accuracy, and satisfaction rather than handling time alone." },
+        { "text": "Before cutting staff with AI, attach cases of companies that had to rehire as review material, and add a quality check stage to any reduction plan." }
+      ],
+      "submanager": [
+        { "text": "Set criteria for ending AI assistant calls and a procedure for handling complaints that follow, so every team uses the same standard." },
+        { "text": "Check by team how agent occupancy and breaks between calls have changed since AI took over the easy calls." }
+      ],
+      "teamlead": [
+        { "text": "Work with your team to write down which things agents can resolve on the spot and which need approval." },
+        { "text": "Ask your team members directly what AI has made easier and what it has made harder. More than half of frontline staff say no one has ever asked them." }
+      ]
+    }
+  },
+  "guojia": {
+    "now": [
+      { "text": "Decide now the conditions under which agents may end AI assistant calls, and give them that authority. It is the protection the front line wants first." },
+      { "text": "Count separately the cases AI failed to hand off to a person. It is the most common type of AI service failure." },
+      { "text": "Add a human approval step to risky AI actions such as refunds and discounts. That is what high performers do." }
+    ],
+    "watch": [
+      { "text": "Watch for the common guidelines on AI phone service in the public sector, due at the end of this month. They could also shape standards for private centers." },
+      { "text": "Watch how many platforms adopt the Poppy protocol, which lets companies define in advance what a customer's AI may do." },
+      { "text": "Watch the trend of rising BPO hiring in India alongside GCC layoffs. The criteria for choosing offshore sites are changing." }
+    ],
+    "interview": {
+      "manager": {
+        "question": "After AI is adopted, how would you judge a request to reduce service staff?",
+        "plot": [
+          "Conclusion: Decide only after comparing AI with people on first contact resolution and satisfaction, not handling time alone",
+          "Evidence: Cite surveys and cases of companies that cut staff and then had to rehire",
+          "Experience: [one line from my experience]",
+          "Execution: Reduce in stages, with a preset rule to pause if quality metrics drop"
+        ]
+      },
+      "submanager": {
+        "question": "If AI assistant calls have increased agent stress, what would you do first?",
+        "plot": [
+          "Situation: Most agents take AI assistant calls and want the authority to end them more than anything",
+          "Action: Set the criteria for ending calls together with a procedure that protects agents from complaints afterward",
+          "Experience: [one line from my experience]",
+          "Check: Ask agents again a month later and revise the criteria"
+        ]
+      },
+      "teamlead": {
+        "question": "If team members say they are more exhausted since AI took the easy calls, what would you do?",
+        "plot": [
+          "Situation: First acknowledge that easy calls served as a breather between difficult ones",
+          "Action: Check occupancy and break time, and adjust assignments so difficult calls do not pile up",
+          "Experience: [one line from my experience]",
+          "Wrap-up: Create a regular forum for team members to say what has become harder"
+        ]
+      }
+    }
+  },
+  "jiaxu": {
+    "risks": [
+      { "risk": "If complaints pile up against agents who end AI assistant calls, the agents end up bearing the blame.", "prepare": "Put the criteria for ending calls in writing, and have managers take any complaints that follow." },
+      { "risk": "If AI processes refunds or discounts without approval, or fails to hand off to a person, losses and dissatisfaction arise together.", "prepare": "Require human approval for risky actions, and make sample reviews of AI service a regular practice." },
+      { "risk": "If burnout and dissatisfaction with pay and conditions build up, strikes and attrition will leave gaps in service.", "prepare": "Check regularly for signs of burnout and intent to leave, and negotiate pay and conditions issues in advance." }
+    ]
+  }
+}
