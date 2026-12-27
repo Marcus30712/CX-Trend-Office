@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-27T21:47:39.639Z",
+ "generatedAt": "2026-12-27T23:49:05.000Z",
  "lastCollectedAt": "2026-12-28T06:43:39+09:00",
  "itemFiles": [
   "2026-12-28.json",
@@ -128,6 +128,7 @@
   "reports/2026-12-24-briefing.json",
   "reports/2026-12-25-briefing.json",
   "reports/2026-12-26-weekly.json",
+  "reports/2026-12-28-briefing.json",
   "reports/2026-q1-review.json",
   "reports/2026-q2-review.json",
   "reports/2026-q3-review.json"
@@ -146,6 +147,19 @@
   "2026-11.json"
  ],
  "reports": [
+  {
+   "id": "2026-12-28-briefing",
+   "type": "briefing",
+   "date": "2026-12-28",
+   "headline": "필리핀 BPO는 커지지만, AI 대기 인력도 생겼어요",
+   "itemCount": 6,
+   "ideaCount": 2,
+   "industries": [
+    "common",
+    "public"
+   ],
+   "enHeadline": "Philippine BPO keeps growing, but AI is leaving some agents on standby"
+  },
   {
    "id": "2026-12-26-weekly",
    "type": "weekly",
@@ -807,7 +821,7 @@
    "newCount": 2
   },
   "editor": {
-   "lastRun": "2026-12-26T08:52:44+09:00",
+   "lastRun": "2026-12-28T08:48:32+09:00",
    "newCount": 1
   }
  }
