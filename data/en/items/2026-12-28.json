@@ -1,0 +1,36 @@
+{
+  "_source": "0ca50565793e",
+  "items": [
+    {
+      "id": "2026-12-28-ai-01",
+      "title": "Respond.io AI agents now call and message new leads first",
+      "summary": "Respond.io has added an Outbound skill that lets its AI agents reach new leads from forms, ads and sign-ups first, by WhatsApp, SMS, email or phone call. Outreach stays in the same inbox and customer record as inbound conversations, so no separate dialer is needed. Calling is available only on the Advanced plan."
+    },
+    {
+      "id": "2026-12-28-ops-01",
+      "title": "Philippine IT-BPM sees slower AI job disruption than feared, with traditional offshore job losses held to 5-10%",
+      "summary": "A senior figure at the IT and Business Process Association of the Philippines (IBPAP) said the industry keeps defying predictions that automation will bring its collapse. Everest Group data show traditional offshore job reductions contained at 5-10%, and the Philippines and India keep a 30-70% cost advantage over most onshore and nearshore locations. Only 5% of enterprises had deployed AI extensively in 2025 while 47% were at pilot stage, and the 2028 outlook ranges from $50.5 billion in revenue and 2.14 million jobs in the best case to $43.3 billion and 1.85 million jobs in the downside case."
+    },
+    {
+      "id": "2026-12-28-people-01",
+      "title": "Preventing agent burnout: 44% of organizations still see annual turnover above 20%, and traditional QA reviews only 3% of calls",
+      "summary": "Contact Center Pipeline spoke with the CEO of SuccessKPI about ways to reduce agent burnout. Frost & Sullivan research cited in the interview finds 44% of organizations still report annual agent turnover above 20%, and 88% of agents say AI improved their work when it was implemented properly. Losing one agent can cost 100-300% of their annual salary, and traditional quality management reviews only 3% of calls."
+    },
+    {
+      "id": "2026-12-28-korea-01",
+      "title": "Ezenexus applies a voice-based filter that spots calls placed by AI assistants at a public corporation's AI contact center",
+      "summary": "Ezenexus says it has built a filter that identifies calls placed by AI into its EZ-AICC AI contact center solution, now running at one public corporation. The AI agents there handle 300-400 calls a day, and the company's CEO said every AI-placed call has been blocked so far. The article also cites a survey of 439 agents at the National Health Insurance Service contact center, where 88.8% receive at least 1 AI assistant call a day on average.",
+      "source": "CWN News"
+    },
+    {
+      "id": "2026-12-28-global-01",
+      "title": "Philippine labor department logs at least 1,400 BPO retrenchments this year as workers seek an AI law",
+      "summary": "At a House committee hearing, the Philippines' Department of Labor and Employment (DOLE) counted at least 1,400 BPO workers affected by retrenchment this year but said it keeps no record of staff on unpaid floating status. Worker group BIEN said some workers were left floating for up to 6 months, and at least 200 employees at one company were on floating status because of AI. The ICT department said about 89% of the 1.62 million-strong IT-BPM workforce works in contact centers."
+    },
+    {
+      "id": "2026-12-28-global-02",
+      "title": "BPO firm Konecta converts €1.145 billion of senior debt into equity as founders retake control",
+      "summary": "Konecta, an outsourcer with €2 billion in annual revenue, has signed a recapitalization that converts €1.145 billion of senior debt into equity and brings in about €120 million of new capital. The deal returns control to the founders and is due to close in Q1 2027. The company serves more than 500 clients."
+    }
+  ]
+}
