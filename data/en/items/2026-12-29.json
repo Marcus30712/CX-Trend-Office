@@ -1,0 +1,37 @@
+{
+  "_source": "ec14d38f499a",
+  "items": [
+    {
+      "id": "2026-12-29-ai-01",
+      "title": "Human review alone can't govern AI service agents: set authority, real-time visibility and recovery plans first",
+      "summary": "As AI agents take on more customer-facing work, the analysis argues that having people check in along the way can no longer reliably govern decisions made at machine speed. Citing EY research, it says CX teams should define clear authority, build real-time visibility and prepare recovery plans before giving agents more autonomy."
+    },
+    {
+      "id": "2026-12-29-ops-01",
+      "title": "2027 contact center outlook: cloud agent licenses outnumbered on-premise for the first time, and 41% are cutting or plan to cut headcount",
+      "summary": "In CX Foundation's 10 contact center predictions for 2027, Gartner data show 2026 was the first year cloud agent licenses outnumbered on-premise licenses worldwide. In Metrigy's survey only 31.5% of brands using CCaaS have no plans to replace their main provider, leaving 68.5% open to switching, and in Valoir's survey 41% of contact centers have reduced or plan to reduce headcount."
+    },
+    {
+      "id": "2026-12-29-people-01",
+      "title": "Outsourced support training time becomes the bottleneck for product launches; Transcom pitches go-live in 3 weeks",
+      "summary": "BPO firm Transcom says the time needed to train outsourced agents now shapes startup launch schedules, and presented its fast training and ramp-up model. In a company case study with a fashion and lifestyle retailer, chat retention rose from 63% to 72% and support attrition stabilized at 4%, with operations starting in as little as 3 weeks. The company notes the figures are its own case results and vary by program."
+    },
+    {
+      "id": "2026-12-29-korea-01",
+      "title": "NHIS customer center agents' union files first complaint with the National Labor Relations Commission, seeking to bargain over AI adoption",
+      "summary": "Customer center agents at the National Health Insurance Service, members of the Korean Confederation of Trade Unions, filed a complaint against the NHIS as principal employer with the National Labor Relations Commission. They argue that because AI is used to evaluate and monitor agents, the scope of AI adoption must be bargained in advance, and that excluding AI from the agenda is an unfair labor practice. Talks broke down after the 5th round, and the NHIS says AI adoption is a management decision, not a bargaining subject.",
+      "source": "Kukmin Ilbo"
+    },
+    {
+      "id": "2026-12-29-korea-02",
+      "title": "Daegu sets aside a new training budget and more wellness funding for its 120 Dalgubeol Call Center agents in 2027",
+      "summary": "Daegu City will expand programs in 2027 to improve the working environment and skills of agents at its 120 Dalgubeol Call Center. It is adding a new training budget outsourced to external specialist institutions, raising the wellness program budget and replacing all aging agent PCs. The plan is part of a pledge to prevent violence and abusive complaints in public-facing work and build a mental safety net.",
+      "source": "Inside People"
+    },
+    {
+      "id": "2026-12-29-global-01",
+      "title": "US companies bring outsourced work back into their own global capability centers (GCCs); Xerox's GCC share of staff rises from 11% to 15%",
+      "summary": "US electrical equipment maker Forgent Power Solutions told investors that bringing outsourced functions in-house saves more than $5 million a year. Xerox let some outsourcing contracts lapse and moved functions to its own GCCs, lifting GCC employees from 11% of its workforce at the start of the year to 15% in Q3. The analysis says large BPOs serving major corporate clients are the most exposed to this shift."
+    }
+  ]
+}

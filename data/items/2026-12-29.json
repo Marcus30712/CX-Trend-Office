@@ -1,0 +1,74 @@
+{
+  "collectedAt": "2026-12-29T06:43:44+09:00",
+  "items": [
+    {
+      "id": "2026-12-29-ai-01",
+      "title": "사람 검토만으로는 AI 상담 에이전트를 다스리기 어렵다…권한·실시간 가시성·복구 계획 먼저",
+      "summary": "AI 에이전트가 고객 응대 업무를 점점 더 많이 맡으면서, 사람이 중간에 확인하는 방식만으로는 기계 속도로 내려지는 결정을 믿을 만하게 관리하기 어렵다는 분석이다. EY 연구를 근거로, CX 조직은 에이전트에 자율권을 더 주기 전에 권한 범위를 분명히 하고 실시간으로 볼 수 있는 화면과 잘못됐을 때의 복구 계획을 갖춰야 한다고 짚었다.",
+      "source": "CX Today",
+      "url": "https://cxtoday.com/human-in-the-loop-is-not-a-cx-strategy-for-2027",
+      "published": "2026-12-24",
+      "bot": "ai",
+      "industries": ["common"],
+      "collected": "2026-12-29"
+    },
+    {
+      "id": "2026-12-29-ops-01",
+      "title": "2027 고객센터 전망…클라우드 상담 라이선스가 처음으로 구축형을 앞질렀고, 41%는 인력 감축 중이거나 계획",
+      "summary": "CX 파운데이션이 내놓은 2027년 고객센터 전망 10가지에 따르면, 가트너 집계로 2026년은 전 세계 클라우드 상담사 라이선스 수가 처음으로 구축형을 넘어선 해였다. 메트리지 조사에서 클라우드 고객센터(CCaaS)를 쓰는 기업 중 지금 업체를 바꿀 계획이 없는 곳은 31.5%뿐이어서 68.5%는 교체 가능성이 열려 있었고, 발로어 조사에서는 고객센터 41%가 인력을 줄였거나 줄일 계획이라고 답했다.",
+      "source": "CX Foundation",
+      "url": "https://cxfoundation.com/blog/contact-center-predictions-2027",
+      "published": "2026-12-02",
+      "bot": "ops",
+      "industries": ["common"],
+      "collected": "2026-12-29"
+    },
+    {
+      "id": "2026-12-29-people-01",
+      "title": "신제품 출시 때 위탁 고객지원 교육 기간이 일정의 병목으로…트랜스컴, 3주 만에 운영 시작 내세워",
+      "summary": "BPO 기업 트랜스컴은 스타트업이 제품을 내놓을 때 위탁 상담 인력을 교육하는 시간이 출시 일정을 좌우한다며, 빠른 교육·투입 모델을 소개했다. 회사가 밝힌 패션·라이프스타일 소매 고객 사례에서는 채팅 고객 유지율이 63%에서 72%로 올랐고 상담 인력 이탈률은 4%로 안정됐으며, 운영은 빠르면 3주 안에 시작한다고 했다. 수치는 회사 자체 사례이며 프로그램마다 다를 수 있다고 덧붙였다.",
+      "source": "GlobeNewswire (Transcom)",
+      "url": "https://globenewswire.com/news-release/2026/12/23/3426677/0/en/product-launches-put-outsourced-customer-support-training-time-on-the-critical-path.html",
+      "published": "2026-12-23",
+      "bot": "people",
+      "industries": ["ecommerce"],
+      "collected": "2026-12-29"
+    },
+    {
+      "id": "2026-12-29-korea-01",
+      "title": "건보 고객센터 상담사 노조, AI 도입 범위도 교섭하자며 중노위에 첫 제소",
+      "summary": "민주노총 소속 국민건강보험공단 고객센터 상담사들이 원청인 공단을 상대로 중앙노동위원회에 제소했다. AI가 상담사 평가와 감시에 쓰이는 만큼 도입 범위를 미리 교섭해야 하며, AI를 교섭 의제에서 뺀 것은 부당노동행위라는 주장이다. 5차 교섭이 결렬됐고, 공단은 AI 도입이 경영 판단이라 교섭 대상이 아니라는 입장이다.",
+      "source": "국민일보",
+      "url": "https://www.kmib.co.kr/article/20261222502010",
+      "published": "2026-12-22",
+      "bot": "korea",
+      "industries": ["public"],
+      "collected": "2026-12-29",
+      "regions": ["apac"]
+    },
+    {
+      "id": "2026-12-29-korea-02",
+      "title": "대구시, 2027년 120달구벌콜센터 상담원 교육비 새로 편성하고 힐링 예산 늘려",
+      "summary": "대구시가 2027년 120달구벌콜센터의 상담 환경 개선과 상담원 역량 강화 사업을 넓힌다. 상담원 교육비를 새로 편성해 외부 전문 교육기관에 맡기고, 힐링 프로그램 예산을 늘리며, 성능이 떨어진 상담용 노후 PC를 모두 바꾼다. 공공 현장의 폭력·악성 민원을 막고 마음 안전망을 만들겠다는 공약 사업의 하나다.",
+      "source": "인사이드피플",
+      "url": "https://insidepeople.co.kr/news/article.html?no=836503",
+      "published": "2026-12-28",
+      "bot": "korea",
+      "industries": ["public"],
+      "collected": "2026-12-29",
+      "regions": ["apac"]
+    },
+    {
+      "id": "2026-12-29-global-01",
+      "title": "미국 기업들, 아웃소싱 업무를 자체 글로벌 역량 센터(GCC)로 되가져와…제록스는 GCC 직원 비중 11%→15%",
+      "summary": "미국 전기설비 업체 포전트 파워 솔루션스는 외부에 맡기던 업무를 사내로 들여와 연간 500만 달러 넘게 아꼈다고 투자자들에게 밝혔다. 제록스는 일부 아웃소싱 계약을 갱신하지 않고 자체 GCC로 옮겨, GCC 직원 비중이 연초 11%에서 3분기 15%로 늘었다. 대기업 고객을 둔 대형 BPO일수록 이런 흐름에 더 크게 노출된다는 분석이다.",
+      "source": "Nearshore Americas",
+      "url": "https://nearshoreamericas.com/the-second-coming-of-the-gcc-why-the-wave-is-bigger-this-time/",
+      "published": "2026-12-16",
+      "bot": "global",
+      "industries": ["common"],
+      "collected": "2026-12-29",
+      "regions": ["americas"]
+    }
+  ]
+}
