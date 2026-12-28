@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-28T21:52:52.167Z",
+ "generatedAt": "2026-12-28T23:49:10.397Z",
  "lastCollectedAt": "2026-12-29T06:43:44+09:00",
  "itemFiles": [
   "2026-12-29.json",
@@ -131,6 +131,7 @@
   "reports/2026-12-25-briefing.json",
   "reports/2026-12-26-weekly.json",
   "reports/2026-12-28-briefing.json",
+  "reports/2026-12-29-briefing.json",
   "reports/2026-q1-review.json",
   "reports/2026-q2-review.json",
   "reports/2026-q3-review.json"
@@ -149,6 +150,20 @@
   "2026-11.json"
  ],
  "reports": [
+  {
+   "id": "2026-12-29-briefing",
+   "type": "briefing",
+   "date": "2026-12-29",
+   "headline": "AI 상담이 늘수록 권한·교섭 같은 울타리가 먼저예요",
+   "itemCount": 6,
+   "ideaCount": 2,
+   "industries": [
+    "common",
+    "public",
+    "ecommerce"
+   ],
+   "enHeadline": "As AI support grows, guardrails like permissions and bargaining come first"
+  },
   {
    "id": "2026-12-28-briefing",
    "type": "briefing",
@@ -823,7 +838,7 @@
    "newCount": 1
   },
   "editor": {
-   "lastRun": "2026-12-28T08:48:32+09:00",
+   "lastRun": "2026-12-29T08:48:38+09:00",
    "newCount": 1
   }
  }

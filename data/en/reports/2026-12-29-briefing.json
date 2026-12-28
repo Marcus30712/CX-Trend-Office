@@ -1,0 +1,15 @@
+{
+  "_source": "d359b622f474",
+  "headline": "As AI support grows, guardrails like permissions and bargaining come first",
+  "pmNote": "Good morning, Boss! An analysis that Lee Sora on our AI desk brought in says that before giving AI agents more work, teams should first set clear permission limits, real-time visibility and a recovery plan. In Korea, agents at the National Health Insurance Service contact center have filed a complaint with the National Labor Relations Commission asking to bargain over how far AI is introduced, so please start with these 2 stories.",
+  "ideas": [
+    {
+      "title": "3-column map of AI agent permissions",
+      "description": "A one-page form for sorting what an AI agent may do on its own, what needs a human check, and what it should never be given."
+    },
+    {
+      "title": "5 questions agents can ask when AI arrives card",
+      "description": "A card of 5 questions agents can ask their company in advance about how AI will be used for evaluation, monitoring and staffing levels."
+    }
+  ]
+}
