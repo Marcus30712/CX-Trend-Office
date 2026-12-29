@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-29T21:48:14.811Z",
+ "generatedAt": "2026-12-29T23:49:01.114Z",
  "lastCollectedAt": "2026-12-30T06:43:44+09:00",
  "itemFiles": [
   "2026-12-30.json",
@@ -134,6 +134,7 @@
   "reports/2026-12-26-weekly.json",
   "reports/2026-12-28-briefing.json",
   "reports/2026-12-29-briefing.json",
+  "reports/2026-12-30-briefing.json",
   "reports/2026-q1-review.json",
   "reports/2026-q2-review.json",
   "reports/2026-q3-review.json"
@@ -152,6 +153,21 @@
   "2026-11.json"
  ],
  "reports": [
+  {
+   "id": "2026-12-30-briefing",
+   "type": "briefing",
+   "date": "2026-12-30",
+   "headline": "AI는 AI라고 밝히고, 고객의 AI 전화엔 기준을 세우는 중",
+   "itemCount": 6,
+   "ideaCount": 2,
+   "industries": [
+    "public",
+    "common",
+    "ecommerce",
+    "travel"
+   ],
+   "enHeadline": "AI is told to say it is AI, while rules form for customers' AI callers"
+  },
   {
    "id": "2026-12-29-briefing",
    "type": "briefing",
@@ -840,7 +856,7 @@
    "newCount": 1
   },
   "editor": {
-   "lastRun": "2026-12-29T08:48:38+09:00",
+   "lastRun": "2026-12-30T08:48:36+09:00",
    "newCount": 1
   }
  }
