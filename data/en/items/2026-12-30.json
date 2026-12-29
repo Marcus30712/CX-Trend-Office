@@ -1,0 +1,43 @@
+{
+  "_source": "d5a2cbb863ba",
+  "items": [
+    {
+      "id": "2026-12-30-ai-01",
+      "title": "The real test for voice AI starts after it answers the phone; vendors point to conversion and escalation rates",
+      "summary": "CRM Buyer notes that how voice AI holds up on live calls is now what matters. Phonely says inbound conversion rose from 2.5% to 4%, escalations to humans fell 38% and CSAT rose 18%. Microsoft plans to bring MAI Realtime 1, a voice model it put into limited preview on Nov 17, to Dynamics 365 Contact Center, and experts note that 8kHz phone audio makes speech recognition harder."
+    },
+    {
+      "id": "2026-12-30-ai-02",
+      "title": "Six CX predictions for 2027: EU AI Act chatbot disclosure already applies, with high-risk obligations from December 2027",
+      "summary": "Drawing on interviews with 8 CX leaders, the 2027 outlook names AI that buys and contacts companies on customers' behalf, and tighter regulation, as major shifts. In a Gartner survey 51% of customers were willing to let a GenAI assistant handle service for them, and in a Salesforce survey 72% wanted to know when they are talking to AI. EU AI Act chatbot transparency rules have applied since Aug 2, 2026, high-risk obligations follow on Dec 2, 2027, and Colorado's disclosure rules take effect Jan 1, 2027."
+    },
+    {
+      "id": "2026-12-30-ai-03",
+      "title": "Your next caller may be a customer's AI, yet outside AI orders at DoorDash and Uber are still only in the hundreds",
+      "summary": "CMSWire's 2027 CX predictions picked 12 of 342 predictions from 162 leaders and flag AI agents contacting companies for customers as something to prepare for. Meta's Muse AI app reached 10 million users, but DoorDash received only several hundred orders from outside AI agents against about 3 million daily deliveries. Uber likewise logged only about 500 Uber Eats orders and 4 rides through outside agents."
+    },
+    {
+      "id": "2026-12-30-korea-01",
+      "title": "Seoul districts set rules for AI assistant calls; Dongdaemun-gu starts a 3-step procedure on December 28",
+      "summary": "Seoul districts are drawing up rules for AI assistants that call on behalf of residents. Under a 3-step procedure, Dongdaemun-gu asks for the resident to come on the line when an AI is confirmed or suspected, and if not, explains that AI consultations are not possible and ends the call, exempting disabled people using assistive communication technology. Jungnang-gu ends the call as soon as an AI is confirmed, and the Ministry of the Interior and Safety plans interim guidance within the year and measures including law revisions early next year.",
+      "source": "Kyunghyang Shinmun"
+    },
+    {
+      "id": "2026-12-30-korea-02",
+      "title": "Gwangju, Gyeonggi restricts handling of complaint calls made through AI assistants; sensitive matters only by direct call",
+      "summary": "Gwangju City in Gyeonggi Province set a standard that City Hall and local offices handle complaint calls by speaking directly with the resident by default. Matters that need personal data protection or identity checks are handled only by direct call, while voice and interpretation tools for language barriers are allowed as an exception. The city will add text or official-letter confirmation to reduce inconvenience and revise the standard once the Ministry of the Interior and Safety issues its guidance.",
+      "source": "Newsis"
+    },
+    {
+      "id": "2026-12-30-korea-03",
+      "title": "Interior ministry issues UI/UX guidelines for public AI services: AI must first say it is AI and state what it can help with",
+      "summary": "The Ministry of the Interior and Safety distributed UI/UX guidelines to agencies, applying first to public conversational services such as AI that guides complaints. They contain 29 design criteria, 6 for the public AI persona and 23 for each stage of use, plus 99 detailed requirements (80 mandatory, 19 recommended) and 148 checklist items. The AI must identify itself as AI at the start and explain its scope of support, and accessibility criteria will be added by February 2027.",
+      "source": "Ministry of the Interior and Safety"
+    },
+    {
+      "id": "2026-12-30-global-01",
+      "title": "HCLTech may take on Société Générale IT work; unions fear more than 700 roles worldwide are affected",
+      "summary": "French bank Société Générale is discussing a 5-year deal to hand IT work to India's HCLTech, estimated at up to $250 million. French unions say at least 700 roles worldwide will be affected, with about 229 jobs cut in France by end-2028 and 5 new positions, a net loss of 224. The bank says the project is still under discussion, and unions CFDT, CFTC and CGT oppose it."
+    }
+  ]
+}

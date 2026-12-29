@@ -1,0 +1,87 @@
+{
+  "collectedAt": "2026-12-30T06:43:44+09:00",
+  "items": [
+    {
+      "id": "2026-12-30-ai-01",
+      "title": "보이스 AI의 진짜 시험은 전화를 받은 다음부터…업체들은 전환율·사람 연결 비율로 성과 내세워",
+      "summary": "CRM Buyer는 보이스 AI가 실제 통화에서 얼마나 버티는지가 이제 핵심이라고 짚었다. 폰리(Phonely)는 인바운드 전환율이 2.5%에서 4%로 오르고 사람 연결 비율은 38% 줄었으며 CSAT는 18% 올랐다고 밝혔다. 마이크로소프트는 11월 17일 제한 공개한 음성 모델 MAI Realtime 1을 다이내믹스 365 컨택센터에 넣을 계획이고, 8kHz 전화 음질이 음성 인식을 어렵게 한다는 지적도 나왔다.",
+      "source": "CRM Buyer",
+      "url": "https://www.crmbuyer.com/story/the-real-test-for-voice-ai-comes-after-it-answers-the-phone-177818.html",
+      "published": "2026-12-29",
+      "bot": "ai",
+      "industries": ["common"],
+      "collected": "2026-12-30"
+    },
+    {
+      "id": "2026-12-30-ai-02",
+      "title": "2027 CX 전망 여섯 가지…EU AI법 챗봇 공개 의무는 이미 시행, 고위험 의무는 2027년 12월부터",
+      "summary": "CX 리더 8명 인터뷰를 바탕으로 한 2027년 전망은 고객 대신 사고 연락하는 AI와 규제 강화를 큰 흐름으로 꼽았다. 가트너 조사에서 고객 51%가 생성형 AI 비서에게 상담을 맡길 의향이 있었고, 세일즈포스 조사에서는 72%가 AI와 대화 중인지 알고 싶어 했다. EU AI법의 챗봇 투명성 규정은 2026년 8월 2일부터 적용됐고 고위험 의무는 2027년 12월 2일, 미국 콜로라도주 공개 규정은 2027년 1월 1일 시행된다.",
+      "source": "Customer Experience Magazine",
+      "url": "https://cxm.world/customer-experience/cx-predictions-2027/",
+      "published": "2026-12-28",
+      "bot": "ai",
+      "industries": ["common"],
+      "collected": "2026-12-30"
+    },
+    {
+      "id": "2026-12-30-ai-03",
+      "title": "다음 전화는 고객의 AI일 수도…도어대시·우버에 들어온 외부 AI 주문은 아직 수백 건 수준",
+      "summary": "CMSWire의 2027 CX 전망은 리더 162명이 낸 예측 342개 가운데 12개를 골라, 고객 대신 기업에 연락하는 AI 에이전트를 대비 과제로 꼽았다. 메타의 Muse AI 앱 이용자는 1천만 명에 이르렀지만, 도어대시가 외부 AI 에이전트에게서 받은 주문은 하루 약 300만 건 배달 가운데 수백 건에 그쳤다. 우버도 외부 에이전트를 통한 우버이츠 주문 약 500건과 승차 4건만 기록했다.",
+      "source": "CMSWire",
+      "url": "https://www.cmswire.com/customer-experience/2027-customer-experience-predictions-your-next-caller-may-be-an-ai-agent/",
+      "published": "2026-12-14",
+      "bot": "ai",
+      "industries": ["ecommerce", "travel"],
+      "collected": "2026-12-30",
+      "regions": ["americas"]
+    },
+    {
+      "id": "2026-12-30-korea-01",
+      "title": "AI 비서 민원 전화에 서울 자치구들 응대 기준…동대문구는 12월 28일부터 3단계 절차",
+      "summary": "서울 자치구들이 시민 대신 전화하는 AI 비서에 대응 기준을 잇따라 만들고 있다. 동대문구는 AI로 확인되거나 의심되면 시민 본인 연결을 요청하고, 안 되면 AI 상담이 어렵다고 안내한 뒤 통화를 끝내는 3단계 절차를 시행하며, 보조 의사소통 기술을 쓰는 장애인은 예외로 둔다. 중랑구는 AI로 확인되면 바로 통화를 끝내고, 행정안전부는 연내 임시 지침과 내년 초 법 개정을 포함한 대책을 내놓을 계획이다.",
+      "source": "경향신문",
+      "url": "https://www.khan.co.kr/article/202612271504001",
+      "published": "2026-12-27",
+      "bot": "korea",
+      "industries": ["public"],
+      "collected": "2026-12-30",
+      "regions": ["apac"]
+    },
+    {
+      "id": "2026-12-30-korea-02",
+      "title": "경기 광주시, AI 비서를 통한 민원 전화 응대 제한…민감한 업무는 본인 통화로만",
+      "summary": "경기 광주시가 시청과 읍면동의 민원 전화를 시민 본인과 직접 통화하는 것을 기본으로 하는 기준을 세웠다. 개인정보 보호나 본인 확인이 필요한 업무는 직접 통화로만 처리하고, 언어 장벽을 넘기 위한 음성·통역 기술은 예외로 허용한다. 불편을 줄이려 문자나 공문 확인 절차를 마련하고, 행정안전부 지침이 나오면 기준을 고칠 예정이다.",
+      "source": "뉴시스",
+      "url": "https://www.newsis.com/view/NISX20261224_0003923168",
+      "published": "2026-12-24",
+      "bot": "korea",
+      "industries": ["public"],
+      "collected": "2026-12-30",
+      "regions": ["apac"]
+    },
+    {
+      "id": "2026-12-30-korea-03",
+      "title": "행안부, 공공 AI 서비스 UI/UX 가이드라인 배포…AI는 먼저 AI라고 밝히고 지원 범위를 알려야",
+      "summary": "행정안전부가 민원 안내 AI 같은 공공 대화형 서비스에 먼저 적용할 UI/UX 가이드라인을 기관에 배포했다. 공공 AI 페르소나 6개와 이용 단계별 23개 등 29개 설계 기준, 필수 80개와 권고 19개의 세부 요구사항, 148개 점검 항목으로 이뤄졌다. AI가 처음에 스스로 AI임을 밝히고 지원 범위를 안내하도록 했으며, 접근성 기준은 2027년 2월까지 더한다.",
+      "source": "행정안전부",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156790510",
+      "published": "2026-11-25",
+      "bot": "korea",
+      "industries": ["public"],
+      "collected": "2026-12-30",
+      "regions": ["apac"]
+    },
+    {
+      "id": "2026-12-30-global-01",
+      "title": "HCL테크, 소시에테제네랄 IT 업무 위탁 추진…노조는 전 세계 700명 넘는 자리에 영향 우려",
+      "summary": "프랑스 은행 소시에테제네랄이 IT 업무를 인도 HCL테크에 넘기는 5년 계약을 논의 중이며, 규모는 최대 2억 5천만 달러로 추정된다. 프랑스 노조들은 전 세계 최소 700명분의 업무가 영향을 받는다고 보고, 2028년 말까지 프랑스에서 약 229개 자리를 줄이고 5개를 새로 만들어 224개가 순감한다고 밝혔다. 은행 측은 아직 논의 단계라는 입장이고, 노조 CFDT·CFTC·CGT는 반대하고 있다.",
+      "source": "Outsource Accelerator",
+      "url": "https://news.outsourceaccelerator.com/hcltech-societe-generale-it-work/",
+      "published": "2026-12-29",
+      "bot": "global",
+      "industries": ["finance"],
+      "collected": "2026-12-30",
+      "regions": ["europe"]
+    }
+  ]
+}
