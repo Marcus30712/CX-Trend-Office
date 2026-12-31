@@ -1,0 +1,52 @@
+{
+  "_source": "d72b4586ad12",
+  "items": [
+    {
+      "id": "2026-12-31-ai-01",
+      "title": "etisalat UAE pilots AI chats for customers who leave low scores, with escalation to an agent if unresolved",
+      "summary": "Telecom operator etisalat UAE signed a memorandum of understanding with Qualtrics to test agentic AI in its customer pulse surveys. It will explore inviting customers who give low ratings into an AI-assisted chat that tries to fix the issue and passes it to an agent if it cannot. No rollout date has been set."
+    },
+    {
+      "id": "2026-12-31-ops-01",
+      "title": "How to turn QA time into coaching time: start by cutting long calibration meetings and reports nobody reads",
+      "summary": "Call Centre Helper asked 10 industry experts how quality assurance (QA) staff can spend more time with frontline agents. Advice included replacing a 2-hour calibration meeting with independent scoring of the same call followed by a short talk about the differences, and pausing reports with no proven use for 1 month. They also suggested choosing reviews by risk, such as tenure, complaints and signs of vulnerability, rather than fixed volume, and locking the time saved into regular coaching slots."
+    },
+    {
+      "id": "2026-12-31-korea-01",
+      "title": "Korea lets public-sector agents end AI assistant calls at their own discretion and drops those calls from satisfaction scores",
+      "summary": "On December 30, 5 government bodies including the Ministry of the Interior and Safety and the Ministry of Employment and Labor issued emergency guidelines on phone consultations with AI agents in the public sector. Agents may limit or end a call at their own judgment if the AI does not disclose that it is AI, calls repeatedly or at length, or uses abusive language, and inquiries that need identity checks are redirected to the person. Life-threatening emergency reports are taken first, and completion rates, early termination rates and error complaints from AI calls are excluded from courtesy and satisfaction ratings.",
+      "source": "ZDNet Korea"
+    },
+    {
+      "id": "2026-12-31-korea-02",
+      "title": "Daily users of AI assistant Pickle triple in about 2 weeks; Korea's 3 telecom carriers and Naver restrict outside AI in customer service",
+      "summary": "Daily users of the AI assistant app Pickle in Korea rose about 3 times, from 507,707 on December 1 to 1,504,543 on December 15. The 3 major telecom carriers and Naver restrict outside AI agents from using their customer service lines, saying it is hard to verify identity and authority to act for someone. The government's new guidelines cover only public institutions, not private businesses such as restaurants, and it is still undecided who is liable when an AI makes a wrong booking or payment.",
+      "source": "Financial News"
+    },
+    {
+      "id": "2026-12-31-global-01",
+      "title": "Guatemala's contact center and BPO exports forecast to fall 5% in 2027 after weighing on 2026 services growth",
+      "summary": "Guatemalan exporters association Agexport expects contact center and BPO exports to fall 5% in 2027. It estimates services exports grew 2.1% in 2026 to $4,990.7 million, with contact centers as the biggest drag. The association plans to train 1,000 people and hold 2 job fairs in 2027."
+    },
+    {
+      "id": "2026-12-31-global-02",
+      "title": "Colombia's BPO jobs fall nearly 10% in 1 year, with the industry group blaming costs more than automation",
+      "summary": "BPO employment in Colombia in January-October 2026 was nearly 10% lower than 1 year earlier, at about 789,000 direct jobs. The head of industry group BPrO said operating in Colombia costs almost double what it costs in Peru. The executive put the causes at roughly 80% cost and 20% automation, and described that split as a personal estimate."
+    },
+    {
+      "id": "2026-12-31-global-03",
+      "title": "US federal employee health plans must end offshore contracts by December 31, call centers included",
+      "summary": "The US Office of Personnel Management (OPM) told insurers running health plans for federal and postal employees to end contracts with offshore vendors no later than Dec 31, 2026. The rule covers every contractor based abroad whether or not it handles member data, with call centers and claims processing named as primary examples. It also reaches subcontracts, and exceptions may be allowed for cases such as contracts that cannot be ended in time."
+    },
+    {
+      "id": "2026-12-31-global-04",
+      "title": "Trump orders a study of white-collar offshoring, with a 90-day review of possible limits on federal contractors",
+      "summary": "President Trump signed a memorandum on December 24 ordering a study of white-collar jobs moving offshore. The Council of Economic Advisers has 45 days to assess the scale, causes and effects, while a separate 90-day review looks at whether offshoring by federal contractors and subcontractors can be discouraged or barred. No restriction takes effect yet, but outsourcers with US government clients should watch the outcome."
+    },
+    {
+      "id": "2026-12-31-global-05",
+      "title": "South Africa's unemployment fund halts call center tender award after a whistleblower report; 36-month deal worth about R300 million",
+      "summary": "South Africa's Unemployment Insurance Fund (UIF) tender for a 36-month contact center contract has paused the announcement of the winning bidder after a whistleblower report. The report puts the value at about R300 million (about $17 million) and claims 1 shortlisted company has annual turnover below R1 million. The claims are unproven and no wrongdoing has been established."
+    }
+  ]
+}

@@ -1,0 +1,148 @@
+{
+  "collectedAt": "2026-12-31T20:32:39+09:00",
+  "items": [
+    {
+      "id": "2026-12-31-ai-01",
+      "title": "에티살랏 UAE, 만족도 낮은 고객을 AI 대화로 바로 초대하는 시범 운영…풀리지 않으면 상담사에게",
+      "summary": "통신사 에티살랏 UAE가 퀄트릭스와 양해각서를 맺고 고객 만족도 설문에 스스로 움직이는 AI를 시험한다. 낮은 점수를 준 고객을 AI 대화로 초대해 문제를 풀어 보고, 안 되면 상담사에게 넘기는 방식을 살펴본다. 정식 도입 시기는 아직 정해지지 않았다.",
+      "source": "CX Today",
+      "url": "https://cxtoday.com/in-brief/etisalat-uae-pilots-qualtrics-agentic-ai-to-act-on-survey-feedback",
+      "published": "2026-12-29",
+      "bot": "ai",
+      "industries": [
+        "telecom"
+      ],
+      "collected": "2026-12-31",
+      "regions": [
+        "mea"
+      ]
+    },
+    {
+      "id": "2026-12-31-ops-01",
+      "title": "QA 담당자의 시간을 코칭으로 돌리는 법…긴 기준 맞추기 회의와 아무도 안 보는 보고서부터 줄여야",
+      "summary": "콜센터 헬퍼가 업계 전문가 10명에게 품질관리(QA) 담당자가 현장 상담사와 보내는 시간을 늘릴 방법을 물었다. 2시간짜리 기준 맞추기 회의를 각자 같은 콜을 채점한 뒤 차이만 짧게 논의하는 방식으로 바꾸고, 쓰임이 확인되지 않는 보고서는 한 달 멈춰 보라는 조언이 나왔다. 평가 대상은 고정 건수 대신 근속, 불만, 취약 고객 신호 같은 위험도로 고르고, 아낀 시간은 정기 코칭 시간으로 묶어 두라고 권했다.",
+      "source": "Call Centre Helper",
+      "url": "https://www.callcentrehelper.com/contact-centre-qa-coaching-time-279390.htm",
+      "published": "2026-12-15",
+      "bot": "ops",
+      "industries": [
+        "common"
+      ],
+      "collected": "2026-12-31"
+    },
+    {
+      "id": "2026-12-31-korea-01",
+      "title": "정부, 공공 상담사가 AI 비서 전화를 스스로 끊을 수 있게 긴급 가이드라인…만족도 평가에서도 제외",
+      "summary": "행정안전부와 고용노동부 등 5개 부처가 12월 30일 공공분야 AI 에이전트 전화상담 긴급 가이드라인을 내놨다. AI임을 밝히지 않거나 반복·장시간 통화, 욕설이 있으면 상담사가 판단해 상담을 제한하거나 끝낼 수 있고, 본인 확인이 필요한 문의는 이용자가 직접 하도록 안내한다. 생명이 위험한 긴급 신고는 먼저 접수하며, AI 통화의 완료율·중도 종료율·오류 민원은 친절도와 만족도 평가에서 뺀다.",
+      "source": "지디넷코리아",
+      "url": "https://zdnet.co.kr/view/?no=20261230113339",
+      "published": "2026-12-30",
+      "bot": "korea",
+      "industries": [
+        "public"
+      ],
+      "collected": "2026-12-31",
+      "regions": [
+        "apac"
+      ]
+    },
+    {
+      "id": "2026-12-31-korea-02",
+      "title": "AI 비서 '피클' 하루 이용자 보름 만에 3배…통신 3사와 네이버는 외부 AI의 고객센터 상담 제한",
+      "summary": "AI 비서 앱 피클의 국내 하루 이용자가 12월 1일 50만 7,707명에서 15일 150만 4,543명으로 약 3배 늘었다. 통신 3사와 네이버는 본인 확인과 대리 권한 확인이 어렵다는 이유로 외부 AI 에이전트의 고객센터 상담을 제한하고 있다. 정부의 새 가이드라인은 공공기관에만 적용돼 식당 같은 민간 매장은 대상이 아니며, AI가 예약이나 결제를 잘못했을 때 누구 책임인지도 아직 정해지지 않았다.",
+      "source": "파이낸셜뉴스",
+      "url": "https://www.fnnews.com/news/202612310720190075",
+      "published": "2026-12-31",
+      "bot": "korea",
+      "industries": [
+        "telecom"
+      ],
+      "collected": "2026-12-31",
+      "regions": [
+        "apac"
+      ]
+    },
+    {
+      "id": "2026-12-31-global-01",
+      "title": "과테말라 고객센터·BPO 수출, 2027년 5% 줄어들 전망…2026년 서비스 수출 성장도 발목",
+      "summary": "과테말라 수출업협회 아그엑스포트가 2027년 고객센터·BPO 수출이 5% 줄어들 것으로 내다봤다. 2026년 서비스 수출은 49억 9,070만 달러로 2.1% 늘었지만 고객센터가 성장을 가장 많이 끌어내린 것으로 추정했다. 협회는 2027년에 1,000명을 교육하고 채용 박람회를 두 차례 열 계획이다.",
+      "source": "Outsource Accelerator",
+      "url": "https://news.outsourceaccelerator.com/guatemala-bpo-exports-ai/",
+      "published": "2026-12-31",
+      "bot": "global",
+      "industries": [
+        "common"
+      ],
+      "collected": "2026-12-31",
+      "regions": [
+        "americas"
+      ]
+    },
+    {
+      "id": "2026-12-31-global-02",
+      "title": "콜롬비아 BPO 일자리 1년 새 10% 가까이 감소…협회는 자동화보다 비용을 더 큰 원인으로 꼽아",
+      "summary": "콜롬비아 BPO 고용이 2026년 1~10월에 1년 전보다 10% 가까이 줄어 직접 일자리가 약 78만 9천 개로 집계됐다. 업계 협회 BPrO 대표는 콜롬비아 운영 비용이 페루의 거의 두 배라고 말했다. 감소 원인은 비용이 80%, 자동화가 20%쯤이라고 봤는데, 이는 개인 추정이라고 밝혔다.",
+      "source": "Outsource Accelerator",
+      "url": "https://news.outsourceaccelerator.com/colombia-bpo-jobs-costs/",
+      "published": "2026-12-29",
+      "bot": "global",
+      "industries": [
+        "common"
+      ],
+      "collected": "2026-12-31",
+      "regions": [
+        "americas"
+      ]
+    },
+    {
+      "id": "2026-12-31-global-03",
+      "title": "미국 연방 공무원 건강보험, 해외 위탁 계약 12월 31일까지 끝내야…콜센터도 대상",
+      "summary": "미국 연방인사관리처(OPM)가 연방 공무원과 우정공사 직원 건강보험을 맡은 보험사에 해외 업체 계약을 늦어도 2026년 12월 31일까지 끝내라고 했다. 회원 정보를 다루는지와 상관없이 해외에 있는 모든 위탁 업체가 대상이고, 콜센터와 보험금 청구 처리가 대표 사례로 꼽혔다. 재위탁 계약에도 적용되며, 기한 안에 끝낼 수 없는 계약 등에는 예외가 허용될 수 있다.",
+      "source": "Outsource Accelerator",
+      "url": "https://news.outsourceaccelerator.com/federal-health-plans-offshore-ban/",
+      "published": "2026-12-22",
+      "bot": "global",
+      "industries": [
+        "public",
+        "finance"
+      ],
+      "collected": "2026-12-31",
+      "regions": [
+        "americas"
+      ]
+    },
+    {
+      "id": "2026-12-31-global-04",
+      "title": "트럼프, 사무직 일자리 해외 이전 조사 지시…연방 계약업체 제한 가능성은 90일간 검토",
+      "summary": "트럼프 대통령이 12월 24일 사무직 일자리의 해외 이전을 조사하라는 각서에 서명했다. 경제자문위원회가 45일 안에 규모와 원인, 영향을 평가하고, 연방 계약업체와 하청업체의 해외 이전을 막거나 줄일 수 있는지는 90일 동안 따로 검토한다. 아직 바로 시행되는 제한은 없지만, 미국 정부 고객을 둔 위탁 업체는 검토 결과를 지켜볼 필요가 있다.",
+      "source": "Outsource Accelerator",
+      "url": "https://news.outsourceaccelerator.com/trump-white-collar-offshoring-review/",
+      "published": "2026-12-29",
+      "bot": "global",
+      "industries": [
+        "public",
+        "saas"
+      ],
+      "collected": "2026-12-31",
+      "regions": [
+        "americas"
+      ]
+    },
+    {
+      "id": "2026-12-31-global-05",
+      "title": "남아공 실업보험기금 콜센터 입찰, 내부 고발로 낙찰 발표 중단…36개월 약 3억 랜드 규모",
+      "summary": "남아프리카공화국 실업보험기금(UIF)의 36개월짜리 고객센터 사업 입찰이 내부 고발 뒤 낙찰 업체 발표를 멈췄다. 내부 고발 보고서에 따르면 규모는 약 3억 랜드(약 1,700만 달러)이고, 최종 후보 가운데 한 곳은 연 매출이 100만 랜드에 못 미친다는 주장도 담겼다. 주장은 아직 입증되지 않았고 위법이 확인된 것도 없다.",
+      "source": "Outsource Accelerator",
+      "url": "https://news.outsourceaccelerator.com/uif-call-center-tender-whistleblower/",
+      "published": "2026-12-18",
+      "bot": "global",
+      "industries": [
+        "public"
+      ],
+      "collected": "2026-12-31",
+      "regions": [
+        "mea"
+      ]
+    }
+  ]
+}
