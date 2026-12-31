@@ -249,7 +249,7 @@ const COPY_EN = {
   archiveBadge: 'Archive',
   periodic: (type, label) => (type === 'quarterly' ? `${label} report` : `${label} monthly report`),
   briefing: (weekday) => `${weekday} briefing`,
-  counts: (items, ideas) => `${items} new · ${ideas} ideas`,
+  counts: (items, ideas) => `${items} new · ${ideas} ${Number(ideas) === 1 ? 'idea' : 'ideas'}`,
   stale: (date) => `No recent collection (last: ${date})`,
   empty: 'No reports yet. The bots start researching around 6:40 every morning.',
   emptyIndustry: 'No reports for this industry yet. Tap All to see other reports.',
