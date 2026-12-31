@@ -1,5 +1,5 @@
 {
-  "_source": "eb422fbd92ef",
+  "_source": "7c81c29384d3",
   "items": [
     {
       "id": "2026-12-31-ai-01",
@@ -47,6 +47,22 @@
       "id": "2026-12-31-global-05",
       "title": "South Africa's unemployment fund halts call center tender award after a whistleblower report; 36-month deal worth about R300 million",
       "summary": "South Africa's Unemployment Insurance Fund (UIF) tender for a 36-month contact center contract has paused the announcement of the winning bidder after a whistleblower report. The report puts the value at about R300 million (about $17 million) and claims 1 shortlisted company has annual turnover below R1 million. The claims are unproven and no wrongdoing has been established."
+    },
+    {
+      "id": "2026-12-31-people-01",
+      "title": "Good empathy training is really product training: a support team that scores empathy alongside resolution",
+      "summary": "Joanne Del Toro, who leads customer support at web services company Network Solutions, argues that agent empathy depends on knowing the product well. Her team scores empathy together with problem resolution, and she says AI agents should be held to the same standard as human agents."
+    },
+    {
+      "id": "2026-12-31-korea-03",
+      "title": "Korea's Labor Ministry issues 7 AI ethics principles for the workplace: people make key decisions, with explanation and consultation before adoption",
+      "summary": "On Dec 30, the Ministry of Employment and Labor released 7 ethics principles for using AI at work: human-centeredness, transparency, communication and participation, safety, inclusion and fairness, privacy protection, and accountability for adoption and use. Major decisions affecting workers' jobs should be led by people, and employers should disclose AI adoption plans and consult with workers. The Federation of Korean Trade Unions called the principles meaningful but said they lack concrete measures against job insecurity, and demanded mandatory employment impact assessments before AI is introduced.",
+      "source": "The Labor Today"
+    },
+    {
+      "id": "2026-12-31-global-06",
+      "title": "Africa's BPO sector is growing from under 3% of global revenue, but nearly 40% of tasks could be automated by 2030",
+      "summary": "A NextBillion guest article notes that Africa held less than 3% of global BPO revenue in 2025 but is growing fast, led by South Africa, Egypt and Kenya. Egypt's offshoring exports doubled from $2.4 billion in 2022 to $4.8 billion in 2025, and Kenya's BPO industry employs about 36,000 people. Caribou and Genesis Analytics estimate that about 40% of tasks could be automated by 2030, with junior roles, where many women work, hit hardest."
     }
   ]
 }

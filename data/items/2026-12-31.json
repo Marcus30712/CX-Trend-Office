@@ -1,5 +1,5 @@
 {
-  "collectedAt": "2026-12-31T20:32:40+09:00",
+  "collectedAt": "2026-12-31T20:34:05+09:00",
   "items": [
     {
       "id": "2026-12-31-ai-01",
@@ -138,6 +138,51 @@
       "bot": "global",
       "industries": [
         "public"
+      ],
+      "collected": "2026-12-31",
+      "regions": [
+        "mea"
+      ]
+    },
+    {
+      "id": "2026-12-31-people-01",
+      "title": "공감 교육은 결국 제품 교육…공감 점수를 해결 여부와 함께 매기는 지원팀",
+      "summary": "웹 서비스 기업 네트워크 솔루션즈의 고객지원 책임자 조앤 델 토로는 상담사의 공감은 제품을 잘 알아야 나온다고 본다. 그의 팀은 공감을 문제 해결과 함께 평가하고, AI 상담에도 사람 상담사와 같은 기준을 적용해야 한다고 말했다.",
+      "source": "CX Today",
+      "url": "https://cxtoday.com/why-good-empathy-training-is-really-product-training",
+      "published": "2026-12-17",
+      "bot": "people",
+      "industries": [
+        "saas"
+      ],
+      "collected": "2026-12-31"
+    },
+    {
+      "id": "2026-12-31-korea-03",
+      "title": "노동부, 노동 분야 AI 7대 윤리원칙 발표…일터의 주요 결정은 사람이, 도입 전 설명·협의",
+      "summary": "고용노동부가 12월 30일 일터에서 AI를 쓸 때 지킬 7대 윤리원칙(인간중심성, 투명성, 소통·참여, 안전성, 포용·공정성, 프라이버시 보호, 도입·활용의 책임)을 내놓았다. 노동자의 일자리에 영향을 주는 주요 결정은 사람이 이끌고, AI 도입 정보를 알리며 노사가 협의하라는 내용이다. 한국노총은 의미는 있지만 고용 불안을 줄일 구체적 대책이 없다며 도입 전 고용영향평가 의무화를 요구했다.",
+      "source": "매일노동뉴스",
+      "url": "https://www.labortoday.co.kr/news/articleView.html?idxno=238500",
+      "published": "2026-12-31",
+      "bot": "korea",
+      "industries": [
+        "common"
+      ],
+      "collected": "2026-12-31",
+      "regions": [
+        "apac"
+      ]
+    },
+    {
+      "id": "2026-12-31-global-06",
+      "title": "아프리카 BPO, 세계 매출 3% 미만에서 성장 중…2030년까지 업무 40% 가까이 자동화될 수 있어",
+      "summary": "넥스트빌리언 기고문은 아프리카가 2025년 세계 BPO 매출의 3%에도 못 미쳤지만 남아공·이집트·케냐를 중심으로 빠르게 크고 있다고 정리했다. 이집트의 오프쇼어링 수출은 2022년 24억 달러에서 2025년 48억 달러로 두 배가 됐고, 케냐 BPO는 약 3만 6천 명을 고용한다. 캐리부와 제네시스 애널리틱스는 2030년까지 업무의 약 40%가 자동화될 수 있으며 여성이 많은 하위 직무가 가장 크게 영향을 받는다고 내다봤다.",
+      "source": "NextBillion",
+      "url": "https://nextbillion.net/a-key-moment-for-a-growing-sector-how-ai-is-reshaping-africas-outsourcing-opportunity/",
+      "published": "2026-12-03",
+      "bot": "global",
+      "industries": [
+        "common"
       ],
       "collected": "2026-12-31",
       "regions": [
