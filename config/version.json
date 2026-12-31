@@ -1,11 +1,11 @@
 {
- "ver": "v1.2",
+ "ver": "v1.3",
  "note": [
-  "앱을 밤새 켜 두어도 아침에 다시 보면 새 브리핑이 저절로 떠요",
-  "홈만 본 날에도 새 보고서를 저장해 둬서 인터넷이 끊겨도 열려요"
+  "컴퓨터 브라우저 탭에 아이콘이 보이고, 링크를 공유하면 제목과 그림이 함께 나와요",
+  "'홈으로', '보고서 보기' 같은 작은 글자 링크를 손가락으로 누르기 쉬워졌어요"
  ],
  "note_en": [
-  "Leave the app open overnight and the new briefing appears by itself in the morning",
-  "New reports are saved even if you only look at Home, so they open offline"
+  "The browser tab now shows an icon, and shared links show a title and picture",
+  "Small text links like 'Home' and 'Open report' are easier to tap"
  ]
 }
