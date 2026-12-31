@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-31T11:32:39.954Z",
- "lastCollectedAt": "2026-12-31T20:32:39+09:00",
+ "generatedAt": "2026-12-31T11:32:40.381Z",
+ "lastCollectedAt": "2026-12-31T20:32:40+09:00",
  "itemFiles": [
   "2026-12-31.json",
   "2026-12-30.json",
@@ -137,6 +137,7 @@
   "reports/2026-12-28-briefing.json",
   "reports/2026-12-29-briefing.json",
   "reports/2026-12-30-briefing.json",
+  "reports/2026-12-31-briefing.json",
   "reports/2026-q1-review.json",
   "reports/2026-q2-review.json",
   "reports/2026-q3-review.json"
@@ -155,6 +156,22 @@
   "2026-11.json"
  ],
  "reports": [
+  {
+   "id": "2026-12-31-briefing",
+   "type": "briefing",
+   "date": "2026-12-31",
+   "headline": "상담사는 AI 전화를 끊을 권한을, 해외 위탁은 규제와 비용 압박을",
+   "itemCount": 7,
+   "ideaCount": 2,
+   "industries": [
+    "public",
+    "telecom",
+    "finance",
+    "saas",
+    "common"
+   ],
+   "enHeadline": "Agents gain the right to end AI calls, while offshore outsourcing faces rules and cost pressure"
+  },
   {
    "id": "2026-12-30-briefing",
    "type": "briefing",
@@ -838,27 +855,27 @@
  ],
  "bots": {
   "ai": {
-   "lastRun": "2026-12-31T20:32:39+09:00",
+   "lastRun": "2026-12-31T20:32:40+09:00",
    "newCount": 1
   },
   "ops": {
-   "lastRun": "2026-12-31T20:32:39+09:00",
+   "lastRun": "2026-12-31T20:32:40+09:00",
    "newCount": 1
   },
   "people": {
-   "lastRun": "2026-12-31T20:32:39+09:00",
+   "lastRun": "2026-12-31T20:32:40+09:00",
    "newCount": 0
   },
   "korea": {
-   "lastRun": "2026-12-31T20:32:39+09:00",
+   "lastRun": "2026-12-31T20:32:40+09:00",
    "newCount": 2
   },
   "global": {
-   "lastRun": "2026-12-31T20:32:39+09:00",
+   "lastRun": "2026-12-31T20:32:40+09:00",
    "newCount": 5
   },
   "editor": {
-   "lastRun": "2026-12-30T08:48:36+09:00",
+   "lastRun": "2026-12-31T20:32:40+09:00",
    "newCount": 1
   }
  }
