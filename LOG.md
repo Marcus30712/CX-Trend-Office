@@ -319,3 +319,10 @@
 - 게임 서랍 0건, 12월 초 빈 날: 지어내 채우지 않고 `docs/operations.md` "알고 있는 빈 곳"에 적었습니다. `bots/collect.md` 3번에 소식이 없는 산업을 한 번 더 찾아보라는 줄을 더했습니다.
 - 문서: `docs/operations.md`와 `CLAUDE.md`에 예약 작업이 꺼진 상태를 적었습니다.
 - 테스트: `tests/review-fixes.test.js` (먼저 실패를 확인한 뒤 고침).
+
+### 44. ChatGPT 인계 문서 — 2027-01-01 (브랜치 `docs/chatgpt-handover`)
+
+- 사장님 요청: Claude에서 하던 작업을 다른 AI 서비스(ChatGPT)로 이어 가기 위한 인계 문서를 저장소마다 준비하기. 조사와 시험은 2026-12-31에 했습니다.
+- `docs/handover/`에 문서 9개와 전체 파일 목록(`FILE_INVENTORY.csv`)을 더했습니다: 개요, 구조, 저장소 지도, 개발 현황과 남은 일, 시험 결과, 라이선스와 출처, 알려진 문제, 다음 계획, 새 AI가 먼저 읽을 한 장(`HANDOVER_TO_CHATGPT.md`).
+- 조사 기준 커밋은 `5c47251`입니다. 화면, 코드, 봇 지시문, 데이터는 바꾸지 않았습니다. 화면 파일이 아니라서 판 번호(v1.3)와 `sw.js`도 그대로입니다.
+- 테스트: `npm test` 411개 통과, `node tools/validate.mjs` 통과.
