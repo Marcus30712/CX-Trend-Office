@@ -1,0 +1,374 @@
+﻿파일 경로,파일 유형,크기(바이트),주요 역할,수정·관리 메모
+.claude/settings.json,JSON 데이터,538,Claude Code 안전 설정(권한·훅),ChatGPT 환경에서는 적용되지 않음. 같은 규칙을 작업 지침으로 옮길 것
+.github/workflows/test.yml,설정(YAML),332,GitHub Actions 자동 검사 설정,바꾸면 PR 검사 범위가 달라짐
+.gitignore,gitignore,43,Git 제외 목록,
+CLAUDE.md,문서(Markdown),2987,AI 작업 지침(테스트·배포·지킬 것),ChatGPT가 먼저 읽을 문서. 이름은 그대로 두고 내용 유지
+LOG.md,문서(Markdown),42683,작업 기록(판·변경마다),변경마다 항목 추가
+README.ko.md,문서(Markdown),3109,저장소 소개,
+README.md,문서(Markdown),3144,저장소 소개,
+app/card-draw.js,자바스크립트,3533,화면 코드(보기·문구·스타일),바꾸면 config/version.json 판 번호 올림
+app/copy.js,자바스크립트,24611,화면 코드(보기·문구·스타일),바꾸면 config/version.json 판 번호 올림
+app/main.js,자바스크립트,31288,화면 코드(보기·문구·스타일),바꾸면 config/version.json 판 번호 올림
+app/markdown.js,자바스크립트,4134,화면 코드(보기·문구·스타일),바꾸면 config/version.json 판 번호 올림
+app/params.js,자바스크립트,381,화면 코드(보기·문구·스타일),바꾸면 config/version.json 판 번호 올림
+app/pm-art.js,자바스크립트,246,화면 코드(보기·문구·스타일),바꾸면 config/version.json 판 번호 올림
+app/store.js,자바스크립트,608,화면 코드(보기·문구·스타일),바꾸면 config/version.json 판 번호 올림
+app/style.css,CSS,21529,화면 코드(보기·문구·스타일),바꾸면 config/version.json 판 번호 올림
+app/views.js,자바스크립트,41427,화면 코드(보기·문구·스타일),바꾸면 config/version.json 판 번호 올림
+assets/icons/icon-192.png,그림(PNG),3586,그림·로고·아이콘,
+assets/icons/icon-512.png,그림(PNG),9592,그림·로고·아이콘,
+assets/icons/maskable-192.png,그림(PNG),3057,그림·로고·아이콘,
+assets/icons/maskable-512.png,그림(PNG),8106,그림·로고·아이콘,
+assets/logo/logo.svg,그림(SVG),518,그림·로고·아이콘,
+assets/pm/alert.jpg,그림(JPG),22587,그림·로고·아이콘,
+assets/pm/brief.jpg,그림(JPG),18771,그림·로고·아이콘,
+assets/pm/face.jpg,그림(JPG),36744,그림·로고·아이콘,
+assets/pm/ideas.jpg,그림(JPG),19444,그림·로고·아이콘,
+assets/pm/waiting.jpg,그림(JPG),19190,그림·로고·아이콘,
+assets/pm/weekly.jpg,그림(JPG),17357,그림·로고·아이콘,
+assets/team/ai.jpg,그림(JPG),12511,그림·로고·아이콘,
+assets/team/global.jpg,그림(JPG),12446,그림·로고·아이콘,
+assets/team/guojia.jpg,그림(JPG),13440,그림·로고·아이콘,
+assets/team/jiaxu.jpg,그림(JPG),11551,그림·로고·아이콘,
+assets/team/korea.jpg,그림(JPG),11330,그림·로고·아이콘,
+assets/team/ops.jpg,그림(JPG),11596,그림·로고·아이콘,
+assets/team/people.jpg,그림(JPG),11360,그림·로고·아이콘,
+assets/team/xunyu.jpg,그림(JPG),10795,그림·로고·아이콘,
+bots/advice.md,문서(Markdown),4409,봇 지시문(무엇을 어떻게 모으고 쓸지),다른 AI 서비스에서 이어갈 때 그대로 쓸 원본
+bots/archive.md,문서(Markdown),4987,봇 지시문(무엇을 어떻게 모으고 쓸지),다른 AI 서비스에서 이어갈 때 그대로 쓸 원본
+bots/briefing.md,문서(Markdown),2546,봇 지시문(무엇을 어떻게 모으고 쓸지),다른 AI 서비스에서 이어갈 때 그대로 쓸 원본
+bots/collect.md,문서(Markdown),2934,봇 지시문(무엇을 어떻게 모으고 쓸지),다른 AI 서비스에서 이어갈 때 그대로 쓸 원본
+bots/common.md,문서(Markdown),7856,봇 지시문(무엇을 어떻게 모으고 쓸지),다른 AI 서비스에서 이어갈 때 그대로 쓸 원본
+bots/interview.md,문서(Markdown),3466,봇 지시문(무엇을 어떻게 모으고 쓸지),다른 AI 서비스에서 이어갈 때 그대로 쓸 원본
+bots/linkedin.md,문서(Markdown),5448,봇 지시문(무엇을 어떻게 모으고 쓸지),다른 AI 서비스에서 이어갈 때 그대로 쓸 원본
+bots/monthly.md,문서(Markdown),3803,봇 지시문(무엇을 어떻게 모으고 쓸지),다른 AI 서비스에서 이어갈 때 그대로 쓸 원본
+bots/quarterly.md,문서(Markdown),4294,봇 지시문(무엇을 어떻게 모으고 쓸지),다른 AI 서비스에서 이어갈 때 그대로 쓸 원본
+bots/sources.md,문서(Markdown),2216,봇 지시문(무엇을 어떻게 모으고 쓸지),다른 AI 서비스에서 이어갈 때 그대로 쓸 원본
+bots/translate.md,문서(Markdown),6752,봇 지시문(무엇을 어떻게 모으고 쓸지),다른 AI 서비스에서 이어갈 때 그대로 쓸 원본
+bots/weekly.md,문서(Markdown),3404,봇 지시문(무엇을 어떻게 모으고 쓸지),다른 AI 서비스에서 이어갈 때 그대로 쓸 원본
+bots/x-posts.md,문서(Markdown),3532,봇 지시문(무엇을 어떻게 모으고 쓸지),다른 AI 서비스에서 이어갈 때 그대로 쓸 원본
+config/office.json,JSON 데이터,10607,봇·분야 목록과 기능 스위치,이미 있는 id는 지우거나 바꾸지 않음
+config/version.json,JSON 데이터,431,판 번호·바뀐 점,
+data/advice/2026-12-05.json,JSON 데이터,5407,봇이 올린 소식·보고서 데이터,손으로 고치지 않음. validate.mjs 통과 필요
+data/advice/2026-12-12.json,JSON 데이터,6304,봇이 올린 소식·보고서 데이터,손으로 고치지 않음. validate.mjs 통과 필요
+data/advice/2026-12-19.json,JSON 데이터,6150,봇이 올린 소식·보고서 데이터,손으로 고치지 않음. validate.mjs 통과 필요
+data/advice/2026-12-26.json,JSON 데이터,6266,봇이 올린 소식·보고서 데이터,손으로 고치지 않음. validate.mjs 통과 필요
+data/archive/items/2026-01.json,JSON 데이터,11724,봇이 올린 소식·보고서 데이터,손으로 고치지 않음. validate.mjs 통과 필요
+data/archive/items/2026-02.json,JSON 데이터,14762,봇이 올린 소식·보고서 데이터,손으로 고치지 않음. validate.mjs 통과 필요
+data/archive/items/2026-03.json,JSON 데이터,15318,봇이 올린 소식·보고서 데이터,손으로 고치지 않음. validate.mjs 통과 필요
+data/archive/items/2026-04.json,JSON 데이터,15027,봇이 올린 소식·보고서 데이터,손으로 고치지 않음. validate.mjs 통과 필요
+data/archive/items/2026-05.json,JSON 데이터,13043,봇이 올린 소식·보고서 데이터,손으로 고치지 않음. validate.mjs 통과 필요
+data/archive/items/2026-06.json,JSON 데이터,11612,봇이 올린 소식·보고서 데이터,손으로 고치지 않음. validate.mjs 통과 필요
+data/archive/items/2026-07.json,JSON 데이터,17997,봇이 올린 소식·보고서 데이터,손으로 고치지 않음. validate.mjs 통과 필요
+data/archive/items/2026-08.json,JSON 데이터,19140,봇이 올린 소식·보고서 데이터,손으로 고치지 않음. validate.mjs 통과 필요
+data/archive/items/2026-09.json,JSON 데이터,16932,봇이 올린 소식·보고서 데이터,손으로 고치지 않음. validate.mjs 통과 필요
+data/archive/items/2026-10.json,JSON 데이터,13745,봇이 올린 소식·보고서 데이터,손으로 고치지 않음. validate.mjs 통과 필요
+data/archive/items/2026-11.json,JSON 데이터,14131,봇이 올린 소식·보고서 데이터,손으로 고치지 않음. validate.mjs 통과 필요
+data/en/advice/2026-12-05.json,JSON 데이터,4732,영어 번역 데이터,봇이 추가
+data/en/advice/2026-12-12.json,JSON 데이터,5172,영어 번역 데이터,봇이 추가
+data/en/advice/2026-12-19.json,JSON 데이터,5018,영어 번역 데이터,봇이 추가
+data/en/advice/2026-12-26.json,JSON 데이터,5133,영어 번역 데이터,봇이 추가
+data/en/archive/items/2026-01.json,JSON 데이터,7717,영어 번역 데이터,봇이 추가
+data/en/archive/items/2026-02.json,JSON 데이터,8958,영어 번역 데이터,봇이 추가
+data/en/archive/items/2026-03.json,JSON 데이터,10640,영어 번역 데이터,봇이 추가
+data/en/archive/items/2026-04.json,JSON 데이터,9981,영어 번역 데이터,봇이 추가
+data/en/archive/items/2026-05.json,JSON 데이터,8332,영어 번역 데이터,봇이 추가
+data/en/archive/items/2026-06.json,JSON 데이터,7027,영어 번역 데이터,봇이 추가
+data/en/archive/items/2026-07.json,JSON 데이터,11757,영어 번역 데이터,봇이 추가
+data/en/archive/items/2026-08.json,JSON 데이터,12210,영어 번역 데이터,봇이 추가
+data/en/archive/items/2026-09.json,JSON 데이터,10329,영어 번역 데이터,봇이 추가
+data/en/archive/items/2026-10.json,JSON 데이터,8316,영어 번역 데이터,봇이 추가
+data/en/archive/items/2026-11.json,JSON 데이터,8581,영어 번역 데이터,봇이 추가
+data/en/items/2026-12-01.json,JSON 데이터,4633,영어 번역 데이터,봇이 추가
+data/en/items/2026-12-02.json,JSON 데이터,2289,영어 번역 데이터,봇이 추가
+data/en/items/2026-12-05.json,JSON 데이터,9156,영어 번역 데이터,봇이 추가
+data/en/items/2026-12-06.json,JSON 데이터,2597,영어 번역 데이터,봇이 추가
+data/en/items/2026-12-07.json,JSON 데이터,3842,영어 번역 데이터,봇이 추가
+data/en/items/2026-12-08.json,JSON 데이터,3387,영어 번역 데이터,봇이 추가
+data/en/items/2026-12-09.json,JSON 데이터,3756,영어 번역 데이터,봇이 추가
+data/en/items/2026-12-10.json,JSON 데이터,2320,영어 번역 데이터,봇이 추가
+data/en/items/2026-12-11.json,JSON 데이터,3218,영어 번역 데이터,봇이 추가
+data/en/items/2026-12-12.json,JSON 데이터,3324,영어 번역 데이터,봇이 추가
+data/en/items/2026-12-13.json,JSON 데이터,9963,영어 번역 데이터,봇이 추가
+data/en/items/2026-12-14.json,JSON 데이터,2778,영어 번역 데이터,봇이 추가
+data/en/items/2026-12-15.json,JSON 데이터,4181,영어 번역 데이터,봇이 추가
+data/en/items/2026-12-16.json,JSON 데이터,2003,영어 번역 데이터,봇이 추가
+data/en/items/2026-12-17.json,JSON 데이터,3431,영어 번역 데이터,봇이 추가
+data/en/items/2026-12-18.json,JSON 데이터,3736,영어 번역 데이터,봇이 추가
+data/en/items/2026-12-19.json,JSON 데이터,4086,영어 번역 데이터,봇이 추가
+data/en/items/2026-12-20.json,JSON 데이터,3143,영어 번역 데이터,봇이 추가
+data/en/items/2026-12-21.json,JSON 데이터,4264,영어 번역 데이터,봇이 추가
+data/en/items/2026-12-22.json,JSON 데이터,5162,영어 번역 데이터,봇이 추가
+data/en/items/2026-12-23.json,JSON 데이터,3801,영어 번역 데이터,봇이 추가
+data/en/items/2026-12-24.json,JSON 데이터,3627,영어 번역 데이터,봇이 추가
+data/en/items/2026-12-25.json,JSON 데이터,1309,영어 번역 데이터,봇이 추가
+data/en/items/2026-12-26.json,JSON 데이터,2910,영어 번역 데이터,봇이 추가
+data/en/items/2026-12-27.json,JSON 데이터,2305,영어 번역 데이터,봇이 추가
+data/en/items/2026-12-28.json,JSON 데이터,3776,영어 번역 데이터,봇이 추가
+data/en/items/2026-12-29.json,JSON 데이터,3861,영어 번역 데이터,봇이 추가
+data/en/items/2026-12-30.json,JSON 데이터,4772,영어 번역 데이터,봇이 추가
+data/en/items/2026-12-31.json,JSON 데이터,7726,영어 번역 데이터,봇이 추가
+data/en/reports/2026-01-review.json,JSON 데이터,4181,영어 번역 데이터,봇이 추가
+data/en/reports/2026-02-review.json,JSON 데이터,4291,영어 번역 데이터,봇이 추가
+data/en/reports/2026-03-review.json,JSON 데이터,4282,영어 번역 데이터,봇이 추가
+data/en/reports/2026-04-review.json,JSON 데이터,4331,영어 번역 데이터,봇이 추가
+data/en/reports/2026-05-review.json,JSON 데이터,4149,영어 번역 데이터,봇이 추가
+data/en/reports/2026-06-review.json,JSON 데이터,4238,영어 번역 데이터,봇이 추가
+data/en/reports/2026-07-review.json,JSON 데이터,4833,영어 번역 데이터,봇이 추가
+data/en/reports/2026-08-review.json,JSON 데이터,4525,영어 번역 데이터,봇이 추가
+data/en/reports/2026-09-review.json,JSON 데이터,4794,영어 번역 데이터,봇이 추가
+data/en/reports/2026-10-review.json,JSON 데이터,4457,영어 번역 데이터,봇이 추가
+data/en/reports/2026-11-review.json,JSON 데이터,4360,영어 번역 데이터,봇이 추가
+data/en/reports/2026-12-02-briefing.json,JSON 데이터,1153,영어 번역 데이터,봇이 추가
+data/en/reports/2026-12-05-weekly.json,JSON 데이터,5283,영어 번역 데이터,봇이 추가
+data/en/reports/2026-12-07-briefing.json,JSON 데이터,1203,영어 번역 데이터,봇이 추가
+data/en/reports/2026-12-08-briefing.json,JSON 데이터,1220,영어 번역 데이터,봇이 추가
+data/en/reports/2026-12-09-briefing.json,JSON 데이터,1106,영어 번역 데이터,봇이 추가
+data/en/reports/2026-12-10-briefing.json,JSON 데이터,1181,영어 번역 데이터,봇이 추가
+data/en/reports/2026-12-11-briefing.json,JSON 데이터,1132,영어 번역 데이터,봇이 추가
+data/en/reports/2026-12-12-weekly.json,JSON 데이터,5652,영어 번역 데이터,봇이 추가
+data/en/reports/2026-12-14-briefing.json,JSON 데이터,1169,영어 번역 데이터,봇이 추가
+data/en/reports/2026-12-15-briefing.json,JSON 데이터,1264,영어 번역 데이터,봇이 추가
+data/en/reports/2026-12-16-briefing.json,JSON 데이터,1173,영어 번역 데이터,봇이 추가
+data/en/reports/2026-12-17-briefing.json,JSON 데이터,1218,영어 번역 데이터,봇이 추가
+data/en/reports/2026-12-18-briefing.json,JSON 데이터,1271,영어 번역 데이터,봇이 추가
+data/en/reports/2026-12-19-weekly.json,JSON 데이터,5594,영어 번역 데이터,봇이 추가
+data/en/reports/2026-12-21-briefing.json,JSON 데이터,1187,영어 번역 데이터,봇이 추가
+data/en/reports/2026-12-22-briefing.json,JSON 데이터,1170,영어 번역 데이터,봇이 추가
+data/en/reports/2026-12-23-briefing.json,JSON 데이터,1054,영어 번역 데이터,봇이 추가
+data/en/reports/2026-12-24-briefing.json,JSON 데이터,1158,영어 번역 데이터,봇이 추가
+data/en/reports/2026-12-25-briefing.json,JSON 데이터,751,영어 번역 데이터,봇이 추가
+data/en/reports/2026-12-26-weekly.json,JSON 데이터,5696,영어 번역 데이터,봇이 추가
+data/en/reports/2026-12-28-briefing.json,JSON 데이터,961,영어 번역 데이터,봇이 추가
+data/en/reports/2026-12-29-briefing.json,JSON 데이터,1045,영어 번역 데이터,봇이 추가
+data/en/reports/2026-12-30-briefing.json,JSON 데이터,1119,영어 번역 데이터,봇이 추가
+data/en/reports/2026-12-31-briefing.json,JSON 데이터,1198,영어 번역 데이터,봇이 추가
+data/en/reports/2026-q1-review.json,JSON 데이터,4660,영어 번역 데이터,봇이 추가
+data/en/reports/2026-q2-review.json,JSON 데이터,4615,영어 번역 데이터,봇이 추가
+data/en/reports/2026-q3-review.json,JSON 데이터,4946,영어 번역 데이터,봇이 추가
+data/index.json,JSON 데이터,24327,데이터 목차(생성물),tools/build-index.mjs가 만듦
+data/interview/2026-12-22-1.json,JSON 데이터,10324,주인 전용 잠긴 글(공개 열쇠로 암호화),여는 열쇠는 주인 휴대폰에만 있음
+data/items/2026-12-01.json,JSON 데이터,7123,봇이 올린 소식·보고서 데이터,손으로 고치지 않음. validate.mjs 통과 필요
+data/items/2026-12-02.json,JSON 데이터,3300,봇이 올린 소식·보고서 데이터,손으로 고치지 않음. validate.mjs 통과 필요
+data/items/2026-12-05.json,JSON 데이터,13439,봇이 올린 소식·보고서 데이터,손으로 고치지 않음. validate.mjs 통과 필요
+data/items/2026-12-06.json,JSON 데이터,3609,봇이 올린 소식·보고서 데이터,손으로 고치지 않음. validate.mjs 통과 필요
+data/items/2026-12-07.json,JSON 데이터,6158,봇이 올린 소식·보고서 데이터,손으로 고치지 않음. validate.mjs 통과 필요
+data/items/2026-12-08.json,JSON 데이터,4567,봇이 올린 소식·보고서 데이터,손으로 고치지 않음. validate.mjs 통과 필요
+data/items/2026-12-09.json,JSON 데이터,5801,봇이 올린 소식·보고서 데이터,손으로 고치지 않음. validate.mjs 통과 필요
+data/items/2026-12-10.json,JSON 데이터,3557,봇이 올린 소식·보고서 데이터,손으로 고치지 않음. validate.mjs 통과 필요
+data/items/2026-12-11.json,JSON 데이터,5411,봇이 올린 소식·보고서 데이터,손으로 고치지 않음. validate.mjs 통과 필요
+data/items/2026-12-12.json,JSON 데이터,5186,봇이 올린 소식·보고서 데이터,손으로 고치지 않음. validate.mjs 통과 필요
+data/items/2026-12-13.json,JSON 데이터,14695,봇이 올린 소식·보고서 데이터,손으로 고치지 않음. validate.mjs 통과 필요
+data/items/2026-12-14.json,JSON 데이터,4239,봇이 올린 소식·보고서 데이터,손으로 고치지 않음. validate.mjs 통과 필요
+data/items/2026-12-15.json,JSON 데이터,6109,봇이 올린 소식·보고서 데이터,손으로 고치지 않음. validate.mjs 통과 필요
+data/items/2026-12-16.json,JSON 데이터,2846,봇이 올린 소식·보고서 데이터,손으로 고치지 않음. validate.mjs 통과 필요
+data/items/2026-12-17.json,JSON 데이터,4939,봇이 올린 소식·보고서 데이터,손으로 고치지 않음. validate.mjs 통과 필요
+data/items/2026-12-18.json,JSON 데이터,5304,봇이 올린 소식·보고서 데이터,손으로 고치지 않음. validate.mjs 통과 필요
+data/items/2026-12-19.json,JSON 데이터,6344,봇이 올린 소식·보고서 데이터,손으로 고치지 않음. validate.mjs 통과 필요
+data/items/2026-12-20.json,JSON 데이터,4092,봇이 올린 소식·보고서 데이터,손으로 고치지 않음. validate.mjs 통과 필요
+data/items/2026-12-21.json,JSON 데이터,5904,봇이 올린 소식·보고서 데이터,손으로 고치지 않음. validate.mjs 통과 필요
+data/items/2026-12-22.json,JSON 데이터,7037,봇이 올린 소식·보고서 데이터,손으로 고치지 않음. validate.mjs 통과 필요
+data/items/2026-12-23.json,JSON 데이터,5695,봇이 올린 소식·보고서 데이터,손으로 고치지 않음. validate.mjs 통과 필요
+data/items/2026-12-24.json,JSON 데이터,5088,봇이 올린 소식·보고서 데이터,손으로 고치지 않음. validate.mjs 통과 필요
+data/items/2026-12-25.json,JSON 데이터,1872,봇이 올린 소식·보고서 데이터,손으로 고치지 않음. validate.mjs 통과 필요
+data/items/2026-12-26.json,JSON 데이터,4328,봇이 올린 소식·보고서 데이터,손으로 고치지 않음. validate.mjs 통과 필요
+data/items/2026-12-27.json,JSON 데이터,3649,봇이 올린 소식·보고서 데이터,손으로 고치지 않음. validate.mjs 통과 필요
+data/items/2026-12-28.json,JSON 데이터,5818,봇이 올린 소식·보고서 데이터,손으로 고치지 않음. validate.mjs 통과 필요
+data/items/2026-12-29.json,JSON 데이터,5660,봇이 올린 소식·보고서 데이터,손으로 고치지 않음. validate.mjs 통과 필요
+data/items/2026-12-30.json,JSON 데이터,6757,봇이 올린 소식·보고서 데이터,손으로 고치지 않음. validate.mjs 통과 필요
+data/items/2026-12-31.json,JSON 데이터,11504,봇이 올린 소식·보고서 데이터,손으로 고치지 않음. validate.mjs 통과 필요
+data/linkedin/2026-12-05-weekly.json,JSON 데이터,3251,주인 전용 잠긴 글(공개 열쇠로 암호화),여는 열쇠는 주인 휴대폰에만 있음
+data/linkedin/2026-12-12-weekly.json,JSON 데이터,3143,주인 전용 잠긴 글(공개 열쇠로 암호화),여는 열쇠는 주인 휴대폰에만 있음
+data/posts/2026-12-07-briefing.json,JSON 데이터,1371,주인 전용 잠긴 글(공개 열쇠로 암호화),여는 열쇠는 주인 휴대폰에만 있음
+data/posts/2026-12-08-briefing.json,JSON 데이터,1323,주인 전용 잠긴 글(공개 열쇠로 암호화),여는 열쇠는 주인 휴대폰에만 있음
+data/posts/2026-12-09-briefing.json,JSON 데이터,1295,주인 전용 잠긴 글(공개 열쇠로 암호화),여는 열쇠는 주인 휴대폰에만 있음
+data/posts/2026-12-10-briefing.json,JSON 데이터,1523,주인 전용 잠긴 글(공개 열쇠로 암호화),여는 열쇠는 주인 휴대폰에만 있음
+data/posts/2026-12-11-briefing.json,JSON 데이터,1343,주인 전용 잠긴 글(공개 열쇠로 암호화),여는 열쇠는 주인 휴대폰에만 있음
+data/posts/2026-12-12-weekly.json,JSON 데이터,1787,주인 전용 잠긴 글(공개 열쇠로 암호화),여는 열쇠는 주인 휴대폰에만 있음
+data/posts/2026-12-14-briefing.json,JSON 데이터,1295,주인 전용 잠긴 글(공개 열쇠로 암호화),여는 열쇠는 주인 휴대폰에만 있음
+data/posts/2026-12-15-briefing.json,JSON 데이터,1375,주인 전용 잠긴 글(공개 열쇠로 암호화),여는 열쇠는 주인 휴대폰에만 있음
+data/posts/2026-12-16-briefing.json,JSON 데이터,1323,주인 전용 잠긴 글(공개 열쇠로 암호화),여는 열쇠는 주인 휴대폰에만 있음
+data/posts/2026-12-17-briefing.json,JSON 데이터,1431,주인 전용 잠긴 글(공개 열쇠로 암호화),여는 열쇠는 주인 휴대폰에만 있음
+data/posts/2026-12-18-briefing.json,JSON 데이터,1303,주인 전용 잠긴 글(공개 열쇠로 암호화),여는 열쇠는 주인 휴대폰에만 있음
+data/reports/2026-01-review.json,JSON 데이터,5087,봇이 올린 소식·보고서 데이터,손으로 고치지 않음. validate.mjs 통과 필요
+data/reports/2026-02-review.json,JSON 데이터,5431,봇이 올린 소식·보고서 데이터,손으로 고치지 않음. validate.mjs 통과 필요
+data/reports/2026-03-review.json,JSON 데이터,5163,봇이 올린 소식·보고서 데이터,손으로 고치지 않음. validate.mjs 통과 필요
+data/reports/2026-04-review.json,JSON 데이터,5151,봇이 올린 소식·보고서 데이터,손으로 고치지 않음. validate.mjs 통과 필요
+data/reports/2026-05-review.json,JSON 데이터,5224,봇이 올린 소식·보고서 데이터,손으로 고치지 않음. validate.mjs 통과 필요
+data/reports/2026-06-review.json,JSON 데이터,5457,봇이 올린 소식·보고서 데이터,손으로 고치지 않음. validate.mjs 통과 필요
+data/reports/2026-07-review.json,JSON 데이터,6015,봇이 올린 소식·보고서 데이터,손으로 고치지 않음. validate.mjs 통과 필요
+data/reports/2026-08-review.json,JSON 데이터,5679,봇이 올린 소식·보고서 데이터,손으로 고치지 않음. validate.mjs 통과 필요
+data/reports/2026-09-review.json,JSON 데이터,6324,봇이 올린 소식·보고서 데이터,손으로 고치지 않음. validate.mjs 통과 필요
+data/reports/2026-10-review.json,JSON 데이터,5723,봇이 올린 소식·보고서 데이터,손으로 고치지 않음. validate.mjs 통과 필요
+data/reports/2026-11-review.json,JSON 데이터,5690,봇이 올린 소식·보고서 데이터,손으로 고치지 않음. validate.mjs 통과 필요
+data/reports/2026-12-02-briefing.json,JSON 데이터,1648,봇이 올린 소식·보고서 데이터,손으로 고치지 않음. validate.mjs 통과 필요
+data/reports/2026-12-05-weekly.json,JSON 데이터,6901,봇이 올린 소식·보고서 데이터,손으로 고치지 않음. validate.mjs 통과 필요
+data/reports/2026-12-07-briefing.json,JSON 데이터,1679,봇이 올린 소식·보고서 데이터,손으로 고치지 않음. validate.mjs 통과 필요
+data/reports/2026-12-08-briefing.json,JSON 데이터,1623,봇이 올린 소식·보고서 데이터,손으로 고치지 않음. validate.mjs 통과 필요
+data/reports/2026-12-09-briefing.json,JSON 데이터,1596,봇이 올린 소식·보고서 데이터,손으로 고치지 않음. validate.mjs 통과 필요
+data/reports/2026-12-10-briefing.json,JSON 데이터,1477,봇이 올린 소식·보고서 데이터,손으로 고치지 않음. validate.mjs 통과 필요
+data/reports/2026-12-11-briefing.json,JSON 데이터,1531,봇이 올린 소식·보고서 데이터,손으로 고치지 않음. validate.mjs 통과 필요
+data/reports/2026-12-12-weekly.json,JSON 데이터,7033,봇이 올린 소식·보고서 데이터,손으로 고치지 않음. validate.mjs 통과 필요
+data/reports/2026-12-14-briefing.json,JSON 데이터,1562,봇이 올린 소식·보고서 데이터,손으로 고치지 않음. validate.mjs 통과 필요
+data/reports/2026-12-15-briefing.json,JSON 데이터,1575,봇이 올린 소식·보고서 데이터,손으로 고치지 않음. validate.mjs 통과 필요
+data/reports/2026-12-16-briefing.json,JSON 데이터,1462,봇이 올린 소식·보고서 데이터,손으로 고치지 않음. validate.mjs 통과 필요
+data/reports/2026-12-17-briefing.json,JSON 데이터,1563,봇이 올린 소식·보고서 데이터,손으로 고치지 않음. validate.mjs 통과 필요
+data/reports/2026-12-18-briefing.json,JSON 데이터,1544,봇이 올린 소식·보고서 데이터,손으로 고치지 않음. validate.mjs 통과 필요
+data/reports/2026-12-19-weekly.json,JSON 데이터,6599,봇이 올린 소식·보고서 데이터,손으로 고치지 않음. validate.mjs 통과 필요
+data/reports/2026-12-21-briefing.json,JSON 데이터,1633,봇이 올린 소식·보고서 데이터,손으로 고치지 않음. validate.mjs 통과 필요
+data/reports/2026-12-22-briefing.json,JSON 데이터,1532,봇이 올린 소식·보고서 데이터,손으로 고치지 않음. validate.mjs 통과 필요
+data/reports/2026-12-23-briefing.json,JSON 데이터,1405,봇이 올린 소식·보고서 데이터,손으로 고치지 않음. validate.mjs 통과 필요
+data/reports/2026-12-24-briefing.json,JSON 데이터,1547,봇이 올린 소식·보고서 데이터,손으로 고치지 않음. validate.mjs 통과 필요
+data/reports/2026-12-25-briefing.json,JSON 데이터,1004,봇이 올린 소식·보고서 데이터,손으로 고치지 않음. validate.mjs 통과 필요
+data/reports/2026-12-26-weekly.json,JSON 데이터,6622,봇이 올린 소식·보고서 데이터,손으로 고치지 않음. validate.mjs 통과 필요
+data/reports/2026-12-28-briefing.json,JSON 데이터,1412,봇이 올린 소식·보고서 데이터,손으로 고치지 않음. validate.mjs 통과 필요
+data/reports/2026-12-29-briefing.json,JSON 데이터,1477,봇이 올린 소식·보고서 데이터,손으로 고치지 않음. validate.mjs 통과 필요
+data/reports/2026-12-30-briefing.json,JSON 데이터,1542,봇이 올린 소식·보고서 데이터,손으로 고치지 않음. validate.mjs 통과 필요
+data/reports/2026-12-31-briefing.json,JSON 데이터,1661,봇이 올린 소식·보고서 데이터,손으로 고치지 않음. validate.mjs 통과 필요
+data/reports/2026-q1-review.json,JSON 데이터,5983,봇이 올린 소식·보고서 데이터,손으로 고치지 않음. validate.mjs 통과 필요
+data/reports/2026-q2-review.json,JSON 데이터,6122,봇이 올린 소식·보고서 데이터,손으로 고치지 않음. validate.mjs 통과 필요
+data/reports/2026-q3-review.json,JSON 데이터,6421,봇이 올린 소식·보고서 데이터,손으로 고치지 않음. validate.mjs 통과 필요
+docs/img/card-en-01.png,그림(PNG),403423,운영 안내·설계·계획·README 그림,
+docs/img/card-en-02.png,그림(PNG),318282,운영 안내·설계·계획·README 그림,
+docs/img/card-en-03.png,그림(PNG),315984,운영 안내·설계·계획·README 그림,
+docs/img/card-en-04.png,그림(PNG),358297,운영 안내·설계·계획·README 그림,
+docs/img/card-en-05.png,그림(PNG),323283,운영 안내·설계·계획·README 그림,
+docs/img/card-ko-01.png,그림(PNG),440083,운영 안내·설계·계획·README 그림,
+docs/img/card-ko-02.png,그림(PNG),312677,운영 안내·설계·계획·README 그림,
+docs/img/card-ko-03.png,그림(PNG),334673,운영 안내·설계·계획·README 그림,
+docs/img/card-ko-04.png,그림(PNG),430061,운영 안내·설계·계획·README 그림,
+docs/img/card-ko-05.png,그림(PNG),321082,운영 안내·설계·계획·README 그림,
+docs/operations.md,문서(Markdown),13091,운영 안내·설계·계획·README 그림,
+docs/superpowers/plans/2026-12-01-cx-trend-office.md,문서(Markdown),25473,운영 안내·설계·계획·README 그림,
+docs/superpowers/plans/2026-12-01-monthly-quarterly.md,문서(Markdown),16862,운영 안내·설계·계획·README 그림,
+docs/superpowers/plans/2026-12-01-pm-character.md,문서(Markdown),7856,운영 안내·설계·계획·README 그림,
+docs/superpowers/plans/2026-12-01-settings.md,문서(Markdown),11602,운영 안내·설계·계획·README 그림,
+docs/superpowers/plans/2026-12-07-archive.md,문서(Markdown),4206,운영 안내·설계·계획·README 그림,
+docs/superpowers/plans/2026-12-08-advisors.md,문서(Markdown),2416,운영 안내·설계·계획·README 그림,
+docs/superpowers/plans/2026-12-11-english.md,문서(Markdown),9245,운영 안내·설계·계획·README 그림,
+docs/superpowers/plans/2026-12-11-linkedin.md,문서(Markdown),3553,운영 안내·설계·계획·README 그림,
+docs/superpowers/plans/2026-12-18-card-news.md,문서(Markdown),12170,운영 안내·설계·계획·README 그림,
+docs/superpowers/plans/2026-12-18-ci-safety.md,문서(Markdown),1016,운영 안내·설계·계획·README 그림,
+docs/superpowers/specs/2026-12-01-cx-trend-office-design.md,문서(Markdown),11655,운영 안내·설계·계획·README 그림,
+docs/superpowers/specs/2026-12-01-monthly-quarterly-design.md,문서(Markdown),11067,운영 안내·설계·계획·README 그림,
+docs/superpowers/specs/2026-12-01-pm-character-design.md,문서(Markdown),3497,운영 안내·설계·계획·README 그림,
+docs/superpowers/specs/2026-12-01-settings-design.md,문서(Markdown),8537,운영 안내·설계·계획·README 그림,
+docs/superpowers/specs/2026-12-07-archive-design.md,문서(Markdown),5321,운영 안내·설계·계획·README 그림,
+docs/superpowers/specs/2026-12-07-x-posts-design.md,문서(Markdown),4571,운영 안내·설계·계획·README 그림,
+docs/superpowers/specs/2026-12-08-advisors-design.md,문서(Markdown),11010,운영 안내·설계·계획·README 그림,
+docs/superpowers/specs/2026-12-11-english-design.md,문서(Markdown),9899,운영 안내·설계·계획·README 그림,
+docs/superpowers/specs/2026-12-11-linkedin-design.md,문서(Markdown),6420,운영 안내·설계·계획·README 그림,
+docs/superpowers/specs/2026-12-18-card-news-design.md,문서(Markdown),3400,운영 안내·설계·계획·README 그림,
+docs/superpowers/specs/2026-12-18-ci-safety-design.md,문서(Markdown),2394,운영 안내·설계·계획·README 그림,
+index.html,HTML,2148,오피스 화면 한 장,바꾸면 sw.js 다시 만들고 판 번호 올림
+lib/advice.js,자바스크립트,6479,화면이 쓰는 계산·규칙 코드(테스트 대상),
+lib/cache.js,자바스크립트,2534,화면이 쓰는 계산·규칙 코드(테스트 대상),
+lib/card.js,자바스크립트,3417,화면이 쓰는 계산·규칙 코드(테스트 대상),
+lib/config-lang.js,자바스크립트,447,화면이 쓰는 계산·규칙 코드(테스트 대상),
+lib/dates.js,자바스크립트,881,화면이 쓰는 계산·규칙 코드(테스트 대상),
+lib/feed.js,자바스크립트,778,화면이 쓰는 계산·규칙 코드(테스트 대상),
+lib/i18n.js,자바스크립트,8076,화면이 쓰는 계산·규칙 코드(테스트 대상),
+lib/lang.js,자바스크립트,490,화면이 쓰는 계산·규칙 코드(테스트 대상),
+lib/linkedin.js,자바스크립트,8467,화면이 쓰는 계산·규칙 코드(테스트 대상),
+lib/periods.js,자바스크립트,3077,화면이 쓰는 계산·규칙 코드(테스트 대상),
+lib/pm.js,자바스크립트,1656,화면이 쓰는 계산·규칙 코드(테스트 대상),
+lib/posts.js,자바스크립트,4452,화면이 쓰는 계산·규칙 코드(테스트 대상),
+lib/prefs.js,자바스크립트,1115,화면이 쓰는 계산·규칙 코드(테스트 대상),
+lib/schedule.js,자바스크립트,2543,화면이 쓰는 계산·규칙 코드(테스트 대상),
+lib/schema.js,자바스크립트,17061,화면이 쓰는 계산·규칙 코드(테스트 대상),
+lib/seal.js,자바스크립트,2117,화면이 쓰는 계산·규칙 코드(테스트 대상),
+lib/status.js,자바스크립트,702,화면이 쓰는 계산·규칙 코드(테스트 대상),
+lib/text.js,자바스크립트,510,화면이 쓰는 계산·규칙 코드(테스트 대상),
+lib/theme.js,자바스크립트,253,화면이 쓰는 계산·규칙 코드(테스트 대상),
+lib/update.js,자바스크립트,2430,화면이 쓰는 계산·규칙 코드(테스트 대상),
+lib/windows.js,자바스크립트,4790,화면이 쓰는 계산·규칙 코드(테스트 대상),
+manifest.webmanifest,앱 매니페스트,856,홈 화면 앱 정보,
+package.json,JSON 데이터,140,Node 설정(테스트 명령·의존성),
+scripts/check.sh,셸 스크립트,951,Claude 종료 훅용 검사 스크립트,
+sw.js,자바스크립트,8235,서비스 워커(생성물),직접 고치지 않음. sw.js.template을 고치고 tools/sw_list.py
+sw.js.template,템플릿,4621,서비스 워커 원본,
+tests/advice-fixtures.js,자바스크립트,2221,단위 테스트·화면 확인,
+tests/advice-tools.test.js,자바스크립트,8612,단위 테스트·화면 확인,
+tests/advice-views.test.js,자바스크립트,7925,단위 테스트·화면 확인,
+tests/advice.test.js,자바스크립트,4815,단위 테스트·화면 확인,
+tests/archive-guide.test.js,자바스크립트,992,단위 테스트·화면 확인,
+tests/archive-index.test.js,자바스크립트,3457,단위 테스트·화면 확인,
+tests/archive-schema.test.js,자바스크립트,5910,단위 테스트·화면 확인,
+tests/archive-tools.test.js,자바스크립트,4613,단위 테스트·화면 확인,
+tests/archive-views.test.js,자바스크립트,4345,단위 테스트·화면 확인,
+tests/assets.test.js,자바스크립트,640,단위 테스트·화면 확인,
+tests/bot-share.test.js,자바스크립트,1446,단위 테스트·화면 확인,
+tests/build-index.test.js,자바스크립트,2532,단위 테스트·화면 확인,
+tests/cache.test.js,자바스크립트,3341,단위 테스트·화면 확인,
+tests/card-draw.test.js,자바스크립트,2274,단위 테스트·화면 확인,
+tests/card-views.test.js,자바스크립트,2801,단위 테스트·화면 확인,
+tests/card.test.js,자바스크립트,3132,단위 테스트·화면 확인,
+tests/context.test.js,자바스크립트,1585,단위 테스트·화면 확인,
+tests/copy-en.test.js,자바스크립트,2738,단위 테스트·화면 확인,
+tests/dates-en.test.js,자바스크립트,1483,단위 테스트·화면 확인,
+tests/en-index.test.js,자바스크립트,3020,단위 테스트·화면 확인,
+tests/fake-en.mjs,자바스크립트(모듈),1001,단위 테스트·화면 확인,
+tests/fixpass.test.js,자바스크립트,2625,단위 테스트·화면 확인,
+tests/fixpass2.test.js,자바스크립트,2759,단위 테스트·화면 확인,
+tests/fixtures/data/index.json,JSON 데이터,1554,단위 테스트·화면 확인,
+tests/fixtures/data/items/2026-12-01.json,JSON 데이터,1500,단위 테스트·화면 확인,
+tests/fixtures/data/items/2026-12-02.json,JSON 데이터,1151,단위 테스트·화면 확인,
+tests/fixtures/data/reports/2026-12-02-briefing.json,JSON 데이터,782,단위 테스트·화면 확인,
+tests/fixtures/data/reports/2026-12-05-weekly.json,JSON 데이터,1250,단위 테스트·화면 확인,
+tests/fixtures/data/reports/2027-01-01-monthly.json,JSON 데이터,1353,단위 테스트·화면 확인,
+tests/helpers.js,자바스크립트,1734,단위 테스트·화면 확인,
+tests/i18n.test.js,자바스크립트,7146,단위 테스트·화면 확인,
+tests/icons.test.js,자바스크립트,2653,단위 테스트·화면 확인,
+tests/lang.test.js,자바스크립트,1624,단위 테스트·화면 확인,
+tests/linkedin-data.test.js,자바스크립트,5038,단위 테스트·화면 확인,
+tests/linkedin-guide.test.js,자바스크립트,880,단위 테스트·화면 확인,
+tests/linkedin-views.test.js,자바스크립트,6699,단위 테스트·화면 확인,
+tests/linkedin.test.js,자바스크립트,12353,단위 테스트·화면 확인,
+tests/markdown.test.js,자바스크립트,2743,단위 테스트·화면 확인,
+tests/periods.test.js,자바스크립트,3689,단위 테스트·화면 확인,
+tests/pm-names.test.js,자바스크립트,3816,단위 테스트·화면 확인,
+tests/pm.test.js,자바스크립트,1863,단위 테스트·화면 확인,
+tests/polish.test.js,자바스크립트,2157,단위 테스트·화면 확인,
+tests/posts-views.test.js,자바스크립트,3691,단위 테스트·화면 확인,
+tests/posts.test.js,자바스크립트,7499,단위 테스트·화면 확인,
+tests/prefs.test.js,자바스크립트,1496,단위 테스트·화면 확인,
+tests/readme.test.js,자바스크립트,3346,단위 테스트·화면 확인,
+tests/review-fixes.test.js,자바스크립트,2591,단위 테스트·화면 확인,
+tests/schedule.test.js,자바스크립트,3631,단위 테스트·화면 확인,
+tests/schema-periodic.test.js,자바스크립트,4337,단위 테스트·화면 확인,
+tests/schema.test.js,자바스크립트,5773,단위 테스트·화면 확인,
+tests/screens.py,파이썬,51330,단위 테스트·화면 확인,
+tests/settings-view.test.js,자바스크립트,3879,단위 테스트·화면 확인,
+tests/status-feed.test.js,자바스크립트,3462,단위 테스트·화면 확인,
+tests/sw-list.test.js,자바스크립트,447,단위 테스트·화면 확인,
+tests/sw-run.test.js,자바스크립트,5764,단위 테스트·화면 확인,
+tests/sw-template.test.js,자바스크립트,1124,단위 테스트·화면 확인,
+tests/tags.test.js,자바스크립트,2727,단위 테스트·화면 확인,
+tests/team.test.js,자바스크립트,3123,단위 테스트·화면 확인,
+tests/theme.test.js,자바스크립트,1096,단위 테스트·화면 확인,
+tests/translate-guide.test.js,자바스크립트,2246,단위 테스트·화면 확인,
+tests/ui-polish.test.js,자바스크립트,3157,단위 테스트·화면 확인,
+tests/update.test.js,자바스크립트,8150,단위 테스트·화면 확인,
+tests/validate-en.test.js,자바스크립트,5004,단위 테스트·화면 확인,
+tests/validate.test.js,자바스크립트,2295,단위 테스트·화면 확인,
+tests/views-detail.test.js,자바스크립트,5164,단위 테스트·화면 확인,
+tests/views-en.test.js,자바스크립트,6690,단위 테스트·화면 확인,
+tests/views-periodic.test.js,자바스크립트,3485,단위 테스트·화면 확인,
+tests/views.test.js,자바스크립트,6845,단위 테스트·화면 확인,
+tests/wider.test.js,자바스크립트,4441,단위 테스트·화면 확인,
+tests/windows.test.js,자바스크립트,2577,단위 테스트·화면 확인,
+tests/x-hide.test.js,자바스크립트,1907,단위 테스트·화면 확인,
+tools/__pycache__/sw_list.cpython-313.pyc,pyc,4383,데이터 검사·목차·잠그기·아이콘 도구,
+tools/build-index.mjs,자바스크립트(모듈),822,데이터 검사·목차·잠그기·아이콘 도구,
+tools/context.mjs,자바스크립트(모듈),5017,데이터 검사·목차·잠그기·아이콘 도구,
+tools/crop_pm.py,파이썬,2606,데이터 검사·목차·잠그기·아이콘 도구,
+tools/crop_team.py,파이썬,1579,데이터 검사·목차·잠그기·아이콘 도구,
+tools/data-io.mjs,자바스크립트(모듈),2439,데이터 검사·목차·잠그기·아이콘 도구,
+tools/i18n-node.mjs,자바스크립트(모듈),2059,데이터 검사·목차·잠그기·아이콘 도구,
+tools/make_icons.py,파이썬,1236,데이터 검사·목차·잠그기·아이콘 도구,
+tools/seal-interview.mjs,자바스크립트(모듈),2558,데이터 검사·목차·잠그기·아이콘 도구,
+tools/seal-linkedin.mjs,자바스크립트(모듈),2073,데이터 검사·목차·잠그기·아이콘 도구,
+tools/seal-posts.mjs,자바스크립트(모듈),1887,데이터 검사·목차·잠그기·아이콘 도구,
+tools/sw_list.py,파이썬,2134,데이터 검사·목차·잠그기·아이콘 도구,
+tools/translate-todo.mjs,자바스크립트(모듈),521,데이터 검사·목차·잠그기·아이콘 도구,
+tools/validate.mjs,자바스크립트(모듈),8161,데이터 검사·목차·잠그기·아이콘 도구,
